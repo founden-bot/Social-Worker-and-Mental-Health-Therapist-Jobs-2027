@@ -162,7 +162,6 @@ Jump to: [Social workers](#social-workers) (229), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA | $16-$29/hr | Dec 23 |
 | Butterfly Effects | [Child Interventionist / Behavior Technician / RBT - Center Based](https://carejobs.now/jobs/butterfly-effects/child-interventionist-behavior-technician-rbt-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Agawam and Swansea, MA | $20-$27/hr | Dec 28 |
 | Cortica | [Play-Based Behavior Technician](https://carejobs.now/jobs/cortica/play-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Westwood and Lexington, MA | $23.62-$31.72/hr | Dec 25 |
 | Cortica | [Part-Time Behavior Technician – Paid Training](https://carejobs.now/jobs/cortica/part-time-behavior-technician-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Billerica, MA | $ 23.62 to $31.69 per hour | Dec 25 |
@@ -171,6 +170,7 @@ Jump to: [Social workers](#social-workers) (229), [Mental health therapists](#me
 | Applied ABC Massachusetts | [Behavior Technician - Marlborough, MA](https://carejobs.now/jobs/applied-abc-massachusetts/behavior-technician-marlborough-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Marlborough, MA | $22-$27/hr | Dec 24 |
 | Behavioral Health Works | [Autism Behavior Technician](https://carejobs.now/jobs/behavioral-health-works/autism-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $21-$33/hr | Dec 24 |
 | Butterfly Effects | [Child Interventionist / Behavior Technician](https://carejobs.now/jobs/butterfly-effects/child-interventionist-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield and Holyoke, MA | $20-$25/hr | Dec 24 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA | $16-$29/hr | Dec 23 |
 | Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA |  | Dec 23 |
 | Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 7 more, MA | $16-$29/hr | Dec 23 |
 | Autism Behavioral Center | [ABA Behavior Technician - ASL Preferred - Berlin, MA](https://carejobs.now/jobs/autism-behavioral-center/aba-behavior-technician-asl-preferred-berlin-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Berlin, MA | $18-$26.5/hr | Dec 23 |

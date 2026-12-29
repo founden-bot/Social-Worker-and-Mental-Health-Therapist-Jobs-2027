@@ -344,9 +344,9 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Advocates | [Fee-for-Service Outpatient Clinician](https://carejobs.now/jobs/advocates/fee-for-service-outpatient-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Waltham and Framingham, MA | $28.00-$40.00/hour | Dec 15 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | West Bridgewater, MA |  | Dec 23 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA | $16-$29/hr | Dec 23 |
 | LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA |  | Dec 28 |
-| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Everett and Springfield, MA | $80,000-$105,000/yr | Dec 28 |
+| Butterfly Effects | [Child Interventionist / Behavior Technician / RBT - Center Based](https://carejobs.now/jobs/butterfly-effects/child-interventionist-behavior-technician-rbt-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Agawam and Swansea, MA | $20-$27/hr | Dec 28 |
+| Baystate Health | [Clinical Psychologist - Adult Outpatient](https://carejobs.now/jobs/baystate-health/clinical-psychologist-adult-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, MA | $89,606.00 - $121,804.00/year | Dec 22 |
 
 ### Michigan
 

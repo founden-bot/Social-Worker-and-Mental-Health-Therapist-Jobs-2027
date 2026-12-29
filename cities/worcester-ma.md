@@ -13,8 +13,8 @@ description: "12 open social work and mental health jobs in Worcester, Massachus
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 23 |
 | Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 23 |
 | Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 23 |
 | BAYADA Home Health Care | [Per Diem Home Health Medical Social Worker](https://carejobs.now/jobs/bayada/per-diem-home-health-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $63.00 - $68.00/hour | Dec 22 |
 | UMass Memorial Health | [Licensed Clinical Social Worker, Child & Adolescent, 24 Hours, Days](https://carejobs.now/jobs/umass-memorial-health/licensed-clinical-social-worker-child-adolescent-24-hours-days?utm_source=github&utm_medium=mental-health-jobs-list) | $70,241.60 - $126,464.00/year | Dec 22 |

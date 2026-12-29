@@ -1,0 +1,25 @@
+---
+title: "Social Worker, Therapist and Behavioral Health Jobs in Spokane, WA (2027)"
+description: "10 open social work and mental health jobs in Spokane, Washington, with the pay each posting states. Updated every day."
+---
+
+# Social Worker, Therapist and Behavioral Health Jobs in Spokane, WA (2027)
+
+**10 open social work and mental health jobs in Spokane, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Washington: [social workers](https://carejobs.now/occupations/social-worker/washington?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/washington?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/washington?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/washington?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/washington?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Washington](../states/washington.md) · [All social work and mental health jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Providence | [Medical Care Manager MSW - Acute Care](https://carejobs.now/jobs/providence/medical-care-manager-msw-acute-care?utm_source=github&utm_medium=mental-health-jobs-list) | $32.92-$51.11/hr | Dec 28 |
+| Providence | [Masters-Level Therapist - Associate](https://carejobs.now/jobs/providence/masters-level-therapist-associate?utm_source=github&utm_medium=mental-health-jobs-list) | $30.28-$47.04/hr | Dec 24 |
+| Providence | [Masters-Level Therapist - Licensed](https://carejobs.now/jobs/providence/masters-level-therapist-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | $33.51-$54.72/hr | Dec 24 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
+| LifeStance Health | [Licensed Independent Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-independent-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
+| Clarvida | [Mental Health Clinician PART TIME](https://carejobs.now/jobs/clarvida/mental-health-clinician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $29-$38/hour | Dec 18 |
+| MultiCare Health System | [Mental Health Associate II - Emergency Department - Deaconess](https://carejobs.now/jobs/multicare-health-system/mental-health-associate-ii-emergency-department-deaconess?utm_source=github&utm_medium=mental-health-jobs-list) | $21.18 - $31.68/hour | Dec 14 |
+| OOS Management (LBAPS) | [BCBA in Spokane, WA, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-in-spokane-wa-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $53.36 to $66.36 per hour | Dec 2 |
+| Universal Health Services | [Inpatient Social Worker - Sat/Sun](https://carejobs.now/jobs/universal-health-services/inpatient-social-worker-sat-sun?utm_source=github&utm_medium=mental-health-jobs-list) | $35.99-$53.99/hr | Nov 16 |
+| Center for Social Dynamics | [Hybrid Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$105,000/yr | Oct 19 |

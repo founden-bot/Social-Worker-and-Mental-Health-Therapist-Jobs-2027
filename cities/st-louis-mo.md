@@ -1,0 +1,71 @@
+---
+title: "Social Worker, Therapist and Behavioral Health Jobs in St. Louis, MO (2027)"
+description: "56 open social work and mental health jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+---
+
+# Social Worker, Therapist and Behavioral Health Jobs in St. Louis, MO (2027)
+
+**56 open social work and mental health jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Missouri](../states/missouri.md) · [All social work and mental health jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $26-35 per hour | Dec 28 |
+| Friendship Village | [Licensed Medical Social Worker PRN Home Health](https://carejobs.now/jobs/friendship-village/licensed-medical-social-worker-prn-home-health?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 11 |
+| UnitedHealth Group | [Medical Social Worker LMSW or LCSW PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-lmsw-or-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $31.90 to $47.90 per hour | Oct 27 |
+| Beyond Core Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/beyond-core-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$30/hr | Dec 28 |
+| Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 27 |
+| Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
+| LifeStance Health | [Clinical Psychologist (PsyD, PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-psyd-phd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
+| Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
+| The Hope Institute for Children and Families | [BT/RBT - Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/bt-rbt-behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$22/hr | Dec 21 |
+| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $21-$30/hr | Dec 17 |
+| BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
+| BJC HealthCare | [Mental Health Tech, FT](https://carejobs.now/jobs/bjc-healthcare/mental-health-tech-ft?utm_source=github&utm_medium=mental-health-jobs-list) | $17.62-$27.85/hr | Dec 16 |
+| Monte Nido & Affiliates | [Primary Therapist](https://carejobs.now/jobs/monte-nido-and-affiliates/primary-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
+| SSM Health | [Social Worker](https://carejobs.now/jobs/ssm-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
+| SSM Health | [Social Worker Trauma Level 1 Emergency Department](https://carejobs.now/jobs/ssm-health/social-worker-trauma-level-1-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
+| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
+| BJC HealthCare | [Clinical Social Worker - Inpatient & Psych Float](https://carejobs.now/jobs/bjc-healthcare/clinical-social-worker-inpatient-psych-float?utm_source=github&utm_medium=mental-health-jobs-list) | $63024-$102627.2/yr | Dec 14 |
+| Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 12 |
+| Golden Steps ABA | [Clinic Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/clinic-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 12 |
+| BJC HealthCare | [Clinical Psychologist – Psycho-Oncology, Siteman Cancer Center](https://carejobs.now/jobs/bjc-healthcare/clinical-psychologist-psycho-oncology-siteman-cancer-center?utm_source=github&utm_medium=mental-health-jobs-list) | $92248-$150238.4/yr | Dec 11 |
+| BJC HealthCare | [Mental Health Tech - Full Time](https://carejobs.now/jobs/bjc-healthcare/mental-health-tech-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | $17.62-$27.85/hr | Dec 11 |
+| Mercy | [Social Work Care Manager II-IPCM- Weekend](https://carejobs.now/jobs/mercy/social-work-care-manager-ii-ipcm-weekend?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
+| Universal Health Services | [DBT Dialectical Behavior Therapy Program LPC / LCSW](https://carejobs.now/jobs/universal-health-services/dbt-dialectical-behavior-therapy-program-lpc-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
+| Universal Health Services | [DBT Dialectical Behavior Therapy Program Psychologist](https://carejobs.now/jobs/universal-health-services/dbt-dialectical-behavior-therapy-program-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
+| Universal Health Services | [OCD & Anxiety Disorders Specialist Psychologist](https://carejobs.now/jobs/universal-health-services/ocd-anxiety-disorders-specialist-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
+| Universal Health Services | [RO-DBT Program LPC/LCSW - Radically Open Dialectical Behavior Therapy Program](https://carejobs.now/jobs/universal-health-services/ro-dbt-program-lpc-lcsw-radically-open-dialectical-behavior-therapy-program?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
+| Golden Steps ABA | [Clinic Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/clinic-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 9 |
+| KVC Health Systems | [School Based Therapist](https://carejobs.now/jobs/kvc-health-systems/school-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $50,000-$70,000/yr | Dec 9 |
+| Monte Nido & Affiliates | [Eating Disorder Residential Counselor](https://carejobs.now/jobs/monte-nido-and-affiliates/eating-disorder-residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
+| The Hope Institute for Children and Families | [School-Based BT/RBT - Behavior Technician / Part-Time](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/school-based-bt-rbt-behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$18/hr | Dec 8 |
+| Humana | [Home Health Social Worker](https://carejobs.now/jobs/humana/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $64,000 - $87,500 per year | Dec 7 |
+| Blue Gems ABA - BCBA | [Board Certified Behavior Analyst (BCBA) • Flexible Schedule!](https://carejobs.now/jobs/blue-gems-aba-bcba/board-certified-behavior-analyst-bcba-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | $81,000-$112,000/yr | Dec 2 |
+| Mercy | [Mental Health Case Manager II -Therapist](https://carejobs.now/jobs/mercy/mental-health-case-manager-ii-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 2 |
+| SSM Health | [Behavioral Health Intake Therapist](https://carejobs.now/jobs/ssm-health/behavioral-health-intake-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 1 |
+| Mercy | [Behavior Analyst (BCBA) - Mercy - Full Time](https://carejobs.now/jobs/mercy/behavior-analyst-bcba-mercy-full-time?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 25 |
+| BJC HealthCare | [Social Worker - PRN](https://carejobs.now/jobs/bjc-healthcare/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $27.55-$44.85/hr | Nov 24 |
+| Mercy | [Behavioral Health Technician - Mercy STL - Full Time - Days](https://carejobs.now/jobs/mercy/behavioral-health-technician-mercy-stl-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 19 |
+| Mercy | [Behavioral Health Technician - Mercy STL - Part Time - Nights](https://carejobs.now/jobs/mercy/behavioral-health-technician-mercy-stl-part-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 19 |
+| Suncrest Health Services | [Hospice Social Worker MSW - PRN](https://carejobs.now/jobs/suncrest-health-services/hospice-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 18 |
+| BJC HealthCare | [Pediatric Neuropsychologist - St. Louis Children's Hospital in St. Louis, MO](https://carejobs.now/jobs/bjc-healthcare/pediatric-neuropsychologist-st-louis-children-s-hospital-in-st-louis-mo?utm_source=github&utm_medium=mental-health-jobs-list) | $92248-$150238.4/yr | Nov 13 |
+| Select Medical | [Clinical Neuropsychologist](https://carejobs.now/jobs/select-medical/clinical-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
+| Select Medical | [Clinical Neuropsychologist Outpatient](https://carejobs.now/jobs/select-medical/clinical-neuropsychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
+| Select Medical | [Clinical Neuropsychologist Outpatient Part-Time/PRN](https://carejobs.now/jobs/select-medical/clinical-neuropsychologist-outpatient-part-time-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
+| The IMA Group | [Licensed Psychologist – St. Louis - Up to $125, 000/year Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-st-louis-up-to-125-000-year-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) | up to $125,000/year | Nov 12 |
+| Archways ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/archways-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
+| The IMA Group | [Licensed Psychologist – St. Louis, MO (Own Office Required in Richmond Heights, Central Corridor, or Brentwood Blvd.)) Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-st-louis-mo-own-office-required-in-richmond-heights-central?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
+| Acclimate ABA | [Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/acclimate-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
+| Kids Club ABA - BCBA - Missouri | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kids-club-aba-bcba-missouri/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80000-$105000/yr | Oct 29 |
+| Shining Steps ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/shining-steps-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
+| Top Penguin ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/top-penguin-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $50-$100/hr | Oct 29 |
+| Judevine | [Board Certified Behavior Analyst (BCBA) - Autism Services](https://carejobs.now/jobs/judevine/board-certified-behavior-analyst-bcba-autism-services?utm_source=github&utm_medium=mental-health-jobs-list) | $75000-$85000/yr | Oct 20 |
+| Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |
+| Family Care Health Centers | [PSYCHOLOGIST](https://carejobs.now/jobs/family-care-health-centers/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $43.34-$65.02/hr | Oct 9 |
+| BJC HealthCare | [Pediatric Psychologist at a Top Ranked Children's Hospital - St. Louis, MO](https://carejobs.now/jobs/bjc-healthcare/pediatric-psychologist-at-a-top-ranked-children-s-hospital-st-louis-mo?utm_source=github&utm_medium=mental-health-jobs-list) | $101483.2-$165276.8/yr | Oct 7 |
+| Genesis HealthCare | [Board Certified Behavior Analyst](https://carejobs.now/jobs/genesis-healthcare/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Aug 6 |
+| The Childrens Home Society of Missouri | [Psychologist](https://carejobs.now/jobs/the-childrens-home-society-of-missouri/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $87000-$93500/yr | Aug 6 |

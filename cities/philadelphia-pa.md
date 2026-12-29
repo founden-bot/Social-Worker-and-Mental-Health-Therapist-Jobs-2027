@@ -1,0 +1,61 @@
+---
+title: "Social Worker, Therapist and Behavioral Health Jobs in Philadelphia, PA (2027)"
+description: "46 open social work and mental health jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
+---
+
+# Social Worker, Therapist and Behavioral Health Jobs in Philadelphia, PA (2027)
+
+**46 open social work and mental health jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [social workers](https://carejobs.now/occupations/social-worker/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Pennsylvania](../states/pennsylvania.md) · [All social work and mental health jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| LifeStance Health | [Licensed Clinical Social Worker in Multiple Philadelphia Clinics](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-multiple-philadelphia-clinics?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 15 |
+| Temple Health | [Social Worker (MSW)- Psychiatric - 36/hrs, Day Shifts (Temple Health Chestnut Hill Hospital)](https://carejobs.now/jobs/temple-health/social-worker-msw-psychiatric-36-hrs-day-shifts-temple-health-chestnut-hill-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
+| Temple Health | [Social Worker -Pool (Temple University Hospital)](https://carejobs.now/jobs/temple-health/social-worker-pool-temple-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
+| Merakey | [Mental Health Technician](https://carejobs.now/jobs/merakey/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| Temple Health | [MENTAL HEALTH TECHNICIAN Psych 5B 24HR Night Shift, 11pm-7:30am](https://carejobs.now/jobs/temple-health/mental-health-technician-psych-5b-24hr-night-shift-11pm-7-30am?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 24 |
+| CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $43,888-$111,351/yr | Dec 23 |
+| Temple Health | [SIMULATION THERAPIST (Per Diem) - Temple Health/Fox Chase Cancer Center](https://carejobs.now/jobs/temple-health/simulation-therapist-per-diem-temple-health-fox-chase-cancer-center?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
+| Care Options for Kids | [School-Based Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/care-options-for-kids/school-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $53-$75/hr | Dec 22 |
+| Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $43-$95/hr | Dec 22 |
+| Jefferson Health | [Social Worker MSW (Full-Time/Day) Center City](https://carejobs.now/jobs/jefferson-health/social-worker-msw-full-time-day-center-city?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
+| Preventive Measures | [Hybrid Mental Health Therapist](https://carejobs.now/jobs/preventive-measures/hybrid-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $28-$34/hr | Dec 21 |
+| Merakey | [Counselor - MMT Drug and Alcohol](https://carejobs.now/jobs/merakey/counselor-mmt-drug-and-alcohol?utm_source=github&utm_medium=mental-health-jobs-list) | $24.66 per hour | Dec 19 |
+| Merakey | [Court Psychologist](https://carejobs.now/jobs/merakey/court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 19 |
+| Merakey | [MMT D&A Therapist](https://carejobs.now/jobs/merakey/mmt-d-a-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $27.34 per hour | Dec 19 |
+| Children's Hospital of Philadelphia | [Per Diem Social Worker](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/per-diem-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
+| Temple Health | [MENTAL HEALTH TECHNICIAN Psych 5B, 20HR Night Shift (11pm-7:30am) Episcopal Campus](https://carejobs.now/jobs/temple-health/mental-health-technician-psych-5b-20hr-night-shift-11pm-7-30am-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
+| CATCH | [Penrose Place - Therapist Primary](https://carejobs.now/jobs/catch/penrose-place-therapist-primary?utm_source=github&utm_medium=mental-health-jobs-list) | up to $26/hr | Dec 16 |
+| Temple Health | [MENTAL HEALTH TECHNICIAN, Float Dept 40HR Night Shift (11pm-7:30am) Episcopal Campus](https://carejobs.now/jobs/temple-health/mental-health-technician-float-dept-40hr-night-shift-11pm-7-30am-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
+| Universal Health Services | [Mental Health Technician](https://carejobs.now/jobs/universal-health-services/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
+| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $85,000-$120,000/yr | Dec 8 |
+| Adams Clinical | [Mental Health Technician](https://carejobs.now/jobs/adams-clinical/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20.00 - $24.00 per hour | Dec 8 |
+| Universal Health Services | [Psychologist](https://carejobs.now/jobs/universal-health-services/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
+| Elwyn | [Behavioral Analyst, BCBA](https://carejobs.now/jobs/elwyn/behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,560 - $100,000/year | Nov 23 |
+| Elwyn | [School Psychologist](https://carejobs.now/jobs/elwyn/school-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $70,000 - $86,000/year | Nov 23 |
+| Children's Hospital of Philadelphia | [Psychologist - Eating Disorder Assessment and Treatment Program](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/psychologist-eating-disorder-assessment-and-treatment-program?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 16 |
+| Jefferson Health | [Psychologist Inpatient Rehabilitation FT Jefferson Moss-Magee Rehab, Magee Main Hospital](https://carejobs.now/jobs/jefferson-health/psychologist-inpatient-rehabilitation-ft-jefferson-moss-magee-rehab-magee-main-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 16 |
+| My Team ABA - PA | [Registered Behavior Technician RBT (9am-1pm)](https://carejobs.now/jobs/my-team-aba-pa/registered-behavior-technician-rbt-9am-1pm?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$30/hr | Nov 10 |
+| Aspire Educational Services | [Bilingual School Psychologist (Evaluations Only)](https://carejobs.now/jobs/aspire-educational-services/bilingual-school-psychologist-evaluations-only?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 5 |
+| Kids and Family | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/kids-and-family/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 5 |
+| Merakey | [Court Evaluation Clinic Court Psychologist](https://carejobs.now/jobs/merakey/court-evaluation-clinic-court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $60-$66 per hour | Nov 5 |
+| Children's Hospital of Philadelphia | [ADHD Psychologist](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/adhd-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
+| Care Options for Kids | [School-Based Behavior Technician](https://carejobs.now/jobs/care-options-for-kids/school-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 30 |
+| My Team ABA - PA | [Behavior Technician](https://carejobs.now/jobs/my-team-aba-pa/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$30/hr | Oct 29 |
+| My Team ABA - PA | [Behavior Technicians](https://carejobs.now/jobs/my-team-aba-pa/behavior-technicians?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$30/hr | Oct 29 |
+| My Team ABA - PA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/my-team-aba-pa/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$100/hr | Oct 29 |
+| My Team ABA - PA | [Board-Certified Behavior Analyst (BCBA) Philadelphia](https://carejobs.now/jobs/my-team-aba-pa/board-certified-behavior-analyst-bcba-philadelphia?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$100/hr | Oct 29 |
+| Thrive Therapy ABA Philadelphia | [Bilingual Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/thrive-therapy-aba-philadelphia/bilingual-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $100000-$175000/yr | Oct 29 |
+| Thrive Therapy ABA Philadelphia | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/thrive-therapy-aba-philadelphia/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $100000-$175000/yr | Oct 29 |
+| Thrive Therapy ABA Philadelphia | [Board Certified Behavior Analyst (BCBA) North Philadelphia](https://carejobs.now/jobs/thrive-therapy-aba-philadelphia/board-certified-behavior-analyst-bcba-north-philadelphia?utm_source=github&utm_medium=mental-health-jobs-list) | $100000-$175000/yr | Oct 29 |
+| United Care ABA-New York | [Board Certified Behavior Analyst BCBA Opportunity Remote Telehealth](https://carejobs.now/jobs/united-care-aba-new-york/board-certified-behavior-analyst-bcba-opportunity-remote-telehealth?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
+| GAMUT Behavioral Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/gamut-behavioral-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $65000-$100000/yr | Oct 23 |
+| The IMA Group | [Licensed Psychologist in Philadelphia, PA (3-5 days per week) Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-in-philadelphia-pa-3-5-days-per-week-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 1 |
+| Philadelphia Corporation for Aging | [Psychologist-Contractor](https://carejobs.now/jobs/philadelphia-corporation-for-aging/psychologist-contractor?utm_source=github&utm_medium=mental-health-jobs-list) | $109339-$130224.5/yr | Sep 15 |
+| Action Behavior Centers | [Pediatric Psychologist - Philadelphia, PA](https://carejobs.now/jobs/action-behavior-centers/pediatric-psychologist-philadelphia-pa?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jul 10 |
+| Action Behavior Centers | [Remote Licensed Psychologist - Philadelphia, PA](https://carejobs.now/jobs/action-behavior-centers/remote-licensed-psychologist-philadelphia-pa?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jul 10 |
+| Tower Health | [Psychologist - St. Christophers Hospital for Children](https://carejobs.now/jobs/tower-health/psychologist-st-christophers-hospital-for-children?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jun 16 |

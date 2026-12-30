@@ -5,7 +5,7 @@ description: "Open social work and mental health jobs at Kaiser Permanente, with
 
 # Kaiser Permanente: social work and mental health jobs (2027)
 
-**21 open social work and mental health jobs at Kaiser Permanente on this list. Updated Dec 30, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**22 open social work and mental health jobs at Kaiser Permanente on this list. Updated Dec 30, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "Open social work and mental health jobs at Kaiser Permanente, with
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Psychiatric Social Worker](https://carejobs.now/jobs/kaiser-permanente/psychiatric-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Riverside, CA | $108212-$138141.12/yr | Dec 24 |
 | [Medical Social Worker/LICSW - Swedish Medical Center, First Hill](https://carejobs.now/jobs/kaiser-permanente/medical-social-worker-licsw-swedish-medical-center-first-hill?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $46.87-$69.35/hr | Aug 6 |
 | [Licensed Psychiatric Social Worker-Per Diem-Weekdays preferred-Lancaster](https://carejobs.now/jobs/kaiser-permanente/licensed-psychiatric-social-worker-per-diem-weekdays-preferred-lancaster?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster, CA | $62.43-$79.69/hr | Dec 29 |
 | [Medical Social Worker II- Grade 10](https://carejobs.now/jobs/kaiser-permanente/medical-social-worker-ii-grade-10?utm_source=github&utm_medium=mental-health-jobs-list) | Vallejo and Fremont, CA | $63.61-$74.94/hr | Dec 29 |

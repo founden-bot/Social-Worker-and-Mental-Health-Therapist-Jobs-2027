@@ -25,6 +25,7 @@ Jump to: [Social workers](#social-workers) (114), [Mental health therapists](#me
 | Hunterdon Health Care System | [Clinical Social Worker](https://carejobs.now/jobs/hunterdon-health-care-system/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Flemington, NJ |  | Dec 22 |
 | BAYADA Home Health Care | [Medical Social Worker](https://carejobs.now/jobs/bayada/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Toms River Township and Westampton Township, NJ |  | Nov 20 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Freehold, NJ |  | Oct 29 |
+| Hackensack Meridian Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/hackensack-meridian-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hackensack, NJ | $54,662-$91,104/yr | Oct 7 |
 | Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | West Orange Township, NJ |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Jersey | $60-$85/hour | Dec 29 |
 | Capital Health | [Social Worker MSW PACE - FT - Day - LIFE Bordentown NJ](https://carejobs.now/jobs/capital-health/social-worker-msw-pace-ft-day-life-bordentown-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Life, NJ | $64,625.60 - $84,448.00/year | Dec 29 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (114), [Mental health therapists](#me
 | Catholic Charities of the Archdiocese of Newark | [Part Time School Social Worker (30 hrs)](https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/part-time-school-social-worker-30-hrs?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, NJ | $21.43/hr | Dec 3 |
 | Catholic Charities of the Archdiocese of Newark | [Clinician - ICMS (MSW)](https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/clinician-icms-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Cranford Township, NJ |  | Dec 2 |
 | CHE Behavioral | [Licensed Clinical Social Worker (LCSW) - Part-Time](https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Clifton, NJ | $60000-$80000/yr | Dec 2 |
-| Genesis HealthCare | [Social Worker](https://carejobs.now/jobs/genesis-healthcare/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cape May, NJ |  | Nov 30 |
 
 ## Mental health therapists
 

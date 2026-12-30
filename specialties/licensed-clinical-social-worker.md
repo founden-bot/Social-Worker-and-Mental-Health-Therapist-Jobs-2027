@@ -1,11 +1,11 @@
 ---
 title: "Licensed Clinical Social Worker (LCSW) Jobs (2027)"
-description: "273 open jobs whose title says licensed clinical social worker (LCSW), with the place and the pay each posting states. Updated every day."
+description: "274 open jobs whose title says licensed clinical social worker (LCSW), with the place and the pay each posting states. Updated every day."
 ---
 
 # Licensed Clinical Social Worker (LCSW) Jobs (2027)
 
-**273 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
+**274 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -15,6 +15,7 @@ description: "273 open jobs whose title says licensed clinical social worker (LC
 |---|---|---|---|---|
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos and Escondido, CA |  | Dec 29 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Grove and Salt Lake City, UT | $75000-106000 per year | Dec 29 |
+| Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, Cleveland and 2 more, OH | $74,000 - $90,000/year | Dec 28 |
 | Tohono O'odham Nation Healthcare | [Clinical Social Worker - Tucson, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/clinical-social-worker-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 24 |
 | AdventHealth | [Licensed Clinical Social Worker](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Eustis and Orange City, FL |  | Dec 22 |
 | Hunterdon Health Care System | [Clinical Social Worker](https://carejobs.now/jobs/hunterdon-health-care-system/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Flemington, NJ |  | Dec 22 |
@@ -76,6 +77,7 @@ description: "273 open jobs whose title says licensed clinical social worker (LC
 | Advanced Pain Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/advanced-pain-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX | $75000-$85000/yr | Oct 20 |
 | Brown University Health | [Licensed Clinical Social Worker - East Providence, RI](https://carejobs.now/jobs/brown-university-health/licensed-clinical-social-worker-east-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) | East Providence, RI |  | Oct 9 |
 | University of Maryland Medical System | [Clinical Social Worker II PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/clinical-social-worker-ii-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bel Air, MD | $33.36-$52.64/hr | Oct 8 |
+| Hackensack Meridian Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/hackensack-meridian-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hackensack, NJ | $54,662-$91,104/yr | Oct 7 |
 | Connecticut Children's | [Clinical Social Worker LCSW- 40hr](https://carejobs.now/jobs/connecticut-childrens/clinical-social-worker-lcsw-40hr?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Oct 5 |
 | CommonSpirit Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/commonspirit-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Westminster, CO | $33.27-$54.89/hr | Oct 2 |
 | Jet Health | [LCSW - Licensed Clinical Social Worker](https://carejobs.now/jobs/jet-health/lcsw-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Boise, ID | $35-$40/hr | Oct 1 |
@@ -147,7 +149,6 @@ description: "273 open jobs whose title says licensed clinical social worker (LC
 | Brown University Health | [Social Worker LCSW PD - Providence, RI](https://carejobs.now/jobs/brown-university-health/social-worker-lcsw-pd-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Dec 28 |
 | Circle of Life | [Bereavement Social Worker - (LMSW or LCSW) - Springdale, AR](https://carejobs.now/jobs/circle-of-life/bereavement-social-worker-lmsw-or-lcsw-springdale-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Springdale, AR |  | Dec 28 |
 | J.C. Lewis Primary Healthcare Center | [Licensed Clinical Social Worker - Savannah, GA](https://carejobs.now/jobs/jc-lewis-primary-healthcare-center/licensed-clinical-social-worker-savannah-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Savannah, GA |  | Dec 28 |
-| Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, Cleveland and 2 more, OH | $74,000 - $90,000/year | Dec 28 |
 | UCLA Health | [Clinical Social Worker, Per Diem (weekends)](https://carejobs.now/jobs/ucla-health/clinical-social-worker-per-diem-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles, CA | $56.66-$73.11/hr | Dec 28 |
 | VCU Health | [Clinical Social Worker - Float - Weekends](https://carejobs.now/jobs/vcu-health/clinical-social-worker-float-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA |  | Dec 28 |
 | Ochsner Health | [Social Worker- MSW/LCSW- Slidell Memorial](https://carejobs.now/jobs/ochsner-health/social-worker-msw-lcsw-slidell-memorial?utm_source=github&utm_medium=mental-health-jobs-list) | Slidell, LA |  | Dec 27 |
@@ -212,4 +213,3 @@ description: "273 open jobs whose title says licensed clinical social worker (LC
 | Legacy Health | [Clinical Social Worker - CSWA or LCSW](https://carejobs.now/jobs/legacy-health/clinical-social-worker-cswa-or-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Tualatin, Portland and 1 more, OR | $40.06-$63.16/hr | Dec 3 |
 | Aspen Valley Health | [Licensed Clinical Social Worker - Nursing Administration - PRN](https://carejobs.now/jobs/aspen-valley-health/licensed-clinical-social-worker-nursing-administration-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Aspen, CO | $41.04 - $65.67/hour | Dec 2 |
 | BrightSpring Health Services | [Licensed Clinical Social Worker](https://carejobs.now/jobs/brightspring-health-services/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Murfreesboro and Nashville, TN |  | Dec 2 |
-| CHE Behavioral | [Licensed Clinical Social Worker (LCSW) - Part-Time](https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Clifton, NJ | $60000-$80000/yr | Dec 2 |

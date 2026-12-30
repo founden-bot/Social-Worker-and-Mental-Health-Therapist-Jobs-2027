@@ -1,6 +1,6 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in California (2027)"
-description: "1,224 open social work and mental health jobs in California, at Kaiser Permanente, Cortica, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,224 open social work and mental health jobs in California, at Kaiser Permanente, Cortica, LifeStance Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in California (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (27), [San Diego](../cities/san-diego-ca.md) (11), [San Jose](../cities/san-jose-ca.md) (9), [San Francisco](../cities/san-francisco-ca.md) (7), [Escondido](../cities/escondido-ca.md) (6), [Oceanside](../cities/oceanside-ca.md) (6), [Orange](../cities/orange-ca.md) (6), [Sacramento](../cities/sacramento-ca.md) (6), [La Mesa](../cities/la-mesa-ca.md) (5), [Vallejo](../cities/vallejo-ca.md) (5)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (26), [San Diego](../cities/san-diego-ca.md) (11), [San Jose](../cities/san-jose-ca.md) (9), [San Francisco](../cities/san-francisco-ca.md) (7), [Escondido](../cities/escondido-ca.md) (6), [Oceanside](../cities/oceanside-ca.md) (6), [Orange](../cities/orange-ca.md) (6), [Sacramento](../cities/sacramento-ca.md) (6), [La Mesa](../cities/la-mesa-ca.md) (5), [Vallejo](../cities/vallejo-ca.md) (5)
 
 Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#mental-health-therapists) (381), [Behavior analysts](#behavior-analysts) (103), [Registered behavior technicians](#registered-behavior-technicians) (273), [Behavioral health technicians](#behavioral-health-technicians) (106), [Psychologists](#psychologists) (84)
 
@@ -22,6 +22,7 @@ Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#me
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos and Escondido, CA |  | Dec 29 |
+| Kaiser Permanente | [Psychiatric Social Worker](https://carejobs.now/jobs/kaiser-permanente/psychiatric-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Riverside, CA | $108212-$138141.12/yr | Dec 24 |
 | Sweetwater Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/sweetwater-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fresno, CA | $125,000-$150,000/yr | Dec 21 |
 | Serve the People | [Licensed Clinical Social Worker](https://carejobs.now/jobs/serve-the-people/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Ana, CA | $110000-$140000/yr | Dec 16 |
 | JWCH Institute (Wesley Health Centers) | [LCSW](https://carejobs.now/jobs/jwch-institute-wesley-health-centers/lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles and Palmdale, CA | $90,062-$107,056/yr | Dec 15 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#me
 | UCLA Health | [Clinical Social Worker, Per Diem (weekends)](https://carejobs.now/jobs/ucla-health/clinical-social-worker-per-diem-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles, CA | $56.66-$73.11/hr | Dec 28 |
 | Providence | [Care Manager MSW - Full- time Day](https://carejobs.now/jobs/providence/care-manager-msw-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Torrance, Burbank and 1 more, CA | $38.56-$59.88/hr | Dec 28 |
 | Providence | [Social Worker MSW - Cancer Center Full-time Day](https://carejobs.now/jobs/providence/social-worker-msw-cancer-center-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Monica, CA | $38.56-$59.88/hr | Dec 28 |
-| UCLA Health | [Licensed Clinical Social Worker - UCLA West Valley Medical Center](https://carejobs.now/jobs/ucla-health/licensed-clinical-social-worker-ucla-west-valley-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles, CA | $58.41-$69.8/hr | Dec 28 |
 
 ## Mental health therapists
 
@@ -162,7 +162,6 @@ Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [Registered Behavior Technician (In-Home)](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Rocklin, CA | $24 - $28/hour | Dec 7 |
 | Maxim Healthcare Services | [Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Ana, Richmond and 1 more, CA | $20-$30/hr | Dec 15 |
 | Behavior Treatment & Analysis | [Behavior Technician (ABA Therapy) – Paid Training + Part Time](https://carejobs.now/jobs/behavior-treatment-and-analysis/behavior-technician-aba-therapy-paid-training-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Walnut Creek and Santa Clara, CA | $25-$28/hr | Dec 29 |
 | Behavior Treatment & Analysis | [Clinical Behavior Technician / No Experience Needed](https://carejobs.now/jobs/behavior-treatment-and-analysis/clinical-behavior-technician-no-experience-needed?utm_source=github&utm_medium=mental-health-jobs-list) | Walnut Creek, Concord and 4 more, CA | $25-$28/hr | Dec 29 |
@@ -202,6 +201,7 @@ Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#me
 | Alongside ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/alongside-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Oceanside, CA | $22-$27/hr | Dec 17 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | San Bruno, Brentwood and 11 more, CA |  | Dec 17 |
 | Behavioral Emotional and Academic Mentoring | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/behavioral-emotional-and-academic-mentoring/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Cerritos and Montebello, CA | $25-$28/hr | Dec 17 |
+| Total Education Solutions | [Behavior Technician](https://carejobs.now/jobs/total-education-solutions/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | San Gabriel Valley, CA | $19-$25.13/hr | Dec 16 |
 
 ## Behavioral health technicians
 

@@ -1,11 +1,11 @@
 ---
 title: "Medical Social Worker Jobs (2027)"
-description: "405 open jobs whose title says medical social worker, with the place and the pay each posting states. Updated every day."
+description: "404 open jobs whose title says medical social worker, with the place and the pay each posting states. Updated every day."
 ---
 
 # Medical Social Worker Jobs (2027)
 
-**405 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Dec 30, 2026.**
+**404 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -142,7 +142,6 @@ description: "405 open jobs whose title says medical social worker, with the pla
 | Owensboro Health | [Social Worker - Home Health](https://carejobs.now/jobs/owensboro-health/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Owensboro, KY |  | Dec 28 |
 | Providence | [Medical Care Manager MSW - Acute Care](https://carejobs.now/jobs/providence/medical-care-manager-msw-acute-care?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $32.92-$51.11/hr | Dec 28 |
 | Providence | [Social Worker MSW - Cancer Center Full-time Day](https://carejobs.now/jobs/providence/social-worker-msw-cancer-center-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Monica, CA | $38.56-$59.88/hr | Dec 28 |
-| UCLA Health | [Licensed Clinical Social Worker - UCLA West Valley Medical Center](https://carejobs.now/jobs/ucla-health/licensed-clinical-social-worker-ucla-west-valley-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles, CA | $58.41-$69.8/hr | Dec 28 |
 | UnitedHealth Group | [Licensed Medical Social Worker Home Health](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, SC |  | Dec 28 |
 | VCU Health | [Clinical Social Worker - Inpatient - PRN](https://carejobs.now/jobs/vcu-health/clinical-social-worker-inpatient-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA |  | Dec 28 |
 | VCU Health | [Clinical Social Worker - Inpatient Float - Part Time Weekends](https://carejobs.now/jobs/vcu-health/clinical-social-worker-inpatient-float-part-time-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA |  | Dec 28 |
@@ -213,3 +212,4 @@ description: "405 open jobs whose title says medical social worker, with the pla
 | Northeast Georgia Health System | [Inpatient Case Manager - RN - MSW - LMSW - LCSW - FT](https://carejobs.now/jobs/northeast-georgia-health-system/inpatient-case-manager-rn-msw-lmsw-lcsw-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Gainesville, GA |  | Dec 17 |
 | Penn State Health | [Inpatient Social Worker I - Social Services](https://carejobs.now/jobs/penn-state-health/inpatient-social-worker-i-social-services?utm_source=github&utm_medium=mental-health-jobs-list) | Hershey, PA |  | Dec 17 |
 | Shalom Hospice | [Hospice Social Worker MSW per diem](https://carejobs.now/jobs/shalom-hospice/hospice-social-worker-msw-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI |  | Dec 17 |
+| UnitedHealth Group | [Licensed Medical Social Worker - Part-time](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $59,760 - $89,640/year | Dec 17 |

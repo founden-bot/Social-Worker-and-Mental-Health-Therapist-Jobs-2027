@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, Cleveland and 2 more, OH | $74,000 - $90,000/year | Dec 28 |
 | LifeStance Health | [Licensed Social Worker (MSW) - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-social-worker-msw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Rocky River, Hilliard and 1 more, OH | $60000-76000 per year | Dec 15 |
 | Cleveland Clinic | [Transplant Social Worker](https://carejobs.now/jobs/cleveland-clinic/transplant-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $57,510.00/year | Dec 1 |
 | CommonSpirit Health | [Medical Social Worker](https://carejobs.now/jobs/commonspirit-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH | $25.55-$41.80/hr | Dec 1 |
@@ -35,7 +36,6 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio | $60-$85/hour | Dec 29 |
 | CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, Columbus and 1 more, OH | $43,888-$111,351/yr | Dec 29 |
 | University Hospitals | [Social Worker](https://carejobs.now/jobs/university-hospitals/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio | $66,726/year | Dec 29 |
-| Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, Cleveland and 2 more, OH | $74,000 - $90,000/year | Dec 28 |
 | PrimeCare Medical | [Licensed Social Worker / Licensed Professional Counselor](https://carejobs.now/jobs/primecare-medical/licensed-social-worker-licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware, OH |  | Dec 28 |
 | Nationwide Children's Hospital | [Clinical Medical Social Worker- Nephrology, Hemodialysis and Outpatient Peritoneal Dialysis](https://carejobs.now/jobs/nationwide-childrens-hospital/clinical-medical-social-worker-nephrology-hemodialysis-and-outpatient-peritoneal-dialysis?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 28 |
 | University Hospitals | [Social Worker 2 - ER Psych: Nights](https://carejobs.now/jobs/university-hospitals/social-worker-2-er-psych-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH |  | Dec 26 |

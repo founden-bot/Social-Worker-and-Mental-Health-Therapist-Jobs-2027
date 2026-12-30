@@ -13,6 +13,7 @@ description: "33 open social work and mental health jobs in Charlotte, North Car
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Advocate Health | [Social Worker, MSW, PRN, Carolinas Med Center, Neurology Clinic](https://carejobs.now/jobs/advocate-health/social-worker-msw-prn-carolinas-med-center-neurology-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | $30.7-$46.05/hr | Dec 14 |
 | Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 29 |
 | Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 29 |
@@ -31,7 +32,6 @@ description: "33 open social work and mental health jobs in Charlotte, North Car
 | PruittHealth | [Hospice Social Worker (MSW)](https://carejobs.now/jobs/pruitthealth/hospice-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Wholesome Care ABA | [BCBA (Board Certified Behavior Analyst) - In home](https://carejobs.now/jobs/wholesome-care-aba/bcba-board-certified-behavior-analyst-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | $90-$120/hr | Dec 15 |
 | Advocate Health | [Inpatient Medical Social Worker - Atrium Health Pineville - PRN](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker-atrium-health-pineville-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $30.7-$46.05/hr | Dec 14 |
-| Advocate Health | [Social Worker, MSW, PRN, Carolinas Med Center, Neurology Clinic](https://carejobs.now/jobs/advocate-health/social-worker-msw-prn-carolinas-med-center-neurology-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | $30.7-$46.05/hr | Dec 14 |
 | ArchWell Health | [Certified Master Social Worker](https://carejobs.now/jobs/archwell-health/certified-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
 | Advocate Health | [Psychiatric Technician - Atrium Health Charlotte Behavioral Health I/P Psychiatric Adolescent 2 East Unit FT Nights](https://carejobs.now/jobs/advocate-health/psychiatric-technician-atrium-health-charlotte-behavioral-health-i-p-psychiatric?utm_source=github&utm_medium=mental-health-jobs-list) | $19.8-$29.7/hr | Dec 9 |
 | Golden Steps ABA | [Clinic Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/clinic-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 9 |

@@ -1,11 +1,11 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Norfolk, VA (2027)"
-description: "20 open social work and mental health jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
+description: "19 open social work and mental health jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Norfolk, VA (2027)
 
-**20 open social work and mental health jobs in Norfolk, VA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open social work and mental health jobs in Norfolk, VA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,7 +13,6 @@ description: "20 open social work and mental health jobs in Norfolk, Virginia, w
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Maxim Healthcare Services | [Registered Behavior Technician - Pediatric ABA Services](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-pediatric-aba-services?utm_source=github&utm_medium=mental-health-jobs-list) | $25 - $26 / per hour | Dec 17 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoon/Evening](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoon-evening?utm_source=github&utm_medium=mental-health-jobs-list) | $25-$32/hr | Dec 28 |
 | Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 25 |
 | Avenues Recovery | [Behavioral Health Technician-Second Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician-second-shift?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$20/hr | Dec 25 |

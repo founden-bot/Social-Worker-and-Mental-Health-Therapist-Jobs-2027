@@ -13,8 +13,8 @@ description: "8 open social work and mental health jobs in Ogden, Utah, with the
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | Intermountain Health | [Mental Health Therapist PRN](https://carejobs.now/jobs/intermountain-health/mental-health-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $35.60 - $54.93/hour | Dec 22 |
+| Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | Aviation ABA Therapy | [Registered Behavior Technician (RBT) Afternoons](https://carejobs.now/jobs/aviation-aba-therapy/registered-behavior-technician-rbt-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | $22-$29/hr | Nov 13 |
 | Total Care ABA - Utah | [Registered Behavioral Technician (RBT) - Male Candidate Needed](https://carejobs.now/jobs/total-care-aba-utah/registered-behavioral-technician-rbt-male-candidate-needed?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$32/hr | Nov 10 |
 | Acclimate ABA | [Board-Certified Behavior Analyst (BCBA) Part Time](https://carejobs.now/jobs/acclimate-aba/board-certified-behavior-analyst-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$100/hr | Oct 29 |

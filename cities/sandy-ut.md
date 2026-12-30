@@ -13,8 +13,8 @@ description: "5 open social work and mental health jobs in Sandy, Utah, with the
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | Intermountain Health | [Inpatient Therapist PRN](https://carejobs.now/jobs/intermountain-health/inpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $35.60 - $54.93/hour | Dec 28 |
+| Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | OOS Management (LBAPS) | [BCBA Opening Across Utah, Supportive Clinical Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-opening-across-utah-supportive-clinical-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $50.00 to $84.00 per hour | Nov 30 |
 | Arcadia Counseling | [Marriage and Family Therapist](https://carejobs.now/jobs/arcadia-counseling/marriage-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
 | Aviation ABA Therapy | [Center-Based Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/aviation-aba-therapy/center-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $75000-$95000/yr | Sep 28 |

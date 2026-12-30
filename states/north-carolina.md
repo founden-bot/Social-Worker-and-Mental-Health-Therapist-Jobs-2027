@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (106), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advocate Health | [Social Worker, MSW, PRN, Carolinas Med Center, Neurology Clinic](https://carejobs.now/jobs/advocate-health/social-worker-msw-prn-carolinas-med-center-neurology-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC | $30.7-$46.05/hr | Dec 14 |
 | CarolinaEast Health System | [PRN Social Work/Therapist](https://carejobs.now/jobs/carolinaeast-health-system/prn-social-work-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | New Bern, NC |  | Dec 11 |
 | Advocate Health | [Medical Social Worker Hospital at Home](https://carejobs.now/jobs/advocate-health/medical-social-worker-hospital-at-home?utm_source=github&utm_medium=mental-health-jobs-list) | Lincolnton, NC | $30.7-$46.05/hr | Dec 11 |
 | Sentara Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/sentara-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Elizabeth City, NC | $76793.6-$115772.8/yr | Dec 7 |
@@ -58,7 +59,6 @@ Jump to: [Social workers](#social-workers) (106), [Mental health therapists](#me
 | Agape Care Group | [Social Worker (MSW)](https://carejobs.now/jobs/agape-care-group/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Hendersonville, NC |  | Dec 14 |
 | Integrated Care for Greater Health | [LCAS/LCSW/LCMHC](https://carejobs.now/jobs/integrated-care-for-greater-health/lcas-lcsw-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Sea Level, Shelby and 2 more, NC |  | Dec 14 |
 | Advocate Health | [Inpatient Medical Social Worker - Atrium Health Pineville - PRN](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker-atrium-health-pineville-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC | $30.7-$46.05/hr | Dec 14 |
-| Advocate Health | [Social Worker, MSW, PRN, Carolinas Med Center, Neurology Clinic](https://carejobs.now/jobs/advocate-health/social-worker-msw-prn-carolinas-med-center-neurology-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC | $30.7-$46.05/hr | Dec 14 |
 | Gentiva | [Hospice Social Worker](https://carejobs.now/jobs/gentiva/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fuquay-Varina, NC |  | Dec 12 |
 | ArchWell Health | [Certified Master Social Worker](https://carejobs.now/jobs/archwell-health/certified-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC |  | Dec 10 |
 

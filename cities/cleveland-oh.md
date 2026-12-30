@@ -13,13 +13,13 @@ description: "41 open social work and mental health jobs in Cleveland, Ohio, wit
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $74,000 - $90,000/year | Dec 28 |
 | Cleveland Clinic | [Transplant Social Worker](https://carejobs.now/jobs/cleveland-clinic/transplant-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $57,510.00/year | Dec 1 |
 | Cleveland Clinic | [Social Worker - Outpatient General Neurology](https://carejobs.now/jobs/cleveland-clinic/social-worker-outpatient-general-neurology?utm_source=github&utm_medium=mental-health-jobs-list) | $57,510.00/year | Nov 21 |
 | The Centers | [Clinical Social Worker or Therapist - 3rd Shift 11:00pm-7:30am](https://carejobs.now/jobs/the-centers/clinical-social-worker-or-therapist-3rd-shift-11-00pm-7-30am?utm_source=github&utm_medium=mental-health-jobs-list) | $55,309.50 - $78,986.50/year | Sep 11 |
 | LifeStance Health | [Licensed Independent Social Worker - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-independent-social-worker-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | $83000-113000 per year | Aug 18 |
 | CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $43,888-$111,351/yr | Dec 29 |
 | Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
-| Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $74,000 - $90,000/year | Dec 28 |
 | University Hospitals | [Licensed Professional Counselor 2 - ER Psych: Nights](https://carejobs.now/jobs/university-hospitals/licensed-professional-counselor-2-er-psych-nights?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 26 |
 | University Hospitals | [Social Worker 2 - ER Psych: Nights](https://carejobs.now/jobs/university-hospitals/social-worker-2-er-psych-nights?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 26 |
 | Applewood Centers | [Foster Care Therapist](https://carejobs.now/jobs/applewood-centers/foster-care-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $52,000 - $58,000/year | Dec 23 |

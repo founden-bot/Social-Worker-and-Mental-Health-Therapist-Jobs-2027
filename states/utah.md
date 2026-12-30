@@ -143,12 +143,12 @@ Jump to: [Social workers](#social-workers) (27), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ogden and Sandy, UT |  | Dec 16 |
 | Catalyst | [Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/catalyst/behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Farmington, UT | $17-$21/hr | Dec 28 |
 | Beyond Core Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/beyond-core-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Willard, Vineyard and 2 more, UT | $23-$30/hr | Dec 28 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoons/Evening](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoons-evening?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City and Tooele, UT | $20-27 per hour | Dec 22 |
 | Proficio Therapy Services | [Behavior Technician (Part time)](https://carejobs.now/jobs/proficio-therapy-services/behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | South Jordan, UT | $18-$22/hr | Dec 21 |
 | Proficio Therapy Services | [Behavior Technician- Taylorsville, UT](https://carejobs.now/jobs/proficio-therapy-services/behavior-technician-taylorsville-ut?utm_source=github&utm_medium=mental-health-jobs-list) | Taylorsville, UT | $18-$22/hr | Dec 21 |
+| Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ogden and Sandy, UT |  | Dec 16 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, Odgen and 1 more, UT |  | Dec 15 |
 | Little Champs ABA | [Behavior Technician BT Evening Hours](https://carejobs.now/jobs/little-champs-aba/behavior-technician-bt-evening-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Saratoga Springs, UT | $22-$32/hr | Dec 10 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoons/Evenings](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoons-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, Saratoga Springs and 6 more, UT | $20-$28/hr | Dec 9 |

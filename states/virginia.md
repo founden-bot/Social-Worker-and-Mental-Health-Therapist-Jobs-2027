@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (28), [Norfolk](../cities/norfolk-va.md) (20), [Portsmouth](../cities/portsmouth-va.md) (16), [Roanoke](../cities/roanoke-va.md) (12), [Virginia Beach](../cities/virginia-beach-va.md) (12), [Alexandria](../cities/alexandria-va.md) (10), [Chesapeake](../cities/chesapeake-va.md) (10), [Fairfax](../cities/fairfax-va.md) (9), [Lynchburg](../cities/lynchburg-va.md) (9), [Fredericksburg](../cities/fredericksburg-va.md) (7), [Hampton](../cities/hampton-va.md) (7), [Newport News](../cities/newport-news-va.md) (7), [Danville](../cities/danville-va.md) (6), [Williamsburg](../cities/williamsburg-va.md) (6), [Springfield](../cities/springfield-va.md) (5), [Winchester](../cities/winchester-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (28), [Norfolk](../cities/norfolk-va.md) (19), [Portsmouth](../cities/portsmouth-va.md) (16), [Roanoke](../cities/roanoke-va.md) (12), [Virginia Beach](../cities/virginia-beach-va.md) (12), [Chesapeake](../cities/chesapeake-va.md) (11), [Alexandria](../cities/alexandria-va.md) (10), [Fairfax](../cities/fairfax-va.md) (9), [Lynchburg](../cities/lynchburg-va.md) (9), [Fredericksburg](../cities/fredericksburg-va.md) (7), [Hampton](../cities/hampton-va.md) (7), [Newport News](../cities/newport-news-va.md) (7), [Danville](../cities/danville-va.md) (6), [Williamsburg](../cities/williamsburg-va.md) (6), [Springfield](../cities/springfield-va.md) (5), [Winchester](../cities/winchester-va.md) (5)
 
 Jump to: [Social workers](#social-workers) (94), [Mental health therapists](#mental-health-therapists) (176), [Behavior analysts](#behavior-analysts) (227), [Registered behavior technicians](#registered-behavior-technicians) (366), [Behavioral health technicians](#behavioral-health-technicians) (49), [Psychologists](#psychologists) (25)
 
@@ -162,8 +162,6 @@ Jump to: [Social workers](#social-workers) (94), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [Registered Behavior Technician - Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, VA | $23 - $24 / per hour | Dec 17 |
-| Maxim Healthcare Services | [Registered Behavior Technician - Pediatric ABA Services](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-pediatric-aba-services?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $25 - $26 / per hour | Dec 17 |
 | Supportive Care ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ashburn and Chesapeake, VA | $18-$28/hr | Dec 30 |
 | Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, King William and 5 more, VA | $16-$29/hr | Dec 29 |
 | Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Suffolk, Portsmouth and 23 more, VA | $16-$29/hr | Dec 29 |
@@ -198,10 +196,12 @@ Jump to: [Social workers](#social-workers) (94), [Mental health therapists](#men
 | Proud Moments ABA | [Registered Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, Woodbridge and 5 more, VA |  | Dec 17 |
 | Maxim Healthcare Services | [Behavior Technician (RBT Certified) - Experienced](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician-rbt-certified-experienced?utm_source=github&utm_medium=mental-health-jobs-list) | Chesapeake, VA | $25 - $26 / per hour | Dec 17 |
 | Maxim Healthcare Services | [RBT - Paid Training and Support Provided](https://carejobs.now/jobs/maxim-healthcare-services/rbt-paid-training-and-support-provided?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $23 - $24 / per hour | Dec 17 |
+| Maxim Healthcare Services | [Registered Behavior Technician - Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, VA | $23 - $24 / per hour | Dec 17 |
 | RCG Behavioral Health Network | [ABA Therapist / Behavior Technician / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/rcg-behavioral-health-network/aba-therapist-behavior-technician-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Chesterfield, East Richmond and 6 more, VA | $19-$28/hr | Dec 17 |
 | Symphony ABA | [Male Registered Behavior Technician (RBT/BT)](https://carejobs.now/jobs/symphony-aba/male-registered-behavior-technician-rbt-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Fairfax, VA | $23-$30/hr | Dec 17 |
 | Proud Moments ABA | [Registered Behavior Technician - Home Based](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician-home-based?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield and Woodbridge, VA |  | Dec 16 |
 | Kinfolk ABA | [Registered Behavior Technician (RBT) - Alexandria2](https://carejobs.now/jobs/kinfolk-aba/registered-behavior-technician-rbt-alexandria2?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria, VA | $30-$32/hr | Dec 16 |
+| Magical Moments ABA - VA | [Behavior Technician- Monday-Friday 3:30pm-5:30pm](https://carejobs.now/jobs/magical-moments-aba-va/behavior-technician-monday-friday-3-30pm-5-30pm?utm_source=github&utm_medium=mental-health-jobs-list) | Chesapeake, VA | $24-$29/hr | Dec 16 |
 
 ## Behavioral health technicians
 

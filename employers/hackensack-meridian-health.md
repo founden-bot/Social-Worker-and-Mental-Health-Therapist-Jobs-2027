@@ -5,7 +5,7 @@ description: "Open social work and mental health jobs at Hackensack Meridian Hea
 
 # Hackensack Meridian Health: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Hackensack Meridian Health on this list. Updated Dec 30, 2026.** [Hackensack Meridian Health on CareJobs.Now](https://carejobs.now/employers/hackensack-meridian-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Hackensack Meridian Health on this list. Updated Dec 30, 2026.** [Hackensack Meridian Health on CareJobs.Now](https://carejobs.now/employers/hackensack-meridian-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "Open social work and mental health jobs at Hackensack Meridian Hea
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Licensed Clinical Social Worker](https://carejobs.now/jobs/hackensack-meridian-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hackensack, NJ | $54,662-$91,104/yr | Oct 7 |
 | [Clinical Therapist III](https://carejobs.now/jobs/hackensack-meridian-health/clinical-therapist-iii?utm_source=github&utm_medium=mental-health-jobs-list) | Hackensack, NJ | $91,104.00/year | Dec 17 |
 | [Clinical Therapist II - Full Time](https://carejobs.now/jobs/hackensack-meridian-health/clinical-therapist-ii-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Neptune Township, NJ | $86,569.60/year | Dec 16 |
 | [Clinical Therapist II (Crisis) - Per Diem](https://carejobs.now/jobs/hackensack-meridian-health/clinical-therapist-ii-crisis-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Holmdel Township, NJ | $38.27 Hourly | Dec 15 |

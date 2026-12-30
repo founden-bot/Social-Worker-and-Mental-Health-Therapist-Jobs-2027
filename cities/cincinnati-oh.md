@@ -13,8 +13,8 @@ description: "17 open social work and mental health jobs in Cincinnati, Ohio, wi
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CommonSpirit Health | [Medical Social Worker](https://carejobs.now/jobs/commonspirit-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $25.55-$41.80/hr | Dec 1 |
 | Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $74,000 - $90,000/year | Dec 28 |
+| CommonSpirit Health | [Medical Social Worker](https://carejobs.now/jobs/commonspirit-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $25.55-$41.80/hr | Dec 1 |
 | Mercy Health (Ohio and Kentucky) | [Social Worker - Care Manager - Anderson Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/social-worker-care-manager-anderson-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 24 |
 | Luminary Hospice | [PRN Medical Social Worker (MSW)](https://carejobs.now/jobs/luminary-hospice/prn-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |
 | GRO Community | [Therapist (Licensed Behavioral Health Professional)](https://carejobs.now/jobs/gro-community/therapist-licensed-behavioral-health-professional?utm_source=github&utm_medium=mental-health-jobs-list) | $65.00 per billable hour | Dec 17 |

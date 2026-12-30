@@ -1,31 +1,32 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Alaska (2027)"
-description: "80 open social work and mental health jobs in Alaska, at Providence, Alaska Native Tribal Health Consortium, BetterHelp and others, with the pay each posting states. Updated every day."
+description: "83 open social work and mental health jobs in Alaska, at Providence, BetterHelp, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Alaska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (26), [Fairbanks](../cities/fairbanks-ak.md) (7), [Wasilla](../cities/wasilla-ak.md) (5)
 
-Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#mental-health-therapists) (44), [Behavior analysts](#behavior-analysts) (18)
+Jump to: [Social workers](#social-workers) (20), [Mental health therapists](#mental-health-therapists) (45), [Behavior analysts](#behavior-analysts) (18)
 
 ## Social workers
 
-**18 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.04 and $47.25, with $47.22 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/alaska?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.68 and $47.33, with $47.22 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/alaska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Social Services Clinician MSW - Oncology - Providence Anchorage](https://carejobs.now/jobs/providence/social-services-clinician-msw-oncology-providence-anchorage?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $33.63-$52.22/hr | Dec 29 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska | $60-$85/hour | Dec 29 |
 | Providence | [Social Worker MSW - Providence Crisis Stabilization Center](https://carejobs.now/jobs/providence/social-worker-msw-providence-crisis-stabilization-center?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $36.99-$57.44/hr | Dec 22 |
 | Providence | [Social Worker MSW - Oncology - Providence Anchorage](https://carejobs.now/jobs/providence/social-worker-msw-oncology-providence-anchorage?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $36.99-$57.44/hr | Dec 18 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-anchorage-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $2,125-$2,270/wk | Dec 17 |
 | Ventura MedStaff | [Travel Social Worker - Anchorage, AK](https://carejobs.now/jobs/ventura-medstaff/travel-social-worker-anchorage-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $2,185-$2,315/wk | Dec 16 |
-| Providence | [Social Worker MSW - Providence Anchorage](https://carejobs.now/jobs/providence/social-worker-msw-providence-anchorage?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $36.99-$57.44/hr | Dec 9 |
 | Compassus | [Social Worker MSW - Home Health](https://carejobs.now/jobs/compassus/social-worker-msw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $34.48-$51.92/hr | Dec 7 |
 | Foundation Health Partners | [LCSW Social Worker - Radiation Oncology](https://carejobs.now/jobs/foundation-health/lcsw-social-worker-radiation-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | Fairbanks, AK | $36.44-$58.30 per hour | Dec 3 |
 | SEARHC | [Outpatient Social Worker - Sitka, AK](https://carejobs.now/jobs/searhc/outpatient-social-worker-sitka-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Sitka, AK |  | Nov 22 |
@@ -41,10 +42,12 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**44 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.25 and $52.28, with $51.19 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/alaska?utm_source=github&utm_medium=mental-health-jobs-list).
+**45 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.77 and $54.15, with $51.19 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/alaska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska | $60-$85/hour | Dec 29 |
 | Providence | [Senior Mental Health Counselor Masters - Providence Kodiak Island](https://carejobs.now/jobs/providence/senior-mental-health-counselor-masters-providence-kodiak-island?utm_source=github&utm_medium=mental-health-jobs-list) | Kodiak, AK | $41.81-$64.91/hr | Dec 22 |
 | Providence | [Senior Mental Health Counselor Masters - Providence Crisis Stabilization Center](https://carejobs.now/jobs/providence/senior-mental-health-counselor-masters-providence-crisis-stabilization-center?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $40.11-$62.27/hr | Dec 22 |
 | Providence | [Mental Health Counselor Bachelors - Mental Health Unit - Providence Anchorage](https://carejobs.now/jobs/providence/mental-health-counselor-bachelors-mental-health-unit-providence-anchorage?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $28.41-$43.47/hr | Dec 22 |
@@ -54,7 +57,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 | CHS (Community Health Systems) | [Behavioral Health Therapist Out-Patient Clinic - Licensed](https://carejobs.now/jobs/chs-community-health-systems/behavioral-health-therapist-out-patient-clinic-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Palmer, AK |  | Dec 10 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska |  | Nov 4 |
 | SEARHC | [Behavioral Health Clinician - Haines, AK](https://carejobs.now/jobs/searhc/behavioral-health-clinician-haines-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Haines, AK | $31.83 - $44.56/hour | Oct 29 |
-| Presbyterian Hospitality House | [Mental Health Clinician - Family Therapist](https://carejobs.now/jobs/presbyterian-hospitality-house/mental-health-clinician-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Fairbanks and Kenai, AK |  | Oct 29 |
+| Presbyterian Hospitality House | [Mental Health Clinician - Family Therapist](https://carejobs.now/jobs/presbyterian-hospitality-house/mental-health-clinician-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kenai and Fairbanks, AK |  | Oct 29 |
 | Interior Community Health Center | [Temp Certified Application Counselor](https://carejobs.now/jobs/interior-community-health-center/temp-certified-application-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Fairbanks, AK | $37/hr | Oct 28 |
 | SEARHC | [Behavioral Health Clinician - $25K Sign On and $10K Relo! - Ketchikan, AK](https://carejobs.now/jobs/searhc/behavioral-health-clinician-25k-sign-on-and-10k-relo-ketchikan-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Ketchikan, AK | $10k/year | Oct 19 |
 | SEARHC | [Behavioral Health Clinician $25K Sign On and $10K Relo! - Petersburg, AK](https://carejobs.now/jobs/searhc/behavioral-health-clinician-25k-sign-on-and-10k-relo-petersburg-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Petersburg, AK | $10k/year | Oct 19 |
@@ -66,8 +69,6 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 | Bristol Bay Area Health Corporation | [Mental Health Clinician](https://carejobs.now/jobs/bristol-bay-area-health-corporation/mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Dillingham and Anchorage, AK |  | Sep 3 |
 | Seaview Community Services | [Outpatient Behavioral Health Clinician](https://carejobs.now/jobs/seaview-community-services/outpatient-behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Seward, AK | $65000-$85000/yr | Aug 5 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Alaska | $43 to $70 per hour | Jul 2 |
 | Alaska Behavioral Health | [Licensed Clinician - Cohen Clinic - $10,000 Sign-On Bonus](https://carejobs.now/jobs/alaska-behavioral-health/licensed-clinician-cohen-clinic-10-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Fairbanks, AK | $80500-$103320/yr | Jun 22 |
 | True North Recovery | [Chemical Dependency Counselor](https://carejobs.now/jobs/true-north-recovery/chemical-dependency-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Wasilla, AK | $30.25-$32.5/hr | May 12 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - Alaska](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-alaska?utm_source=github&utm_medium=mental-health-jobs-list) | Kodiak, AK |  | Jan 20, 2026 |
@@ -76,7 +77,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**18 open in Alaska. Updated Dec 29, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/alaska?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open in Alaska. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/alaska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

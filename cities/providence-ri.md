@@ -1,26 +1,27 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Providence, RI (2027)"
-description: "28 open social work and mental health jobs in Providence, Rhode Island, with the pay each posting states. Updated every day."
+description: "29 open social work and mental health jobs in Providence, Rhode Island, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Providence, RI (2027)
 
-**28 open social work and mental health jobs in Providence, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [social workers](https://carejobs.now/occupations/social-worker/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**29 open social work and mental health jobs in Providence, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [social workers](https://carejobs.now/occupations/social-worker/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Applied ABC | [Board Certified Behavior Analyst - Rhode Island Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-rhode-island-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$90/hr | Dec 29 |
+| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$110,000/yr | Dec 29 |
+| CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $43,888-$111,351/yr | Dec 29 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Brown University Health | [Social Worker LCSW PD - Providence, RI](https://carejobs.now/jobs/brown-university-health/social-worker-lcsw-pd-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
-| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$105,000/yr | Dec 28 |
 | Brown University Health | [Mental Health Worker - Pedi - Providence, RI](https://carejobs.now/jobs/brown-university-health/mental-health-worker-pedi-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 26 |
 | LifeStance Health | [Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $43-$95/hr | Dec 22 |
 | Brown University Health | [Social Worker BSW - Providence, RI](https://carejobs.now/jobs/brown-university-health/social-worker-bsw-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
-| Brown University Health | [Social Worker LCSW - Providence, RI](https://carejobs.now/jobs/brown-university-health/social-worker-lcsw-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | LifeStance Health | [Licensed Independent Clinical Social Worker (LICSW)](https://carejobs.now/jobs/lifestance-health/licensed-independent-clinical-social-worker-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | $72,000-$141,000/yr | Dec 18 |
 | Care New England | [Mobile Crisis Clinician PD](https://carejobs.now/jobs/care-new-england/mobile-crisis-clinician-pd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | CharterCARE Health Partners | [Social Worker, Inpatient](https://carejobs.now/jobs/chartercare-health-partners/social-worker-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |

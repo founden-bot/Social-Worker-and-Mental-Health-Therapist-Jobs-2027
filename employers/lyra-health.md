@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Lyra Health, with the p
 
 # Lyra Health: social work and mental health jobs (2027)
 
-**70 open social work and mental health jobs at Lyra Health on this list. Updated Dec 29, 2026.** [Lyra Health on CareJobs.Now](https://carejobs.now/employers/lyra-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**66 open social work and mental health jobs at Lyra Health on this list. Updated Dec 30, 2026.** [Lyra Health on CareJobs.Now](https://carejobs.now/employers/lyra-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -28,18 +28,15 @@ description: "Open social work and mental health jobs at Lyra Health, with the p
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Minnesota](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-minnesota?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota |  | Dec 17 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Missouri](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-missouri?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri |  | Dec 17 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - New Jersey](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-new-jersey?utm_source=github&utm_medium=mental-health-jobs-list) | New Jersey |  | Dec 17 |
-| [Lyra Onsite Therapist (1099 Contractor) (New York, NY)-Contracted Multi-Service Therapist](https://carejobs.now/jobs/lyra-health/lyra-onsite-therapist-1099-contractor-new-york-ny-contracted-multi-service-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | New York, NY |  | Dec 16 |
 | [Neuropsychologist - Contract (1099) - South Carolina](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-south-carolina?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina |  | Dec 16 |
 | [Testing Psychologist - Contract (1099) - South Carolina](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-south-carolina?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina |  | Dec 16 |
 | [Lyra Onsite Therapist (1099 Contractor) (Green Bay, WI)](https://carejobs.now/jobs/lyra-health/lyra-onsite-therapist-1099-contractor-green-bay-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Dec 15 |
 | [Mental Health Therapist - 1099 Contractor - Chocowinity, NC](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-chocowinity-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Chocowinity, NC |  | Dec 8 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Delaware](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-delaware?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware |  | Nov 24 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Utah](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-utah?utm_source=github&utm_medium=mental-health-jobs-list) | Utah |  | Nov 24 |
-| [Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC w/ MHSP - Tennessee)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-telehealth-unrestricted-license-lcsw-lmft-lpc-w-mhsp-tennessee?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee | $70000 per year | Nov 24 |
 | [Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LMHC - Indiana)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-full-time-telehealth-unrestricted-license-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana | $70000-78000 per year | Nov 24 |
 | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LCSW, LMFT, LPC - Connecticut)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-telehealth-unrestricted-license-lcsw-lmft-lpc-connecticut?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $78000-92000 per year | Nov 24 |
 | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LISW-CP, LMFT, LPC- South Carolina)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-telehealth-unrestricted-license-lisw-cp-lmft-lpc-south-carolina?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina | $70000-78000 per year | Nov 24 |
-| [Mental Health Therapist - W2 - Telehealth (Unrestricted License LMSW-C, LMFT, LPC - Michigan)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-telehealth-unrestricted-license-lmsw-c-lmft-lpc-michigan?utm_source=github&utm_medium=mental-health-jobs-list) | Michigan | $78000 per year | Nov 24 |
 | [Neuropsychologist - Contract (1099) - Brownsville, TX](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-brownsville-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Brownsville, TX |  | Nov 19 |
 | [Neuropsychologist - Contract (1099) - Iowa](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-iowa?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa |  | Nov 19 |
 | [Testing Psychologist - Contract (1099) - Brownsville, TX](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-brownsville-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Brownsville, TX |  | Nov 19 |
@@ -65,7 +62,6 @@ description: "Open social work and mental health jobs at Lyra Health, with the p
 | [Testing Psychologist - Contract (1099) - Massachusetts](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-massachusetts?utm_source=github&utm_medium=mental-health-jobs-list) | Massachusetts |  | Oct 13 |
 | [Testing Psychologist - Contract (1099) - Pennsylvania](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Oct 13 |
 | [Mental Health Therapist - 1099 Contractor - Hanover, New Hampshire](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-hanover-new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list) | Hanover, NH |  | Sep 2 |
-| [Mental Health Therapist - 1099 Contractor - Pineville, LA](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-pineville-la?utm_source=github&utm_medium=mental-health-jobs-list) | Pineville, LA |  | Aug 5 |
 | [Mental Health Therapist - 1099 Contractor - South Burlington, VT](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-south-burlington-vt?utm_source=github&utm_medium=mental-health-jobs-list) | South Burlington, VT |  | Apr 13 |
 | [Mental Health Therapist - 1099 Contractor - Vermont](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-vermont?utm_source=github&utm_medium=mental-health-jobs-list) | South Burlington, VT |  | Feb 18, 2026 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Washington DC](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | District of Columbia |  | Feb 18, 2026 |

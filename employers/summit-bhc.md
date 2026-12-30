@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Summit BHC, with the pa
 
 # Summit BHC: social work and mental health jobs (2027)
 
-**33 open social work and mental health jobs at Summit BHC on this list. Updated Dec 29, 2026.** [Summit BHC on CareJobs.Now](https://carejobs.now/employers/summit-bhc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**34 open social work and mental health jobs at Summit BHC on this list. Updated Dec 30, 2026.** [Summit BHC on CareJobs.Now](https://carejobs.now/employers/summit-bhc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Counselor II - Recovery](https://carejobs.now/jobs/summit-bhc/counselor-ii-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA |  | Dec 29 |
 | [Behavioral Health Associate (BHA) - Overnight](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-bha-overnight?utm_source=github&utm_medium=mental-health-jobs-list) | Chester, VA |  | Dec 23 |
 | [Behavioral Health Associate](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO |  | Dec 18 |
 | [Counselor II Fully Licensed (LCSW, LPC, LATP) & Trauma Therapist Certified](https://carejobs.now/jobs/summit-bhc/counselor-ii-fully-licensed-lcsw-lpc-latp-trauma-therapist-certified?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA | $70,000 - $90,000/year | Dec 18 |

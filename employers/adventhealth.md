@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at AdventHealth, with the 
 
 # AdventHealth: social work and mental health jobs (2027)
 
-**20 open social work and mental health jobs at AdventHealth on this list. Updated Dec 29, 2026.** [AdventHealth on CareJobs.Now](https://carejobs.now/employers/adventhealth?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**21 open social work and mental health jobs at AdventHealth on this list. Updated Dec 30, 2026.** [AdventHealth on CareJobs.Now](https://carejobs.now/employers/adventhealth?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -18,6 +18,7 @@ description: "Open social work and mental health jobs at AdventHealth, with the 
 | [Acute Care Social Worker](https://carejobs.now/jobs/adventhealth/acute-care-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ocala, FL | $23.94 - $44.53/hour | Dec 3 |
 | [Licensed Clinical Social Worker- Women's](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker-women-s?utm_source=github&utm_medium=mental-health-jobs-list) | Mansfield, TX |  | Sep 18 |
 | [Clinical Social Worker Behavioral Health](https://carejobs.now/jobs/adventhealth/clinical-social-worker-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Killeen, TX | $27.18 - $50.55/hour | Sep 2 |
+| [Behavioral Health Technician PRN](https://carejobs.now/jobs/adventhealth/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Sanford, FL | $16.30 - $26.08/hour | Dec 29 |
 | [Emergency Room Care Management Social Worker](https://carejobs.now/jobs/adventhealth/emergency-room-care-management-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Shawnee Mission, KS | $24.24 - $45.09/hour | Dec 24 |
 | [Social Worker Care Management ED OBS](https://carejobs.now/jobs/adventhealth/social-worker-care-management-ed-obs?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, FL | $23.94 - $44.53/hour | Dec 24 |
 | [Social Work Specialist](https://carejobs.now/jobs/adventhealth/social-work-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Rome, GA | $20.80 - $38.69/hour | Dec 18 |

@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in St. Louis, MO (2027)"
-description: "56 open social work and mental health jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "57 open social work and mental health jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in St. Louis, MO (2027)
 
-**56 open social work and mental health jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**57 open social work and mental health jobs in St. Louis, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Missouri](../states/missouri.md) · [All social work and mental health jobs](../README.md)
 
@@ -16,11 +16,13 @@ description: "56 open social work and mental health jobs in St. Louis, Missouri,
 | Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $26-35 per hour | Dec 28 |
 | Friendship Village | [Licensed Medical Social Worker PRN Home Health](https://carejobs.now/jobs/friendship-village/licensed-medical-social-worker-prn-home-health?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 11 |
 | UnitedHealth Group | [Medical Social Worker LMSW or LCSW PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-lmsw-or-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $31.90 to $47.90 per hour | Oct 27 |
+| Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| Mercy | [Social Work Care Manager II-IPCM-Weekend (Exempt)](https://carejobs.now/jobs/mercy/social-work-care-manager-ii-ipcm-weekend-exempt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| Mercy | [Social Worker I-IPCM/FT Mercy Hospital STL](https://carejobs.now/jobs/mercy/social-worker-i-ipcm-ft-mercy-hospital-stl?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Beyond Core Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/beyond-core-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$30/hr | Dec 28 |
 | Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 27 |
 | Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | LifeStance Health | [Clinical Psychologist (PsyD, PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-psyd-phd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
-| Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | The Hope Institute for Children and Families | [BT/RBT - Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/bt-rbt-behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$22/hr | Dec 21 |
 | Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $21-$30/hr | Dec 17 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
@@ -57,7 +59,6 @@ description: "56 open social work and mental health jobs in St. Louis, Missouri,
 | Select Medical | [Clinical Neuropsychologist Outpatient](https://carejobs.now/jobs/select-medical/clinical-neuropsychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
 | Select Medical | [Clinical Neuropsychologist Outpatient Part-Time/PRN](https://carejobs.now/jobs/select-medical/clinical-neuropsychologist-outpatient-part-time-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
 | The IMA Group | [Licensed Psychologist – St. Louis - Up to $125, 000/year Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-st-louis-up-to-125-000-year-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) | up to $125,000/year | Nov 12 |
-| Archways ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/archways-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
 | The IMA Group | [Licensed Psychologist – St. Louis, MO (Own Office Required in Richmond Heights, Central Corridor, or Brentwood Blvd.)) Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-st-louis-mo-own-office-required-in-richmond-heights-central?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
 | Acclimate ABA | [Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/acclimate-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
 | Kids Club ABA - BCBA - Missouri | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kids-club-aba-bcba-missouri/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80000-$105000/yr | Oct 29 |

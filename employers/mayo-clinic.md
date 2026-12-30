@@ -5,16 +5,15 @@ description: "Open social work and mental health jobs at Mayo Clinic, with the p
 
 # Mayo Clinic: social work and mental health jobs (2027)
 
-**11 open social work and mental health jobs at Mayo Clinic on this list. Updated Dec 29, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Mayo Clinic on this list. Updated Dec 30, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Social Worker-Clinical](https://carejobs.now/jobs/mayo-clinic/social-worker-clinical?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $71510.4-$107390.4/yr | Oct 13 |
-| [Clinical Social Worker - LICSW - Integrated Behavioral Health - Adult Population](https://carejobs.now/jobs/mayo-clinic/clinical-social-worker-licsw-integrated-behavioral-health-adult-population?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $75920-$113921.6/yr | Oct 5 |
 | [Social Worker-MSW](https://carejobs.now/jobs/mayo-clinic/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Albert Lea, MN | $67454.4-$113921.6/yr | Dec 8 |
 | [Licensed Alcohol and Drug Counselor I - Fountain Centers](https://carejobs.now/jobs/mayo-clinic/licensed-alcohol-and-drug-counselor-i-fountain-centers?utm_source=github&utm_medium=mental-health-jobs-list) | Albert Lea, MN | $27.99-$41.98/hr | Nov 24 |
 | [Social Worker - Emergency Department LGSW or LICSW](https://carejobs.now/jobs/mayo-clinic/social-worker-emergency-department-lgsw-or-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Mankato, MN | $60708.96-$102529.44/yr | Nov 20 |

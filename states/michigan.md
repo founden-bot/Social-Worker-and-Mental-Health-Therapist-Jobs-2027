@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Michigan (2027)"
-description: "474 open social work and mental health jobs in Michigan, at Corewell Health, Ivy Rehab, Pine Rest Christian Mental Health Services and others, with the pay each posting states. Updated every day."
+description: "472 open social work and mental health jobs in Michigan, at Pine Rest Christian Mental Health Services, Corewell Health, Ivy Rehab and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Michigan (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Lansing](../cities/lansing-mi.md) (22), [Detroit](../cities/detroit-mi.md) (17), [Grand Rapids](../cities/grand-rapids-mi.md) (15), [Kalamazoo](../cities/kalamazoo-mi.md) (14), [Sterling Heights](../cities/sterling-heights-mi.md) (12), [Ann Arbor](../cities/ann-arbor-mi.md) (8), [Dearborn](../cities/dearborn-mi.md) (8), [Livonia](../cities/livonia-mi.md) (8), [Brighton](../cities/brighton-mi.md) (5), [Flint](../cities/flint-mi.md) (5), [Traverse City](../cities/traverse-city-mi.md) (5), [Ypsilanti](../cities/ypsilanti-mi.md) (5)
+By city: [Lansing](../cities/lansing-mi.md) (21), [Grand Rapids](../cities/grand-rapids-mi.md) (17), [Detroit](../cities/detroit-mi.md) (16), [Kalamazoo](../cities/kalamazoo-mi.md) (12), [Sterling Heights](../cities/sterling-heights-mi.md) (12), [Ann Arbor](../cities/ann-arbor-mi.md) (9), [Livonia](../cities/livonia-mi.md) (8), [Dearborn](../cities/dearborn-mi.md) (6), [Brighton](../cities/brighton-mi.md) (5), [Traverse City](../cities/traverse-city-mi.md) (5), [Ypsilanti](../cities/ypsilanti-mi.md) (5)
 
-Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#mental-health-therapists) (138), [Behavior analysts](#behavior-analysts) (46), [Registered behavior technicians](#registered-behavior-technicians) (74), [Behavioral health technicians](#behavioral-health-technicians) (42), [Psychologists](#psychologists) (31)
+Jump to: [Social workers](#social-workers) (144), [Mental health therapists](#mental-health-therapists) (137), [Behavior analysts](#behavior-analysts) (47), [Registered behavior technicians](#registered-behavior-technicians) (74), [Behavioral health technicians](#behavioral-health-technicians) (40), [Psychologists](#psychologists) (30)
 
 ## Social workers
 
-**143 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.77 and $48.50, with $35.67 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**144 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.13 and $50.00, with $35.92 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,7 +25,11 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 | UnitedHealth Group | [Hospice Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Escanaba, MI | $28.75-$43.10/hr | Nov 16 |
 | Hope At Home Health Care | [Medical Social Worker- MSW](https://carejobs.now/jobs/hope-at-home-health-care/medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI | $70-$80/visit | Oct 23 |
 | Hope At Home Health Care | [Home Health Medical Social Worker](https://carejobs.now/jobs/hope-at-home-health-care/home-health-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI |  | Aug 3, 2022 |
+| Optalis Health & Rehabilitation | [Amber Hospice Social Worker WITH $5,000 SIGN ON BONUS](https://carejobs.now/jobs/optalis-health-and-rehabilitation/amber-hospice-social-worker-with-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Novi, MI |  | Dec 30 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Michigan | $60-$85/hour | Dec 29 |
 | Compassus | [Hospice Social Work Full-time](https://carejobs.now/jobs/compassus/hospice-social-work-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Gaylord, MI |  | Dec 29 |
+| AdvisaCare | [Home Health MSW Social Worker](https://carejobs.now/jobs/advisacare/home-health-msw-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Portage, MI |  | Dec 29 |
+| Trinity Health | [Medical Social Worker](https://carejobs.now/jobs/trinity-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ann Arbor, MI |  | Dec 29 |
 | Compassus | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, Grand Blanc and 3 more, MI |  | Dec 28 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Jackson, MI](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-jackson-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MI | $1295/wk | Dec 28 |
 | AdvisaCare | [Full Time Hospice MSW Social Worker](https://carejobs.now/jobs/advisacare/full-time-hospice-msw-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lakeview, MI |  | Dec 28 |
@@ -33,7 +37,6 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 | University of Michigan Health-Sparrow | [Case Manager MSW](https://carejobs.now/jobs/university-of-michigan-health-sparrow/case-manager-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI |  | Dec 28 |
 | LifePoint Health | [Social Worker (LMSW)](https://carejobs.now/jobs/lifepoint-health/social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Marquette, MI |  | Dec 24 |
 | AdvisaCare | [Full Time Hospice MSW or Masters of Social Work](https://carejobs.now/jobs/advisacare/full-time-hospice-msw-or-masters-of-social-work?utm_source=github&utm_medium=mental-health-jobs-list) | Flint, MI |  | Dec 24 |
-| AdvisaCare | [Per Diem/Part Time Hospice MSW Social Worker](https://carejobs.now/jobs/advisacare/per-diem-part-time-hospice-msw-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Flint and Port Huron, MI |  | Dec 24 |
 | Corewell Health | [Home Health MSW Social Worker](https://carejobs.now/jobs/corewell-health/home-health-msw-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 24 |
 | Optimal Care Evergreen | [Medical Social Worker - Metro Detroit Talent Pool](https://carejobs.now/jobs/optimal-care-evergreen/medical-social-worker-metro-detroit-talent-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Bingham Farms, MI | $70,000 - $75,000/year | Dec 23 |
 | Optimal Care Evergreen | [Medical Social Worker - Southwest Michigan Talent Pool](https://carejobs.now/jobs/optimal-care-evergreen/medical-social-worker-southwest-michigan-talent-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, MI | $70,000 - $75,000/year | Dec 23 |
@@ -58,16 +61,16 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 | Fresenius Medical Care | [Master Social Worker - MSW - Benton Harbor, MI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-benton-harbor-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Benton Harbor, MI |  | Dec 8 |
 | Backpack Healthcare | [Licensed Social Worker](https://carejobs.now/jobs/backpack-healthcare/licensed-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ann Arbor, Detroit and 1 more, MI | $60 per billable hour | Dec 8 |
 | Trinity Health | [Social Worker - Psych/Med Unit](https://carejobs.now/jobs/trinity-health/social-worker-psych-med-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 8 |
-| Pine Rest Christian Mental Health Services | [Clinical Social Worker Inpatient Pediatric Center Per Diem](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/clinical-social-worker-inpatient-pediatric-center-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 7 |
-| Molina Healthcare | [Care Manager, LTSS (LBSW, LLMSW, LMSW)](https://carejobs.now/jobs/molina-healthcare/care-manager-ltss-lbsw-llmsw-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Trenton and Detroit, MI | $24-$46.81/hr | Dec 5 |
-| Universal Health Services | [Social Worker - Full-Time](https://carejobs.now/jobs/universal-health-services/social-worker-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI |  | Dec 4 |
 
 ## Mental health therapists
 
-**138 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.36 and $45.00, with $35.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**137 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.93 and $46.25, with $35.77 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Michigan | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Michigan | $60-$85/hour | Dec 29 |
+| Pine Rest Christian Mental Health Services | [Outpatient Child & Adolescent Clinical Therapist - BRAINS Clinic (Full-Time, Mid-Shift)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/outpatient-child-adolescent-clinical-therapist-brains-clinic-full-time-mid-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 29 |
 | Community Medical Services | [Counselor - MI](https://carejobs.now/jobs/community-medical-services/counselor-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn Heights, MI | $28-$31/hr | Dec 28 |
 | Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Sterling Heights and Dearborn Heights, MI |  | Dec 28 |
 | Aspirus Health | [Counselor and Clinical Therapist](https://carejobs.now/jobs/aspirus/counselor-and-clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Ironwood, MI |  | Dec 28 |
@@ -105,16 +108,15 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 | AccentCare | [Grief Counselor Hospice Part Time](https://carejobs.now/jobs/accentcare/grief-counselor-hospice-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $27-$43/hr | Dec 2 |
 | Gaggle | [Remote Mental Health Therapist - Michigan](https://carejobs.now/jobs/gaggle/remote-mental-health-therapist-michigan?utm_source=github&utm_medium=mental-health-jobs-list) | Detroit, MI | $50+ / hour | Dec 2 |
 | Pine Rest Christian Mental Health Services | [Outpatient Clinical Therapist - Leonard Street Location (Full-Time)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/outpatient-clinical-therapist-leonard-street-location-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 2 |
-| Lyra Health | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LMSW-C, LMFT, LPC - Michigan)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-telehealth-unrestricted-license-lmsw-c-lmft-lpc-michigan?utm_source=github&utm_medium=mental-health-jobs-list) | Michigan | $78000 per year | Nov 24 |
-| The Guidance Center | [Therapist SUD Children](https://carejobs.now/jobs/the-guidance-center/therapist-sud-children?utm_source=github&utm_medium=mental-health-jobs-list) | Southgate, MI |  | Nov 23 |
-| Family & Children Services | [Mental Health Therapist - Full-Time](https://carejobs.now/jobs/family-and-children-services/mental-health-therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, MI | $25-$27.5/hr | Nov 20 |
 
 ## Behavior analysts
 
-**46 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.77 and $75.63, with $57.75 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**47 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.77 and $75.63, with $57.75 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ivy Rehab | [Board Certified Behavior Analyst - Clarkston, MI](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-clarkston-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Clarkston, MI |  | Dec 30 |
+| Acorn Health | [Board Certified Behavior Analyst](https://carejobs.now/jobs/acorn-health/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Rockford, Novi and 7 more, MI |  | Dec 29 |
 | Kennedy Care | [Board Certified Behavior Analyst, BCBA](https://carejobs.now/jobs/kennedy-care/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Northville, MI | $80000-$90000/yr | Dec 28 |
 | Merakey | [Full Time BCBA](https://carejobs.now/jobs/merakey/full-time-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI |  | Dec 23 |
 | Behavioral Health Works | [Hybrid BCBA / Part-time](https://carejobs.now/jobs/behavioral-health-works/hybrid-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $40-46/hr | Dec 23 |
@@ -128,8 +130,6 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Sterling Heights, Detroit and 1 more, MI |  | Dec 12 |
 | Ivy Rehab | [Board Certified Behavior Analyst (BCBA) - Tecumseh, MI](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-bcba-tecumseh-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Tecumseh, MI |  | Dec 9 |
 | Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Detroit, MI | $85,000-$120,000/yr | Dec 8 |
-| Acorn Health | [Board Certified Behavior Analyst](https://carejobs.now/jobs/acorn-health/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Rockford, Novi and 7 more, MI |  | Dec 8 |
-| Ivy Rehab | [Board Certified Behavior Analyst (BCBA) - Grand Haven, MI](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-bcba-grand-haven-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Haven, MI |  | Dec 4 |
 | Henry Ford Health | [Behavior Analyst (BCBA) - CADD](https://carejobs.now/jobs/henry-ford-health/behavior-analyst-bcba-cadd?utm_source=github&utm_medium=mental-health-jobs-list) | Hamtramck, MI |  | Dec 3 |
 | BrightSpring Health Services | [Board Certified Behavior Analyst (Macomb County)](https://carejobs.now/jobs/brightspring-health-services/board-certified-behavior-analyst-macomb-county?utm_source=github&utm_medium=mental-health-jobs-list) | Sterling Heights, MI | $80,000.00 - $95,000.00 /Yr | Dec 3 |
 | NeuLife | [Board Certified Behavior Analyst - Troy, MI](https://carejobs.now/jobs/neulife/board-certified-behavior-analyst-troy-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Troy, MI |  | Dec 3 |
@@ -157,23 +157,24 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 
 ## Registered behavior technicians
 
-**74 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.53 and $21.00, with $21.00 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**74 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $21.13, with $21.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lighthouse Autism Center | [ABA Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, MI | $18-$21/hr | Dec 29 |
+| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, Niles and 1 more, MI | $18-$23/hr | Dec 29 |
+| Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, Niles and 1 more, MI | $18-$22/hr | Dec 29 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, Grand Rapids and 2 more, MI | $16-$29/hr | Dec 29 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Potterville, Mount Pleasant and 23 more, MI | $16-$29/hr | Dec 29 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Potterville, Mount Pleasant and 23 more, MI |  | Dec 29 |
+| Pine Rest Christian Mental Health Services | [ABA Technician- BRAINS Clinic, Part-Time (Up to 20 Hours Weekly)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/aba-technician-brains-clinic-part-time-up-to-20-hours-weekly?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI | $18.04 - $27.07/hour | Dec 29 |
 | ABA Pathways | [ABA Behavior Technician](https://carejobs.now/jobs/aba-pathways/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Ann Arbor, Owosso and 2 more, MI | $15.83-$26.18/hr | Dec 28 |
 | Kennedy Care | [Behavior Technician](https://carejobs.now/jobs/kennedy-care/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Northville, MI | $19-$23/hr | Dec 28 |
-| Ivy Rehab | [Behavior Technician - DeWitt, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-dewitt-mi?utm_source=github&utm_medium=mental-health-jobs-list) | DeWitt, MI |  | Dec 28 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Tecumseh MI](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-tecumseh-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Tecumseh, MI | $18-$24/hr | Dec 28 |
 | Ivy Rehab | [Behavior Technician (Howell) - Howell, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-howell-howell-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Howell, MI |  | Dec 26 |
 | Behavioral Health Works | [Autism Behavior Technician (Full Time & Part Time)](https://carejobs.now/jobs/behavioral-health-works/autism-behavior-technician-full-time-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI | $18.00/hr - $25.00/hr | Dec 24 |
 | Ivy Rehab | [Behavior Technician - Adrian, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-adrian-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Adrian, MI |  | Dec 24 |
-| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, Niles and 1 more, MI | $18-$22/hr | Dec 23 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Potterville, Mount Pleasant and 23 more, MI | $16-$29/hr | Dec 23 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Potterville, Mount Pleasant and 23 more, MI |  | Dec 23 |
-| Lighthouse Autism Center | [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Niles, Kalamazoo and 1 more, MI |  | Dec 23 |
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, Grand Rapids and 2 more, MI | $16-$29/hr | Dec 23 |
-| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, Niles and 1 more, MI | $18-$23/hr | Dec 23 |
+| Ivy Rehab | [Behavior Technician - Muskegon, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-muskegon-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Muskegon, MI |  | Dec 24 |
 | BrightSpring Health Services | [Behavior Technician Full time (8am-7:30pm)](https://carejobs.now/jobs/brightspring-health-services/behavior-technician-full-time-8am-7-30pm?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI | $18-$24/hr | Dec 17 |
 | BrightSpring Health Services | [Behavior Technician-Lansing (Part-time 10-15 hours a week)](https://carejobs.now/jobs/brightspring-health-services/behavior-technician-lansing-part-time-10-15-hours-a-week?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $18/hr | Dec 17 |
 | Total Education Solutions | [Behavior Technician](https://carejobs.now/jobs/total-education-solutions/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Troy, MI | $19-$25.13/hr | Dec 16 |
@@ -199,11 +200,12 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 
 ## Behavioral health technicians
 
-**42 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.68 and $19.85, with $19.27 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**40 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.68 and $19.85, with $19.85 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Marquette, MI |  | Dec 28 |
+| Holland Hospital | [Mental Health Assistant (Inpatient Behavioral Health) Part Time, Nights](https://carejobs.now/jobs/holland-hospital/mental-health-assistant-inpatient-behavioral-health-part-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Holland, MI | $17.22 to $24.11 per hour | Dec 29 |
+| University of Michigan Health-Sparrow | [Psych Tech](https://carejobs.now/jobs/university-of-michigan-health-sparrow/psych-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI |  | Dec 29 |
 | Trinity Health | [Mental Health Worker](https://carejobs.now/jobs/trinity-health/mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Livonia, MI |  | Dec 28 |
 | CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-12369 Relief Mental Health Worker - AMHS/CSU](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-12369-relief-mental-health-worker-amhs-csu?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $19.85 per hour | Dec 25 |
 | CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-1611 Relief Mental Health Worker AMHS/Bridges Crisis Unit](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-1611-relief-mental-health-worker-amhs-bridges-crisis-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $19.85 hourly | Dec 25 |
@@ -212,26 +214,24 @@ Jump to: [Social workers](#social-workers) (143), [Mental health therapists](#me
 | McLaren Health Care | [Psychiatric Technician](https://carejobs.now/jobs/mclaren-health-care/psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Pontiac, Bay City and 2 more, MI |  | Dec 18 |
 | Sevita | [Behavioral Technician](https://carejobs.now/jobs/sevita/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Ypsilanti and Farmington Hills, MI |  | Dec 17 |
 | Corewell Health | [Behavioral Health Tech Helen DeVos Emergency Department](https://carejobs.now/jobs/corewell-health/behavioral-health-tech-helen-devos-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 17 |
-| University of Michigan Health-Sparrow | [Psych Tech ED - Behavioral Health](https://carejobs.now/jobs/university-of-michigan-health-sparrow/psych-tech-ed-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI |  | Dec 11 |
 | Universal Health Services | [Mental Health Technician - Night](https://carejobs.now/jobs/universal-health-services/mental-health-technician-night?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 10 |
-| University of Michigan Health-Sparrow | [Psych Tech](https://carejobs.now/jobs/university-of-michigan-health-sparrow/psych-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI |  | Dec 10 |
 | Universal Health Services | [Mental Health Technician- Full-Time (Days)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Auburn Hills, MI |  | Dec 7 |
-| Corewell Health | [Behavioral Technician](https://carejobs.now/jobs/corewell-health/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn and Southfield, MI |  | Nov 27 |
 | Youth Opportunity Investments | [Mental Health Technician](https://carejobs.now/jobs/youth-opportunity-investments/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Evart and Mount Pleasant, MI | $20-$25/hr | Nov 21 |
 | Munson Healthcare | [Behavioral Health Technician - Peds Crisis Program -Nights](https://carejobs.now/jobs/munson-healthcare/behavioral-health-technician-peds-crisis-program-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Traverse City, MI |  | Nov 20 |
 | Munson Healthcare | [Behavioral Health Technician - Adult Crisis Program -Nights](https://carejobs.now/jobs/munson-healthcare/behavioral-health-technician-adult-crisis-program-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Traverse City, MI |  | Nov 20 |
+| Corewell Health | [Behavioral Technician](https://carejobs.now/jobs/corewell-health/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI |  | Nov 20 |
 | Universal Health Services | [Psychiatric Mental Health Technician Full Time Night Shift](https://carejobs.now/jobs/universal-health-services/psychiatric-mental-health-technician-full-time-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Byron Center, MI |  | Nov 17 |
-| Pine Rest Christian Mental Health Services | [Psychiatric Technician, 32 Hrs Weekly, 2nd Shift, CenterPointe (Kalamazoo)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/psychiatric-technician-32-hrs-weekly-2nd-shift-centerpointe-kalamazoo?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, MI | $15.57 - $21.79/hour | Nov 16 |
 | Ivy Rehab | [Behavioral Tech - Livonia, MI](https://carejobs.now/jobs/ivy-rehab/behavioral-tech-livonia-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Livonia, MI |  | Nov 15 |
 | Ivy Rehab | [Behavioral Tech](https://carejobs.now/jobs/ivy-rehab/behavioral-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI |  | Oct 13 |
 | Pine Rest Christian Mental Health Services | [Psychiatric Technician, 24 Hrs Weekly, 3rd Shift, CenterPointe (Kalamazoo)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/psychiatric-technician-24-hrs-weekly-3rd-shift-centerpointe-kalamazoo?utm_source=github&utm_medium=mental-health-jobs-list) | Kalamazoo, MI | $15.57 - $21.79/hour | Oct 8 |
 | Pine Rest Christian Mental Health Services | [Behavioral Technician, NEW, Pediatric Center of Behavioral Health (Hiring All Shifts)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/behavioral-technician-new-pediatric-center-of-behavioral-health-hiring-all-shifts?utm_source=github&utm_medium=mental-health-jobs-list) | Michigan | $15.57 - $21.79/hour | Sep 15 |
+| Pine Rest Christian Mental Health Services | [Psychiatric Technician: Full and Part Time, 2nd Shift](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/psychiatric-technician-full-and-part-time-2nd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI | $15.57 - $21.79/hour | Sep 10 |
 | Memorial Healthcare | [Mental Health Technician](https://carejobs.now/jobs/memorial-healthcare/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Owosso, MI |  | Jul 27 |
 | Behavioral Center of Michigan | [Mental Health Tech](https://carejobs.now/jobs/behavioral-center-of-michigan/mental-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Warren and Detroit, MI |  | Dec 7, 2021 |
 
 ## Psychologists
 
-**31 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.53 and $97.50, with $77.50 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**30 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $64.53 and $97.50, with $77.50 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

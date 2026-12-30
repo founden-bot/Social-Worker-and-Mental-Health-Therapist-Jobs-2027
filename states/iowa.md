@@ -1,27 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Iowa (2027)"
-description: "209 open social work and mental health jobs in Iowa, at ChildServe, UnityPoint Health, University of Iowa Health Care and others, with the pay each posting states. Updated every day."
+description: "210 open social work and mental health jobs in Iowa, at ChildServe, UnityPoint Health, University of Iowa Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Iowa (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Iowa City](../cities/iowa-city-ia.md) (15), [Cedar Rapids](../cities/cedar-rapids-ia.md) (13), [Council Bluffs](../cities/council-bluffs-ia.md) (11), [Des Moines](../cities/des-moines-ia.md) (9), [Davenport](../cities/davenport-ia.md) (6), [Cedar Falls](../cities/cedar-falls-ia.md) (5), [Waterloo](../cities/waterloo-ia.md) (5)
+By city: [Iowa City](../cities/iowa-city-ia.md) (14), [Cedar Rapids](../cities/cedar-rapids-ia.md) (13), [Council Bluffs](../cities/council-bluffs-ia.md) (13), [Des Moines](../cities/des-moines-ia.md) (9), [Davenport](../cities/davenport-ia.md) (6), [Cedar Falls](../cities/cedar-falls-ia.md) (5)
 
-Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#mental-health-therapists) (109), [Behavior analysts](#behavior-analysts) (12), [Registered behavior technicians](#registered-behavior-technicians) (26), [Behavioral health technicians](#behavioral-health-technicians) (17), [Psychologists](#psychologists) (14)
+Jump to: [Social workers](#social-workers) (32), [Mental health therapists](#mental-health-therapists) (109), [Behavior analysts](#behavior-analysts) (12), [Registered behavior technicians](#registered-behavior-technicians) (26), [Behavioral health technicians](#behavioral-health-technicians) (17), [Psychologists](#psychologists) (14)
 
 ## Social workers
 
-**31 open in Iowa. Updated Dec 29, 2026.** The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
+**32 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.66 and $56.25, with $40.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Aveanna Healthcare | [Home Health Master Social Worker LMSW PRN - Cedar Rapids, IA](https://carejobs.now/jobs/aveanna-healthcare/home-health-master-social-worker-lmsw-prn-cedar-rapids-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Rapids, IA | $35-$45/hr | Jul 24 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa | $60-$85/hour | Dec 29 |
+| Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Hiawatha, IA | $39,000-$96,300/yr | Dec 29 |
 | University of Iowa Health Care | [Social Worker II - Psychiatry - Addiction Medicine](https://carejobs.now/jobs/university-of-iowa-health-care/social-worker-ii-psychiatry-addiction-medicine?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, IA |  | Dec 19 |
 | University of Iowa Health Care | [Social Worker III - Neuromuscular/Gene Therapy - 100%](https://carejobs.now/jobs/university-of-iowa-health-care/social-worker-iii-neuromuscular-gene-therapy-100?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, IA |  | Dec 18 |
 | Care Initiatives | [Hospice Social Worker I - Part Time](https://carejobs.now/jobs/care-initiatives/hospice-social-worker-i-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Albia, IA |  | Dec 17 |
@@ -31,7 +33,6 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 | UnityPoint Health | [Social Worker BSW or MSW](https://carejobs.now/jobs/unitypoint-health/social-worker-bsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Waterloo, IA |  | Dec 16 |
 | NaphCare | [Licensed Social Worker Counselor](https://carejobs.now/jobs/naphcare/licensed-social-worker-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Des Moines, IA |  | Dec 16 |
 | UnityPoint Health | [Social Worker MSW](https://carejobs.now/jobs/unitypoint-health/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Bettendorf, Des Moines and 1 more, IA |  | Dec 15 |
-| Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Hiawatha, IA | $39,000-$96,300/yr | Dec 15 |
 | Gentiva | [Social Worker MSW Hospice](https://carejobs.now/jobs/gentiva/social-worker-msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Carroll, IA |  | Dec 12 |
 | UnityPoint Health | [Social Worker BSW - Social Services - Grinnell - Full-Time Days](https://carejobs.now/jobs/unitypoint-health/social-worker-bsw-social-services-grinnell-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Grinnell, IA |  | Dec 8 |
 | Trinity Health | [Social Worker](https://carejobs.now/jobs/trinity-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Des Moines, IA |  | Dec 7 |
@@ -51,10 +52,13 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**109 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.50 and $56.50, with $25.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
+**109 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $56.50, with $30.48 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Estherville, IA |  | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa | $60-$85/hour | Dec 29 |
 | Rogers Behavioral Health | [Therapist- IOP/PHP](https://carejobs.now/jobs/rogers-behavioral-health/therapist-iop-php?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, IA |  | Dec 28 |
 | Rogers Behavioral Health | [Therapist PHP/IOP](https://carejobs.now/jobs/rogers-behavioral-health/therapist-php-iop?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, IA |  | Dec 28 |
 | Vera French Community Mental Health Center | [Outpatient Therapist (LISW or LMHC) - Davenport, IA](https://carejobs.now/jobs/vera-french-community-mental-health-center/outpatient-therapist-lisw-or-lmhc-davenport-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Davenport, IA |  | Dec 21 |
@@ -68,7 +72,6 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 | Care Initiatives | [Hospice Spiritual Care Counselor - PRN](https://carejobs.now/jobs/care-initiatives/hospice-spiritual-care-counselor-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield and Council Bluffs, IA |  | Dec 15 |
 | MPAC Healthcare | [Licensed Clinician - (LISW, LMHC, LMFT)- Norwalk, IA](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lisw-lmhc-lmft-norwalk-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Norwalk, IA | $80000-$85000/yr | Dec 14 |
 | MPAC Healthcare | [Licensed Clinician - (LISW, LMHC, LMFT)- Des Moines, IA](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lisw-lmhc-lmft-des-moines-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Des Moines, IA | $80000-$85000/yr | Dec 14 |
-| Psychiatric Medical Care | [Mental Health Therapist](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Hamburg, IA |  | Dec 14 |
 | UnityPoint Health | [AbbeHealth Licensed Mental Health Therapist-Independent-Community Based](https://carejobs.now/jobs/unitypoint-health/abbehealth-licensed-mental-health-therapist-independent-community-based?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Rapids, IA |  | Dec 11 |
 | UnityPoint Health | [Substance Use Disorder Counselor-CADC](https://carejobs.now/jobs/unitypoint-health/substance-use-disorder-counselor-cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, Muscatine and 1 more, IA |  | Dec 10 |
 | Woodward Academy | [Family Therapist](https://carejobs.now/jobs/woodward-academy/family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Woodward, IA | $61000-$62400/yr | Dec 9 |
@@ -93,17 +96,15 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 | Elevate CCBHC | [Direct Support Counselor - Indianola - PRN](https://carejobs.now/jobs/elevate-ccbhc/direct-support-counselor-indianola-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Indianola, IA | $21.5/hr | Nov 5 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LISW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lisw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa |  | Nov 4 |
 | Iowa Primary Care Association | [Behavioral Health Therapist](https://carejobs.now/jobs/iowa-primary-care-association/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Ames, Des Moines and 3 more, IA |  | Nov 2 |
-| Community and Family Resources | [Outpatient Addiction Treatment Counselor - Iowa City, IA](https://carejobs.now/jobs/community-and-family-resources/outpatient-addiction-treatment-counselor-iowa-city-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, IA |  | Oct 29 |
-| Elevate CCBHC | [Direct Support Counselor - Indianola - 3rd Shift Weekend Only](https://carejobs.now/jobs/elevate-ccbhc/direct-support-counselor-indianola-3rd-shift-weekend-only?utm_source=github&utm_medium=mental-health-jobs-list) | Indianola, IA | $21.50/hour | Oct 29 |
 
 ## Behavior analysts
 
-**12 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $50.00 and $71.25, with $60.00 in the middle. The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $50.00 and $71.25, with $60.00 in the middle. The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Lighthouse Autism Center | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Rapids, Clinton and 1 more, IA | $80,000-$95,000/yr | Dec 15 |
-| Lighthouse Autism Center | [Hybrid BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/hybrid-bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Falls, Marion and 1 more, IA | $80,000-$110,000/yr | Dec 15 |
+| Lighthouse Autism Center | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Council Bluffs, Cedar Rapids and 2 more, IA | $80,000-$110,000/yr | Dec 29 |
+| Lighthouse Autism Center | [Hybrid BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/hybrid-bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Falls, Marion and 1 more, IA | $80,000-$110,000/yr | Dec 14 |
 | Carelinks ABA | [Part Time BCBA – Board Certified Behavior Analyst (Afternoon/Evenings)](https://carejobs.now/jobs/carelinks-aba/part-time-bcba-board-certified-behavior-analyst-afternoon-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Council Bluffs and Cedar Rapids, IA | $80-85 per hour | Dec 3 |
 | Carelinks ABA | [BCBA – Board Certified Behavior Analyst](https://carejobs.now/jobs/carelinks-aba/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Falls, Davenport and 5 more, IA | $85,000-$106,000/yr | Dec 1 |
 | Elevate CCBHC | [Behavior Analyst (BCBA)-Board Certified - Waterloo](https://carejobs.now/jobs/elevate-ccbhc/behavior-analyst-bcba-board-certified-waterloo?utm_source=github&utm_medium=mental-health-jobs-list) | Waterloo, IA | $35-$45/hr | Nov 19 |
@@ -116,13 +117,13 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**26 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.50 and $22.50, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.50 and $22.50, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Waterloo, Clinton and 3 more, IA | $18-$22/hr | Dec 23 |
-| Lighthouse Autism Center | [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Waterloo, Cedar Falls and 5 more, IA |  | Dec 23 |
-| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Waterloo, Cedar Falls and 6 more, IA | $18-$23/hr | Dec 23 |
+| Lighthouse Autism Center | [ABA Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Pleasant and Council Bluffs, IA | $18-$21/hr | Dec 29 |
+| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Waterloo, Cedar Falls and 6 more, IA | $18-$23/hr | Dec 29 |
+| Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Falls, Clinton and 5 more, IA | $18-$22/hr | Dec 29 |
 | Carelinks ABA | [Registered Behavior Technician (RBT) - Winterset, IA](https://carejobs.now/jobs/carelinks-aba/registered-behavior-technician-rbt-winterset-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Waukee, IA | $20-25 per hour | Dec 21 |
 | ChildServe | [Registered Behavior Technician - Applied Behavior Analysis (Full-Time)](https://carejobs.now/jobs/childserve/registered-behavior-technician-applied-behavior-analysis-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Rapids, IA |  | Dec 21 |
 | Carelinks ABA | [Registered Behavior Technician (RBT) - Olin, IA](https://carejobs.now/jobs/carelinks-aba/registered-behavior-technician-rbt-olin-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Anamosa, IA | $20-25 per hour | Dec 5 |
@@ -133,7 +134,7 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**17 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.00, with $20.75 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
+**17 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.00, with $20.75 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -155,7 +156,7 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Psychologists
 
-**14 open in Iowa. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
+**14 open in Iowa. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/iowa?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

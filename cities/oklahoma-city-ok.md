@@ -5,18 +5,19 @@ description: "42 open social work and mental health jobs in Oklahoma City, Oklah
 
 # Social Worker, Therapist and Behavioral Health Jobs in Oklahoma City, OK (2027)
 
-**42 open social work and mental health jobs in Oklahoma City, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open social work and mental health jobs in Oklahoma City, OK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| INTEGRIS Health | [Medical Social Worker](https://carejobs.now/jobs/integris-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
-| INTEGRIS Health | [Medical Social Worker](https://carejobs.now/jobs/integris-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 1 |
 | Affinity Hospice Management | [Hospice Licensed Medical Social Worker LMSW prn](https://carejobs.now/jobs/affinity-hospice-management/hospice-licensed-medical-social-worker-lmsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
+| LifePoint Health | [Therapist](https://carejobs.now/jobs/lifepoint-health/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| SSM Health | [Behavioral Health Technician](https://carejobs.now/jobs/ssm-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | OU Health | [Care Management Social Worker - Full Time (Float)](https://carejobs.now/jobs/ou-health/care-management-social-worker-full-time-float?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | Red Rock Behavioral Health Services | [Mental Health Assistant](https://carejobs.now/jobs/red-rock-behavioral-health-services/mental-health-assistant?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | Red Rock Behavioral Health Services | [Therapist (Job Posting)](https://carejobs.now/jobs/red-rock-behavioral-health-services/therapist-job-posting?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
@@ -44,7 +45,6 @@ description: "42 open social work and mental health jobs in Oklahoma City, Oklah
 | LifePoint Health | [Assessment Therapist](https://carejobs.now/jobs/lifepoint-health/assessment-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 3 |
 | Therapitas | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapitas/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $75000-$85000/yr | Oct 30 |
 | Hopebridge | [Travel BCBA (Board Certified Behavior Analyst) - , Oklahoma City, OK](https://carejobs.now/jobs/hopebridge/travel-bcba-board-certified-behavior-analyst-oklahoma-city-ok?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 27 |
-| SSM Health | [Behavioral Health Technician](https://carejobs.now/jobs/ssm-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 27 |
 | Red Rock Behavioral Health Services | [Therapist](https://carejobs.now/jobs/red-rock-behavioral-health-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 23 |
 | Inner Circle Autism Network | [Bilingual Registered Behavior Technician (Spanish-Speaking) Full-Time](https://carejobs.now/jobs/inner-circle-autism-network/bilingual-registered-behavior-technician-spanish-speaking-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | $12-$24/hr | Oct 22 |
 | Universal Health Services | [Mental Health Technician - Day/Evening/Night Shifts Available](https://carejobs.now/jobs/universal-health-services/mental-health-technician-day-evening-night-shifts-available?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 22 |

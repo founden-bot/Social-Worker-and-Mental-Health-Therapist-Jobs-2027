@@ -1,23 +1,24 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Indianapolis, IN (2027)"
-description: "44 open social work and mental health jobs in Indianapolis, Indiana, with the pay each posting states. Updated every day."
+description: "45 open social work and mental health jobs in Indianapolis, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Indianapolis, IN (2027)
 
-**44 open social work and mental health jobs in Indianapolis, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Indiana: [social workers](https://carejobs.now/occupations/social-worker/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**45 open social work and mental health jobs in Indianapolis, IN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Indiana: [social workers](https://carejobs.now/occupations/social-worker/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Indiana](../states/indiana.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| IU Health | [Counselor-Behavioral Health MS-PRN](https://carejobs.now/jobs/iu-health/counselor-behavioral-health-ms-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| Unlocking the Spectrum | [Registered Behavior Technician / In-Home / Part-Time Afternoon](https://carejobs.now/jobs/unlocking-the-spectrum/registered-behavior-technician-in-home-part-time-afternoon?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | IU Health | [\*Behavioral Health Technician-PRN](https://carejobs.now/jobs/iu-health/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | IU Health | [Social Worker-MSW LSW](https://carejobs.now/jobs/iu-health/social-worker-msw-lsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | Avenues Recovery | [Behavioral Health Technicians - All Shifts](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technicians-all-shifts?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 25 |
 | Avenues Recovery | [Licensed Addictions Therapist](https://carejobs.now/jobs/avenues-recovery/licensed-addictions-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 25 |
-| Ascension | [Social Worker Case Management](https://carejobs.now/jobs/ascension/social-worker-case-management?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Spero Health | [Counselor](https://carejobs.now/jobs/spero-health/counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Recovery Centers of America | [Therapist](https://carejobs.now/jobs/recovery-centers-of-america/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
@@ -46,7 +47,7 @@ description: "44 open social work and mental health jobs in Indianapolis, Indian
 | Total Care ABA - Indiana | [Bilingual Registered Behavior Technician (RBT)](https://carejobs.now/jobs/total-care-aba-indiana/bilingual-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$27/hr | Nov 17 |
 | IU Health | [Behavioral Health Therapist-Team Lead](https://carejobs.now/jobs/iu-health/behavioral-health-therapist-team-lead?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
 | Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician- Part Time](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$25/hr | Nov 11 |
-| Tangram | [Registered Behavioral Technician](https://carejobs.now/jobs/tangram/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$24/hr | Nov 3 |
+| Tangram | [Registered Behavioral Technician](https://carejobs.now/jobs/tangram/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$24/hr | Nov 11 |
 | Links ABA Therapy (Charlotte, NC) | [Board Certified Behavior Analyst (BCBA)- Hybrid Position](https://carejobs.now/jobs/links-aba-therapy-charlotte-nc/board-certified-behavior-analyst-bcba-hybrid-position?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
 | Warrior Vets Medical Services | [Psychologist - WarriorVets Medical Services, PLLC - 100% Domestic Travel](https://carejobs.now/jobs/warrior-vets-medical-services/psychologist-warriorvets-medical-services-pllc-100-domestic-travel?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 20 |
 | CommuniCare Health Services | [Lead Clinical Psychologist (PsyD)](https://carejobs.now/jobs/communicare-health-services/lead-clinical-psychologist-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |

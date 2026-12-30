@@ -1,23 +1,24 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Manchester, NH (2027)"
-description: "29 open social work and mental health jobs in Manchester, New Hampshire, with the pay each posting states. Updated every day."
+description: "30 open social work and mental health jobs in Manchester, New Hampshire, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Manchester, NH (2027)
 
-**29 open social work and mental health jobs in Manchester, NH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [social workers](https://carejobs.now/occupations/social-worker/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**30 open social work and mental health jobs in Manchester, NH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [social workers](https://carejobs.now/occupations/social-worker/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New Hampshire](../states/new-hampshire.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Applied ABC | [Board Certified Behavior Analyst - New Hampshire School Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-hampshire-school-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$90/hr | Dec 29 |
+| Achieving Stars Therapy | [Registered Behavior Technician (Male)](https://carejobs.now/jobs/achieving-stars-therapy/registered-behavior-technician-male?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$26/hr | Dec 15 |
 | Crown ABA | [Behavior Technician - No Experience Needed, Paid Training](https://carejobs.now/jobs/crown-aba/behavior-technician-no-experience-needed-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$23/hr | Dec 14 |
 | Ready Set Connect | [ABA Therapist (Applied Behavior Analyst) Manchester](https://carejobs.now/jobs/ready-set-connect/aba-therapist-applied-behavior-analyst-manchester?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
 | Ready Set Connect | [RBT (Registered Behavior Technician) Manchester](https://carejobs.now/jobs/ready-set-connect/rbt-registered-behavior-technician-manchester?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
 | BrightSpring Health Services | [LCSW / Licensed Clinical Social Worker](https://carejobs.now/jobs/brightspring-health-services/lcsw-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
-| Applied ABC | [Board Certified Behavior Analyst - New Hampshire School Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-hampshire-school-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$90/hr | Dec 7 |
 | Easterseals New Hampshire and Vermont | [Clinician (LICSW or LCMHC)](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/clinician-licsw-or-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | $71,492.00 - $76,492.00/year | Dec 4 |
 | Applied ABC | [Board Certified Behavior Analyst - New Hampshire Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-hampshire-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | $75000-$85000/yr | Dec 1 |
 | LifeStance Health | [Licensed Mental Health Therapist (LMFT, LICSW, LCMHC)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lmft-licsw-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | $95,000 - $130,000/year | Dec 1 |

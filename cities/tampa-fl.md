@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Tampa, FL (2027)"
-description: "19 open social work and mental health jobs in Tampa, Florida, with the pay each posting states. Updated every day."
+description: "20 open social work and mental health jobs in Tampa, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Tampa, FL (2027)
 
-**19 open social work and mental health jobs in Tampa, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Florida: [social workers](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open social work and mental health jobs in Tampa, FL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Florida: [social workers](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Florida](../states/florida.md) · [All social work and mental health jobs](../README.md)
 
@@ -17,6 +17,7 @@ description: "19 open social work and mental health jobs in Tampa, Florida, with
 | Tampa General Hospital | [Social Worker- Inpatient](https://carejobs.now/jobs/tampa-general-hospital/social-worker-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Tampa Family Health Centers | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/tampa-family-health-centers/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 25 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Worker (LCSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-worker-lcsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Sep 6 |
+| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | LifePoint Health | [Activity Therapist (AT)- PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-at-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Tampa General Hospital | [Social Worker, LCSW- Outpatient](https://carejobs.now/jobs/tampa-general-hospital/social-worker-lcsw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
@@ -24,8 +25,8 @@ description: "19 open social work and mental health jobs in Tampa, Florida, with
 | Tampa General Hospital | [Pediatric Neuropsychologist – Early Childhood Neurodevelopment and Pediatric Medical Specialties](https://carejobs.now/jobs/tampa-general-hospital/pediatric-neuropsychologist-early-childhood-neurodevelopment-and-pediatric-medical?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Tampa General Hospital | [Social Worker- ED, Outpatient](https://carejobs.now/jobs/tampa-general-hospital/social-worker-ed-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Moffitt Cancer Center | [Inpatient Social Worker](https://carejobs.now/jobs/moffitt-cancer-center/inpatient-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $30.47 - $46.49/hour | Dec 18 |
-| Tampa General Hospital | [Contract Social Worker LCSW](https://carejobs.now/jobs/tampa-general-hospital/contract-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |
 | Maxim Healthcare Services | [RBT - South Tampa](https://carejobs.now/jobs/maxim-healthcare-services/rbt-south-tampa?utm_source=github&utm_medium=mental-health-jobs-list) | $21 - $26 /hr | Dec 7 |
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |
 | LifePoint Health | [Behavioral Health Technician (BHT) PRN](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |
 | Lumino ABA | [Board Certified Behavior Analyst - Tampa](https://carejobs.now/jobs/lumino-aba/board-certified-behavior-analyst-tampa?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$100/hr | Nov 25 |
 | Tampa General Hospital | [Clinical Health Psychologist - GI Specialty](https://carejobs.now/jobs/tampa-general-hospital/clinical-health-psychologist-gi-specialty?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 24 |

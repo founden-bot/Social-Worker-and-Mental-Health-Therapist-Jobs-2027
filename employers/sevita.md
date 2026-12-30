@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Sevita, with the pay ea
 
 # Sevita: social work and mental health jobs (2027)
 
-**28 open social work and mental health jobs at Sevita on this list. Updated Dec 29, 2026.** [Sevita on CareJobs.Now](https://carejobs.now/employers/sevita?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**26 open social work and mental health jobs at Sevita on this list. Updated Dec 30, 2026.** [Sevita on CareJobs.Now](https://carejobs.now/employers/sevita?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -27,8 +27,6 @@ description: "Open social work and mental health jobs at Sevita, with the pay ea
 | [Behavioral Technician](https://carejobs.now/jobs/sevita/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Boylston, MA |  | Dec 17 |
 | [Registered Behavior Technician](https://carejobs.now/jobs/sevita/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Ridgeland, SC |  | Dec 17 |
 | [Board Certified Behavior Analyst](https://carejobs.now/jobs/sevita/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | West Hartford, CT |  | Dec 16 |
-| [Family Centered Therapist](https://carejobs.now/jobs/sevita/family-centered-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Leominster, MA |  | Dec 16 |
-| [Mobile Therapist](https://carejobs.now/jobs/sevita/mobile-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lansdale, PA |  | Dec 16 |
 | [Therapeutic Counselor](https://carejobs.now/jobs/sevita/therapeutic-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lewiston and Standish, ME |  | Dec 16 |
 | [Part-time Behavior Technician](https://carejobs.now/jobs/sevita/part-time-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Hartford, CT |  | Dec 11 |
 | [Behavior Technician part time](https://carejobs.now/jobs/sevita/behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lowell, MA | $24.50/hour | Dec 7 |
@@ -37,7 +35,7 @@ description: "Open social work and mental health jobs at Sevita, with the pay ea
 | [West Boylston/Worcester BCBA Part time](https://carejobs.now/jobs/sevita/west-boylston-worcester-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester and West Boylston, MA |  | Nov 18 |
 | [Behavioral Technician (PT)](https://carejobs.now/jobs/sevita/behavioral-technician-pt?utm_source=github&utm_medium=mental-health-jobs-list) | Danvers, MA | $24.50/hour | Nov 13 |
 | [Board Certified Behavior Analysts (BCBA)](https://carejobs.now/jobs/sevita/board-certified-behavior-analysts-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC |  | Nov 13 |
+| [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/sevita/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lowell, MA | $75/hour | Nov 13 |
 | [Case Management Social Worker](https://carejobs.now/jobs/sevita/case-management-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Merrillville, IN |  | Nov 13 |
-| [Clinical Lead BCBA](https://carejobs.now/jobs/sevita/clinical-lead-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Danvers, MA |  | Nov 13 |
 | [Social Worker](https://carejobs.now/jobs/sevita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dawson Springs, KY |  | Nov 5 |
 | [Licensed Therapeutic Counselor](https://carejobs.now/jobs/sevita/licensed-therapeutic-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, KY | $53,000 - $69,000/year | Nov 2 |

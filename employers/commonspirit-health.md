@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at CommonSpirit Health, wi
 
 # CommonSpirit Health: social work and mental health jobs (2027)
 
-**27 open social work and mental health jobs at CommonSpirit Health on this list. Updated Dec 29, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**26 open social work and mental health jobs at CommonSpirit Health on this list. Updated Dec 30, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -31,7 +31,6 @@ description: "Open social work and mental health jobs at CommonSpirit Health, wi
 | [Mental Health Worker](https://carejobs.now/jobs/commonspirit-health/mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | West Valley City, UT | $17-$28.02/hr | Nov 13 |
 | [Care Coordination Social Worker](https://carejobs.now/jobs/commonspirit-health/care-coordination-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Prescott, AZ | $44.2/hr | Nov 12 |
 | [Neuropsychologist](https://carejobs.now/jobs/commonspirit-health/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $52.15-$86.05/hr | Nov 11 |
-| [Care Coordination Master Social Worker](https://carejobs.now/jobs/commonspirit-health/care-coordination-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Burien and Gig Harbor, WA | $25.42-$64.66/hr | Nov 5 |
 | [CC Licensed Clinical Social Worker](https://carejobs.now/jobs/commonspirit-health/cc-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | West Valley City, West Jordan and 1 more, UT | $30.1-$44.77/hr | Oct 24 |
 | [Behavioral Health Therapist](https://carejobs.now/jobs/commonspirit-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bismarck, ND | $30.1-$44.77/hr | Oct 19 |
 | [Social Worker - Minot](https://carejobs.now/jobs/commonspirit-health/social-worker-minot?utm_source=github&utm_medium=mental-health-jobs-list) | Bismarck, ND | $26.06-$38.76/hr | Oct 19 |

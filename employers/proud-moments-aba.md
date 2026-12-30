@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Proud Moments ABA, with
 
 # Proud Moments ABA: social work and mental health jobs (2027)
 
-**27 open social work and mental health jobs at Proud Moments ABA on this list. Updated Dec 29, 2026.** [Proud Moments ABA on CareJobs.Now](https://carejobs.now/employers/proud-moments-aba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**27 open social work and mental health jobs at Proud Moments ABA on this list. Updated Dec 30, 2026.** [Proud Moments ABA on CareJobs.Now](https://carejobs.now/employers/proud-moments-aba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -16,7 +16,7 @@ description: "Open social work and mental health jobs at Proud Moments ABA, with
 | [BCBA](https://carejobs.now/jobs/proud-moments-aba/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Orange City, FL |  | Dec 17 |
 | [Behavior Technician, Willing to Train](https://carejobs.now/jobs/proud-moments-aba/behavior-technician-willing-to-train?utm_source=github&utm_medium=mental-health-jobs-list) | Crestview, Milton and 2 more, FL |  | Dec 17 |
 | [Part-time BCBA - Afternoons](https://carejobs.now/jobs/proud-moments-aba/part-time-bcba-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | Bayonne, NJ |  | Dec 17 |
-| [Registered Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, Savannah and 4 more, GA |  | Dec 17 |
+| [Registered Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Silver Spring, Elkridge and 1 more, MD |  | Dec 17 |
 | [Behavior Technician, Willing to Train (Part time, Evening Hours ONLY)](https://carejobs.now/jobs/proud-moments-aba/behavior-technician-willing-to-train-part-time-evening-hours-only?utm_source=github&utm_medium=mental-health-jobs-list) | Roslyn Heights, East Northport and 3 more, NY | $19 - $27/hour | Dec 16 |
 | [Center-Based BCBA - Part-time Afternoons](https://carejobs.now/jobs/proud-moments-aba/center-based-bcba-part-time-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Knolls, NJ | $80-$95 per hour | Dec 16 |
 | [Registered Behavior Technician - Home Based](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician-home-based?utm_source=github&utm_medium=mental-health-jobs-list) | Metuchen, NJ |  | Dec 16 |

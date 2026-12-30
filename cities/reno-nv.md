@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Reno, NV (2027)"
-description: "20 open social work and mental health jobs in Reno, Nevada, with the pay each posting states. Updated every day."
+description: "19 open social work and mental health jobs in Reno, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Reno, NV (2027)
 
-**20 open social work and mental health jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Nevada: [social workers](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open social work and mental health jobs in Reno, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nevada: [social workers](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [All social work and mental health jobs](../README.md)
 
@@ -23,7 +23,6 @@ description: "20 open social work and mental health jobs in Reno, Nevada, with t
 | Proud Moments ABA | [BCBA - Full Time $10,000 Bonus](https://carejobs.now/jobs/proud-moments-aba/bcba-full-time-10-000-bonus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |
 | Renown Health | [Social Work Care Coordinator 2-OP](https://carejobs.now/jobs/renown-health/social-work-care-coordinator-2-op?utm_source=github&utm_medium=mental-health-jobs-list) | $31.19-$42.41/hr | Nov 20 |
 | Open Mind Health | [Licensed Therapist – Adult Psychotherapy – Remote (CA License Required)](https://carejobs.now/jobs/open-mind-health/licensed-therapist-adult-psychotherapy-remote-ca-license-required?utm_source=github&utm_medium=mental-health-jobs-list) | $70-$80/hr | Nov 5 |
-| Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Reno NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-reno-nv?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Oct 29 |
 | NaphCare | [Licensed Social Worker (MHP) or Counselor - LCSW - Independent - Part-time 24 hours a week](https://carejobs.now/jobs/naphcare/licensed-social-worker-mhp-or-counselor-lcsw-independent-part-time-24-hours-a-week?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |
 | Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |

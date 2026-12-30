@@ -1,23 +1,24 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Wilmington, DE (2027)"
-description: "24 open social work and mental health jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
+description: "25 open social work and mental health jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Wilmington, DE (2027)
 
-**24 open social work and mental health jobs in Wilmington, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Delaware: [social workers](https://carejobs.now/occupations/social-worker/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open social work and mental health jobs in Wilmington, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Delaware: [social workers](https://carejobs.now/occupations/social-worker/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Delaware](../states/delaware.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Backpack Healthcare | [Licensed Clinical Social Worker](https://carejobs.now/jobs/backpack-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
+| Applied ABC | [Board Certified Behavior Analyst - Delaware Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-delaware-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$95/hr | Dec 29 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| LifeStance Health | [Licensed Therapist (LMSW / LAMFT)](https://carejobs.now/jobs/lifestance-health/licensed-therapist-lmsw-lamft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
-| LifeStance Health | [Licensed Marriage & Family Therapist (LMFT) - Couples & Family Therapy](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft-couples-family-therapy?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | LifeStance Health | [Licensed Professional Counselor of Mental Health (LPCMH)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-of-mental-health-lpcmh?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | LifeStance Health | [Neuropsychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/neuropsychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Delaware Guidance Services | [Mobile Therapist (Part-time/PRN) - Bachelor's Level](https://carejobs.now/jobs/delaware-guidance-services/mobile-therapist-part-time-prn-bachelor-s-level?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$40/hr | Dec 11 |

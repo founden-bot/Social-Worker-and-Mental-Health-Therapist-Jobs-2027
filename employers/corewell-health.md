@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Corewell Health, with t
 
 # Corewell Health: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Corewell Health on this list. Updated Dec 29, 2026.** [Corewell Health on CareJobs.Now](https://carejobs.now/employers/corewell-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Corewell Health on this list. Updated Dec 30, 2026.** [Corewell Health on CareJobs.Now](https://carejobs.now/employers/corewell-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -19,6 +19,6 @@ description: "Open social work and mental health jobs at Corewell Health, with t
 | [Behavioral Health Tech Helen DeVos Emergency Department](https://carejobs.now/jobs/corewell-health/behavioral-health-tech-helen-devos-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Dec 17 |
 | [Clinical Therapist -School Based Health](https://carejobs.now/jobs/corewell-health/clinical-therapist-school-based-health?utm_source=github&utm_medium=mental-health-jobs-list) | Brownstown Township, MI |  | Dec 16 |
 | [Psychologist - Outpatient Testing and Therapy - Royal Oak](https://carejobs.now/jobs/corewell-health/psychologist-outpatient-testing-and-therapy-royal-oak?utm_source=github&utm_medium=mental-health-jobs-list) | Royal Oak, MI |  | Dec 2 |
-| [Behavioral Technician](https://carejobs.now/jobs/corewell-health/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn and Southfield, MI |  | Nov 27 |
+| [Behavioral Technician](https://carejobs.now/jobs/corewell-health/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI |  | Nov 20 |
 | [Clinical Psychologist - Oncology - Grand Rapids, Michigan](https://carejobs.now/jobs/corewell-health/clinical-psychologist-oncology-grand-rapids-michigan?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Nov 9 |
 | [Clinical Psychologist - Outpatient Testing and Therapy - Grand Rapids, MI](https://carejobs.now/jobs/corewell-health/clinical-psychologist-outpatient-testing-and-therapy-grand-rapids-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MI |  | Oct 14 |

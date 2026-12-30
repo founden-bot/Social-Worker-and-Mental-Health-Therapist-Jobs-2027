@@ -1,27 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Louisiana (2027)"
-description: "162 open social work and mental health jobs in Louisiana, at Ochsner Health, LCMC Health, Merakey and others, with the pay each posting states. Updated every day."
+description: "165 open social work and mental health jobs in Louisiana, at Ochsner Health, LCMC Health, Merakey and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baton Rouge](../cities/baton-rouge-la.md) (24), [New Orleans](../cities/new-orleans-la.md) (21), [Covington](../cities/covington-la.md) (9), [Shreveport](../cities/shreveport-la.md) (8), [Lafayette](../cities/lafayette-la.md) (6)
+By city: [Baton Rouge](../cities/baton-rouge-la.md) (24), [New Orleans](../cities/new-orleans-la.md) (20), [Shreveport](../cities/shreveport-la.md) (10), [Covington](../cities/covington-la.md) (8), [Lafayette](../cities/lafayette-la.md) (7)
 
-Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#mental-health-therapists) (63), [Behavior analysts](#behavior-analysts) (7), [Registered behavior technicians](#registered-behavior-technicians) (12), [Behavioral health technicians](#behavioral-health-technicians) (28), [Psychologists](#psychologists) (11)
+Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#mental-health-therapists) (65), [Behavior analysts](#behavior-analysts) (7), [Registered behavior technicians](#registered-behavior-technicians) (12), [Behavioral health technicians](#behavioral-health-technicians) (28), [Psychologists](#psychologists) (11)
 
 ## Social workers
 
-**41 open in Louisiana. Updated Dec 29, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open in Louisiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.55 and $45.97, with $36.53 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Hospice Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, LA | $28.75-$43.10/hr | Nov 16 |
+| VitalCaring | [Hospice Medical Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, LA |  | Dec 30 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Louisiana | $60-$85/hour | Dec 29 |
 | LCMC Health | [Social Worker LMSW - UMC Social Services](https://carejobs.now/jobs/lcmc-health/social-worker-lmsw-umc-social-services?utm_source=github&utm_medium=mental-health-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ochsner Health | [Social Worker- MSW/LCSW- Slidell Memorial](https://carejobs.now/jobs/ochsner-health/social-worker-msw-lcsw-slidell-memorial?utm_source=github&utm_medium=mental-health-jobs-list) | Slidell, LA |  | Dec 27 |
 | UnitedHealth Group | [Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bunkie, LA | $28.75-$45.50/hr | Dec 22 |
@@ -37,7 +39,6 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 | St. Tammany Health System | [Social Worker (LMSW) Per Diem - Care Coordination](https://carejobs.now/jobs/st-tammany-health-system/social-worker-lmsw-per-diem-care-coordination?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, LA |  | Dec 1 |
 | Ochsner Health | [Social Worker- LCSW-Adult- Psychiatry- Baton Rouge](https://carejobs.now/jobs/ochsner-health/social-worker-lcsw-adult-psychiatry-baton-rouge?utm_source=github&utm_medium=mental-health-jobs-list) | Baton Rouge, LA |  | Nov 24 |
 | FMOL Health | [Social Worker 3 - LCSW](https://carejobs.now/jobs/fmol-health/social-worker-3-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette, LA |  | Nov 16 |
-| VitalCaring | [Hospice Medical Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, LA |  | Nov 10 |
 | Community Behavioral Healthcare | [Licensed Master Social Worker (LMSW) - Baton Rouge, LA](https://carejobs.now/jobs/community-behavioral-healthcare/licensed-master-social-worker-lmsw-baton-rouge-la?utm_source=github&utm_medium=mental-health-jobs-list) | Baton Rouge, LA |  | Nov 10 |
 | FMOL Health | [Social Worker 2 - LMSW - Our Lady of the Angels](https://carejobs.now/jobs/fmol-health/social-worker-2-lmsw-our-lady-of-the-angels?utm_source=github&utm_medium=mental-health-jobs-list) | Bogalusa, LA |  | Nov 4 |
 | Ochsner LSU Health System of North Louisiana | [Social Worker RSW - Case Management - Kings Hwy - PRN](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/social-worker-rsw-case-management-kings-hwy-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Shreveport, LA |  | Oct 28 |
@@ -50,16 +51,18 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**63 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.00 and $56.50, with $40.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**65 open in Louisiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.50 and $56.50, with $40.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Southeast Community Health Systems | [Behavioral Health Therapist](https://carejobs.now/jobs/southeast-community-health-systems/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kentwood, Independence and 1 more, LA | $35,000-$75,000/yr | Dec 29 |
+| Merakey | [Licensed Mental Health Professional - LPC - LCSW](https://carejobs.now/jobs/merakey/licensed-mental-health-professional-lpc-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Shreveport and Lafayette, LA | $32.21-$32.31/hr | Dec 30 |
+| Merakey | [Substance Abuse Specialist - CIT - LAC - CAC - LMSW - PLPC](https://carejobs.now/jobs/merakey/substance-abuse-specialist-cit-lac-cac-lmsw-plpc?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria and Shreveport, LA | $25/hour | Dec 30 |
+| Southeast Community Health Systems | [Behavioral Health Therapist](https://carejobs.now/jobs/southeast-community-health-systems/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Greensburg, Kentwood and 2 more, LA | $35,000-$75,000/yr | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Louisiana | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Louisiana | $60-$85/hour | Dec 29 |
 | Avenues Recovery | [Substance Abuse Counselors - Weekends](https://carejobs.now/jobs/avenues-recovery/substance-abuse-counselors-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, LA |  | Dec 25 |
 | Merakey | [Substance Abuse Specialist CIT - CAC - PLPC - LAC - LMSW](https://carejobs.now/jobs/merakey/substance-abuse-specialist-cit-cac-plpc-lac-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Thibodaux, Hammond and 1 more, LA | $25/hour | Dec 19 |
 | Acadia Healthcare | [PRN Therapist](https://carejobs.now/jobs/acadia-healthcare/prn-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Laplace, LA |  | Dec 17 |
-| Merakey | [PRN Clinical Assessor LPC - LCSW](https://carejobs.now/jobs/merakey/prn-clinical-assessor-lpc-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria, LA | $40/hour | Dec 16 |
-| Merakey | [Substance Abuse Specialist - CIT - CAC - LAC - LMSW - PLPC](https://carejobs.now/jobs/merakey/substance-abuse-specialist-cit-cac-lac-lmsw-plpc?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Charles, LA | $22/hour | Dec 7 |
 | Clarvida | [Licensed Mental Health Professional (PLPC, LPC, PLMFT, LMFT, LMSW, LCSW)](https://carejobs.now/jobs/clarvida/licensed-mental-health-professional-plpc-lpc-plmft-lmft-lmsw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Orleans, LA | $54,000-67,273/year | Dec 7 |
 | Universal Health Services | [Outpatient Therapist PHP / IOP Adolescent Services - Branches Highland](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-php-iop-adolescent-services-branches-highland?utm_source=github&utm_medium=mental-health-jobs-list) | Shreveport, LA |  | Dec 3 |
 | Northlake Behavioral Health System | [Childrens Trauma Therapist](https://carejobs.now/jobs/northlake-behavioral-health-system/childrens-trauma-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Mandeville, LA |  | Dec 2 |
@@ -92,17 +95,15 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 | Beacon Behavioral Partners | [Licensed Family Therapist](https://carejobs.now/jobs/beacon-behavioral-partners/licensed-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Hammond, LA |  | Oct 2 |
 | LCMC Health | [ThriveKids School-Based Mental Health Professional (PLPC, LPC, LMSW, LCSW)](https://carejobs.now/jobs/lcmc-health/thrivekids-school-based-mental-health-professional-plpc-lpc-lmsw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Louisiana |  | Sep 23 |
 | Intensive Specialty Hospital | [License Counselor](https://carejobs.now/jobs/intensive-specialty-hospital/license-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Mansfield, LA |  | Aug 26 |
-| Lyra Health | [Mental Health Therapist - 1099 Contractor - Pineville, LA](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-pineville-la?utm_source=github&utm_medium=mental-health-jobs-list) | Pineville, LA |  | Aug 5 |
-| Ochsner Health | [Certified Genetics Counselor](https://carejobs.now/jobs/ochsner-health/certified-genetics-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, LA |  | Aug 4 |
 
 ## Behavior analysts
 
-**7 open in Louisiana. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open in Louisiana. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Marrero and New Orleans, LA | $80,000-$105,000/yr | Dec 28 |
-| Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - Center Based](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Marrero and Mandeville, LA | $80,000-$102,000/yr | Dec 22 |
+| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Hammond, Marrero and 1 more, LA | $80,000-$110,000/yr | Dec 29 |
+| Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - Center Based](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Marrero and Mandeville, LA | $80000-$102000/yr | Dec 22 |
 | Mason McCoy Psychology | [Licensed Behavior Analyst (LBA)/Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/mason-mccoy-psychology/licensed-behavior-analyst-lba-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette, LA |  | Dec 11 |
 | Merakey | [Board Certified Behavior Analyst - Center Based - BCBA](https://carejobs.now/jobs/merakey/board-certified-behavior-analyst-center-based-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Baton Rouge, LA |  | Nov 25 |
 | Merakey | [Board Certified Behavior Analyst - BCBA](https://carejobs.now/jobs/merakey/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Baton Rouge, LA | up to $50.00 per hour | Nov 5 |
@@ -111,7 +112,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**12 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.56 and $24.00, with $18.75 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in Louisiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.56 and $24.00, with $18.75 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -128,7 +129,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**28 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $15.00 and $17.00, with $16.00 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**28 open in Louisiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.00 and $17.00, with $16.00 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -159,7 +160,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Psychologists
 
-**11 open in Louisiana. Updated Dec 29, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open in Louisiana. Updated Dec 30, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

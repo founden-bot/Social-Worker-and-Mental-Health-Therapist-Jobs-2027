@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Universal Health Servic
 
 # Universal Health Services: social work and mental health jobs (2027)
 
-**158 open social work and mental health jobs at Universal Health Services on this list. Updated Dec 29, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**152 open social work and mental health jobs at Universal Health Services on this list. Updated Dec 30, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -24,11 +24,9 @@ description: "Open social work and mental health jobs at Universal Health Servic
 | [Night-Shift Mental Health Technician](https://carejobs.now/jobs/universal-health-services/night-shift-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tequesta, FL |  | Dec 14 |
 | [Per Diem Mental Health Technician](https://carejobs.now/jobs/universal-health-services/per-diem-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tequesta, FL |  | Dec 14 |
 | [THERAPIST (MA/MSW)](https://carejobs.now/jobs/universal-health-services/therapist-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO |  | Dec 14 |
-| [Therapist/Social Worker](https://carejobs.now/jobs/universal-health-services/therapist-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Panama City, FL |  | Dec 14 |
 | [Behavioral Health Technician](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, DE |  | Dec 13 |
 | [Behavioral Health Technician 3rd Shift 11p-7:30am](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician-3rd-shift-11p-7-30am?utm_source=github&utm_medium=mental-health-jobs-list) | Mountain City, TN | $18 - $22/hour | Dec 13 |
 | [Clinical Therapist](https://carejobs.now/jobs/universal-health-services/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Mountain City and Nashville, TN |  | Dec 13 |
-| [Outpatient Therapist (MA/MSW) - FT Opportunity](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-ma-msw-ft-opportunity?utm_source=github&utm_medium=mental-health-jobs-list) | Pensacola, FL |  | Dec 13 |
 | [Social Worker $15k Retention Bonus](https://carejobs.now/jobs/universal-health-services/social-worker-15k-retention-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Mountain City, TN | $60000-$100000/yr | Dec 13 |
 | [Telehealth Clinical Therapist MSW FLEX PRN](https://carejobs.now/jobs/universal-health-services/telehealth-clinical-therapist-msw-flex-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $30/hr | Dec 13 |
 | [Chemical Dependency Counselor- Degreed](https://carejobs.now/jobs/universal-health-services/chemical-dependency-counselor-degreed?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $70000-$88000/yr | Dec 12 |
@@ -53,7 +51,6 @@ description: "Open social work and mental health jobs at Universal Health Servic
 | [Mental Health Technician (MHT)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-mht?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown, PA |  | Dec 11 |
 | [Mental Health Technician (No Degree)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-no-degree?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE |  | Dec 11 |
 | [Mental Health Technician PRN](https://carejobs.now/jobs/universal-health-services/mental-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Huntington, WV |  | Dec 11 |
-| [Outpatient Therapist (Licensed) PRN](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-licensed-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 11 |
 | [Outpatient Therapist CSW, LCSW, LPCC, LMFT, Licensed Psychologist Full-time](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-csw-lcsw-lpcc-lmft-licensed-psychologist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Radcliff, KY |  | Dec 11 |
 | [PHP THERAPIST (MA/MSW)- Weekend Only](https://carejobs.now/jobs/universal-health-services/php-therapist-ma-msw-weekend-only?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 11 |
 | [PHP Therapist-LGBTQIA+ (MA/MSW)](https://carejobs.now/jobs/universal-health-services/php-therapist-lgbtqia-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 11 |
@@ -104,9 +101,7 @@ description: "Open social work and mental health jobs at Universal Health Servic
 | [Mental Health Tech - PRN](https://carejobs.now/jobs/universal-health-services/mental-health-tech-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Radcliff, KY |  | Dec 4 |
 | [Mental Health Technician - MH/BH (2:45PM- 11:15PM)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-mh-bh-2-45pm-11-15pm?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $17-$21.25/hr | Dec 4 |
 | [Mental Health Technician Adolescent Unit](https://carejobs.now/jobs/universal-health-services/mental-health-technician-adolescent-unit?utm_source=github&utm_medium=mental-health-jobs-list) | West Columbia, SC |  | Dec 4 |
-| [Outpatient Therapist](https://carejobs.now/jobs/universal-health-services/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Winston-Salem, NC |  | Dec 4 |
 | [PRN THERAPIST - Outpatient](https://carejobs.now/jobs/universal-health-services/prn-therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 4 |
-| [Social Worker - Full-Time](https://carejobs.now/jobs/universal-health-services/social-worker-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI |  | Dec 4 |
 | [Social Worker PRN](https://carejobs.now/jobs/universal-health-services/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | West Columbia, SC |  | Dec 4 |
 | [Outpatient Therapist PHP / IOP Adolescent Services - Branches Highland](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-php-iop-adolescent-services-branches-highland?utm_source=github&utm_medium=mental-health-jobs-list) | Shreveport, LA |  | Dec 3 |
 | [School-Based Behavior Technician](https://carejobs.now/jobs/universal-health-services/school-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown and Media, PA |  | Dec 3 |
@@ -115,7 +110,6 @@ description: "Open social work and mental health jobs at Universal Health Servic
 | [Assessment Coord (MA/MSW)](https://carejobs.now/jobs/universal-health-services/assessment-coord-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Dec 2 |
 | [Mental Health Associate- Per Diem](https://carejobs.now/jobs/universal-health-services/mental-health-associate-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 2 |
 | [Mental Health Associate; Weekend Only, Saturday and Sunday; 7a-7p](https://carejobs.now/jobs/universal-health-services/mental-health-associate-weekend-only-saturday-and-sunday-7a-7p?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 2 |
-| [Mental Health Technician (MHT) / Full-Time AM Shift](https://carejobs.now/jobs/universal-health-services/mental-health-technician-mht-full-time-am-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Sacramento, CA | $23-$25/hr | Dec 2 |
 | [Mental Health Technician - PRN / Per Diem](https://carejobs.now/jobs/universal-health-services/mental-health-technician-prn-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Kouts, IN |  | Dec 2 |
 | [PHP THERAPIST - PRN](https://carejobs.now/jobs/universal-health-services/php-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 2 |
 | [Behavioral Health Technician - Overnight Shift](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician-overnight-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Highlands Ranch, CO | $18-$24/hr | Dec 1 |

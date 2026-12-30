@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at UW Health, with the pay
 
 # UW Health: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at UW Health on this list. Updated Dec 29, 2026.** [UW Health on CareJobs.Now](https://carejobs.now/employers/uw-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at UW Health on this list. Updated Dec 30, 2026.** [UW Health on CareJobs.Now](https://carejobs.now/employers/uw-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -15,6 +15,7 @@ description: "Open social work and mental health jobs at UW Health, with the pay
 |---|---|---|---|
 | [Social Worker - Adult Inpatient - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-adult-inpatient-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $66,310-$101,600/yr | Aug 18 |
 | [Social Worker – Pediatric Inpatient - American Family Children's Hospital](https://carejobs.now/jobs/uw-health/social-worker-pediatric-inpatient-american-family-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $66310-$99466/yr | Aug 5 |
+| [Behavioral Health Therapist – Primary Care (Pediatric/Young Adult)](https://carejobs.now/jobs/uw-health/behavioral-health-therapist-primary-care-pediatric-young-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI |  | Dec 29 |
 | [Behavioral Health Therapist/Clinical Psychologist](https://carejobs.now/jobs/uw-health/behavioral-health-therapist-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI | $70995-$156832/yr | Dec 28 |
 | [Clinical Health Psychologist - Outpatient Pediatrics](https://carejobs.now/jobs/uw-health/clinical-health-psychologist-outpatient-pediatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI | $112008-$156832/yr | Dec 28 |
 | [Social Worker - Emergency Department - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-emergency-department-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $67800-$101600/yr | Dec 21 |

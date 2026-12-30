@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Select Medical, with th
 
 # Select Medical: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Select Medical on this list. Updated Dec 29, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Select Medical on this list. Updated Dec 30, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 

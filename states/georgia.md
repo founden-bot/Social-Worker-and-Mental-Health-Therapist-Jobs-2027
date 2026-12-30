@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Georgia (2027)"
-description: "952 open social work and mental health jobs in Georgia, at Universal Health Services, Alpha & Omega Kids Developmental Services, Northeast Georgia Health System and others, with the pay each posting states. Updated every day."
+description: "962 open social work and mental health jobs in Georgia, at Universal Health Services, Alpha & Omega Kids Developmental Services, Blossom ABA Therapy and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Georgia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (36), [Savannah](../cities/savannah-ga.md) (12), [Augusta](../cities/augusta-ga.md) (11), [Lawrenceville](../cities/lawrenceville-ga.md) (9), [Decatur](../cities/decatur-ga.md) (7), [Gainesville](../cities/gainesville-ga.md) (7), [Columbus](../cities/columbus-ga.md) (6), [Dunwoody](../cities/dunwoody-ga.md) (5), [Marietta](../cities/marietta-ga.md) (5), [Statesboro](../cities/statesboro-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (38), [Augusta](../cities/augusta-ga.md) (11), [Savannah](../cities/savannah-ga.md) (10), [Lawrenceville](../cities/lawrenceville-ga.md) (9), [Columbus](../cities/columbus-ga.md) (6), [Decatur](../cities/decatur-ga.md) (6), [Gainesville](../cities/gainesville-ga.md) (6), [Marietta](../cities/marietta-ga.md) (5)
 
-Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#mental-health-therapists) (220), [Behavior analysts](#behavior-analysts) (219), [Registered behavior technicians](#registered-behavior-technicians) (362), [Behavioral health technicians](#behavioral-health-technicians) (43), [Psychologists](#psychologists) (28)
+Jump to: [Social workers](#social-workers) (82), [Mental health therapists](#mental-health-therapists) (230), [Behavior analysts](#behavior-analysts) (218), [Registered behavior technicians](#registered-behavior-technicians) (362), [Behavioral health technicians](#behavioral-health-technicians) (42), [Psychologists](#psychologists) (28)
 
 ## Social workers
 
-**80 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.00 and $42.70, with $38.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
+**82 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.09 and $44.46, with $39.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,9 +27,11 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Valor Healthcare | [\*Licensed Clinical Social Worker](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Benning, GA |  | Nov 3 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Worker (LCSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-worker-lcsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Thomaston, GA |  | Sep 6 |
 | Ennoble Care | [Hospice Social Worker](https://carejobs.now/jobs/ennoble-care/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Jul 11, 2023 |
+| Wellstar Health System | [Transplant Social Worker - Cancer Center, Augusta, GA](https://carejobs.now/jobs/wellstar-health-system/transplant-social-worker-cancer-center-augusta-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA |  | Dec 30 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia | $60-$85/hour | Dec 29 |
+| CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | East Point and Augusta, GA | $43,888-$111,351/yr | Dec 29 |
 | J.C. Lewis Primary Healthcare Center | [Licensed Clinical Social Worker - Savannah, GA](https://carejobs.now/jobs/jc-lewis-primary-healthcare-center/licensed-clinical-social-worker-savannah-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Savannah, GA |  | Dec 28 |
 | Peachtree Home Health | [Medical Social Worker (LMSW) – Home Health - PRN](https://carejobs.now/jobs/peachtree-home-health/medical-social-worker-lmsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conyers, GA | $50-$65/hr | Dec 24 |
-| CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | East Point and Augusta, GA | $43,888-$111,351/yr | Dec 23 |
 | DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Braselton, GA |  | Dec 23 |
 | Ethica Health | [Licensed Medical Social Worker for Hospice Services](https://carejobs.now/jobs/ethica-health/licensed-medical-social-worker-for-hospice-services?utm_source=github&utm_medium=mental-health-jobs-list) | Athens, GA |  | Dec 23 |
 | UnitedHealth Group | [Licensed Medical Social Worker PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Gray, GA | $30.35-$55.05/hr | Dec 23 |
@@ -59,22 +61,24 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Wellstar Health System | [FT Day Transplant Social Worker (Onsite)](https://carejobs.now/jobs/wellstar-health-system/ft-day-transplant-social-worker-onsite?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA |  | Dec 9 |
 | Clarvida | [Licensed Social Worker (LMSW)](https://carejobs.now/jobs/clarvida/licensed-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, GA |  | Dec 8 |
 | Integrated Psych Solutions | [Licensed Masters Social Worker (LMSW)](https://carejobs.now/jobs/integrated-psych-solutions/licensed-masters-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA | $70000-$120000/yr | Dec 8 |
-| Phoebe Putney Health System | [Oncology Team Lead Social Work - Albany, GA](https://carejobs.now/jobs/phoebe-putney-health-system/oncology-team-lead-social-work-albany-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Albany, GA |  | Dec 8 |
-| Fresenius Medical Care | [Master Social Worker - MSW - Lawrenceville, GA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-lawrenceville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA |  | Dec 7 |
 
 ## Mental health therapists
 
-**220 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.84 and $45.13, with $40.66 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
+**230 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.25 and $50.30, with $41.91 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia | $60-$85/hour | Dec 29 |
+| CHE Behavioral | [Licensed Therapist (LPC, LMFT, Psychologist)](https://carejobs.now/jobs/che-behavioral/licensed-therapist-lpc-lmft-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Milledgeville, GA |  | Dec 29 |
+| Geode Health | [Licensed Mental Health Therapist - Decatur](https://carejobs.now/jobs/geode-health/licensed-mental-health-therapist-decatur?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, GA |  | Dec 29 |
+| Geode Health | [Licensed Mental Health Therapist - Peachtree City, GA](https://carejobs.now/jobs/geode-health/licensed-mental-health-therapist-peachtree-city-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Peachtree City, GA |  | Dec 29 |
 | Senior Care Therapy | [Mental Health Therapist (LMHC)](https://carejobs.now/jobs/senior-care-therapy/mental-health-therapist-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Thomasville, GA | $80000/yr | Dec 28 |
-| CHE Behavioral | [Licensed Therapist (LPC, LMFT, LCSW, Psychologist)](https://carejobs.now/jobs/che-behavioral/licensed-therapist-lpc-lmft-lcsw-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus and Monticello, GA |  | Dec 28 |
+| CHE Behavioral | [Licensed Therapist (LPC, LMFT, LCSW, Psychologist)](https://carejobs.now/jobs/che-behavioral/licensed-therapist-lpc-lmft-lcsw-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, GA |  | Dec 28 |
 | J.C. Lewis Primary Healthcare Center | [Licensed Professional Counselor - Savannah, GA](https://carejobs.now/jobs/jc-lewis-primary-healthcare-center/licensed-professional-counselor-savannah-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Savannah, GA |  | Dec 28 |
 | Grady Health System | [Senior Licensed Mental Health Clinician - Fulton County Behavioral Health Crisis Center](https://carejobs.now/jobs/grady-health-system/senior-licensed-mental-health-clinician-fulton-county-behavioral-health-crisis-center?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 24 |
 | Georgia Families in Transition | [Therapist for Gwinnett County](https://carejobs.now/jobs/georgia-families-in-transition/therapist-for-gwinnett-county?utm_source=github&utm_medium=mental-health-jobs-list) | Gwinnett County and Gwinnett, GA | $30-$50/hr | Dec 23 |
 | CHE Behavioral | [Hiring Now: Licensed Mental Health Clinician](https://carejobs.now/jobs/che-behavioral/hiring-now-licensed-mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Lakeland, GA |  | Dec 23 |
-| CHE Behavioral | [Licensed Mental Health Clinician (LPC, LMFT, LMHC, LCSW, or Licensed Psychologist)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-clinician-lpc-lmft-lmhc-lcsw-or-licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Folkston, GA |  | Dec 23 |
 | Unison Behavioral Health | [Therapist - Ware Child and Adolescent](https://carejobs.now/jobs/unison-behavioral-health/therapist-ware-child-and-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Waycross, GA |  | Dec 22 |
 | Evidence Based Associates | [Functional Family Therapist](https://carejobs.now/jobs/evidence-based-associates/functional-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Marietta, GA | $51,993-$79,882/yr | Dec 22 |
 | Evidence Based Associates | [Mental Health Clinician (FFT)](https://carejobs.now/jobs/evidence-based-associates/mental-health-clinician-fft?utm_source=github&utm_medium=mental-health-jobs-list) | Smyrna, GA | $51993-$61757/yr | Dec 22 |
@@ -104,17 +108,15 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Universal Health Services | [PHP Therapist-LGBTQIA+ (MA/MSW)](https://carejobs.now/jobs/universal-health-services/php-therapist-lgbtqia-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 11 |
 | Universal Health Services | [PHP THERAPIST (MA/MSW)- Weekend Only](https://carejobs.now/jobs/universal-health-services/php-therapist-ma-msw-weekend-only?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 11 |
 | Embark Behavioral Health | [Mental Health Therapist - PRN](https://carejobs.now/jobs/embark-behavioral-health/mental-health-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Buckhead and Alpharetta, GA | $35.00 - $50.00/hour | Dec 10 |
-| Vitae Health Systems | [Mental Health Therapist (LPC, LMFT, or PsyD)](https://carejobs.now/jobs/vitae-health-systems/mental-health-therapist-lpc-lmft-or-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta and Ellijay, GA | $35,000-$90,000/yr | Dec 10 |
-| Preventive Measures | [Clinical Therapist-Child and Adolescent](https://carejobs.now/jobs/preventive-measures/clinical-therapist-child-and-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, GA | $30-$50/hr | Dec 8 |
-| Preventive Measures | [Bilingual Clinical Therapist](https://carejobs.now/jobs/preventive-measures/bilingual-clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, GA | $35-$50/hr | Dec 8 |
-| Health Connect America | [Therapist](https://carejobs.now/jobs/health-connect-america/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Woodstock, Dalton and 3 more, GA |  | Dec 8 |
 
 ## Behavior analysts
 
-**219 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $70.00 and $87.50, with $70.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
+**218 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $70.00 and $87.50, with $70.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, Covington and 1 more, GA |  | Dec 29 |
+| Applied ABC | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Stone Mountain, GA |  | Dec 29 |
 | Sevita | [BCBA](https://carejobs.now/jobs/sevita/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rincon, GA |  | Dec 28 |
 | Centria Autism | [Center-Based Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/centria-autism/center-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta and Gresham Park, GA |  | Dec 22 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Atlanta, GA](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-atlanta-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 22 |
@@ -135,9 +137,6 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | OOS Management (LBAPS) | [BCBA Liftoff Across Georgia / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-liftoff-across-georgia-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Americus, GA | $55.00 to $84.00 per hour | Dec 8 |
 | Children's Healthcare of Atlanta | [Board Certified Behavior Analyst (BCBA) - Skill Acquisition - Marcus Autism Center](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/board-certified-behavior-analyst-bcba-skill-acquisition-marcus-autism-center?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 8 |
 | Children's Healthcare of Atlanta | [Board Certified Behavior Analyst](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 7 |
-| Applied ABC | [Board Certified Behavior Analyst - Stone Mountain GA Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-stone-mountain-ga-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Stone Mountain, GA | $100000-$105000/yr | Dec 7 |
-| Applied ABC | [Board Certified Behavior Analyst - Stone Mountain GA Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-stone-mountain-ga-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Stone Mountain, GA | $80-$95/hr | Dec 7 |
-| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, Snellville and 1 more, GA |  | Dec 2 |
 | Blue Gems ABA - BCBA | [Board Certified Behavior Analyst (BCBA) • Flexible Schedule!](https://carejobs.now/jobs/blue-gems-aba-bcba/board-certified-behavior-analyst-bcba-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, Johns Creek and 2 more, GA | $81,000-$112,000/yr | Dec 2 |
 | BrightSpring Health Services | [BCBA Parent Coordinator - Contractor](https://carejobs.now/jobs/brightspring-health-services/bcba-parent-coordinator-contractor?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA | $45/hr | Dec 1 |
 | Heartlinks ABA GA | [BCBA Board Certified Behavior Analyst Remote and Hybrid Position and](https://carejobs.now/jobs/heartlinks-aba-ga/bcba-board-certified-behavior-analyst-remote-and-hybrid-position-and?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA | $75-$95/hr | Dec 1 |
@@ -155,19 +154,27 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Behavioral Health Field | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/behavioral-health-field/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia | $70-$85/hr | Nov 5 |
 | Clarvida | [Board Certified Behavior Analyst (BCBA) - Clinical & Program Development](https://carejobs.now/jobs/clarvida/board-certified-behavior-analyst-bcba-clinical-program-development?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA |  | Nov 5 |
 | Big Dreamers ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/big-dreamers-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, Ellenwood and 5 more, GA | $90,000-$125,000/yr | Nov 3 |
+| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) - In Clinic](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-in-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Conyers and Atlanta, GA | $90000-95000 per year | Nov 2 |
 
 ## Registered behavior technicians
 
-**362 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.00 and $27.50, with $27.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
+**362 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.00 and $27.50, with $27.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Myers Assessment and Therapeutic Services | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/myers-assessment-and-therapeutic-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | McDonough and Atlanta, GA | up to $30.00 per hour | Dec 30 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Snellville and Lawrenceville, GA | $16-$29/hr | Dec 29 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Loganville, Snellville and 3 more, GA | $16-$29/hr | Dec 29 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Loganville, Snellville and 3 more, GA |  | Dec 29 |
+| Achievements ABA Therapy GA | [Registered Behavior Technician RBT (Carrollton, GA)](https://carejobs.now/jobs/achievements-aba-therapy-ga/registered-behavior-technician-rbt-carrollton-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Carrollton, GA | $25-$30/hr | Dec 29 |
+| Amaze ABA Therapy - Georgia | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/amaze-aba-therapy-georgia/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | McDonough, Americus and 3 more, GA | $25-$35/hr | Dec 29 |
+| Butterfly Effects | [Bilingual Behavior Technician - Part Time](https://carejobs.now/jobs/butterfly-effects/bilingual-behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Berkeley Lake, GA | $20-$26/hr | Dec 29 |
+| Myers Assessment and Therapeutic Services | [Female Behavior Technician / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/myers-assessment-and-therapeutic-services/female-behavior-technician-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, GA |  | Dec 29 |
 | Reaching Milestones | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/reaching-milestones/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | St. Marys, GA | $20-$25/hr | Dec 28 |
 | AW Holdings | [Registered Behavior Technician, RBT](https://carejobs.now/jobs/aw-holdings/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Savannah, Sandersville and 4 more, GA | $18-$25/hr | Dec 28 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoon/Evening](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoon-evening?utm_source=github&utm_medium=mental-health-jobs-list) | Walthourville, Evans and 12 more, GA | $25-$32/hr | Dec 28 |
 | A Brighter Alternative | [Registered Behavior Technician -- In Home Full Time](https://carejobs.now/jobs/a-brighter-alternative/registered-behavior-technician-in-home-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Dublin, GA | $22.00 - $28.00 per hour | Dec 28 |
 | Achievements ABA Therapy GA | [Registered Behavior Technician RBT (Acworth, GA)](https://carejobs.now/jobs/achievements-aba-therapy-ga/registered-behavior-technician-rbt-acworth-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Acworth, GA | $25-$30/hr | Dec 28 |
-| Amaze ABA Therapy - Georgia | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/amaze-aba-therapy-georgia/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Americus, Sandy Springs and 2 more, GA | $25-$35/hr | Dec 28 |
 | Butterfly Effects | [Behavior Technician - Part Time](https://carejobs.now/jobs/butterfly-effects/behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Stockbridge, Raymond and 1 more, GA | $19-$26/hr | Dec 28 |
 | Butterfly Effects | [Registered Behavior Technician - Part Time](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Mableton, GA | $19-$28/hr | Dec 28 |
 | Heartlinks ABA GA | [Bilingual Administrative Coordinator – RBT Required](https://carejobs.now/jobs/heartlinks-aba-ga/bilingual-administrative-coordinator-rbt-required?utm_source=github&utm_medium=mental-health-jobs-list) | Norcross, GA | $20-$24/hr | Dec 28 |
@@ -175,14 +182,10 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Magical Moments ABA - GA | [Center Based Registered Behavior Technician](https://carejobs.now/jobs/magical-moments-aba-ga/center-based-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Marietta, GA | $27-$30/hr | Dec 28 |
 | Magical Moments ABA - GA | [Female Registered Behavior Technician M-F 1:30-5:30PM](https://carejobs.now/jobs/magical-moments-aba-ga/female-registered-behavior-technician-m-f-1-30-5-30pm?utm_source=github&utm_medium=mental-health-jobs-list) | Cumming, GA | $27-$30/hr | Dec 28 |
 | Magical Moments ABA - GA | [Female Registered Behavior Technician M-F 4-8PM](https://carejobs.now/jobs/magical-moments-aba-ga/female-registered-behavior-technician-m-f-4-8pm?utm_source=github&utm_medium=mental-health-jobs-list) | Grayson, GA | $27-$30/hr | Dec 28 |
-| Regency ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/regency-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ball Ground, Lithonia and 11 more, GA |  | Dec 28 |
+| Regency ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/regency-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ball Ground, Holly Springs and 8 more, GA |  | Dec 28 |
 | Achievements ABA Therapy GA | [Registered Behavior Technician RBT (Americus, GA)](https://carejobs.now/jobs/achievements-aba-therapy-ga/registered-behavior-technician-rbt-americus-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Americus, GA | $25-$30/hr | Dec 24 |
-| Achievements ABA Therapy GA | [Registered Behavior Technician RBT (Sandy Springs, GA)](https://carejobs.now/jobs/achievements-aba-therapy-ga/registered-behavior-technician-rbt-sandy-springs-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Sandy Springs, GA | $25-$30/hr | Dec 24 |
 | Intellistars ABA | [Registered Behavior Technician (RBT) Female RBT required - Portal](https://carejobs.now/jobs/intellistars-aba/registered-behavior-technician-rbt-female-rbt-required-portal?utm_source=github&utm_medium=mental-health-jobs-list) | Portal, GA | $25-$30/hr | Dec 24 |
 | WonderWay ABA Services | [Registered Behavior Technician (RBT) In-home/ Full Time INDRBT](https://carejobs.now/jobs/wonderway-aba-services/registered-behavior-technician-rbt-in-home-full-time-indrbt?utm_source=github&utm_medium=mental-health-jobs-list) | Buford, GA | $27-$30/hr | Dec 24 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Loganville, Snellville and 3 more, GA | $16-$29/hr | Dec 23 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Loganville, Snellville and 3 more, GA |  | Dec 23 |
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Snellville and Lawrenceville, GA | $16-$29/hr | Dec 23 |
 | Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, Tucker and 1 more, GA | $16-$26/hr | Dec 23 |
 | Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, Tucker and 1 more, GA | $16-$26/hr | Dec 23 |
 | Life Skills Autism Academy | [Spanish Speaking Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/spanish-speaking-center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA | $17-$25/hr | Dec 23 |
@@ -199,25 +202,21 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Intellistars ABA | [Registered Behavior Technician (RBT) Female RBT required - Hazlehurst](https://carejobs.now/jobs/intellistars-aba/registered-behavior-technician-rbt-female-rbt-required-hazlehurst?utm_source=github&utm_medium=mental-health-jobs-list) | Hazlehurst, GA | $25-$30/hr | Dec 21 |
 | Haim ABA | [Registered Behavior Technician (RBT) – Part-Time (Athens, GA)](https://carejobs.now/jobs/haim-aba/registered-behavior-technician-rbt-part-time-athens-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Athens, GA | $20-$30/hr | Dec 18 |
 | Haim ABA | [Registered Behavior Technician (RBT) – Part-Time (Norcross, GA)](https://carejobs.now/jobs/haim-aba/registered-behavior-technician-rbt-part-time-norcross-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Norcross, GA | $20-$30/hr | Dec 18 |
-| Proud Moments ABA | [Behavior Technician, Willing to Train](https://carejobs.now/jobs/proud-moments-aba/behavior-technician-willing-to-train?utm_source=github&utm_medium=mental-health-jobs-list) | Flowery Branch, Savannah and 2 more, GA |  | Dec 17 |
-| Proud Moments ABA | [Registered Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, Savannah and 4 more, GA |  | Dec 17 |
-| BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Cumming, Woodstock and 4 more, GA |  | Dec 17 |
 
 ## Behavioral health technicians
 
-**43 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.50 and $26.00, with $25.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.50 and $26.00, with $25.00 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Apex ABA Therapy | [Registered Behavioral Technician (RBT)](https://carejobs.now/jobs/apex-aba-therapy/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Gibson, Lawrenceville and 21 more, GA | $24-$30/hr | Dec 29 |
+| NANA Healthcare Management | [Behavioral Health Technician BHT Position](https://carejobs.now/jobs/nana-healthcare-management/behavioral-health-technician-bht-position?utm_source=github&utm_medium=mental-health-jobs-list) | Tallapoosa, GA |  | Dec 29 |
 | NANA Healthcare Management | [BHT Behavioral Health Technician](https://carejobs.now/jobs/nana-healthcare-management/bht-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | St. Marys, GA | $17/hr | Dec 28 |
 | NANA Healthcare Management | [Behavioral Health Technician BHT FT PT](https://carejobs.now/jobs/nana-healthcare-management/behavioral-health-technician-bht-ft-pt?utm_source=github&utm_medium=mental-health-jobs-list) | Dunwoody, GA | $17-$19/hr | Dec 23 |
-| NANA Healthcare Management | [Behavioral Health Technician BHT PRN OVERNIGHT](https://carejobs.now/jobs/nana-healthcare-management/behavioral-health-technician-bht-prn-overnight?utm_source=github&utm_medium=mental-health-jobs-list) | Dunwoody, GA | $17/hr | Dec 23 |
 | Archbold Medical Center | [Psychiatric Technician II](https://carejobs.now/jobs/archbold-medical-center/psychiatric-technician-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Thomasville, GA |  | Dec 21 |
 | Grady Health System | [Inpatient Mental Health Technician - PRN](https://carejobs.now/jobs/grady-health-system/inpatient-mental-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 21 |
-| Northeast Georgia Health System | [Mental Health Tech - (MHT )- Unit \#4 Adolescent - Full Time - Evening - 7on/7off](https://carejobs.now/jobs/northeast-georgia-health-system/mental-health-tech-mht-unit-4-adolescent-full-time-evening-7on-7off?utm_source=github&utm_medium=mental-health-jobs-list) | Gainesville, GA |  | Dec 21 |
 | Claratel Behavioral Health | [Behavioral Health Technician](https://carejobs.now/jobs/claratel-behavioral-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, GA |  | Dec 18 |
 | Claratel Behavioral Health | [Behavioral Health Technician - Part-Time](https://carejobs.now/jobs/claratel-behavioral-health/behavioral-health-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, GA |  | Dec 18 |
-| Apex ABA Therapy | [Registered Behavioral Technician (RBT)](https://carejobs.now/jobs/apex-aba-therapy/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Rossville, Statesboro and 17 more, GA | $24-$30/hr | Dec 14 |
 | The Emily Program | [Behavioral Health Technician](https://carejobs.now/jobs/the-emily-program/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dunwoody, GA |  | Dec 14 |
 | Northeast Georgia Health System | [Mental Health Tech - (MHT )- Unit \#3 - Full Time - Evening - 7on/7off](https://carejobs.now/jobs/northeast-georgia-health-system/mental-health-tech-mht-unit-3-full-time-evening-7on-7off?utm_source=github&utm_medium=mental-health-jobs-list) | Gainesville, GA |  | Dec 14 |
 | Universal Health Services | [Mental Health Tech](https://carejobs.now/jobs/universal-health-services/mental-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Moultrie and Atlanta, GA |  | Dec 11 |
@@ -242,7 +241,7 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 
 ## Psychologists
 
-**28 open in Georgia. Updated Dec 29, 2026.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
+**28 open in Georgia. Updated Dec 30, 2026.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/georgia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -269,6 +268,6 @@ Jump to: [Social workers](#social-workers) (80), [Mental health therapists](#men
 | Alpha & Omega Kids Developmental Services | [Clinical Psychologist - Atlanta, GA](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/clinical-psychologist-atlanta-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Aug 18 |
 | Alpha & Omega Kids Developmental Services | [Clinical Psychologist - Savannah, GA](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/clinical-psychologist-savannah-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Savannah, GA |  | Aug 18 |
 | Children's Healthcare of Atlanta | [Psychologist or BCBA-D, Complex Behavior Support Program](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/psychologist-or-bcba-d-complex-behavior-support-program?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Aug 11 |
-| Children's Healthcare of Atlanta | [Pediatric Psychologist, Neurology](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/pediatric-psychologist-neurology?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia |  | Apr 29 |
+| Children's Healthcare of Atlanta | [Pediatric Psychologist, Neurology](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/pediatric-psychologist-neurology?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Apr 29 |
 | Wellstar Health System | [Outpatient Clinical Psychologist](https://carejobs.now/jobs/wellstar-health-system/outpatient-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia |  | Apr 27 |
 

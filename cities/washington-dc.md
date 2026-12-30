@@ -1,23 +1,26 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Washington, DC (2027)"
-description: "73 open social work and mental health jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "74 open social work and mental health jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Washington, DC (2027)
 
-**73 open social work and mental health jobs in Washington, DC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [social workers](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**74 open social work and mental health jobs in Washington, DC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [social workers](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
+| Applied ABC | [Board Certified Behavior Analyst - District of Columbia Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-district-of-columbia-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$95/hr | Dec 29 |
+| Fresenius Medical Care | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Kolmac Integrated Behavioral Health | [Licensed Mental Health Therapist IOP](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/licensed-mental-health-therapist-iop?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
-| Kolmac Integrated Behavioral Health | [Licensed Mental Health Therapist OP - Adult](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/licensed-mental-health-therapist-op-adult?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
+| Kolmac Integrated Behavioral Health | [Outpatient Mental Health Therapist (Adult)](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/outpatient-mental-health-therapist-adult?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
 | National Therapy Center | [BCBA-Part Time, Remote/Telehealth MD/VA LBA Required](https://carejobs.now/jobs/national-therapy-center/bcba-part-time-remote-telehealth-md-va-lba-required?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$90/hr | Dec 23 |
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Capitol Hill Consortium for Counseling & Consultation | [Child Psychotherapists](https://carejobs.now/jobs/capitol-hill-consortium-for-counseling-and-consultation/child-psychotherapists?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Capitol Hill Consortium for Counseling & Consultation | [Psychologists Needed](https://carejobs.now/jobs/capitol-hill-consortium-for-counseling-and-consultation/psychologists-needed?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Capitol Hill Consortium for Counseling & Consultation | [Psychotherapists](https://carejobs.now/jobs/capitol-hill-consortium-for-counseling-and-consultation/psychotherapists?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
@@ -26,10 +29,8 @@ description: "73 open social work and mental health jobs in Washington, District
 | Universal Health Services | [Social Worker (LCSW/LICSW)](https://carejobs.now/jobs/universal-health-services/social-worker-lcsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | $39.96-$57.94/hr | Dec 17 |
 | MedStar Health | [LMSW/LGSW Inpatient Case Manager PRN](https://carejobs.now/jobs/medstar-health/lmsw-lgsw-inpatient-case-manager-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | UnitedHealth Group | [Social Worker Field Care Coordinator - Care at Home - DC, MD, VA](https://carejobs.now/jobs/unitedhealth-group/social-worker-field-care-coordinator-care-at-home-dc-md-va?utm_source=github&utm_medium=mental-health-jobs-list) | $60,200 - $107,400/year | Dec 8 |
-| Applied ABC | [Board Certified Behavior Analyst - District of Columbia Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-district-of-columbia-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$95/hr | Dec 7 |
 | Universal Health Services | [Mental Health Tech (NO DEGREE)](https://carejobs.now/jobs/universal-health-services/mental-health-tech-no-degree?utm_source=github&utm_medium=mental-health-jobs-list) | $18.4-$25.71/hr | Dec 7 |
 | Johns Hopkins Medicine | [Psychiatry Social Worker II (PRN) - Washington, DC](https://carejobs.now/jobs/johns-hopkins-medicine/psychiatry-social-worker-ii-prn-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 4 |
-| SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 3 |
 | Signet Health | [Licensed Outpatient Therapist (DC LICSW Preferred)](https://carejobs.now/jobs/signet-health/licensed-outpatient-therapist-dc-licsw-preferred?utm_source=github&utm_medium=mental-health-jobs-list) | $80,739 - $98,681/year | Dec 2 |
 | National Therapy Center | [Board Certified Behavior Analyst (BCBA) Assessment Specialist](https://carejobs.now/jobs/national-therapy-center/board-certified-behavior-analyst-bcba-assessment-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$105/hr | Nov 25 |
 | Children's National Hospital | [Psychologist 20hrs/wk (Child Protection Center)](https://carejobs.now/jobs/childrens-national-hospital/psychologist-20hrs-wk-child-protection-center?utm_source=github&utm_medium=mental-health-jobs-list) | $100,000.00 - $300,000.00/year | Nov 23 |

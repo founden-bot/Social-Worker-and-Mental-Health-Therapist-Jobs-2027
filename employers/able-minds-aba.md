@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Able Minds ABA, with th
 
 # Able Minds ABA: social work and mental health jobs (2027)
 
-**17 open social work and mental health jobs at Able Minds ABA on this list. Updated Dec 29, 2026.** [Able Minds ABA on CareJobs.Now](https://carejobs.now/employers/able-minds-aba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**18 open social work and mental health jobs at Able Minds ABA on this list. Updated Dec 30, 2026.** [Able Minds ABA on CareJobs.Now](https://carejobs.now/employers/able-minds-aba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -18,6 +18,7 @@ description: "Open social work and mental health jobs at Able Minds ABA, with th
 | [Board Certified Behavior Analyst – Growing ABA Team / $90–$105/hr](https://carejobs.now/jobs/able-minds-aba/board-certified-behavior-analyst-growing-aba-team-90-105-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Utah County and Salt Lake City, UT | $85-$105/hr | Dec 23 |
 | [Oakland RBT- we are looking for you](https://carejobs.now/jobs/able-minds-aba/oakland-rbt-we-are-looking-for-you?utm_source=github&utm_medium=mental-health-jobs-list) | Oakland, MD | $23-$30.99/hr | Dec 23 |
 | [RBT Find your dream job here-,Afternoon case in Bethesda is waiting for you](https://carejobs.now/jobs/able-minds-aba/rbt-find-your-dream-job-here-afternoon-case-in-bethesda-is-waiting-for-you?utm_source=github&utm_medium=mental-health-jobs-list) | Bethesda, MD | $25-$31/hr | Dec 10 |
+| [RBT Make meaningful changes](https://carejobs.now/jobs/able-minds-aba/rbt-make-meaningful-changes?utm_source=github&utm_medium=mental-health-jobs-list) | North East, MD | $23-$31/hr | Dec 8 |
 | [BCBA-Salisbury MD Hybrid](https://carejobs.now/jobs/able-minds-aba/bcba-salisbury-md-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Salisbury, MD | $90-$115/hr | Dec 1 |
 | [BCBA- Salisbury Work with Kids](https://carejobs.now/jobs/able-minds-aba/bcba-salisbury-work-with-kids?utm_source=github&utm_medium=mental-health-jobs-list) | Salisbury, NY | $90-$115 per hour | Nov 20 |
 | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/able-minds-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | York, PA | $90-$120/hr | Oct 29 |

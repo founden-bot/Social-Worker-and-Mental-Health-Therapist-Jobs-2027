@@ -1,15 +1,15 @@
 ---
 title: "Social Worker Jobs by State (2027)"
-description: "3,193 open jobs for social workers, by state, with the pay each posting states. Updated every day."
+description: "3,179 open jobs for social workers, by state, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker Jobs by State (2027)
 
-**3,193 open in 50 states and Washington, DC. Updated Dec 29, 2026.** Half of the hourly pay in the postings is between $35.50 and $48.54, with $40.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/social-worker?utm_source=github&utm_medium=mental-health-jobs-list).
+**3,179 open in 50 states and Washington, DC. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $35.47 and $49.04, with $40.16 in the middle. [All of them, with filters](https://carejobs.now/occupations/social-worker?utm_source=github&utm_medium=mental-health-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Pay, state by state](https://carejobs.now/salaries/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) · [All social work and mental health jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -19,57 +19,57 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
-| [Alabama](../states/alabama.md) | 42 |  |
-| [Alaska](../states/alaska.md) | 18 | $47.04 to $47.25 |
-| [Arizona](../states/arizona.md) | 42 | $38.41 to $44.28 |
-| [Arkansas](../states/arkansas.md) | 27 |  |
-| [California](../states/california.md) | 277 | $46.08 to $61.56 |
-| [Colorado](../states/colorado.md) | 70 | $35.84 to $43.39 |
-| [Connecticut](../states/connecticut.md) | 50 | $38.54 to $46.85 |
-| [Delaware](../states/delaware.md) | 14 |  |
-| [District of Columbia](../states/district-of-columbia.md) | 18 | $46.42 to $49.71 |
-| [Florida](../states/florida.md) | 205 | $34.24 to $37.98 |
-| [Georgia](../states/georgia.md) | 80 | $38.00 to $42.70 |
-| [Hawaii](../states/hawaii.md) | 23 | $43.09 to $45.98 |
-| [Idaho](../states/idaho.md) | 17 |  |
-| [Illinois](../states/illinois.md) | 117 | $35.13 to $41.37 |
-| [Indiana](../states/indiana.md) | 61 | $29.97 to $33.32 |
-| [Iowa](../states/iowa.md) | 31 |  |
-| [Kansas](../states/kansas.md) | 34 | $34.67 to $37.20 |
-| [Kentucky](../states/kentucky.md) | 70 |  |
-| [Louisiana](../states/louisiana.md) | 41 |  |
-| [Maine](../states/maine.md) | 28 | $31.56 to $35.00 |
-| [Maryland](../states/maryland.md) | 85 | $38.01 to $48.13 |
-| [Massachusetts](../states/massachusetts.md) | 229 | $37.45 to $44.91 |
-| [Michigan](../states/michigan.md) | 143 | $34.77 to $48.50 |
-| [Minnesota](../states/minnesota.md) | 57 | $31.06 to $40.56 |
-| [Mississippi](../states/mississippi.md) | 31 |  |
-| [Missouri](../states/missouri.md) | 67 | $32.14 to $37.53 |
-| [Montana](../states/montana.md) | 21 | $26.91 to $49.79 |
-| [Nebraska](../states/nebraska.md) | 26 | $33.21 to $44.53 |
-| [Nevada](../states/nevada.md) | 29 | $33.39 to $38.54 |
-| [New Hampshire](../states/new-hampshire.md) | 23 | $32.73 to $36.16 |
-| [New Jersey](../states/new-jersey.md) | 112 | $36.88 to $46.38 |
-| [New Mexico](../states/new-mexico.md) | 33 | $32.50 to $45.00 |
-| [New York](../states/new-york.md) | 334 | $35.92 to $45.00 |
-| [North Carolina](../states/north-carolina.md) | 105 | $38.38 |
-| [North Dakota](../states/north-dakota.md) | 12 |  |
-| [Ohio](../states/ohio.md) | 149 | $31.50 to $34.20 |
-| [Oklahoma](../states/oklahoma.md) | 27 |  |
-| [Oregon](../states/oregon.md) | 34 | $43.32 to $50.10 |
-| [Pennsylvania](../states/pennsylvania.md) | 141 | $30.86 to $41.63 |
-| [Rhode Island](../states/rhode-island.md) | 36 |  |
-| [South Carolina](../states/south-carolina.md) | 51 | $32.00 |
-| [South Dakota](../states/south-dakota.md) | 15 |  |
-| [Tennessee](../states/tennessee.md) | 78 | $34.42 to $37.92 |
-| [Texas](../states/texas.md) | 201 | $32.50 to $39.64 |
-| [Utah](../states/utah.md) | 26 | $37.97 to $46.64 |
-| [Vermont](../states/vermont.md) | 14 | $38.12 to $42.34 |
-| [Virginia](../states/virginia.md) | 92 | $35.52 to $42.33 |
-| [Washington](../states/washington.md) | 85 | $43.20 to $58.11 |
-| [West Virginia](../states/west-virginia.md) | 18 |  |
-| [Wisconsin](../states/wisconsin.md) | 61 | $27.08 to $36.96 |
-| [Wyoming](../states/wyoming.md) | 15 | $34.25 to $51.25 |
+| [Alabama](../states/alabama.md) | 41 | $33.75 to $54.21 |
+| [Alaska](../states/alaska.md) | 20 | $46.68 to $47.33 |
+| [Arizona](../states/arizona.md) | 41 | $41.24 to $44.30 |
+| [Arkansas](../states/arkansas.md) | 28 | $39.98 to $59.27 |
+| [California](../states/california.md) | 277 | $46.79 to $62.50 |
+| [Colorado](../states/colorado.md) | 71 | $36.19 to $46.40 |
+| [Connecticut](../states/connecticut.md) | 51 | $38.83 to $47.01 |
+| [Delaware](../states/delaware.md) | 15 |  |
+| [District of Columbia](../states/district-of-columbia.md) | 20 | $46.62 to $51.98 |
+| [Florida](../states/florida.md) | 201 | $34.24 to $38.48 |
+| [Georgia](../states/georgia.md) | 82 | $38.09 to $44.46 |
+| [Hawaii](../states/hawaii.md) | 24 | $43.19 to $46.54 |
+| [Idaho](../states/idaho.md) | 18 | $38.25 to $51.88 |
+| [Illinois](../states/illinois.md) | 117 | $35.13 to $41.59 |
+| [Indiana](../states/indiana.md) | 61 | $30.50 to $33.67 |
+| [Iowa](../states/iowa.md) | 32 | $31.66 to $56.25 |
+| [Kansas](../states/kansas.md) | 34 | $34.67 to $38.09 |
+| [Kentucky](../states/kentucky.md) | 69 | $35.92 to $38.33 |
+| [Louisiana](../states/louisiana.md) | 42 | $33.55 to $45.97 |
+| [Maine](../states/maine.md) | 29 | $31.57 to $38.49 |
+| [Maryland](../states/maryland.md) | 88 | $38.48 to $50.05 |
+| [Massachusetts](../states/massachusetts.md) | 233 | $37.50 to $44.88 |
+| [Michigan](../states/michigan.md) | 144 | $35.13 to $50.00 |
+| [Minnesota](../states/minnesota.md) | 56 | $31.25 to $40.99 |
+| [Mississippi](../states/mississippi.md) | 31 | $33.82 to $46.57 |
+| [Missouri](../states/missouri.md) | 69 | $32.14 to $37.77 |
+| [Montana](../states/montana.md) | 22 | $28.50 to $49.79 |
+| [Nebraska](../states/nebraska.md) | 27 | $35.57 to $56.48 |
+| [Nevada](../states/nevada.md) | 29 | $33.39 to $40.61 |
+| [New Hampshire](../states/new-hampshire.md) | 24 | $33.86 to $46.12 |
+| [New Jersey](../states/new-jersey.md) | 114 | $36.91 to $46.59 |
+| [New Mexico](../states/new-mexico.md) | 34 | $34.35 to $46.13 |
+| [New York](../states/new-york.md) | 335 | $36.50 to $45.00 |
+| [North Carolina](../states/north-carolina.md) | 106 | $38.38 |
+| [North Dakota](../states/north-dakota.md) | 13 | $30.88 to $32.61 |
+| [Ohio](../states/ohio.md) | 150 | $31.50 to $35.41 |
+| [Oklahoma](../states/oklahoma.md) | 28 |  |
+| [Oregon](../states/oregon.md) | 35 | $43.76 to $50.63 |
+| [Pennsylvania](../states/pennsylvania.md) | 141 | $30.86 to $50.00 |
+| [Rhode Island](../states/rhode-island.md) | 39 | $43.55 to $57.52 |
+| [South Carolina](../states/south-carolina.md) | 50 | $32.00 |
+| [South Dakota](../states/south-dakota.md) | 16 | $32.16 to $36.69 |
+| [Tennessee](../states/tennessee.md) | 79 | $35.00 to $37.92 |
+| [Texas](../states/texas.md) | 196 | $32.50 to $40.20 |
+| [Utah](../states/utah.md) | 27 | $38.23 to $48.46 |
+| [Vermont](../states/vermont.md) | 15 | $39.50 to $43.45 |
+| [Virginia](../states/virginia.md) | 94 | $35.80 to $42.53 |
+| [Washington](../states/washington.md) | 86 | $43.05 to $58.11 |
+| [West Virginia](../states/west-virginia.md) | 19 |  |
+| [Wisconsin](../states/wisconsin.md) | 63 | $27.13 to $37.92 |
+| [Wyoming](../states/wyoming.md) | 16 | $37.13 to $65.00 |
 
 ## Jobs
 
@@ -77,19 +77,18 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| INTEGRIS Health | [Medical Social Worker](https://carejobs.now/jobs/integris-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos and Escondido, CA |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Grove and Salt Lake City, UT | $75000-106000 per year | Dec 29 |
+| LifeStance Health | [Licensed Social Worker (LSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-social-worker-lsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Riverton, UT | $75000-106000 per year | Dec 29 |
 | Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Kankakee, IL | $26-35 per hour | Dec 28 |
-| Sharp HealthCare | [Licensed Clinical Social Worker - Utilization Review/Case Management- Sharp Mesa Vista Hospital - Per Diem - Day Shift](https://carejobs.now/jobs/sharp-healthcare/licensed-clinical-social-worker-utilization-review-case-management-sharp-mesa-vista?utm_source=github&utm_medium=mental-health-jobs-list) | San Diego, CA |  | Dec 28 |
-| Phoenix Home Care and Hospice | [Home Health Social Worker - LCSW](https://carejobs.now/jobs/phoenix-home-care-and-hospice/home-health-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 24 |
 | Phoenix Home Care and Hospice | [Home Health Social Worker - LCSW or MSW](https://carejobs.now/jobs/phoenix-home-care-and-hospice/home-health-social-worker-lcsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Hutchinson, KS |  | Dec 24 |
 | Tohono O'odham Nation Healthcare | [Clinical Social Worker - Tucson, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/clinical-social-worker-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 24 |
 | AdventHealth | [Licensed Clinical Social Work Therapist PRN](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-work-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Burleson, TX | $27.18 - $50.55/hour | Dec 23 |
-| LifeCare Home Health | [Medical Social Worker - Hospice](https://carejobs.now/jobs/lifecare-home-health/medical-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Henderson, NV |  | Dec 23 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Montgomery, AL |  | Dec 23 |
-| University of Maryland Medical System | [Clinical Social Worker III Shift Diff Elig](https://carejobs.now/jobs/university-of-maryland-medical-system/clinical-social-worker-iii-shift-diff-elig?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Dec 23 |
 | AdventHealth | [Licensed Clinical Social Worker](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Eustis and Orange City, FL |  | Dec 22 |
 | Empyrean Hospice | [PRN Hospice Social Worker (MSW or LCSW) for Christian provider](https://carejobs.now/jobs/empyrean-hospice/prn-hospice-social-worker-msw-or-lcsw-for-christian-provider?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, GA | $36-$40/hr | Dec 22 |
 | Hunterdon Health Care System | [Clinical Social Worker](https://carejobs.now/jobs/hunterdon-health-care-system/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Flemington, NJ |  | Dec 22 |
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos and Escondido, CA |  | Dec 22 |
 | PeopleOne Health Medical Group PA | [Licensed Clinical Social Worker](https://carejobs.now/jobs/peopleone-health-medical-group-pa/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa and Orlando, FL | $66453-$99679/yr | Dec 22 |
 | Benchmark Human Services-CT | [Licensed Clinical Social Worker (LCSW only) part time](https://carejobs.now/jobs/benchmark-human-services-ct/licensed-clinical-social-worker-lcsw-only-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT | $65-$80/hr | Dec 21 |
 | Houston Methodist | [Social Worker I - Outpatient Oncology - Cypress, TX](https://carejobs.now/jobs/houston-methodist/social-worker-i-outpatient-oncology-cypress-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Cypress, TX |  | Dec 21 |
@@ -134,7 +133,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | UnitedHealth Group | [MSW - Hospice](https://carejobs.now/jobs/unitedhealth-group/msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Clarksville, TN | $63,080 - $94,620/year | Dec 4 |
 | AdventHealth | [Acute Care Social Worker](https://carejobs.now/jobs/adventhealth/acute-care-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ocala, FL | $23.94 - $44.53/hour | Dec 3 |
 | Beth Israel Lahey Health | [Inpatient Social Worker(LCSW, LICSW) Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/inpatient-social-worker-lcsw-licsw-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Beverly, MA | $40.00 - $51.74/hour | Dec 3 |
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient Practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City and Pleasant Grove, UT | $75000-106000 per year | Dec 3 |
 | MU Health Care | [Behavioral Health Social Worker, LMSW](https://carejobs.now/jobs/mu-health-care/behavioral-health-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $27.21 - $42.99 per hour | Dec 3 |
 | Texas Children's | [Medical Social Worker](https://carejobs.now/jobs/texas-childrens/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX |  | Dec 3 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Draper, UT |  | Dec 2 |
@@ -143,10 +141,8 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cleveland Clinic | [Transplant Social Worker](https://carejobs.now/jobs/cleveland-clinic/transplant-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $57,510.00/year | Dec 1 |
 | CommonSpirit Health | [Medical Social Worker](https://carejobs.now/jobs/commonspirit-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Vincennes and Jasper, IN | $25.55-$41.80/hr | Dec 1 |
 | Elara Caring | [Hospice Social Worker PRN](https://carejobs.now/jobs/elara-caring/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX |  | Dec 1 |
-| INTEGRIS Health | [Medical Social Worker](https://carejobs.now/jobs/integris-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 1 |
 | Hollywood Presbyterian Medical Center | [Clinical Social Worker Full Time Varied](https://carejobs.now/jobs/hollywood-presbyterian-medical-center/clinical-social-worker-full-time-varied?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles, CA | $53.81-$62.48/hr | Nov 30 |
 | Luminary Hospice | [Medical Social Worker (MSW)](https://carejobs.now/jobs/luminary-hospice/medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN |  | Nov 30 |
-| LifeStance Health | [Licensed Social Worker (LSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-social-worker-lsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Riverton, UT | $75000-106000 per year | Nov 27 |
 | Advocate Health | [Complex Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/complex-inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Barrington and Oak Lawn, IL | $33.05-$49.6/hr | Nov 25 |
 | Columbia Memorial Hospital | [Clinical Social Worker - CSWA/LCSW](https://carejobs.now/jobs/columbia-memorial-hospital/clinical-social-worker-cswa-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Astoria, OR | $41.51 - $62.66/hour | Nov 25 |
 | Eden Health | [Hospice Social Worker](https://carejobs.now/jobs/eden-health/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane Valley, WA |  | Nov 25 |
@@ -156,14 +152,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cape Cod Healthcare | [Medical Social Worker, VNA of Cape Cod](https://carejobs.now/jobs/cape-cod-healthcare/medical-social-worker-vna-of-cape-cod?utm_source=github&utm_medium=mental-health-jobs-list) | South Dennis, MA |  | Nov 21 |
 | Cleveland Clinic | [Social Worker - Outpatient General Neurology](https://carejobs.now/jobs/cleveland-clinic/social-worker-outpatient-general-neurology?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $57,510.00/year | Nov 21 |
 | BAYADA Home Health Care | [Medical Social Worker](https://carejobs.now/jobs/bayada/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Toms River Township and Westampton Township, NJ |  | Nov 20 |
-| Advocate Health | [Medical Social Worker](https://carejobs.now/jobs/advocate-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Park Ridge and Oak Lawn, IL | $30.7-$46.05/hr | Nov 19 |
+| Advocate Health | [Medical Social Worker](https://carejobs.now/jobs/advocate-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Park Ridge and Oak Lawn, IL | $26.55-$46.05/hr | Nov 19 |
 | UnitedHealth Group | [Part-Time Medical Social Work - Hospice (York, NE)](https://carejobs.now/jobs/unitedhealth-group/part-time-medical-social-work-hospice-york-ne?utm_source=github&utm_medium=mental-health-jobs-list) | York, NE | $59,760 - $89,640/year | Nov 19 |
 | VitalCaring | [Home Health Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/home-health-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Port St. Lucie, FL |  | Nov 19 |
 | Ascension | [Licensed Clinical Social Worker](https://carejobs.now/jobs/ascension/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Centerville, TN | $69367.73-$101450.76/yr | Nov 18 |
 | Elara Caring | [Medical Social Worker (MSW) PRN](https://carejobs.now/jobs/elara-caring/medical-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | South Portland, ME |  | Nov 18 |
 | CommonSpirit Health | [Clinical Social Worker LCSW](https://carejobs.now/jobs/commonspirit-health/clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Carmichael, CA | $62.32-$72.27/hr | Nov 17 |
 | Humana | [Home Health Medical Social Worker](https://carejobs.now/jobs/humana/home-health-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Goldsboro, NC | $64,000 - $87,500 per year | Nov 17 |
-| Lower Cape Fear LifeCare | [Hospice Social Worker](https://carejobs.now/jobs/lower-cape-fear-lifecare/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bolivia, NC |  | Nov 17 |
 | Geisinger | [Social Worker BSW or MSW - Inpatient Care Management](https://carejobs.now/jobs/geisinger/social-worker-bsw-or-msw-inpatient-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Lewistown, PA |  | Nov 16 |
 | UnitedHealth Group | [Hospice Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, LA | $28.75-$43.10/hr | Nov 16 |
 | LifeStance Health | [Licensed Clinical Social Worker in Bridgeville, PA](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-bridgeville-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeville, PA |  | Nov 15 |
@@ -174,7 +169,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | LifeStance Health | [Licensed Clinical Social Worker in Warrington, PA](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-warrington-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Warrington Township, PA |  | Nov 15 |
 | LifeStance Health | [Licensed Clinical Social Worker in West Chester, PA](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-west-chester-pa?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester, PA |  | Nov 15 |
 | Boston Health Care for the Homeless Program | [Respite Social Worker](https://carejobs.now/jobs/boston-health-care-for-the-homeless-program/respite-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $66,000 - $105,600/year | Nov 12 |
-| Concierge Home Care | [Medical Social Worker, MSW, PRN Weekdays](https://carejobs.now/jobs/concierge-home-care/medical-social-worker-msw-prn-weekdays?utm_source=github&utm_medium=mental-health-jobs-list) | St. Augustine, FL | $60-$70/visit | Nov 12 |
+| Concierge Home Care | [Medical Social Worker, MSW, PRN Weekdays](https://carejobs.now/jobs/concierge-home-care/medical-social-worker-msw-prn-weekdays?utm_source=github&utm_medium=mental-health-jobs-list) | St. Augustine, FL | $60-$70/hr | Nov 12 |
 | Signature Healthcare | [Clinical Social Worker](https://carejobs.now/jobs/signature-healthcare/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | East Bridgewater and Brockton, MA | $28.50-$49.25/hr | Nov 12 |
 | Sweetwater Care | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/sweetwater-care/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $125000-$145000/yr | Nov 12 |
 | VitalCaring | [Social Worker (MSW) - Home Health - PRN](https://carejobs.now/jobs/vitalcaring/social-worker-msw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Grenada, MS |  | Nov 12 |
@@ -190,6 +185,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | UnitedHealth Group | [Licensed Medical Social Worker Vidalia GA PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-vidalia-ga-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Vidalia, GA | $56,440 - $84,660/year | Nov 6 |
 | Community Health Centers of Burlington | [Licensed Clinical Social Worker, MHC](https://carejobs.now/jobs/community-health-centers-of-burlington/licensed-clinical-social-worker-mhc?utm_source=github&utm_medium=mental-health-jobs-list) | Winooski, VT | $69160-$88628.8/yr | Nov 5 |
 | Hennepin Healthcare | [Social Worker II - Inpatient & ED](https://carejobs.now/jobs/hennepin-healthcare/social-worker-ii-inpatient-ed?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $37.61-$48.87/hr | Nov 5 |
+| Sharp HealthCare | [Licensed Clinical Social Worker - Utilization Review/Case Management- Sharp Mesa Vista Hospital - Per Diem - Day Shift](https://carejobs.now/jobs/sharp-healthcare/licensed-clinical-social-worker-utilization-review-case-management-sharp-mesa-vista?utm_source=github&utm_medium=mental-health-jobs-list) | San Diego, CA | $52.360 - $67.570/hour | Nov 5 |
 | WVU Medicine | [PRN Social Worker](https://carejobs.now/jobs/wvu-medicine/prn-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Uniontown, PA |  | Nov 5 |
 | POD Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/pod-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn, NY | $85000-$110000/yr | Nov 4 |
 | Humana | [Home Health Medical Social Worker - PRN](https://carejobs.now/jobs/humana/home-health-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Coeur d'Alene, ID |  | Nov 3 |
@@ -222,13 +218,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | MU Health Care | [Behavioral Health Social Worker LCSW](https://carejobs.now/jobs/mu-health-care/behavioral-health-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $28.52 - $46.52 per hour | Oct 21 |
 | Temple Health | [Social Worker (MSW)- Psychiatric - 36/hrs, Day Shifts (Temple Health Chestnut Hill Hospital)](https://carejobs.now/jobs/temple-health/social-worker-msw-psychiatric-36-hrs-day-shifts-temple-health-chestnut-hill-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Oct 21 |
 | Temple Health | [Social Worker -Pool (Temple University Hospital)](https://carejobs.now/jobs/temple-health/social-worker-pool-temple-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Oct 21 |
-| UT Southwestern Medical Center | [LCSW Social Worker - Sickle Cell](https://carejobs.now/jobs/ut-southwestern-medical-center/lcsw-social-worker-sickle-cell?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Oct 21 |
 | UT Southwestern Medical Center | [PRN LMSW Social Worker - Home Health](https://carejobs.now/jobs/ut-southwestern-medical-center/prn-lmsw-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Oct 21 |
 | Advanced Pain Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/advanced-pain-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX | $75000-$85000/yr | Oct 20 |
 | BrightSpring Health Services | [LCSW - Home Health (PRN)](https://carejobs.now/jobs/brightspring-health-services/lcsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Nags Head, NC |  | Oct 19 |
 | Aveanna Healthcare | [Home Health Master Social Worker MSW PRN - Wilkes-Barre, PA](https://carejobs.now/jobs/aveanna-healthcare/home-health-master-social-worker-msw-prn-wilkes-barre-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Wilkes-Barre, PA | $45-$55/hr | Oct 16 |
 | Cleveland Clinic | [Social Worker – Inpatient Behavioral Health](https://carejobs.now/jobs/cleveland-clinic/social-worker-inpatient-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Vero Beach, FL |  | Oct 15 |
-| LifeCare Home Health | [Medical Social Worker - Home Health - PRN](https://carejobs.now/jobs/lifecare-home-health/medical-social-worker-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | West Palm Beach, FL |  | Oct 15 |
 | Mayo Clinic | [Social Worker-Clinical](https://carejobs.now/jobs/mayo-clinic/social-worker-clinical?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $71510.4-$107390.4/yr | Oct 13 |
 | VitalCaring | [Home Health Social Worker, MSW - PRN](https://carejobs.now/jobs/vitalcaring/home-health-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Lawton, OK |  | Oct 13 |
 | Brown University Health | [Licensed Clinical Social Worker - East Providence, RI](https://carejobs.now/jobs/brown-university-health/licensed-clinical-social-worker-east-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) | East Providence, RI |  | Oct 9 |
@@ -237,7 +231,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | University of Maryland Medical System | [Clinical Social Worker II PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/clinical-social-worker-ii-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bel Air, MD | $33.36-$52.64/hr | Oct 8 |
 | AMOREM | [Medical Social Worker BSW](https://carejobs.now/jobs/amorem/medical-social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | Hudson, NC |  | Oct 6 |
 | Connecticut Children's | [Clinical Social Worker LCSW- 40hr](https://carejobs.now/jobs/connecticut-childrens/clinical-social-worker-lcsw-40hr?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Oct 5 |
-| Mayo Clinic | [Clinical Social Worker - LICSW - Integrated Behavioral Health - Adult Population](https://carejobs.now/jobs/mayo-clinic/clinical-social-worker-licsw-integrated-behavioral-health-adult-population?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $75920-$113921.6/yr | Oct 5 |
 | CommonSpirit Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/commonspirit-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Westminster, CO | $33.27-$54.89/hr | Oct 2 |
 | Jet Health | [LCSW - Licensed Clinical Social Worker](https://carejobs.now/jobs/jet-health/lcsw-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Boise, ID | $35-$40/hr | Oct 1 |
 | Enhabit Home Health & Hospice | [Licensed Bachelor of Social Work Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-bachelor-of-social-work-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT |  | Sep 30 |
@@ -274,6 +267,13 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | UW Health | [Social Worker – Pediatric Inpatient - American Family Children's Hospital](https://carejobs.now/jobs/uw-health/social-worker-pediatric-inpatient-american-family-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $66310-$99466/yr | Aug 5 |
 | Aveanna Healthcare | [Home Health Master Social Worker LMSW PRN - Cedar Rapids, IA](https://carejobs.now/jobs/aveanna-healthcare/home-health-master-social-worker-lmsw-prn-cedar-rapids-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar Rapids, IA | $35-$45/hr | Jul 24 |
 | Bon Secours | [Social Worker - Adult Psychiatric Unit - Maryview Medical Center](https://carejobs.now/jobs/bon-secours/social-worker-adult-psychiatric-unit-maryview-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $30.99 - $48.04/hour | Jul 21 |
-| MU Health Care | [Behavioral Health Social Worker part time](https://carejobs.now/jobs/mu-health-care/behavioral-health-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $28.52 - $46.52 per hour | Jul 21 |
 | Bon Secours | [Social Worker - Adult Psychiatric Unit - Maryview Medical Center - PRN](https://carejobs.now/jobs/bon-secours/social-worker-adult-psychiatric-unit-maryview-medical-center-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $26.82 - $41.57/hour | Jul 20 |
 | Riverside Family Physicians | [Licensed Clinical Social Worker](https://carejobs.now/jobs/riverside-family-physicians/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Riverside, CA | $35.34-$53.56/hr | Jul 17 |
+| Lumibility | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lumibility/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Middletown, New Britain and 2 more, CT | $80,000 - $88,000/year | Jul 2 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Brighton, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-brighton-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Brighton, CO | $62000-$80000/yr | Jun 19 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Brockton, MA (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-brockton-ma-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Brockton, MA | $70000-$85000/yr | Jun 19 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Cambridge, MA (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-cambridge-ma-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Cambridge, MA | $70000-$85000/yr | Jun 19 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Castle Rock, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-castle-rock-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Castle Rock, CO | $62000-$80000/yr | Jun 19 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Colorado Springs, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-colorado-springs-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $62000-$80000/yr | Jun 19 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Denver, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-denver-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $62000-$80000/yr | Jun 19 |
+| OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Fort Collins, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-fort-collins-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Collins, CO | $62000-$80000/yr | Jun 19 |

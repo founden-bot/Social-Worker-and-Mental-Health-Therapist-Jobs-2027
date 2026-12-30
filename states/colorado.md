@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Colorado (2027)"
-description: "624 open social work and mental health jobs in Colorado, at Denver Health, OptiMindHealth, Action Behavior Centers and others, with the pay each posting states. Updated every day."
+description: "623 open social work and mental health jobs in Colorado, at Denver Health, OptiMindHealth, Action Behavior Centers and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Colorado (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Denver](../cities/denver-co.md) (58), [Aurora](../cities/aurora-co.md) (23), [Colorado Springs](../cities/colorado-springs-co.md) (23), [Pueblo](../cities/pueblo-co.md) (13), [Westminster](../cities/westminster-co.md) (10), [Grand Junction](../cities/grand-junction-co.md) (8), [Littleton](../cities/littleton-co.md) (8), [Fort Collins](../cities/fort-collins-co.md) (7), [Longmont](../cities/longmont-co.md) (6), [Loveland](../cities/loveland-co.md) (6), [Parker](../cities/parker-co.md) (6), [Highlands Ranch](../cities/highlands-ranch-co.md) (5), [Thornton](../cities/thornton-co.md) (5)
+By city: [Denver](../cities/denver-co.md) (58), [Colorado Springs](../cities/colorado-springs-co.md) (24), [Aurora](../cities/aurora-co.md) (22), [Pueblo](../cities/pueblo-co.md) (12), [Westminster](../cities/westminster-co.md) (10), [Littleton](../cities/littleton-co.md) (8), [Fort Collins](../cities/fort-collins-co.md) (7), [Grand Junction](../cities/grand-junction-co.md) (6), [Longmont](../cities/longmont-co.md) (6), [Loveland](../cities/loveland-co.md) (6), [Parker](../cities/parker-co.md) (6), [Highlands Ranch](../cities/highlands-ranch-co.md) (5)
 
-Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#mental-health-therapists) (218), [Behavior analysts](#behavior-analysts) (134), [Registered behavior technicians](#registered-behavior-technicians) (142), [Behavioral health technicians](#behavioral-health-technicians) (36), [Psychologists](#psychologists) (24)
+Jump to: [Social workers](#social-workers) (71), [Mental health therapists](#mental-health-therapists) (217), [Behavior analysts](#behavior-analysts) (134), [Registered behavior technicians](#registered-behavior-technicians) (141), [Behavioral health technicians](#behavioral-health-technicians) (36), [Psychologists](#psychologists) (24)
 
 ## Social workers
 
-**70 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.84 and $43.39, with $38.04 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**71 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.19 and $46.40, with $38.43 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -36,8 +36,10 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Colorado Springs, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-colorado-springs-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $62000-$80000/yr | Jun 19 |
 | OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Castle Rock, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-castle-rock-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Castle Rock, CO | $62000-$80000/yr | Jun 19 |
 | OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Brighton, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-brighton-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Brighton, CO | $62000-$80000/yr | Jun 19 |
+| Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood, CO |  | Dec 29 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado | $60-$85/hour | Dec 29 |
+| Denver Health | [Float/Weekend Social Worker, LCSW - Care Management](https://carejobs.now/jobs/denver-health/float-weekend-social-worker-lcsw-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $70,400.00 - $105,600.00 / yr | Dec 29 |
 | Thriveworks | [LCSW Candidate - Fee For Service](https://carejobs.now/jobs/thriveworks/lcsw-candidate-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Littleton, CO |  | Dec 22 |
-| Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood, CO |  | Dec 21 |
 | NaphCare | [Licensed Social Worker (MHP) or Counselor](https://carejobs.now/jobs/naphcare/licensed-social-worker-mhp-or-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO |  | Dec 17 |
 | NaphCare | [Licensed Social Worker (MHP) or Counselor - $3k Sign-On Bonus (Full Time Days)](https://carejobs.now/jobs/naphcare/licensed-social-worker-mhp-or-counselor-3k-sign-on-bonus-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO | $34.2-$36.1/hr | Dec 17 |
 | BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 17 |
@@ -47,7 +49,6 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | AccentCare | [Social Worker MSW , Hospice](https://carejobs.now/jobs/accentcare/social-worker-msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Westminster, CO |  | Dec 15 |
 | Enhabit Home Health & Hospice | [Licensed Master Social Work (LMSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-master-social-work-lmsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, Thornton and 1 more, CO |  | Dec 15 |
 | InnovAge | [Social Worker, MSW](https://carejobs.now/jobs/innovage/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 11 |
-| Cross Country Healthcare | [Travel Social Services - Social Worker - Aurora, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $1575/wk | Dec 9 |
 | Universal Health Services | [Hospital Social Worker](https://carejobs.now/jobs/universal-health-services/hospital-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, CO | $62400-$83200/yr | Dec 9 |
 | CommonSpirit Health | [Medical Social Worker Hospice](https://carejobs.now/jobs/commonspirit-health/medical-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Durango, CO | $26.70-$46.37/hr | Dec 8 |
 | BrightSpring Health Services | [Social Worker - Home Health](https://carejobs.now/jobs/brightspring-health-services/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo and Colorado Springs, CO |  | Dec 4 |
@@ -60,15 +61,19 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | Denver Health | [Social Worker II](https://carejobs.now/jobs/denver-health/social-worker-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $70,400.00 - $105,600.00 / yr | Nov 24 |
 | AdventHealth | [Social Worker evenings ED](https://carejobs.now/jobs/adventhealth/social-worker-evenings-ed?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $29.86 - $55.55/hour | Nov 21 |
 | Adara Living | [Full Time Social Worker](https://carejobs.now/jobs/adara-living/full-time-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Broomfield, CO | $28-$33/hr | Nov 17 |
-| MEGX | [School Social Worker - Pueblo, CO](https://carejobs.now/jobs/megx/school-social-worker-pueblo-co?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO |  | Nov 17 |
 
 ## Mental health therapists
 
-**218 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.78 and $42.64, with $32.60 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**217 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.87 and $44.03, with $33.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | WellPower | [PRN Crisis Clinician](https://carejobs.now/jobs/wellpower/prn-crisis-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $32.19/hr | Aug 28 |
+| Sandstone Care | [Castle Rock Residential Therapist](https://carejobs.now/jobs/sandstone-care/castle-rock-residential-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Castle Rock, CO | $64,000 - $79,000/year | Dec 29 |
+| SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 29 |
+| SummitStone Health Partners | [Bilingual Crisis Professional/Therapist - Mobile](https://carejobs.now/jobs/summitstone-health-partners/bilingual-crisis-professional-therapist-mobile?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Collins, CO | $24.04-$40.89/hr | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado | $60-$85/hour | Dec 29 |
 | Denver Health | [Therapist, Non-licensed](https://carejobs.now/jobs/denver-health/therapist-non-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $51,800.00 - $72,500.00 / yr | Dec 28 |
 | Avenues Recovery | [Addictions Therapist](https://carejobs.now/jobs/avenues-recovery/addictions-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $63000-$75000/yr | Dec 24 |
 | Avenues Recovery | [Group Therapist- Weekends or PRN](https://carejobs.now/jobs/avenues-recovery/group-therapist-weekends-or-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $25-$32/hr | Dec 24 |
@@ -84,7 +89,6 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | Rogers Behavioral Health | [Lead Therapist- IOP/PHP](https://carejobs.now/jobs/rogers-behavioral-health/lead-therapist-iop-php?utm_source=github&utm_medium=mental-health-jobs-list) | Englewood, CO | $82,500.00 - $127,258.56/year | Dec 21 |
 | BlueSky Telepsych | [Psychotherapist](https://carejobs.now/jobs/bluesky-telepsych/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $60-$70/hr | Dec 19 |
 | Lyra Health | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Colorado](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado |  | Dec 17 |
-| Holon Health | [Licensed Behavioral Health Clinician (Colorado)](https://carejobs.now/jobs/holon-health/licensed-behavioral-health-clinician-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $35-$45/hr | Dec 17 |
 | Action Behavior Centers | [Child Autism Therapist (Entry-Level) - Lakewood Glennon Heights, CO](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-entry-level-lakewood-glennon-heights-co?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood Glennon Heights, CO |  | Dec 16 |
 | Clarvida | [FFT Therapist](https://carejobs.now/jobs/clarvida/fft-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $24.50/hr | Dec 16 |
 | Denver Health | [Counselor III, Addictions-1](https://carejobs.now/jobs/denver-health/counselor-iii-addictions-1?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $24.06 - $33.68 / hr | Dec 16 |
@@ -97,10 +101,6 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | SOL Mental Health | [Associate Therapist](https://carejobs.now/jobs/sol-mental-health/associate-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 4 |
 | Paragon | [Outpatient Therapist](https://carejobs.now/jobs/paragon/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Delta, CO | $60000-$85000/yr | Dec 4 |
 | Tennyson Center for Children | [Youth Treatment Counselor](https://carejobs.now/jobs/tennyson-center-for-children/youth-treatment-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $23-$26/hr | Dec 4 |
-| SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 3 |
-| Ariel Clinical Services | [Therapist TBRI Practitioner III](https://carejobs.now/jobs/ariel-clinical-services/therapist-tbri-practitioner-iii?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO | $70851-$77227.59/yr | Dec 3 |
-| Ariel Clinical Services | [Therapist TBRI Practitioner II](https://carejobs.now/jobs/ariel-clinical-services/therapist-tbri-practitioner-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO | $28.01-$30.54/hr | Dec 3 |
-| Ariel Clinical Services | [Therapist TBRI Practitioner I](https://carejobs.now/jobs/ariel-clinical-services/therapist-tbri-practitioner-i?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO | $24.13-$26.3/hr | Dec 3 |
 | Universal Health Services | [Activities Therapist-Board Certified in Specialty](https://carejobs.now/jobs/universal-health-services/activities-therapist-board-certified-in-specialty?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, CO | $28-$32/hr | Dec 2 |
 | LifeStance Health | [Licensed Professional Counselor (Therapist)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver and Greeley, CO | $72000-115000 per year | Dec 2 |
 | LifeStance Health | [Licensed Marriage & Family Therapist (Mental Health Therapist)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Loveland, CO | $72000-115000 per year | Dec 2 |
@@ -111,10 +111,11 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**134 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $70.50 and $95.00, with $85.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**134 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $70.50 and $95.00, with $85.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO |  | Dec 29 |
 | Center for Social Dynamics | [Hybrid BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $85,000-$104,000/yr | Dec 23 |
 | Achieve ABA Therapy Group | [Bilingual Board Certified Behavior Analyst in Spanish and English](https://carejobs.now/jobs/achieve-aba-therapy-group/bilingual-board-certified-behavior-analyst-in-spanish-and-english?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $80-$90/hr | Dec 22 |
 | Sunray ABA | [Bilingual BCBA Spanish Speaking Remote Assessments](https://carejobs.now/jobs/sunray-aba/bilingual-bcba-spanish-speaking-remote-assessments?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $80-$100/hr | Dec 22 |
@@ -130,7 +131,6 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | Action Behavior Centers | [Academy Social Skills BCBA - Thornton, CO](https://carejobs.now/jobs/action-behavior-centers/academy-social-skills-bcba-thornton-co?utm_source=github&utm_medium=mental-health-jobs-list) | Thornton, CO |  | Dec 7 |
 | Wild Sun Behavioral Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/wild-sun-behavioral-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Erie, CO | $75000-$85000/yr | Dec 7 |
 | BlueSprig | [Board Certified Behavior Analyst (BCBA) - Loveland, CO](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-loveland-co?utm_source=github&utm_medium=mental-health-jobs-list) | Loveland, CO | $85,000 - $92,000/year | Dec 5 |
-| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO |  | Dec 2 |
 | Applied ABC | [Board Certified Behavior Analyst - Aurora Colorado](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-aurora-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $80-$90/hr | Dec 1 |
 | Woven Care | [Board Certified Behavior Analyst (BCBA) - Early Career](https://carejobs.now/jobs/woven-care/board-certified-behavior-analyst-bcba-early-career?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO | $78,000 - $103,000/year | Nov 30 |
 | Woven Care | [Temporary Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/woven-care/temporary-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $78,000 - $103,000/year | Nov 30 |
@@ -146,7 +146,7 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Aurora](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-aurora?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora and Denver, CO | $80000-$115000/yr | Nov 10 |
 | ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Boulder](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-boulder?utm_source=github&utm_medium=mental-health-jobs-list) | Boulder, CO | $80000-$115000/yr | Nov 10 |
 | Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) HYBRID](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $90,000-$120,000/yr | Oct 30 |
-| Achieve ABA Therapy Group | [Board Certified Behavior Analyst (BCBA) / Telehealth / Part-Time PTO](https://carejobs.now/jobs/achieve-aba-therapy-group/board-certified-behavior-analyst-bcba-telehealth-part-time-pto?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Fort Collins and 3 more, CO | $80-$90/hr | Oct 29 |
+| Achieve ABA Therapy Group | [Board Certified Behavior Analyst (BCBA) / Telehealth / Part-Time PTO](https://carejobs.now/jobs/achieve-aba-therapy-group/board-certified-behavior-analyst-bcba-telehealth-part-time-pto?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, Denver and 3 more, CO | $80-$90/hr | Oct 29 |
 | Little Champs ABA | [BCBA Board Certified Behavior Analyst (Hybrid)](https://carejobs.now/jobs/little-champs-aba/bcba-board-certified-behavior-analyst-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Centennial and 4 more, CO | $80-$110/hr | Oct 29 |
 | Little Champs ABA | [Board Certified Behavior Analyst (BCBA) Hybrid!!](https://carejobs.now/jobs/little-champs-aba/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO | $80-$105/hr | Oct 29 |
 | Best Buds ABA Therapy | [Board Certified Behavior Analyst (bcba)](https://carejobs.now/jobs/best-buds-aba-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs and Denver, CO |  | Oct 29 |
@@ -158,14 +158,12 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**142 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.00 and $27.00, with $24.33 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**141 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.25 and $27.00, with $24.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Woven Care | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo and Fountain, CO | $19-$24/hr | Dec 4 |
-| Woven Care | [Registered Behavior Technician (RBT) - Sign-On Bonus](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $20-$24/hour | Dec 4 |
-| Woven Care | [Registered Behavior Technician (RBT) - Float](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt-float?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO | $26-$27/hour | Nov 4 |
-| Go Grow ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/go-grow-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $21-$32/hr | Dec 28 |
+| Budding Futures | [Registered Behavior Technician RBT](https://carejobs.now/jobs/budding-futures/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lochbuie, Firestone and 9 more, CO | $22-$30/hr | Dec 29 |
+| Go Grow ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/go-grow-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $21-$32/hr | Dec 29 |
 | Achieve ABA Therapy Group | [Registered Behavior Technician (RBT) / Amharic Preferred / PTO Even for Part-Time](https://carejobs.now/jobs/achieve-aba-therapy-group/registered-behavior-technician-rbt-amharic-preferred-pto-even-for-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $27-$32/hr | Dec 24 |
 | Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Littleton and Aurora, CO |  | Dec 21 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Castle Rock, Thornton and 3 more, CO | $18-$30/hr | Dec 18 |
@@ -175,25 +173,26 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | Wild Sun Behavioral Services | [Registered Behavior Technician (Full-Time & Part-Time & Evenings)](https://carejobs.now/jobs/wild-sun-behavioral-services/registered-behavior-technician-full-time-part-time-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Erie, CO | $22-$30/hr | Dec 14 |
 | Achieve ABA Therapy Group | [Registered Behavior Technician (RBT) / Part-Time PTO / Onboarding Now](https://carejobs.now/jobs/achieve-aba-therapy-group/registered-behavior-technician-rbt-part-time-pto-onboarding-now?utm_source=github&utm_medium=mental-health-jobs-list) | Loveland, CO | $27-$32/hr | Dec 11 |
 | Achieve ABA Therapy Group | [Registered Behavior Technician (RBT) / PM / Part-Time PTO](https://carejobs.now/jobs/achieve-aba-therapy-group/registered-behavior-technician-rbt-pm-part-time-pto?utm_source=github&utm_medium=mental-health-jobs-list) | Westminster, CO | $27-$32/hr | Dec 11 |
-| Budding Futures | [Registered Behavior Technician RBT $500 Sign-On Bonus](https://carejobs.now/jobs/budding-futures/registered-behavior-technician-rbt-500-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Thornton, Lafayette and 3 more, CO | $22-$30/hr | Dec 10 |
 | Total Care ABA - Colorado | [Registered Behavior Technician – ABA Therapist](https://carejobs.now/jobs/total-care-aba-colorado/registered-behavior-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Gypsum, CO | $30/hr | Dec 10 |
 | PlayDate Behavioral Interventions | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/playdate-behavioral-interventions/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $22-$23/hr | Dec 9 |
 | Majestic Care ABA | [RBT (Registered Behavior Technician)](https://carejobs.now/jobs/majestic-care-aba/rbt-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette and Loveland, CO | $19-$25/hr | Dec 8 |
 | Rehab For All | [Registered Behavior Technician - RBT](https://carejobs.now/jobs/rehab-for-all/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs and Pueblo, CO | $20-$25/hr | Dec 7 |
 | OOS Management (LBAPS) | [Behavior Technician](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $22-$25/hr | Dec 7 |
+| Woven Care | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, Colorado Springs and 1 more, CO | $19-$24/hr | Dec 4 |
 | Action Behavior Centers | [Registered Behavior Technician (RBT) - Aurora, CO](https://carejobs.now/jobs/action-behavior-centers/registered-behavior-technician-rbt-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO |  | Dec 1 |
 | Action Behavior Centers | [Registered Behavior Technician (RBT) - Aurora South, CO](https://carejobs.now/jobs/action-behavior-centers/registered-behavior-technician-rbt-aurora-south-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora South, CO |  | Dec 1 |
 | Total Care ABA - Colorado | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/total-care-aba-colorado/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Simla, Colorado Springs and 2 more, CO | $25-$35/hr | Nov 30 |
 | Willow ABA Services | [Lead Registered Behavior Technician (RBT)](https://carejobs.now/jobs/willow-aba-services/lead-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Littleton, CO | $21-$28/hr | Nov 30 |
+| Greenlight ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/greenlight-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, Larkspur and 7 more, CO | $22-$31/hr | Nov 26 |
 | Above and Beyond Therapy | [Behavior Technician - Paid RBT Training](https://carejobs.now/jobs/above-and-beyond-therapy/behavior-technician-paid-rbt-training?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, Denver and 1 more, CO | $18-$28/hr | Nov 25 |
 | Step Forward ABA | [Registered Behavior Technician (RBT) – Aurora](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-aurora?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $20-$28/hour | Nov 25 |
 | House of Hearts Colorado Springs | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/house-of-hearts-colorado-springs/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Parker and 1 more, CO | $20-$35/hr | Nov 24 |
 | Woven Care | [Behavior Technician (BT)](https://carejobs.now/jobs/woven-care/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, Pueblo and 1 more, CO | $19-$24/hr | Nov 23 |
 | Alora Behavioral Health | [ABA Behavior Technician - Parker, CO](https://carejobs.now/jobs/alora-behavioral-health/aba-behavior-technician-parker-co?utm_source=github&utm_medium=mental-health-jobs-list) | Parker, CO | $21-$25/hr | Nov 19 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Wiggins CO](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-wiggins-co?utm_source=github&utm_medium=mental-health-jobs-list) | Wiggins, CO | $18-$27/hr | Nov 18 |
-| Greenlight ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/greenlight-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Larkspur, Iliff and 7 more, CO | $22-$31/hr | Nov 17 |
 | Budding Futures | [Bilingual Spanish Behavior Technician RBT](https://carejobs.now/jobs/budding-futures/bilingual-spanish-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $24-$30/hr | Nov 17 |
-| Alpaca Health | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Evergreen, Las Animas County and 23 more, CO | $20-$30/hr | Nov 16 |
+| Alpaca Health | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Las Animas, Evergreen and 23 more, CO | $20-$30/hr | Nov 16 |
+| Budding Futures | [Registered Behavior Technician RBT $500 Sign-On Bonus](https://carejobs.now/jobs/budding-futures/registered-behavior-technician-rbt-500-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $24-$30/hr | Nov 15 |
 | Total Care ABA - Colorado | [RBT](https://carejobs.now/jobs/total-care-aba-colorado/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Delta, Walsh and 1 more, CO | $25-$30/hr | Nov 11 |
 | Alora Behavioral Health | [ABA Behavior Technician - Aurora, CO](https://carejobs.now/jobs/alora-behavioral-health/aba-behavior-technician-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $21-$25/hr | Nov 9 |
 | Alora Behavioral Health | [ABA Behavior Technician - Bennett, CO](https://carejobs.now/jobs/alora-behavioral-health/aba-behavior-technician-bennett-co?utm_source=github&utm_medium=mental-health-jobs-list) | Bennett, CO | $21-$25/hr | Nov 9 |
@@ -201,20 +200,20 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | Center for Social Dynamics | [Behavior Specialist / RBT – Northeast Colorado](https://carejobs.now/jobs/center-for-social-dynamics/behavior-specialist-rbt-northeast-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Julesburg, CO | $20-$25 per hour | Nov 5 |
 | Center for Social Dynamics | [Behavior Specialist / RBT – Southeast Colorado](https://carejobs.now/jobs/center-for-social-dynamics/behavior-specialist-rbt-southeast-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, CO | $20-$25 per hour | Nov 5 |
 | Center for Social Dynamics | [Behavior Specialist / RBT – Western Colorado](https://carejobs.now/jobs/center-for-social-dynamics/behavior-specialist-rbt-western-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO | $20-$25 per hour | Nov 5 |
+| Woven Care | [Registered Behavior Technician (RBT) - Float](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt-float?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO | $26-$27/hour | Nov 4 |
 | Sunray ABA | [Registered Behavior Technician (RBT) Colorado Springs, CO Full time](https://carejobs.now/jobs/sunray-aba/registered-behavior-technician-rbt-colorado-springs-co-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $24-$30/hr | Nov 4 |
 
 ## Behavioral health technicians
 
-**36 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.09 and $26.45, with $22.79 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**36 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.09 and $25.50, with $21.50 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sandstone Care | [Mental Health Technician (Overnight Shift)](https://carejobs.now/jobs/sandstone-care/mental-health-technician-overnight-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Castle Rock, CO | $19.50 per hour | Dec 29 |
 | WellPower | [Residential Counselor I/II - Thurs 8:30am to Friday 8:30am (24hr shift) - Franklin House](https://carejobs.now/jobs/wellpower/residential-counselor-i-ii-thurs-8-30am-to-friday-8-30am-24hr-shift-franklin-house?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 28 |
 | WellPower | [Residential Counselor I/II - Beeler House - Mon-Fri AON 11pm-7:00am](https://carejobs.now/jobs/wellpower/residential-counselor-i-ii-beeler-house-mon-fri-aon-11pm-7-00am?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 28 |
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Englewood, CO |  | Dec 28 |
 | Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 25 |
 | Avenues Recovery | [Behavioral Health Technicians, Overnights](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technicians-overnights?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Collins, CO | $18-$21/hr | Dec 24 |
-| Laradon | [Administrative Residential Counselor (INTERNAL APPLICANTS ONLY)](https://carejobs.now/jobs/laradon/administrative-residential-counselor-internal-applicants-only?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $27.00-28.00 per hour | Dec 19 |
 | Summit BHC | [Behavioral Health Associate](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO |  | Dec 18 |
 | Mountain Springs Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/mountain-springs-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Monument, CO | $17-$22/hr | Dec 16 |
 | San Luis Valley Health | [Behavioral Health Technician](https://carejobs.now/jobs/san-luis-valley-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Alamosa and La Jara, CO |  | Dec 15 |
@@ -222,6 +221,7 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 | Embark Behavioral Health | [Behavioral Health Technician](https://carejobs.now/jobs/embark-behavioral-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Greeley, CO | $19-$24/hr | Dec 12 |
 | Boulder Community Hospital | [Behavioral Health Technician](https://carejobs.now/jobs/boulder-community-hospital/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Boulder, CO | $13.46-$20.2/hr | Dec 10 |
 | Denver Health | [Technician, Behavioral Health (Float)](https://carejobs.now/jobs/denver-health/technician-behavioral-health-float?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $21.00 - $28.52 / hr | Dec 8 |
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Englewood, CO |  | Dec 5 |
 | Vail Health | [Inpatient Behavioral Health Tech (BHT) - Days](https://carejobs.now/jobs/vail-health/inpatient-behavioral-health-tech-bht-days?utm_source=github&utm_medium=mental-health-jobs-list) | Edwards, CO | $25.98 - $35.84/hour | Dec 4 |
 | Universal Health Services | [Behavioral Health Technician - Overnight Shift](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician-overnight-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Highlands Ranch, CO | $18-$24/hr | Dec 1 |
 | NRT /Foundry Treatment Center | [Behavioral Health Tech PRN](https://carejobs.now/jobs/nrt-foundry-treatment-center/behavioral-health-tech-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Westminster, CO | $22.5-$25/hr | Nov 18 |
@@ -242,11 +242,11 @@ Jump to: [Social workers](#social-workers) (70), [Mental health therapists](#men
 
 ## Psychologists
 
-**24 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $68.00 and $97.38, with $71.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/psychologist/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**24 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $68.00 and $97.38, with $71.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/psychologist/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Grand Junction and 2 more, CO |  | Dec 21 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Grand Junction and 2 more, CO |  | Dec 29 |
 | Denver Health | [Integrated Behavioral Health Consultant, Psychologist - Lowry Family Health Center](https://carejobs.now/jobs/denver-health/integrated-behavioral-health-consultant-psychologist-lowry-family-health-center?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $117,000.00 - $139,800.00 / yr | Dec 21 |
 | Valor Healthcare | [Clinical Psychologist](https://carejobs.now/jobs/valor-healthcare/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Carson, CO |  | Dec 7 |
 | LifeStance Health | [Testing Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/testing-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, Longmont and 1 more, CO | $88,800-$165,715/yr | Dec 1 |

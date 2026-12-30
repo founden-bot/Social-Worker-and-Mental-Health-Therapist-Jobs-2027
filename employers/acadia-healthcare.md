@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Acadia Healthcare, with
 
 # Acadia Healthcare: social work and mental health jobs (2027)
 
-**41 open social work and mental health jobs at Acadia Healthcare on this list. Updated Dec 29, 2026.** [Acadia Healthcare on CareJobs.Now](https://carejobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**40 open social work and mental health jobs at Acadia Healthcare on this list. Updated Dec 30, 2026.** [Acadia Healthcare on CareJobs.Now](https://carejobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -22,7 +22,6 @@ description: "Open social work and mental health jobs at Acadia Healthcare, with
 | [PRN Therapist](https://carejobs.now/jobs/acadia-healthcare/prn-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Laplace, LA |  | Dec 17 |
 | [Social Worker - $10,000 Sign On Bonus](https://carejobs.now/jobs/acadia-healthcare/social-worker-10-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | New Baltimore, MI | $30.00 - $35.00/hour | Dec 17 |
 | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Pace, FL |  | Dec 17 |
-| [Part-time IOP Therapist](https://carejobs.now/jobs/acadia-healthcare/part-time-iop-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH | $32.00/hr - $39.78/hr | Dec 16 |
 | [Substance Use Counselor - Hybrid OR Remote](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Rumford, Bangor and 2 more, ME | $22.83-$32.50/hr | Dec 16 |
 | [Substance Use Counselor - Hybrid OR Remote - $3,000 Sign On Bonus](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Calais, ME | $22.83 - $28.41/hr | Dec 16 |
 | [Therapist](https://carejobs.now/jobs/acadia-healthcare/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Belton, TX |  | Dec 16 |

@@ -7,23 +7,24 @@ description: "587 open social work and mental health jobs in Utah, at University
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (42), [Layton](../cities/layton-ut.md) (10), [Provo](../cities/provo-ut.md) (9), [Ogden](../cities/ogden-ut.md) (8), [West Jordan](../cities/west-jordan-ut.md) (8), [West Valley City](../cities/west-valley-city-ut.md) (8), [Murray](../cities/murray-ut.md) (7), [Millcreek](../cities/millcreek-ut.md) (6), [American Fork](../cities/american-fork-ut.md) (5), [Draper](../cities/draper-ut.md) (5), [Sandy](../cities/sandy-ut.md) (5)
+By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (42), [Layton](../cities/layton-ut.md) (10), [Ogden](../cities/ogden-ut.md) (8), [Provo](../cities/provo-ut.md) (8), [West Jordan](../cities/west-jordan-ut.md) (8), [West Valley City](../cities/west-valley-city-ut.md) (8), [Murray](../cities/murray-ut.md) (6), [American Fork](../cities/american-fork-ut.md) (5), [Draper](../cities/draper-ut.md) (5), [Millcreek](../cities/millcreek-ut.md) (5), [Sandy](../cities/sandy-ut.md) (5), [Tooele](../cities/tooele-ut.md) (5)
 
-Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#mental-health-therapists) (61), [Behavior analysts](#behavior-analysts) (75), [Registered behavior technicians](#registered-behavior-technicians) (386), [Behavioral health technicians](#behavioral-health-technicians) (33), [Psychologists](#psychologists) (6)
+Jump to: [Social workers](#social-workers) (27), [Mental health therapists](#mental-health-therapists) (61), [Behavior analysts](#behavior-analysts) (75), [Registered behavior technicians](#registered-behavior-technicians) (385), [Behavioral health technicians](#behavioral-health-technicians) (33), [Psychologists](#psychologists) (6)
 
 ## Social workers
 
-**26 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.97 and $46.64, with $42.50 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**27 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.23 and $48.46, with $43.88 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient Practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City and Pleasant Grove, UT | $75000-106000 per year | Dec 3 |
+| LifeStance Health | [Licensed Social Worker (LSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-social-worker-lsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Riverton, UT | $75000-106000 per year | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Grove and Salt Lake City, UT | $75000-106000 per year | Dec 29 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Draper, UT |  | Dec 2 |
-| LifeStance Health | [Licensed Social Worker (LSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-social-worker-lsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Riverton, UT | $75000-106000 per year | Nov 27 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Utah | $60-$85/hour | Dec 29 |
 | Intermountain Health | [House Calls Social Worker](https://carejobs.now/jobs/intermountain-health/house-calls-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $39.16 - $60.42/hour | Dec 28 |
 | Intermountain Health | [Social Worker](https://carejobs.now/jobs/intermountain-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, Spanish Fork and 3 more, UT | $35.60-$60.42/hr | Dec 28 |
 | Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT |  | Dec 27 |
@@ -44,10 +45,13 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**61 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.37 and $51.50, with $45.27 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**61 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.69 and $54.07, with $45.27 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Licensed Mental Health Therapist (LCSW, LMFT or CMHC) - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lcsw-lmft-or-cmhc-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Draper, Pleasant Grove and 1 more, UT | $75000-106000 per year | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Utah | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Utah | $60-$85/hour | Dec 29 |
 | Davis Behavioral Health | [Therapist - Children, Youth and Families Dual Diagnosis](https://carejobs.now/jobs/davis-behavioral-health/therapist-children-youth-and-families-dual-diagnosis?utm_source=github&utm_medium=mental-health-jobs-list) | Layton, UT | $37.02-$43.66/hr | Dec 28 |
 | Davis Behavioral Health | [Therapist - Quest Youth Day Treatment](https://carejobs.now/jobs/davis-behavioral-health/therapist-quest-youth-day-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | Layton, UT | $77000-$90000/yr | Dec 28 |
 | Intermountain Health | [Clinical Therapist](https://carejobs.now/jobs/intermountain-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Murray, UT | $35.60 - $54.93/hour | Dec 28 |
@@ -57,13 +61,11 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 | CVS Health | [Mental Health Therapist](https://carejobs.now/jobs/cvs-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Utah | $26.01-$74.78/hr | Dec 21 |
 | Odyssey House | [Mental Health Therapist](https://carejobs.now/jobs/odyssey-house/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City and Millcreek, UT | $65,000-$75,000/yr | Dec 19 |
 | Valley Behavioral Health | [Therapist I / Adult Residential Services](https://carejobs.now/jobs/valley-behavioral-health/therapist-i-adult-residential-services?utm_source=github&utm_medium=mental-health-jobs-list) | Midvale, UT | $65021-$81286/yr | Dec 18 |
-| LifeStance Health | [Licensed Mental Health Therapist (LCSW, LMFT or CMHC) - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lcsw-lmft-or-cmhc-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Grove, Draper and 1 more, UT | $75000-106000 per year | Dec 17 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Layton and Taylorsville, UT |  | Dec 17 |
 | Volunteers Of America, Utah | [Clinical Therapist](https://carejobs.now/jobs/volunteers-of-america-utah/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $66000-$75000/yr | Dec 16 |
 | Valley Behavioral Health | [Therapist II - Independent Contractor / HSSC Riverton](https://carejobs.now/jobs/valley-behavioral-health/therapist-ii-independent-contractor-hssc-riverton?utm_source=github&utm_medium=mental-health-jobs-list) | Riverton, UT | $50-$53/hr | Dec 15 |
 | Valley Behavioral Health | [Therapist II - Independent Contractor / Highland Springs Specialty Clinic](https://carejobs.now/jobs/valley-behavioral-health/therapist-ii-independent-contractor-highland-springs-specialty-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $50-$53/hr | Dec 15 |
 | Wasatch Behavioral Health | [Therapist – American Fork Family Clinic (Full-Time)](https://carejobs.now/jobs/wasatch-behavioral-health/therapist-american-fork-family-clinic-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | American Fork, UT | $30.26-$44.47/hr | Dec 15 |
-| Wasatch Behavioral Health | [Therapist – School-Based Services (Full-Time)](https://carejobs.now/jobs/wasatch-behavioral-health/therapist-school-based-services-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, UT | $30.26-$44.47/hr | Dec 15 |
 | Davis Behavioral Health | [Mental Health Therapist - Davis County Jail (3 day FT schedule)](https://carejobs.now/jobs/davis-behavioral-health/mental-health-therapist-davis-county-jail-3-day-ft-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Farmington, UT | $77000-$90000/yr | Dec 14 |
 | Odyssey House | [Mental Health Therapist - Dual-Site](https://carejobs.now/jobs/odyssey-house/mental-health-therapist-dual-site?utm_source=github&utm_medium=mental-health-jobs-list) | Millcreek, UT | $65000-$75000/yr | Dec 11 |
 | Four Corners Community Behavioral Health | [Therapist, Full-Time](https://carejobs.now/jobs/four-corners-community-behavioral-health/therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Moab, UT | $34.93-$42.39/hr | Dec 4 |
@@ -87,11 +89,10 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 | VitalCore Health Strategies | [Substance Addiction Counselor - CAC, CAADC, CADC](https://carejobs.now/jobs/vitalcore-health-strategies/substance-addiction-counselor-cac-caadc-cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Ogden, UT |  | Oct 7 |
 | Cyti Clinics | [LMFT / LCSW / LPCC / PsyD / Remote Mental Health Therapist / Utah /](https://carejobs.now/jobs/cyti-clinics/lmft-lcsw-lpcc-psyd-remote-mental-health-therapist-utah?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $70-$95/hr | Sep 28 |
 | Stella Mental Health | [Licensed Clinical Psychotherapist -Utah - American Fork](https://carejobs.now/jobs/stella-mental-health/licensed-clinical-psychotherapist-utah-american-fork?utm_source=github&utm_medium=mental-health-jobs-list) | American Fork, UT |  | Sep 23 |
-| Stella Mental Health | [Clinical Therapist, MSW, LCSW-Murray, UT (hybrid)](https://carejobs.now/jobs/stella-mental-health/clinical-therapist-msw-lcsw-murray-ut-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Murray, UT |  | Sep 4 |
 
 ## Behavior analysts
 
-**75 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $67.00 and $94.38, with $80.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**75 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $67.00 and $94.38, with $80.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -104,7 +105,7 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | St. George and Salt Lake City, UT |  | Dec 12 |
 | Valley Behavioral Health | [Board Certified Behavior Analyst (BCBA) / IDD/ADD Services](https://carejobs.now/jobs/valley-behavioral-health/board-certified-behavior-analyst-bcba-idd-add-services?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $38.5-$48.13/hr | Dec 12 |
 | Golden Steps ABA | [Clinic Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/clinic-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Grove, UT |  | Dec 9 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $85,000-$120,000/yr | Dec 8 |
+| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Tooele and Salt Lake City, UT | $85,000-$120,000/yr | Dec 8 |
 | OOS Management (LBAPS) | [BCBA in Salt Lake City, UT, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-in-salt-lake-city-ut-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $50.00 to $84.00 per hour | Dec 2 |
 | OOS Management (LBAPS) | [Remote BCBA, Utah: New BCBAs Welcome, $40-$55/hr](https://carejobs.now/jobs/oos-management-lbaps/remote-bcba-utah-new-bcbas-welcome-40-55-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $40.00 to $55.00 per hour | Dec 2 |
 | OOS Management (LBAPS) | [BCBA Opening Across Utah, Supportive Clinical Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-opening-across-utah-supportive-clinical-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Tooele, Sandy and 1 more, UT | $50.00 to $84.00 per hour | Nov 30 |
@@ -138,49 +139,49 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**386 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.50 and $23.50, with $23.50 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**385 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.50 and $23.50, with $23.50 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [Registered Behavior Technician/RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ogden and Sandy, UT |  | Dec 16 |
-| Catalyst | [Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/catalyst/behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Farmington, UT |  | Dec 28 |
+| Catalyst | [Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/catalyst/behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Farmington, UT | $17-$21/hr | Dec 28 |
 | Beyond Core Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/beyond-core-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Willard, Vineyard and 2 more, UT | $23-$30/hr | Dec 28 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoons/Evening](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoons-evening?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City and Tooele, UT | $20-27 per hour | Dec 22 |
 | Proficio Therapy Services | [Behavior Technician (Part time)](https://carejobs.now/jobs/proficio-therapy-services/behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | South Jordan, UT | $18-$22/hr | Dec 21 |
 | Proficio Therapy Services | [Behavior Technician- Taylorsville, UT](https://carejobs.now/jobs/proficio-therapy-services/behavior-technician-taylorsville-ut?utm_source=github&utm_medium=mental-health-jobs-list) | Taylorsville, UT | $18-$22/hr | Dec 21 |
-| Acclimate ABA | [Registered Behavior Technician (RBT) Spanish Speaking](https://carejobs.now/jobs/acclimate-aba/registered-behavior-technician-rbt-spanish-speaking?utm_source=github&utm_medium=mental-health-jobs-list) | Park City and North Salt Lake, UT | $28-$32/hr | Dec 17 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, Odgen and 1 more, UT |  | Dec 15 |
 | Little Champs ABA | [Behavior Technician BT Evening Hours](https://carejobs.now/jobs/little-champs-aba/behavior-technician-bt-evening-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Saratoga Springs, UT | $22-$32/hr | Dec 10 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoons/Evenings](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoons-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, Saratoga Springs and 6 more, UT | $20-$28/hr | Dec 9 |
 | OOS Management (LBAPS) | [Behavior Technician](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $22-$25/hr | Dec 7 |
 | Aviation ABA Therapy | [Clinic Based Registered Behavior Technician (RBT) Afternoons](https://carejobs.now/jobs/aviation-aba-therapy/clinic-based-registered-behavior-technician-rbt-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $22-$29/hr | Dec 3 |
-| Little Champs ABA | [Registered Behavior Technician (RBT) Weekend Shift](https://carejobs.now/jobs/little-champs-aba/registered-behavior-technician-rbt-weekend-shift?utm_source=github&utm_medium=mental-health-jobs-list) | South Ogden, UT | $25-$32/hr | Nov 27 |
+| Greenlight ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/greenlight-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Draper, UT | $22-$31/hr | Nov 26 |
 | Little Champs ABA | [Behavior Technician Evening Hours](https://carejobs.now/jobs/little-champs-aba/behavior-technician-evening-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Park City, UT | $25-$32/hr | Nov 26 |
+| Little Champs ABA | [RBT](https://carejobs.now/jobs/little-champs-aba/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Henefer, UT | $25-$32/hr | Nov 26 |
 | OOS Management (LBAPS) | [ABA Behavior Technician in Draper, UT: W2 Pay and Paid Training](https://carejobs.now/jobs/oos-management-lbaps/aba-behavior-technician-in-draper-ut-w2-pay-and-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $22.00 to $25.00 per hour | Nov 24 |
-| OOS Management (LBAPS) | [ABA Behavior Technician in Eagle Mountain, UT: Part Time, Flexible Schedule](https://carejobs.now/jobs/oos-management-lbaps/aba-behavior-technician-in-eagle-mountain-ut-part-time-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $22.00 to $25.00 per hour | Nov 24 |
-| Greenlight ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/greenlight-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Draper, UT | $22-$31/hr | Nov 17 |
+| OOS Management (LBAPS) | [ABA Behavior Technician in Eagle Mountain, UT: We Train You](https://carejobs.now/jobs/oos-management-lbaps/aba-behavior-technician-in-eagle-mountain-ut-we-train-you?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $22.00 to $25.00 per hour | Nov 24 |
 | Aviation ABA Therapy | [Registered Behavior Technician (RBT) Afternoons](https://carejobs.now/jobs/aviation-aba-therapy/registered-behavior-technician-rbt-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | Ogden, Provo and 4 more, UT | $22-$29/hr | Nov 13 |
 | Total Care ABA - Utah | [Registered Behavior Technician (RBT) - American Fork](https://carejobs.now/jobs/total-care-aba-utah/registered-behavior-technician-rbt-american-fork?utm_source=github&utm_medium=mental-health-jobs-list) | American Fork, UT | $23-$32/hr | Nov 10 |
 | University of Utah Health | [Registered Behavior Technician](https://carejobs.now/jobs/university-of-utah-health/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT |  | Nov 4 |
 | Aviation ABA Therapy | [Clinic Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/aviation-aba-therapy/clinic-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, Salt Lake City and 1 more, UT | $22-$27/hr | Nov 2 |
 | Valley Behavioral Health | [Registered Behavior Tech / IDD/ADD Services](https://carejobs.now/jobs/valley-behavioral-health/registered-behavior-tech-idd-add-services?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City and Murray, UT | $16.5-$19/hr | Oct 31 |
-| Acclimate ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/acclimate-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Snyderville, Millcreek and 23 more, UT | $20-$32/hr | Oct 29 |
+| Acclimate ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/acclimate-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | River Heights, Fremont and 23 more, UT | $20-$32/hr | Oct 29 |
 | Acclimate ABA | [Registered Behavior Technician (RBT) Adults](https://carejobs.now/jobs/acclimate-aba/registered-behavior-technician-rbt-adults?utm_source=github&utm_medium=mental-health-jobs-list) | West Valley City, UT | $20-$32/hr | Oct 29 |
+| Acclimate ABA | [Registered Behavior Technician (RBT) Spanish Speaking](https://carejobs.now/jobs/acclimate-aba/registered-behavior-technician-rbt-spanish-speaking?utm_source=github&utm_medium=mental-health-jobs-list) | North Salt Lake, UT | $28-$32/hr | Oct 29 |
 | Avion ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/avion-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Enterprise, Ephraim and 6 more, UT | $18-$32/hr | Oct 29 |
 | Total Care ABA - Utah | [In-Home: Registered Behavior Technician (RBT) - Tooele](https://carejobs.now/jobs/total-care-aba-utah/in-home-registered-behavior-technician-rbt-tooele?utm_source=github&utm_medium=mental-health-jobs-list) | Tooele, UT | $20-$29/hr | Oct 29 |
 | Total Care ABA - Utah | [Registered Behavior Technician (RBT) - Cedar City](https://carejobs.now/jobs/total-care-aba-utah/registered-behavior-technician-rbt-cedar-city?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar City, UT | $18-$26/hr | Oct 29 |
 | Chrysalis | [Registered Behavior Technician - RBT (On the Job Training Provided)](https://carejobs.now/jobs/chrysalis/registered-behavior-technician-rbt-on-the-job-training-provided?utm_source=github&utm_medium=mental-health-jobs-list) | Ogden and St. George, UT | $15.75-$19.25/hr | Oct 29 |
 | Neurobehavioral Center for Growth | [RBT (Registered Behavior Technician) - West Jordan](https://carejobs.now/jobs/neurobehavioral-center-for-growth/rbt-registered-behavior-technician-west-jordan?utm_source=github&utm_medium=mental-health-jobs-list) | West Jordan, UT | $20-$23/hr | May 15, 2025 |
 | Neurobehavioral Center for Growth | [Evening RBT (Registered Behavioral Technician) - Logan](https://carejobs.now/jobs/neurobehavioral-center-for-growth/evening-rbt-registered-behavioral-technician-logan?utm_source=github&utm_medium=mental-health-jobs-list) | Logan, UT | $18-$22/hr | Mar 6, 2025 |
-| Neurobehavioral Center for Growth | [RBT (Registered Behavior Technician) - Ogden](https://carejobs.now/jobs/neurobehavioral-center-for-growth/rbt-registered-behavior-technician-ogden?utm_source=github&utm_medium=mental-health-jobs-list) | South Ogden, UT | $18-$26/hr | Mar 4, 2025 |
+| Neurobehavioral Center for Growth | [RBT (Registered Behavior Technician) - Ogden](https://carejobs.now/jobs/neurobehavioral-center-for-growth/rbt-registered-behavior-technician-ogden?utm_source=github&utm_medium=mental-health-jobs-list) | South Ogden, UT | $18-$23/hr | Mar 4, 2025 |
 
 ## Behavioral health technicians
 
-**33 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.25 and $20.13, with $19.19 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**33 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $19.50, with $19.13 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Odyssey House | [Behavioral Health Technician - PRN](https://carejobs.now/jobs/odyssey-house/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Midvale, UT |  | Dec 28 |
+| Odyssey House | [Behavioral Health Technician - PRN](https://carejobs.now/jobs/odyssey-house/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Midvale, UT | $18/hr | Dec 28 |
 | Valley Behavioral Health | [Client Care Technician/Psych Tech Evening / Adult Residential Services](https://carejobs.now/jobs/valley-behavioral-health/client-care-technician-psych-tech-evening-adult-residential-services?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT | $17-$21.25/hr | Dec 16 |
 | University of Utah Health | [Psychiatric Technician, Advanced](https://carejobs.now/jobs/university-of-utah-health/psychiatric-technician-advanced?utm_source=github&utm_medium=mental-health-jobs-list) | South Salt Lake, UT |  | Dec 15 |
 | Universal Health Services | [Mental Health Tech (MHT) - Day B](https://carejobs.now/jobs/universal-health-services/mental-health-tech-mht-day-b?utm_source=github&utm_medium=mental-health-jobs-list) | West Jordan, UT |  | Dec 14 |
@@ -206,7 +207,7 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 
 ## Psychologists
 
-**6 open in Utah. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Utah. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

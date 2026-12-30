@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Jacksonville, FL (2027)"
-description: "17 open social work and mental health jobs in Jacksonville, Florida, with the pay each posting states. Updated every day."
+description: "18 open social work and mental health jobs in Jacksonville, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Jacksonville, FL (2027)
 
-**17 open social work and mental health jobs in Jacksonville, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Florida: [social workers](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open social work and mental health jobs in Jacksonville, FL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Florida: [social workers](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Florida](../states/florida.md) · [All social work and mental health jobs](../README.md)
 
@@ -15,6 +15,7 @@ description: "17 open social work and mental health jobs in Jacksonville, Florid
 |---|---|---|---|
 | Mayo Clinic | [Social Worker-Clinical](https://carejobs.now/jobs/mayo-clinic/social-worker-clinical?utm_source=github&utm_medium=mental-health-jobs-list) | $71510.4-$107390.4/yr | Oct 13 |
 | Ascension | [Social Worker Maternal Health](https://carejobs.now/jobs/ascension/social-worker-maternal-health?utm_source=github&utm_medium=mental-health-jobs-list) | $52117-$76221.11/yr | Sep 28 |
+| Applied ABC | [Registered Behavior Technician Jacksonville](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-jacksonville?utm_source=github&utm_medium=mental-health-jobs-list) | $24-$27/hr | Dec 29 |
 | Reaching Milestones | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/reaching-milestones/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$25/hr | Dec 28 |
 | Sevita | [Board Certified Behavior Analyst BCBA](https://carejobs.now/jobs/sevita/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | Gaggle | [Remote Mental Health Therapist - Florida](https://carejobs.now/jobs/gaggle/remote-mental-health-therapist-florida?utm_source=github&utm_medium=mental-health-jobs-list) | $50+ / hour | Dec 22 |

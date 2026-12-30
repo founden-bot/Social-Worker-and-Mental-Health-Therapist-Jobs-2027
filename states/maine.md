@@ -1,28 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Maine (2027)"
-description: "95 open social work and mental health jobs in Maine, at Northern Light Health, LifeStance Health, Aroostook Mental Health Services and others, with the pay each posting states. Updated every day."
+description: "97 open social work and mental health jobs in Maine, at Northern Light Health, LifeStance Health, Aroostook Mental Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Maine (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bangor](../cities/bangor-me.md) (15), [Portland](../cities/portland-me.md) (14), [South Portland](../cities/south-portland-me.md) (8), [Augusta](../cities/augusta-me.md) (6)
 
-Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#mental-health-therapists) (45), [Behavioral health technicians](#behavioral-health-technicians) (12), [Psychologists](#psychologists) (10)
+Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#mental-health-therapists) (45), [Behavioral health technicians](#behavioral-health-technicians) (13), [Psychologists](#psychologists) (10)
 
 ## Social workers
 
-**28 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.56 and $35.00, with $32.00 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**29 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.57 and $38.49, with $33.00 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME |  | Dec 23 |
 | Elara Caring | [Medical Social Worker (MSW) PRN](https://carejobs.now/jobs/elara-caring/medical-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | South Portland, ME |  | Nov 18 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $60-$85/hour | Dec 29 |
 | Northern Light Health | [Psych Clin I- IP/LMSW-CC](https://carejobs.now/jobs/northern-light-health/psych-clin-i-ip-lmsw-cc?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $24.53-$37.65/hr | Dec 22 |
 | Maine Veterans Homes | [Licensed Social Worker (LSW)](https://carejobs.now/jobs/maine-veterans-homes/licensed-social-worker-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, ME | $28.61-$34.5/hr | Dec 21 |
 | Northern Light Health | [Psych Clin I- School/LMSW-CC](https://carejobs.now/jobs/northern-light-health/psych-clin-i-school-lmsw-cc?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $29 - $34.22/hour | Dec 21 |
@@ -49,11 +50,12 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**45 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.50 and $56.50, with $33.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**45 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.50 and $56.50, with $35.21 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aroostook Mental Health Services | [Therapist - Part Time](https://carejobs.now/jobs/aroostook-mental-health-services/therapist-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Houlton, ME | $26.94-$34.54/hr | Dec 22 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $60-$85/hour | Dec 29 |
 | Aroostook Mental Health Services | [HCT Therapist](https://carejobs.now/jobs/aroostook-mental-health-services/hct-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Madawaska, ME | $56025-$71839/yr | Dec 22 |
 | MaineGeneral Health | [Integrated Behavioral Health Counselor (LCSW or LCPC)](https://carejobs.now/jobs/mainegeneral-health/integrated-behavioral-health-counselor-lcsw-or-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Waterville, ME |  | Dec 22 |
 | Aroostook Mental Health Services | [Substance Use Disorder Counselor](https://carejobs.now/jobs/aroostook-mental-health-services/substance-use-disorder-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Marshfield, ME | $39002-$51142/yr | Dec 21 |
@@ -62,6 +64,7 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Sevita | [Therapeutic Counselor](https://carejobs.now/jobs/sevita/therapeutic-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lewiston and Standish, ME |  | Dec 16 |
 | Acadia Healthcare | [Substance Use Counselor - Hybrid OR Remote](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Rumford, Bangor and 2 more, ME | $22.83-$32.50/hr | Dec 16 |
 | Acadia Healthcare | [Substance Use Counselor - Hybrid OR Remote - $3,000 Sign On Bonus](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Calais, ME | $22.83 - $28.41/hr | Dec 16 |
+| Aroostook Mental Health Services | [Therapist](https://carejobs.now/jobs/aroostook-mental-health-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Ellsworth, Madawaska and 1 more, ME | $56,012-$71,839/yr | Dec 9 |
 | BrightSpring Health Services | [Licensed Professional Counselor](https://carejobs.now/jobs/brightspring-health-services/licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, ME |  | Dec 4 |
 | Wellpath | [Substance Abuse Counselor](https://carejobs.now/jobs/wellpath/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Windham, ME |  | Dec 4 |
 | Groups Recover Together | [Substance Abuse Counselor](https://carejobs.now/jobs/groups-recover-together/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Brunswick, ME | $62,245 - $72,628/year | Dec 1 |
@@ -72,18 +75,16 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LCPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Maine |  | Nov 4 |
 | Clarvida | [Clinician / Counselor (LMSW-cc, LCSW, LCPC-c, LCPC, LMFT)](https://carejobs.now/jobs/clarvida/clinician-counselor-lmsw-cc-lcsw-lcpc-c-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Rockland and Augusta, ME | $68,000 - $101,500/year | Nov 2 |
 | Milestone Recovery | [Lead Counselor, Detox - LADC, CCS ($5000 Sign-on)](https://carejobs.now/jobs/milestone-recovery/lead-counselor-detox-ladc-ccs-5000-sign-on?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME | $29-$32/hr | Oct 23 |
+| Alternative Wellness Services | [Outpatient Therapist (LCSW / LCPC / Conditional) – Hybrid Flexibility & Innovative Care](https://carejobs.now/jobs/alternative-wellness-services/outpatient-therapist-lcsw-lcpc-conditional-hybrid-flexibility-innovative-care?utm_source=github&utm_medium=mental-health-jobs-list) | Biddeford, ME |  | Oct 20 |
+| UCP of Maine | [(FT) School Based RSU 19 Behavioral Health Outpatient Clinician - Children & Adult Services](https://carejobs.now/jobs/ucp-of-maine/ft-school-based-rsu-19-behavioral-health-outpatient-clinician-children-adult-services?utm_source=github&utm_medium=mental-health-jobs-list) | Newport/Bangor, ME | $50000/yr | Oct 20 |
 | BrightSpring Health Services | [LPC / Licensed Professional Counselor (PRN)](https://carejobs.now/jobs/brightspring-health-services/lpc-licensed-professional-counselor-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Rockland, ME | $30.00 - $36.00 / Hour | Oct 19 |
 | Thriveworks | [Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME |  | Oct 19 |
 | Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME |  | Oct 19 |
-| Alternative Wellness Services | [Outpatient Therapist (LCSW / LCPC / Conditional) – Hybrid Flexibility & Innovative Care](https://carejobs.now/jobs/alternative-wellness-services/outpatient-therapist-lcsw-lcpc-conditional-hybrid-flexibility-innovative-care?utm_source=github&utm_medium=mental-health-jobs-list) | Biddeford, ME |  | Oct 15 |
 | Clarvida | [Clinician / Counselor (LCSW, LCPC, LMFT)](https://carejobs.now/jobs/clarvida/clinician-counselor-lcsw-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Portland and Bangor, ME | $68,000 - $101,500/year | Oct 2 |
-| UCP of Maine | [(FT) School Based RSU 19 Behavioral Health Outpatient Clinician - Children & Adult Services](https://carejobs.now/jobs/ucp-of-maine/ft-school-based-rsu-19-behavioral-health-outpatient-clinician-children-adult-services?utm_source=github&utm_medium=mental-health-jobs-list) | Newport/Bangor, ME | $50000/yr | Sep 24 |
 | MaineGeneral Health | [Counselor II (LCSW) - Elmwood Primary Care](https://carejobs.now/jobs/mainegeneral-health/counselor-ii-lcsw-elmwood-primary-care?utm_source=github&utm_medium=mental-health-jobs-list) | Waterville, ME |  | Aug 28 |
 | Northern Light Health | [Psych Clin II- IP/LCPC](https://carejobs.now/jobs/northern-light-health/psych-clin-ii-ip-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $24.53 - $37.65/hour | Aug 28 |
 | Northern Light Health | [Counselor/LCSW](https://carejobs.now/jobs/northern-light-health/counselor-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $56,139.20 - $86,153.60/year | Jul 28 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $43 to $70 per hour | Jul 2 |
 | Talkiatry | [Remote Therapist - Maine](https://carejobs.now/jobs/talkiatry/remote-therapist-maine?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME |  | Mar 20 |
 | KidsPeace Childrens Hospital | [Therapist - Orono Campus](https://carejobs.now/jobs/kidspeace-childrens-hospital/therapist-orono-campus?utm_source=github&utm_medium=mental-health-jobs-list) | Orono, ME |  | Jan 16, 2026 |
 | KidsPeace Childrens Hospital | [Therapist - Lisbon Falls](https://carejobs.now/jobs/kidspeace-childrens-hospital/therapist-lisbon-falls?utm_source=github&utm_medium=mental-health-jobs-list) | Lisbon Falls, ME |  | Dec 17, 2025 |
@@ -92,7 +93,7 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**12 open in Maine. Updated Dec 29, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**13 open in Maine. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -104,12 +105,13 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Cross Country Healthcare | [Travel Mental Health Technician - Behavioral Health - Bangor, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-mental-health-technician-behavioral-health-bangor-me?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $1229/wk | Nov 25 |
 | Aroostook Mental Health Services | [Residential Counselor](https://carejobs.now/jobs/aroostook-mental-health-services/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Presque Isle, ME | $37866-$45439/yr | Nov 25 |
 | Northern Light Health | [Psychiatric Technician - Float Pool](https://carejobs.now/jobs/northern-light-health/psychiatric-technician-float-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $18.50 - $22.10/hour | Nov 12 |
+| Aroostook Mental Health Services | [Residential Counselor Skyhaven](https://carejobs.now/jobs/aroostook-mental-health-services/residential-counselor-skyhaven?utm_source=github&utm_medium=mental-health-jobs-list) | Preque Isle, ME | $36763-$44116/yr | Nov 5 |
 | Alternative Wellness Services | [Behavioral Health Technician (MHRT) - Entry Level - FT+PT- FREE HEALTH INSURNACE](https://carejobs.now/jobs/alternative-wellness-services/behavioral-health-technician-mhrt-entry-level-ft-pt-free-health-insurnace?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME | $18-$23/hr | Oct 15 |
 | Elwyn | [Mental Health Assistant](https://carejobs.now/jobs/elwyn/mental-health-assistant?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME |  | Aug 31 |
 
 ## Psychologists
 
-**10 open in Maine. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open in Maine. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -1,28 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Vermont (2027)"
-description: "64 open social work and mental health jobs in Vermont, at Brattleboro Retreat, Rutland Regional Medical Center, BetterHelp and others, with the pay each posting states. Updated every day."
+description: "66 open social work and mental health jobs in Vermont, at Brattleboro Retreat, BetterHelp, Rutland Regional Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Vermont (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Burlington](../cities/burlington-vt.md) (10), [Brattleboro](../cities/brattleboro-vt.md) (7), [Rutland](../cities/rutland-vt.md) (6), [Bennington](../cities/bennington-vt.md) (5)
 
-Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#mental-health-therapists) (26), [Registered behavior technicians](#registered-behavior-technicians) (7), [Behavioral health technicians](#behavioral-health-technicians) (17)
+Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#mental-health-therapists) (27), [Registered behavior technicians](#registered-behavior-technicians) (7), [Behavioral health technicians](#behavioral-health-technicians) (17)
 
 ## Social workers
 
-**14 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.12 and $42.34, with $40.74 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.50 and $43.45, with $41.98 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Community Health Centers of Burlington | [Licensed Clinical Social Worker, MHC](https://carejobs.now/jobs/community-health-centers-of-burlington/licensed-clinical-social-worker-mhc?utm_source=github&utm_medium=mental-health-jobs-list) | Winooski, VT | $69160-$88628.8/yr | Nov 5 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bennington, Burlington and 1 more, VT |  | Oct 29 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Vermont | $60-$85/hour | Dec 29 |
 | Allaire Health Services | [Social Worker](https://carejobs.now/jobs/allaire-health-services/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bennington, VT |  | Dec 22 |
 | Elderwood | [Social Worker](https://carejobs.now/jobs/elderwood/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Burlington, VT | $20.50-$30.68/hr | Dec 10 |
 | BAYADA Home Health Care | [Medical Social Worker, Home Health](https://carejobs.now/jobs/bayada/medical-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Montpelier, VT |  | Nov 27 |
@@ -37,10 +38,12 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**26 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.25 and $53.78, with $43.45 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
+**27 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.50 and $56.50, with $45.59 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Vermont | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Vermont | $60-$85/hour | Dec 29 |
 | BAART Programs | [Substance Use Counselor](https://carejobs.now/jobs/baart-programs/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | St. Albans, VT |  | Dec 22 |
 | Acadia Healthcare | [Substance Use Counselor - Hybrid OR Remote](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Brattleboro, VT | $22.83-$32.50/hr | Dec 16 |
 | Senior Care Therapy | [Mental Health Therapist (LCMHC)](https://carejobs.now/jobs/senior-care-therapy/mental-health-therapist-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Rutland, Colchester and 1 more, VT | $70000-$90000/yr | Dec 3 |
@@ -55,8 +58,6 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 | Brattleboro Retreat | [Child and Adolescent Therapist Outpatient](https://carejobs.now/jobs/brattleboro-retreat/child-and-adolescent-therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Brattleboro, VT | $35.17-$56.01/hr | Sep 11 |
 | Planned Parenthood of Northern New England | [Integrated Mental Health Clinician (LICSW/LMHC)](https://carejobs.now/jobs/planned-parenthood-of-northern-new-england/integrated-mental-health-clinician-licsw-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | White River Junction, VT | $36.67/ hr | Aug 4 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Vermont | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Vermont | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Vermont | $43 to $70 per hour | Jul 2 |
 | Southwestern Vermont Health Care | [Blueprint CHT/SPOKE Therapist](https://carejobs.now/jobs/southwestern-vermont-health-care/blueprint-cht-spoke-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bennington, VT | $34-$36/hr | Jun 18 |
 | BAART Programs | [Substance Use Counselor/Clinician](https://carejobs.now/jobs/baart-programs/substance-use-counselor-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Newport and Berlin, VT | $23.73-$28/hr | May 15 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - South Burlington, VT](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-south-burlington-vt?utm_source=github&utm_medium=mental-health-jobs-list) | South Burlington, VT |  | Apr 13 |
@@ -67,7 +68,7 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**7 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.71 and $23.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.71 and $23.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -81,7 +82,7 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**17 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.53 and $27.37, with $27.37 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
+**17 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.53 and $27.37, with $27.37 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/vermont?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

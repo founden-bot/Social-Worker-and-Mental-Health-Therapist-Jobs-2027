@@ -1,21 +1,23 @@
 ---
 title: "SUD Counselor Jobs (2027)"
-description: "114 open jobs whose title says SUD counselor, with the place and the pay each posting states. Updated every day."
+description: "108 open jobs whose title says SUD counselor, with the place and the pay each posting states. Updated every day."
 ---
 
 # SUD Counselor Jobs (2027)
 
-**114 open jobs on this list whose title names this work, in 43 states and Washington, DC. Updated Dec 29, 2026.**
+**108 open jobs on this list whose title names this work, in 43 states and Washington, DC. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [SUD counselor jobs, all of them with filters](https://carejobs.now/occupations/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) · [All social work and mental health jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Merakey | [Substance Abuse Specialist - CIT - LAC - CAC - LMSW - PLPC](https://carejobs.now/jobs/merakey/substance-abuse-specialist-cit-lac-cac-lmsw-plpc?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria and Shreveport, LA | $25/hour | Dec 30 |
+| Turn Behavioral Health Services | [SUD Counselor](https://carejobs.now/jobs/turn-behavioral-health-services/sud-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Chula Vista, Oceanside and 2 more, CA | $28-$31/hr | Dec 29 |
 | Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix and Mesa, AZ |  | Dec 28 |
 | Community Medical Services | [Substance Abuse Counselor- $1500 Sign-On Bonus](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor-1500-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney, TX |  | Dec 28 |
-| The Jewish Board | [Substance Abuse Disorder Counselor- Outpatient Substance Use Disorder Clinic](https://carejobs.now/jobs/the-jewish-board/substance-abuse-disorder-counselor-outpatient-substance-use-disorder-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn, NY |  | Dec 28 |
+| The Jewish Board | [Substance Abuse Disorder Counselor- Outpatient Substance Use Disorder Clinic](https://carejobs.now/jobs/the-jewish-board/substance-abuse-disorder-counselor-outpatient-substance-use-disorder-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn, NY | $78000/yr | Dec 28 |
 | Avenues Recovery | [Licensed Addictions Therapist](https://carejobs.now/jobs/avenues-recovery/licensed-addictions-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 25 |
 | Avenues Recovery | [Substance Abuse Counselor](https://carejobs.now/jobs/avenues-recovery/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Keene and Dublin, NH |  | Dec 25 |
 | Avenues Recovery | [Substance Abuse Counselor - Residential Treatment](https://carejobs.now/jobs/avenues-recovery/substance-abuse-counselor-residential-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN |  | Dec 25 |
@@ -28,7 +30,6 @@ description: "114 open jobs whose title says SUD counselor, with the place and t
 | BAART Programs | [Substance Use Counselor](https://carejobs.now/jobs/baart-programs/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 22 |
 | Crossroads Treatment Centers | [Substance Abuse Counselor- Fayetteville/Tullahoma, TN (OBOT)$5000.00 Sign-on bonus](https://carejobs.now/jobs/crossroads-treatment-centers/substance-abuse-counselor-fayetteville-tullahoma-tn-obot-5000-00-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Tullahoma and Fayetteville, TN |  | Dec 22 |
 | Gaudenzia | [Addictions Counselor - Sharon Outpatient](https://carejobs.now/jobs/gaudenzia/addictions-counselor-sharon-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Sharon, PA |  | Dec 22 |
-| Northwell Health | [Asst. Counselor- BS or CASAC (SOH)](https://carejobs.now/jobs/northwell-health/asst-counselor-bs-or-casac-soh?utm_source=github&utm_medium=mental-health-jobs-list) | Amityville, NY | $31.99/hr | Dec 22 |
 | Professional Care Medical Practice | [Alcohol and Substance Abuse Counselor](https://carejobs.now/jobs/professional-care-medical-practice/alcohol-and-substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Jamesville and Syracuse, NY | $24-$28/hr | Dec 22 |
 | Aroostook Mental Health Services | [Substance Use Disorder Counselor](https://carejobs.now/jobs/aroostook-mental-health-services/substance-use-disorder-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Marshfield, ME | $39002-$51142/yr | Dec 21 |
 | Catholic Charities Family and Community Services | [Substance Use Counselor](https://carejobs.now/jobs/catholic-charities-family-and-community-services/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, NY | $24.5-$26/hr | Dec 21 |
@@ -46,10 +47,8 @@ description: "114 open jobs whose title says SUD counselor, with the place and t
 | The IMA Group | [Credentialed Alcoholism & Substance Abuse Counselor - CASAC in Jamestown, NY Government Services](https://carejobs.now/jobs/the-ima-group/credentialed-alcoholism-substance-abuse-counselor-casac-in-jamestown-ny-government?utm_source=github&utm_medium=mental-health-jobs-list) | Jamestown, NY | $28-$30/hour | Dec 18 |
 | Acadia Healthcare | [Lead Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/lead-substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke and Cedar Bluff, VA | $32-$36.50/hr | Dec 17 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Pace, FL |  | Dec 17 |
-| Catholic Health (Buffalo) | [Addictions Counselor II MSMH](https://carejobs.now/jobs/catholic-health-buffalo/addictions-counselor-ii-msmh?utm_source=github&utm_medium=mental-health-jobs-list) | Lewiston, NY |  | Dec 17 |
 | Dixon Social Interactive Services | [Qualified Professional CADC - Kinston, NC](https://carejobs.now/jobs/dixon-social-interactive-services/qualified-professional-cadc-kinston-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Kinston, NC | $20-$26/hr | Dec 17 |
 | KVC Health Systems | [KSTEP Mental Health Therapist / Substance Abuse Counselor](https://carejobs.now/jobs/kvc-health-systems/kstep-mental-health-therapist-substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Frankfort and Morehead, KY | $54000-$66000/yr | Dec 17 |
-| The Second Wind | [CASAC/CASAC-T Counselor at Park Inn Home for Adults](https://carejobs.now/jobs/the-second-wind/casac-casac-t-counselor-at-park-inn-home-for-adults?utm_source=github&utm_medium=mental-health-jobs-list) | Queens, NY | $60000-$100000/yr | Dec 17 |
 | Vera French Community Mental Health Center | [Assertive Community Treatment Certified Substance Abuse Counselor - Davenport, IA](https://carejobs.now/jobs/vera-french-community-mental-health-center/assertive-community-treatment-certified-substance-abuse-counselor-davenport-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Davenport, IA |  | Dec 17 |
 | Acadia Healthcare | [Substance Use Counselor - Hybrid OR Remote](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Rumford, Bangor and 2 more, ME | $22.83-$32.50/hr | Dec 16 |
 | Acadia Healthcare | [Substance Use Counselor - Hybrid OR Remote - $3,000 Sign On Bonus](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-hybrid-or-remote-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Calais, ME | $22.83 - $28.41/hr | Dec 16 |
@@ -82,14 +81,12 @@ description: "114 open jobs whose title says SUD counselor, with the place and t
 | Integrated Care for Greater Health | [CADC](https://carejobs.now/jobs/integrated-care-for-greater-health/cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Hickory, NC |  | Dec 9 |
 | Acadia Healthcare | [Substance Use Counselor- TCADC, CADC](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-tcadc-cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Shelbyville, KY |  | Dec 8 |
 | Arch Recovery Group | [Substance Use Counselor Master's Level Residential Treatment, License-Eligible Welcome](https://carejobs.now/jobs/arch-recovery-group/substance-use-counselor-master-s-level-residential-treatment-license-eligible-welcome?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Clare, WV | $28-$30/hr | Dec 8 |
-| Merakey | [Substance Abuse Specialist - CIT - CAC - LAC - LMSW - PLPC](https://carejobs.now/jobs/merakey/substance-abuse-specialist-cit-cac-lac-lmsw-plpc?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Charles, LA | $22/hour | Dec 7 |
 | Winnebago Comprehensive Healthcare System | [Community Adult Substance Abuse Counselor I](https://carejobs.now/jobs/winnebago-comprehensive-healthcare-system/community-adult-substance-abuse-counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | Winnebago, NE |  | Dec 7 |
 | Acadia Healthcare | [Substance Use Counselor - CADC](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Council Bluffs and Cedar Rapids, IA |  | Dec 4 |
 | Northstar Behavioral Health Network | [Licensed Alcohol and Drug Counselor Outpatient](https://carejobs.now/jobs/northstar-behavioral-health-network/licensed-alcohol-and-drug-counselor-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Maplewood and St. Cloud, MN | $65000-$70000/yr | Dec 4 |
 | Wellpath | [Substance Abuse Counselor](https://carejobs.now/jobs/wellpath/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Windham, ME |  | Dec 4 |
 | Crossroads Treatment Centers | [Substance Abuse Counselor - Louisville, KY (OTP)](https://carejobs.now/jobs/crossroads-treatment-centers/substance-abuse-counselor-louisville-ky-otp?utm_source=github&utm_medium=mental-health-jobs-list) | Jeffersontown, KY |  | Dec 2 |
 | Groups Recover Together | [Substance Abuse Counselor](https://carejobs.now/jobs/groups-recover-together/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Brunswick, ME | $62,245 - $72,628/year | Dec 1 |
-| Community Medical Services | [$1000 Sign-On Bonus - Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/1000-sign-on-bonus-substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Nov 30 |
 | Crossroads Treatment Centers | [Substance Abuse Counselor - Newport, TN (OBOT)$5000.00 sign-on bonus](https://carejobs.now/jobs/crossroads-treatment-centers/substance-abuse-counselor-newport-tn-obot-5000-00-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Newport, Oak Ridge and 2 more, TN |  | Nov 27 |
 | Mayo Clinic | [Licensed Alcohol and Drug Counselor I - Fountain Centers](https://carejobs.now/jobs/mayo-clinic/licensed-alcohol-and-drug-counselor-i-fountain-centers?utm_source=github&utm_medium=mental-health-jobs-list) | Albert Lea, MN | $27.99-$41.98/hr | Nov 24 |
 | Ascension Recovery Services | [SUD Counselor](https://carejobs.now/jobs/ascension-recovery-services/sud-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Hill, IA |  | Nov 23 |
@@ -104,14 +101,11 @@ description: "114 open jobs whose title says SUD counselor, with the place and t
 | Progress Valley | [Float Counselor (ADC-t or LADC)](https://carejobs.now/jobs/progress-valley/float-counselor-adc-t-or-ladc?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN | $64000-$75000/yr | Nov 10 |
 | Community Medical Services | [Licensed Addiction Counselor or LAC](https://carejobs.now/jobs/community-medical-services/licensed-addiction-counselor-or-lac?utm_source=github&utm_medium=mental-health-jobs-list) | Minot and Fargo, ND | $29-$40/hr | Nov 9 |
 | Mayo Clinic | [Licensed Alcohol and Drug Counselor I](https://carejobs.now/jobs/mayo-clinic/licensed-alcohol-and-drug-counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | Fairmont, MN | $27.99-$41.98/hr | Nov 9 |
-| Canvas Health | [Substance Use Counselor](https://carejobs.now/jobs/canvas-health/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | North Branch, MN | $69005.07-$79900.61/yr | Nov 6 |
-| Hazelden Betty Ford Foundation | [On-call (Float) Substance Use Disorder Counselor](https://carejobs.now/jobs/hazelden-betty-ford-foundation/on-call-float-substance-use-disorder-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $32.54 - $43.39 /Hr | Nov 6 |
 | Hillcrest Children Center | [Certified Addiction Counselor II (CAC II)](https://carejobs.now/jobs/hillcrest-children-center/certified-addiction-counselor-ii-cac-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $65k - $75k/year | Nov 6 |
 | Savoy Medical Management Group | [Addiction Counselor - PRN](https://carejobs.now/jobs/savoy-medical-management-group/addiction-counselor-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Mamou, LA |  | Nov 6 |
 | Milestone Recovery | [Lead Counselor, Detox - LADC, CCS ($5000 Sign-on)](https://carejobs.now/jobs/milestone-recovery/lead-counselor-detox-ladc-ccs-5000-sign-on?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME | $29-$32/hr | Oct 23 |
 | Sanford Health | [Licensed Addiction Counselor](https://carejobs.now/jobs/sanford-health/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Fargo, ND | $21.50 - $34.50/hour | Oct 23 |
 | St Judes | [Licensed Alcohol and Drug Counselor -Contract](https://carejobs.now/jobs/st-judes/licensed-alcohol-and-drug-counselor-contract?utm_source=github&utm_medium=mental-health-jobs-list) | Boulder City, NV |  | Oct 20 |
-| Brightli | [Substance Use Disorder Counselor](https://carejobs.now/jobs/brightli/substance-use-disorder-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, KS |  | Oct 19 |
 | Community Medical Services | [Chemical Dependency Counselor OR CDC](https://carejobs.now/jobs/community-medical-services/chemical-dependency-counselor-or-cdc?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK |  | Oct 19 |
 | BAART Programs | [Substance Use Disorder Counselor](https://carejobs.now/jobs/baart-programs/substance-use-disorder-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Salt Lake City, UT |  | Oct 16 |
 | Community Bridges | [Certified Addiction Counselor](https://carejobs.now/jobs/community-bridges/certified-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $25.00 /HR | Oct 16 |

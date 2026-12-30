@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Salem, OR (2027)"
-description: "9 open social work and mental health jobs in Salem, Oregon, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in Salem, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Salem, OR (2027)
 
-**9 open social work and mental health jobs in Salem, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oregon: [social workers](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in Salem, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [social workers](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All social work and mental health jobs](../README.md)
 
@@ -17,6 +17,8 @@ description: "9 open social work and mental health jobs in Salem, Oregon, with t
 | UnitedHealth Group | [Licensed Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 11 |
 | Sunrise ABA | [Behavior Technician (RBT)](https://carejobs.now/jobs/sunrise-aba/behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $19.50-$31/hr | Dec 28 |
 | Salem Health | [Behavioral Health Clinician](https://carejobs.now/jobs/salem-health/behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
+| UnitedHealth Group | [Licensed Medical Social Worker - Part-time](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $59,760 - $89,640/year | Dec 17 |
+| Mission Healthcare | [Medical Social Worker / MSW (Hospice)](https://carejobs.now/jobs/mission-healthcare/medical-social-worker-msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Step Forward ABA | [Behavior Technician (ABA) - Salem](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-salem?utm_source=github&utm_medium=mental-health-jobs-list) | $23.00-$27.00 per hour | Nov 17 |
 | OOS Management (LBAPS) | [BCBA Across Oregon, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-oregon-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $55.00 to $84.00 per hour | Oct 29 |
 | OOS Management (LBAPS) | [BCBA Across Oregon: Big Impact, Real Support / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-oregon-big-impact-real-support-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | up to $84.00 per hour | Oct 29 |

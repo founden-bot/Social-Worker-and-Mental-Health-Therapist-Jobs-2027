@@ -1,28 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Nebraska (2027)"
-description: "138 open social work and mental health jobs in Nebraska, at Boys Town, Bryan Health, Nebraska Medicine and others, with the pay each posting states. Updated every day."
+description: "140 open social work and mental health jobs in Nebraska, at Boys Town, Bryan Health, Nebraska Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Nebraska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (61), [Lincoln](../cities/lincoln-ne.md) (22), [Grand Island](../cities/grand-island-ne.md) (5)
+By city: [Omaha](../cities/omaha-ne.md) (62), [Lincoln](../cities/lincoln-ne.md) (21)
 
-Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#mental-health-therapists) (53), [Behavior analysts](#behavior-analysts) (15), [Registered behavior technicians](#registered-behavior-technicians) (27), [Behavioral health technicians](#behavioral-health-technicians) (8), [Psychologists](#psychologists) (9)
+Jump to: [Social workers](#social-workers) (27), [Mental health therapists](#mental-health-therapists) (55), [Behavior analysts](#behavior-analysts) (16), [Registered behavior technicians](#registered-behavior-technicians) (26), [Behavioral health technicians](#behavioral-health-technicians) (7), [Psychologists](#psychologists) (9)
 
 ## Social workers
 
-**26 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.21 and $44.53, with $37.92 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
+**27 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.57 and $56.48, with $44.53 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Children's Nebraska | [Medical Social Worker](https://carejobs.now/jobs/childrens-nebraska/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 8 |
 | UnitedHealth Group | [Part-Time Medical Social Work - Hospice (York, NE)](https://carejobs.now/jobs/unitedhealth-group/part-time-medical-social-work-hospice-york-ne?utm_source=github&utm_medium=mental-health-jobs-list) | York, NE | $59,760 - $89,640/year | Nov 19 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $60-$85/hour | Dec 29 |
 | Care Initiatives | [Hospice Social Worker II - PRN](https://carejobs.now/jobs/care-initiatives/hospice-social-worker-ii-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 21 |
 | Immanuel | [Hospice Social Worker (Bereavement Coordinator)](https://carejobs.now/jobs/immanuel/hospice-social-worker-bereavement-coordinator?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 16 |
 | CommonSpirit Health | [Social Worker](https://carejobs.now/jobs/commonspirit-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha and Grand Island, NE | $24.27-$78.01/hr | Dec 15 |
@@ -50,20 +51,23 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**53 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.50 and $56.50, with $40.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
+**55 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $26.70 and $56.50, with $39.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northpoint Recovery | [Inpatient Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/inpatient-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $27-$45/hr | Dec 29 |
+| Northpoint Recovery | [Adolescent Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/adolescent-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE | $28-$45/hr | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $60-$85/hour | Dec 29 |
 | Children's Nebraska | [Outpatient Mental Health Therapist-LIMHP / BH-Outpatient](https://carejobs.now/jobs/childrens-nebraska/outpatient-mental-health-therapist-limhp-bh-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 23 |
 | UnitedHealth Group | [Licensed Mental Health Therapist](https://carejobs.now/jobs/unitedhealth-group/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Fremont, NE | $69,100 - $103,800/year | Dec 23 |
 | BAART Programs | [Substance Use Counselor](https://carejobs.now/jobs/baart-programs/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 22 |
 | Nebraska Medicine | [Nutrition Therapist - Casual](https://carejobs.now/jobs/nebraska-medicine/nutrition-therapist-casual?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 10 |
 | Winnebago Comprehensive Healthcare System | [Community Adult Substance Abuse Counselor I](https://carejobs.now/jobs/winnebago-comprehensive-healthcare-system/community-adult-substance-abuse-counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | Winnebago, NE |  | Dec 7 |
-| Northpoint Recovery | [Adolescent Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/adolescent-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE | $32-$45/hr | Dec 4 |
 | Children's Nebraska | [Mental Health Therapist - LIMHP / LMFT](https://carejobs.now/jobs/childrens-nebraska/mental-health-therapist-limhp-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 4 |
 | Behavioral Health Specialists | [Residential Therapist](https://carejobs.now/jobs/behavioral-health-specialists/residential-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, NE |  | Dec 3 |
 | Children's Nebraska | [Mental Health Therapist-LMHPCrisis Assessment - Part Time Nights](https://carejobs.now/jobs/childrens-nebraska/mental-health-therapist-lmhpcrisis-assessment-part-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 3 |
-| Blue Gems ABA | [Behavioral Therapist• No Experience Required / Paid RBT Training](https://carejobs.now/jobs/blue-gems-aba/behavioral-therapist-no-experience-required-paid-rbt-training?utm_source=github&utm_medium=mental-health-jobs-list) | Kearney, Wayne and 8 more, NE | $20-$28/hr | Dec 3 |
+| Blue Gems ABA | [Behavioral Therapist• No Experience Required / Paid RBT Training](https://carejobs.now/jobs/blue-gems-aba/behavioral-therapist-no-experience-required-paid-rbt-training?utm_source=github&utm_medium=mental-health-jobs-list) | Wayne, David City and 7 more, NE | $20-$28/hr | Dec 3 |
 | Valley County Health System | [Mental Health Therapist](https://carejobs.now/jobs/valley-county-health-system/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Ord, NE |  | Nov 30 |
 | Regional West Health Services | [Clinical Therapist](https://carejobs.now/jobs/regional-west-health-services/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsbluff, NE |  | Nov 25 |
 | UnitedHealth Group | [Dual License Therapist](https://carejobs.now/jobs/unitedhealth-group/dual-license-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $69,100 - $103,800/year | Nov 25 |
@@ -74,8 +78,8 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LIMHP)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-limhp?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska |  | Nov 4 |
 | Universal Health Services | [Licensed Therapist (LIHMP)](https://carejobs.now/jobs/universal-health-services/licensed-therapist-lihmp?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Nov 2 |
 | Homeside Rehab | [Licensed Mental Health Counselor (LMHC / LCSW / LPC) – Teletherapy](https://carejobs.now/jobs/homeside-rehab/licensed-mental-health-counselor-lmhc-lcsw-lpc-teletherapy?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $60/hr | Oct 29 |
-| Guardian Light Family Services | [Family Preservation Therapist](https://carejobs.now/jobs/guardian-light-family-services/family-preservation-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Beatrice, Kearney and 5 more, NE | $40-$60/hr | Oct 19 |
-| Guardian Light Family Services | [Family Preservation Therapist GLFS](https://carejobs.now/jobs/guardian-light-family-services/family-preservation-therapist-glfs?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne County, York and 6 more, NE | $40-$60/hr | Oct 19 |
+| Guardian Light Family Services | [Family Preservation Therapist](https://carejobs.now/jobs/guardian-light-family-services/family-preservation-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, Beatrice and 5 more, NE | $40-$60/hr | Oct 19 |
+| Guardian Light Family Services | [Family Preservation Therapist GLFS](https://carejobs.now/jobs/guardian-light-family-services/family-preservation-therapist-glfs?utm_source=github&utm_medium=mental-health-jobs-list) | Holt County, Cheyenne County and 6 more, NE | $40-$60/hr | Oct 19 |
 | CommonSpirit Health | [Mental Health Therapist Remote](https://carejobs.now/jobs/commonspirit-health/mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $39.43-$43.58/hr | Oct 16 |
 | CommonSpirit Health | [Therapist Inpatient](https://carejobs.now/jobs/commonspirit-health/therapist-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $27.97-$41.6/hr | Oct 15 |
 | Boys Town | [PRTF Therapist](https://carejobs.now/jobs/boys-town/prtf-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Oct 2 |
@@ -91,19 +95,17 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 | Nebraska Methodist Health System | [Behavioral Health Therapist LIMHP - Full Time - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/behavioral-health-therapist-limhp-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Fremont, NE |  | Jul 29 |
 | Nebraska Methodist Health System | [Behavioral Health Therapist PLMHP - Full time - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/behavioral-health-therapist-plmhp-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Fremont, NE |  | Jul 29 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $43 to $70 per hour | Jul 2 |
-| Talkiatry | [Remote Therapist - Nebraska](https://carejobs.now/jobs/talkiatry/remote-therapist-nebraska?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Mar 20 |
 
 ## Behavior analysts
 
-**15 open in Nebraska. Updated Dec 29, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open in Nebraska. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lighthouse Autism Center | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | South Sioux City, NE | $80,000-$110,000/yr | Dec 29 |
 | Lamplight Behavior Analysis | [Board Certified Behavior Analyst](https://carejobs.now/jobs/lamplight-behavior-analysis/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 17 |
 | Blue Gems ABA - BCBA | [Board Certified Behavior Analyst (BCBA) Clinic • Flexible Schedule!](https://carejobs.now/jobs/blue-gems-aba-bcba/board-certified-behavior-analyst-bcba-clinic-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, NE | $93000-$105000/yr | Dec 17 |
-| Lighthouse Autism Center | [Hybrid BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/hybrid-bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | South Sioux City and Kearney, NE | $80,000-$110,000/yr | Dec 15 |
+| Lighthouse Autism Center | [Hybrid BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/hybrid-bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Kearney, NE | $80,000-$110,000/yr | Dec 14 |
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 12 |
 | Golden Steps ABA | [Clinic Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/clinic-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE |  | Dec 9 |
 | Blue Gems ABA - BCBA | [Board Certified Behavior Analyst (BCBA) • Flexible Schedule!](https://carejobs.now/jobs/blue-gems-aba-bcba/board-certified-behavior-analyst-bcba-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Fremont, Bellevue and 4 more, NE | $81,000-$112,000/yr | Dec 2 |
@@ -117,23 +119,23 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**27 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.00 and $24.00, with $22.50 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.00 and $24.00, with $22.50 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Blue Gems ABA | [Registered Behavior Technician (RBT) / ABA Therapist • Afternoons & Evenings Part-Time](https://carejobs.now/jobs/blue-gems-aba/registered-behavior-technician-rbt-aba-therapist-afternoons-evenings-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Plattsmouth, Bennington and 1 more, NE | $20-$28/hr | Dec 24 |
-| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | South Sioux City, Lincoln and 3 more, NE | $18-$22/hr | Dec 23 |
-| Lighthouse Autism Center | [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, Grand Island and 3 more, NE |  | Dec 23 |
-| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, Grand Island and 3 more, NE | $18-$23/hr | Dec 23 |
+| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, Grand Island and 3 more, NE | $18-$23/hr | Dec 29 |
+| Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln and Kearney, NE | $18-$22/hr | Dec 29 |
+| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | South Sioux City, Lincoln and 3 more, NE | $18-$22/hr | Dec 29 |
 | Blue Gems ABA | [Terapeuta Conductual • No se Requiere Experiencia / Capacitación RBT Remunerada](https://carejobs.now/jobs/blue-gems-aba/terapeuta-conductual-no-se-requiere-experiencia-capacitacion-rbt-remunerada?utm_source=github&utm_medium=mental-health-jobs-list) | Schuyler, NE | $20-$28/hr | Dec 21 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha and Lincoln, NE | $18-$30/hr | Dec 18 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Elkhorn, Bellevue and 3 more, NE |  | Dec 15 |
+| Blue Gems ABA | [Registered Behavior Technician (RBT) / ABA Therapist • Afternoons & Evenings Part-Time](https://carejobs.now/jobs/blue-gems-aba/registered-behavior-technician-rbt-aba-therapist-afternoons-evenings-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Bennington and Omaha, NE | $20-$28/hr | Dec 10 |
 | Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoons/Evenings](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoons-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha and Lincoln, NE | $20-$28/hr | Dec 9 |
 | Blue Gems ABA | [Clinic Based Registered Behavior Technician (RBT) • Full Time](https://carejobs.now/jobs/blue-gems-aba/clinic-based-registered-behavior-technician-rbt-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Richland, NE | $20-$28/hr | Dec 3 |
 | Above and Beyond Therapy | [Behavior Technician - Paid RBT Training](https://carejobs.now/jobs/above-and-beyond-therapy/behavior-technician-paid-rbt-training?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln and Omaha, NE | $18-$28/hr | Nov 25 |
 | Houses of Hope | [Behavior Technician II - 2nd Shift](https://carejobs.now/jobs/houses-of-hope/behavior-technician-ii-2nd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE |  | Nov 20 |
 | Houses of Hope | [Behavior Technician II - 3rd Shift](https://carejobs.now/jobs/houses-of-hope/behavior-technician-ii-3rd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE |  | Nov 20 |
-| Houses of Hope | [Behavior Technician II Part Time - 2nd Shift](https://carejobs.now/jobs/houses-of-hope/behavior-technician-ii-part-time-2nd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE |  | Nov 20 |
+| Houses of Hope | [Behavior Technician II Part Time - 3rd Shift](https://carejobs.now/jobs/houses-of-hope/behavior-technician-ii-part-time-3rd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE |  | Nov 20 |
 | Accel Therapies | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/accel-therapies/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $24-$26/hr | Nov 17 |
 | Inner Circle Autism Network | [Registered Behavior Technician Full-Time](https://carejobs.now/jobs/inner-circle-autism-network/registered-behavior-technician-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | La Vista and Omaha, NE | $12-$28/hr | Nov 17 |
 | Aluma Care KS | [RBT Registered Behavior Technician - Fairbury, NE](https://carejobs.now/jobs/aluma-care-ks/rbt-registered-behavior-technician-fairbury-ne?utm_source=github&utm_medium=mental-health-jobs-list) | Fairbury, NE | $18-$25/hr | Oct 29 |
@@ -145,7 +147,7 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**8 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.00 and $20.13, with $18.00 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open in Nebraska. Updated Dec 30, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -154,12 +156,11 @@ Jump to: [Social workers](#social-workers) (26), [Mental health therapists](#men
 | Boys Town | [Youth Care Worker](https://carejobs.now/jobs/boys-town/youth-care-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $18.00/hour | Nov 12 |
 | Great Plains Health | [Psychiatric Technician](https://carejobs.now/jobs/great-plains-health/psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | North Platte, NE |  | Oct 27 |
 | Boys Town | [Behavioral Health Tech](https://carejobs.now/jobs/boys-town/behavioral-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Oct 19 |
-| Houses of Hope | [Behavioral Health Technician II Part Time - 1st Shift](https://carejobs.now/jobs/houses-of-hope/behavioral-health-technician-ii-part-time-1st-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE | $18.00/hour | Sep 28 |
 | Houses of Hope | [Residential Counselor](https://carejobs.now/jobs/houses-of-hope/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE |  | Sep 28 |
 
 ## Psychologists
 
-**9 open in Nebraska. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in Nebraska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/nebraska?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

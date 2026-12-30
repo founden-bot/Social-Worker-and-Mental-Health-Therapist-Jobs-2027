@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Arizona (2027)"
-description: "424 open social work and mental health jobs in Arizona, at Intermountain Centers, Action Behavior Centers, Centria Autism and others, with the pay each posting states. Updated every day."
+description: "420 open social work and mental health jobs in Arizona, at Intermountain Centers, Action Behavior Centers, Centria Autism and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Arizona (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (54), [Tucson](../cities/tucson-az.md) (34), [Mesa](../cities/mesa-az.md) (24), [Glendale](../cities/glendale-az.md) (17), [Gilbert](../cities/gilbert-az.md) (13), [Chandler](../cities/chandler-az.md) (12), [Scottsdale](../cities/scottsdale-az.md) (12), [Yuma](../cities/yuma-az.md) (7), [Flagstaff](../cities/flagstaff-az.md) (6), [Goodyear](../cities/goodyear-az.md) (6), [Avondale](../cities/avondale-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (55), [Tucson](../cities/tucson-az.md) (35), [Mesa](../cities/mesa-az.md) (23), [Glendale](../cities/glendale-az.md) (17), [Chandler](../cities/chandler-az.md) (12), [Gilbert](../cities/gilbert-az.md) (12), [Scottsdale](../cities/scottsdale-az.md) (12), [Yuma](../cities/yuma-az.md) (7), [Flagstaff](../cities/flagstaff-az.md) (6), [Avondale](../cities/avondale-az.md) (5), [Goodyear](../cities/goodyear-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
 
-Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#mental-health-therapists) (122), [Behavior analysts](#behavior-analysts) (93), [Registered behavior technicians](#registered-behavior-technicians) (112), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (14)
+Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#mental-health-therapists) (119), [Behavior analysts](#behavior-analysts) (91), [Registered behavior technicians](#registered-behavior-technicians) (114), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (14)
 
 ## Social workers
 
-**42 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.41 and $44.28, with $42.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $41.24 and $44.30, with $43.35 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -29,6 +29,8 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | VitalCaring | [Social Worker, MSW - Hospice - PRN](https://carejobs.now/jobs/vitalcaring/social-worker-msw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, AZ |  | Sep 10 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Worker (LCSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-worker-lcsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Tempe, AZ |  | Sep 6 |
 | Third Space Therapy | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/third-space-therapy/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona |  | Aug 26 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona | $60-$85/hour | Dec 29 |
+| Valleywise Health System | [Licensed Master Social Worker Pool](https://carejobs.now/jobs/valleywise-health-system/licensed-master-social-worker-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix and Mesa, AZ | $40.9/hr | Dec 29 |
 | Ventura MedStaff | [Travel Social Worker - Prescott, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-social-worker-prescott-az?utm_source=github&utm_medium=mental-health-jobs-list) | Prescott, AZ | $1897/wk | Dec 29 |
 | Home Sweet Home Health Agency | [Medical Social Worker](https://carejobs.now/jobs/home-sweet-home-health-agency/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | East Valley, AZ | $65-$85 per hour | Dec 24 |
 | DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tuba City, Mesa and 1 more, AZ |  | Dec 23 |
@@ -46,10 +48,8 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | Banner Health | [Master Social Worker Palliative Medicine](https://carejobs.now/jobs/banner-health/master-social-worker-palliative-medicine?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ |  | Nov 17 |
 | UnitedHealth Group | [Field Social Worker](https://carejobs.now/jobs/unitedhealth-group/field-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $60,200 - $107,400/year | Nov 13 |
 | LifePoint Health | [Social Worker](https://carejobs.now/jobs/lifepoint-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Sierra Vista, AZ |  | Nov 12 |
-| Aegis Healthcare | [Medical Social Worker for Home Health and Hospice - Phoenix, AZ](https://carejobs.now/jobs/aegis-healthcare/medical-social-worker-for-home-health-and-hospice-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $30-$34/hr | Nov 12 |
 | CommonSpirit Health | [Care Coordination Social Worker](https://carejobs.now/jobs/commonspirit-health/care-coordination-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Prescott, AZ | $44.2/hr | Nov 12 |
 | Alumus | [LMSW Social Worker PRN - Aleca Home Health - East PHX](https://carejobs.now/jobs/alumus/lmsw-social-worker-prn-aleca-home-health-east-phx?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ | $40.00 - $45.00 /Hr | Oct 31 |
-| City of Hope | [Licensed Clinical Social Worker](https://carejobs.now/jobs/city-of-hope/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Goodyear, AZ |  | Oct 27 |
 | Cornerstone Healthcare | [Hospice Social Worker - Scottsdale / Fountain Hills](https://carejobs.now/jobs/cornerstone-healthcare/hospice-social-worker-scottsdale-fountain-hills?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Fountain Hills and 1 more, AZ |  | Oct 27 |
 | Emblem Hospice | [Hospice Social Worker - Scottsdale / Fountain Hills](https://carejobs.now/jobs/emblem-hospice/hospice-social-worker-scottsdale-fountain-hills?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Fountain Hills and 1 more, AZ |  | Oct 27 |
 | HonorHealth | [Social Worker Thompson Peak](https://carejobs.now/jobs/honorhealth/social-worker-thompson-peak?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsdale, AZ |  | Oct 27 |
@@ -60,15 +60,19 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | Suvida Healthcare | [Bilingual Medical Social Worker MSW](https://carejobs.now/jobs/suvida-healthcare/bilingual-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Oct 5 |
 | US Renal Care | [Dialysis Social Worker](https://carejobs.now/jobs/us-renal-care/dialysis-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Flagstaff, AZ |  | Sep 18 |
 | Hospice of the Valley | [Social Worker - Ryan House Pediatrics Hospice Inpatient and Homecare (west/central)](https://carejobs.now/jobs/hospice-of-the-valley/social-worker-ryan-house-pediatrics-hospice-inpatient-and-homecare-west-central?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Sep 17 |
-| Valleywise Health System | [Licensed Master Social Worker Pool](https://carejobs.now/jobs/valleywise-health-system/licensed-master-social-worker-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ | $40.9/hr | Jun 12 |
+| BetterHelp | [Licensed Clinical Social Worker - Remote](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona |  | Jun 2 |
 
 ## Mental health therapists
 
-**122 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.98 and $58.63, with $42.90 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**119 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.13 and $70.63, with $52.70 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Community Bridges | [Outpatient Counselor](https://carejobs.now/jobs/community-bridges/outpatient-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ |  | Dec 20 |
+| Easter Seals Blake Foundation | [Therapist](https://carejobs.now/jobs/easter-seals-blake-foundation/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, Thatcher and 1 more, AZ | $50000-$90000/yr | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona | $60-$85/hour | Dec 29 |
+| LifeStance Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, AZ |  | Dec 29 |
 | Easter Seals Blake Foundation | [Behavioral Health Clinician / Case Manager](https://carejobs.now/jobs/easter-seals-blake-foundation/behavioral-health-clinician-case-manager?utm_source=github&utm_medium=mental-health-jobs-list) | Sierra Vista, Casa Grande and 1 more, AZ | $18-$24/hr | Dec 28 |
 | Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix and Mesa, AZ |  | Dec 28 |
 | HonorHealth | [Counselor - Admitting Services Intake](https://carejobs.now/jobs/honorhealth/counselor-admitting-services-intake?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 28 |
@@ -79,10 +83,7 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | Clarvida | [Licensed Therapist](https://carejobs.now/jobs/clarvida/licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Yuma, AZ | $33-$50/hr | Dec 23 |
 | Clarvida | [Therapist](https://carejobs.now/jobs/clarvida/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Yuma, Bullhead City and 1 more, AZ | $28-$55/hr | Dec 23 |
 | Easter Seals Blake Foundation | [Intensive Outpatient Therapist - $500 Sign On Bonus](https://carejobs.now/jobs/easter-seals-blake-foundation/intensive-outpatient-therapist-500-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $50000-$90000/yr | Dec 22 |
-| Easter Seals Blake Foundation | [Therapist - Weekend and Evenings ($500 Sign On Bonus)](https://carejobs.now/jobs/easter-seals-blake-foundation/therapist-weekend-and-evenings-500-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $26.44-$45.67/hr | Dec 22 |
-| LifeStance Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, AZ |  | Dec 22 |
 | Thriveworks | [Licensed Associate Counselor - Fee for Service](https://carejobs.now/jobs/thriveworks/licensed-associate-counselor-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Gilbert, AZ |  | Dec 22 |
-| LifePoint Health | [Therapist, Outpatient](https://carejobs.now/jobs/lifepoint-health/therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Gilbert, AZ |  | Dec 21 |
 | LifeStance Health | [Licensed Professional Counselor](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsdale, AZ |  | Dec 21 |
 | Community Bridges | [Counselor](https://carejobs.now/jobs/community-bridges/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Tucson and 1 more, AZ |  | Dec 21 |
 | CVS Health | [Mental Health Therapist](https://carejobs.now/jobs/cvs-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona | $26.01-$74.78/hr | Dec 21 |
@@ -107,14 +108,16 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | Child & Family Support Services | [Therapist - Phoenix Kids](https://carejobs.now/jobs/child-and-family-support-services/therapist-phoenix-kids?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Nov 30 |
 | Acadia Healthcare | [Activity Therapist](https://carejobs.now/jobs/acadia-healthcare/activity-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Nov 25 |
 | Mindpath Health | [Outpatient Therapist - Hybrid Schedule](https://carejobs.now/jobs/mindpath-health/outpatient-therapist-hybrid-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, AZ |  | Nov 25 |
-| Native Health | [Substance Use/Behavioral Health Counselor](https://carejobs.now/jobs/native-health/substance-use-behavioral-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ |  | Nov 18 |
 
 ## Behavior analysts
 
-**93 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $80.00 and $95.00, with $95.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**91 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $85.63 and $95.00, with $95.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Applied ABC | [Board Certified Assistant Behavior Analyst - Tucson, AZ](https://carejobs.now/jobs/applied-abc/board-certified-assistant-behavior-analyst-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $55-$65/hr | Dec 29 |
+| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Glendale and 1 more, AZ |  | Dec 29 |
+| Applied ABC | [Board Certified Behavior Analyst - Glendale, AZ](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $95000-$110000/yr | Dec 29 |
 | Intermountain Centers | [BCBA (Telehealth/In-Person) Tucson, AZ](https://carejobs.now/jobs/intermountain-centers/bcba-telehealth-in-person-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 23 |
 | Center for Social Dynamics | [Partly Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/partly-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix and Glendale, AZ | $85,000 - $100,000/year | Dec 23 |
 | Center for Social Dynamics | [Spanish-Speaking BCBA Needed](https://carejobs.now/jobs/center-for-social-dynamics/spanish-speaking-bcba-needed?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $85,000 - $100,000/year | Dec 23 |
@@ -128,11 +131,8 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Maricopa, Mesa and 2 more, AZ |  | Dec 12 |
 | Cardinal Pediatric Therapies | [Board Certified Behavior Analyst (BCBA)-Mesa](https://carejobs.now/jobs/cardinal-pediatric-therapies/board-certified-behavior-analyst-bcba-mesa?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ | $75000-$90000/yr | Dec 9 |
 | Cardinal Pediatric Therapies | [Board Certified Behavior Analyst (BCBA)-Phoenix](https://carejobs.now/jobs/cardinal-pediatric-therapies/board-certified-behavior-analyst-bcba-phoenix?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $75000-$90000/yr | Dec 9 |
-| Applied ABC | [Board Certified Assistant Behavior Analyst - Tucson, AZ](https://carejobs.now/jobs/applied-abc/board-certified-assistant-behavior-analyst-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $55-$65/hr | Dec 8 |
 | Clarvida | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/clarvida/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson and Phoenix, AZ | $43.76 - $50 per hour | Dec 8 |
 | Action Behavior Centers | [BCBA (Remote with Travel) - Phoenix, AZ](https://carejobs.now/jobs/action-behavior-centers/bcba-remote-with-travel-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 7 |
-| Applied ABC | [Board Certified Behavior Analyst - Glendale AZ](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $100000-$115000/yr | Dec 7 |
-| Applied ABC | [Board Certified Behavior Analyst - Hybrid - Glendale, AZ](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-hybrid-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $95000-$115000/yr | Dec 7 |
 | Hopebridge | [Telehealth BCBA - Phoenix, AZ](https://carejobs.now/jobs/hopebridge/telehealth-bcba-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $85000-$110000/yr | Dec 6 |
 | Hopebridge | [Telehealth BCBA - Yuma, AZ](https://carejobs.now/jobs/hopebridge/telehealth-bcba-yuma-az?utm_source=github&utm_medium=mental-health-jobs-list) | Yuma, AZ | $85000-$110000/yr | Dec 6 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Ahwatukee, AZ](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-ahwatukee-az?utm_source=github&utm_medium=mental-health-jobs-list) | Ahwatukee, AZ |  | Dec 4 |
@@ -147,7 +147,7 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | Arizona Autism | [BCBA - Board Certified Behavior Analyst - Gilbert, AZ](https://carejobs.now/jobs/arizona-autism/bcba-board-certified-behavior-analyst-gilbert-az?utm_source=github&utm_medium=mental-health-jobs-list) | Gilbert, AZ |  | Nov 3 |
 | Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) HYBRID](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Pheonix, AZ | $90,000-$120,000/yr | Oct 30 |
 | Succeed ABA Arizona | [BCBA / Remote Positions Available / Spanish Speaking](https://carejobs.now/jobs/succeed-aba-arizona/bcba-remote-positions-available-spanish-speaking?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, AZ | $100000-$150000/yr | Oct 29 |
-| Succeed ABA Arizona | [Board Certified Behavior Analyst](https://carejobs.now/jobs/succeed-aba-arizona/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, Laveen Village and 5 more, AZ | $100,000-$150,000/yr | Oct 29 |
+| Succeed ABA Arizona | [Board Certified Behavior Analyst](https://carejobs.now/jobs/succeed-aba-arizona/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, Glendale and 5 more, AZ | $100,000-$150,000/yr | Oct 29 |
 | Succeed ABA Arizona | [Board Certified Behavior Analyst $100/billable hour](https://carejobs.now/jobs/succeed-aba-arizona/board-certified-behavior-analyst-100-billable-hour?utm_source=github&utm_medium=mental-health-jobs-list) | Laveen Village, AZ | $110000-$150000/yr | Oct 29 |
 | POPS aba | [TeleHealth Board Certified Behavior Analyst (Bilingual BCBA)](https://carejobs.now/jobs/pops-aba/telehealth-board-certified-behavior-analyst-bilingual-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $80/hr | Oct 29 |
 | Greenlight ABA | [Board Certified Behavior Analyst (BCBA) Casa Grande](https://carejobs.now/jobs/greenlight-aba/board-certified-behavior-analyst-bcba-casa-grande?utm_source=github&utm_medium=mental-health-jobs-list) | Casa Grande, AZ | $90-$100/hr | Oct 29 |
@@ -158,17 +158,20 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**112 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.50 and $24.00, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**114 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.50 and $24.00, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Alpha & Omega Kids Developmental Services | [Registered Behavior Technician - Must have rbt certification - San Tan Valley, AZ](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/registered-behavior-technician-must-have-rbt-certification-san-tan-valley-az?utm_source=github&utm_medium=mental-health-jobs-list) | San Tan Valley, AZ | $18-$30/hr | Dec 29 |
+| Children's Specialized ABA | [Registered Behavior Technician (RBT) - Afternoon Hours](https://carejobs.now/jobs/childrens-specialized-aba/registered-behavior-technician-rbt-afternoon-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Tolleson and Gilbert, AZ | $20-$32/hr | Dec 29 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, Tempe and 14 more, AZ | $16-$29/hr | Dec 29 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, Gilbert and 11 more, AZ | $16-$29/hr | Dec 29 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, Gilbert and 19 more, AZ |  | Dec 29 |
+| Arizona Autism | [In-Home Registered Behavior Technician (RBT) - Tucson, AZ](https://carejobs.now/jobs/arizona-autism/in-home-registered-behavior-technician-rbt-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 29 |
 | AW Holdings | [Registered Behavior Technician, RBT](https://carejobs.now/jobs/aw-holdings/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $18-$25/hr | Dec 28 |
 | Cortica | [Behavior Technician (Play-Based ABA)](https://carejobs.now/jobs/cortica/behavior-technician-play-based-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Peoria, Glendale and 1 more, AZ | $21.50-$29.15/hr | Dec 25 |
 | Cortica | [Behavior Technician (Paid-training)](https://carejobs.now/jobs/cortica/behavior-technician-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, AZ | $20.08-$33.37/hr | Dec 25 |
 | Cortica | [Behavior Technician (Entry-Level)](https://carejobs.now/jobs/cortica/behavior-technician-entry-level?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ | $21.73 to $29.15 per hour | Dec 25 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, Gilbert and 11 more, AZ | $16-$29/hr | Dec 23 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, Gilbert and 19 more, AZ |  | Dec 23 |
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, Tempe and 14 more, AZ | $16-$29/hr | Dec 23 |
 | Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, Glendale and 2 more, AZ | $16-$26/hr | Dec 23 |
 | Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, Glendale and 2 more, AZ | $16-$26/hr | Dec 23 |
 | Life Skills Autism Academy | [Spanish Speaking Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/spanish-speaking-center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $17-$25/hr | Dec 23 |
@@ -179,9 +182,7 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | S.E.E.K. Arizona | [Behavior Technician - Part Time Surprise - Surprise, AZ](https://carejobs.now/jobs/seek-arizona/behavior-technician-part-time-surprise-surprise-az?utm_source=github&utm_medium=mental-health-jobs-list) | Surprise, AZ |  | Dec 21 |
 | S.E.E.K. Arizona | [Behavior Technician - Part Time Tolleson - Tolleson, AZ](https://carejobs.now/jobs/seek-arizona/behavior-technician-part-time-tolleson-tolleson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tolleson, AZ | $20-$30/hr | Dec 21 |
 | Children's Specialized ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/childrens-specialized-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa and Phoenix, AZ |  | Dec 19 |
-| Intermountain Centers | [Behavior Technician Community Based](https://carejobs.now/jobs/intermountain-centers/behavior-technician-community-based?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 17 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Scottsdale and 3 more, AZ |  | Dec 17 |
-| Children's Specialized ABA | [Registered Behavior Technician (RBT) - Afternoon Hours](https://carejobs.now/jobs/childrens-specialized-aba/registered-behavior-technician-rbt-afternoon-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Tolleson and Gilbert, AZ | $20-$32/hr | Dec 16 |
 | Alpha & Omega Kids Developmental Services | [Registered Behavior Technician - Paid training - Tucson, AZ](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/registered-behavior-technician-paid-training-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $18-$30/hr | Dec 16 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, Casa Grande and 10 more, AZ |  | Dec 15 |
 | Golden Steps ABA | [Clinic Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/clinic-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ |  | Dec 12 |
@@ -193,24 +194,22 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | BehaviorCare Therapy | [Part-Time Behavior Technician (Daytime Available)](https://carejobs.now/jobs/behaviorcare-therapy/part-time-behavior-technician-daytime-available?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $21-26 per hour | Nov 30 |
 | BehaviorCare Therapy | [Part-Time Behavior Technician (RBT)](https://carejobs.now/jobs/behaviorcare-therapy/part-time-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $21-26 per hour | Nov 30 |
 | Clarvida | [Behavior Technician ABA](https://carejobs.now/jobs/clarvida/behavior-technician-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson and Oracle, AZ | $21 - $22/hour | Nov 30 |
+| Greenlight ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/greenlight-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Willcox, Florence and 4 more, AZ | $22-$31/hr | Nov 26 |
 | Cardinal Pediatric Therapies | [Clinic Based Registered Behavior Technician (RBT) - Phoenix](https://carejobs.now/jobs/cardinal-pediatric-therapies/clinic-based-registered-behavior-technician-rbt-phoenix?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $20-$27/hr | Nov 24 |
 | Arizona Autism | [Registered Behavior Technician (RBT) - Tucson, AZ](https://carejobs.now/jobs/arizona-autism/registered-behavior-technician-rbt-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $20-$22/hr | Nov 23 |
 | Intermountain Centers | [Registered Behavior Technician East Valley](https://carejobs.now/jobs/intermountain-centers/registered-behavior-technician-east-valley?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Nov 19 |
 | Cardinal Pediatric Therapies | [Registered Behavior Technician (RBT) - Goodyear](https://carejobs.now/jobs/cardinal-pediatric-therapies/registered-behavior-technician-rbt-goodyear?utm_source=github&utm_medium=mental-health-jobs-list) | Goodyear, AZ | $20-$27/hr | Nov 18 |
-| Greenlight ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/greenlight-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, El Mirage and 4 more, AZ | $22-$31/hr | Nov 17 |
 | Applied ABC | [Lead Registered Behavior Technician - (Bilingual in Spanish)](https://carejobs.now/jobs/applied-abc/lead-registered-behavior-technician-bilingual-in-spanish?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $50000-$60000/yr | Nov 17 |
 | Intermountain Centers | [Behavior Technician Autism Clinic](https://carejobs.now/jobs/intermountain-centers/behavior-technician-autism-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Nov 12 |
-| Alora Behavioral Health | [ABA Behavior Technician - Anthem, AZ](https://carejobs.now/jobs/alora-behavioral-health/aba-behavior-technician-anthem-az?utm_source=github&utm_medium=mental-health-jobs-list) | Anthem, AZ | $21-$25/hr | Nov 10 |
-| Alora Behavioral Health | [ABA Behavior Technician - Buckeye, AZ](https://carejobs.now/jobs/alora-behavioral-health/aba-behavior-technician-buckeye-az?utm_source=github&utm_medium=mental-health-jobs-list) | Buckeye, AZ | $21-$25/hr | Nov 10 |
+| Intermountain Centers | [ICHD Residential Behavior Technician PRN Multiple Sites](https://carejobs.now/jobs/intermountain-centers/ichd-residential-behavior-technician-prn-multiple-sites?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Nov 11 |
 
 ## Behavioral health technicians
 
-**41 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.50 and $24.00, with $21.71 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $24.00, with $21.71 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 28 |
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Avondale and Gilbert, AZ |  | Dec 28 |
+| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 29 |
 | Centria Autism | [Spanish Speaking Behavioral Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Peoria, AZ | $18.00 - $24.00 per hour | Dec 18 |
 | New Horizon Community Care | [Behavioral Health Technician (BHT) - Youth Day Programming (Glendale) - Glendale, AZ](https://carejobs.now/jobs/new-horizon-community-care/behavioral-health-technician-bht-youth-day-programming-glendale-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $23-$27/hr | Dec 17 |
 | Universal Health Services | [Behavioral Health Technician (BHT) Night Shift](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician-bht-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 11 |
@@ -219,6 +218,7 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 | New Horizon Community Care | [Behavioral Health Technician (BHT) - Glendale, AZ](https://carejobs.now/jobs/new-horizon-community-care/behavioral-health-technician-bht-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $23-$27/hr | Dec 11 |
 | Monte Nido & Affiliates | [Behavioral Health Technician](https://carejobs.now/jobs/monte-nido-and-affiliates/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsdale, AZ |  | Dec 7 |
 | Universal Health Services | [Behavioral Health Technician (BHT) PRN 40701](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician-bht-prn-40701?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 7 |
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Avondale and Gilbert, AZ |  | Dec 5 |
 | Axiom Care | [Behavioral Health Technician](https://carejobs.now/jobs/axiom-care/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Apache Junction, AZ |  | Dec 2 |
 | Neuropsychiatric Hospitals | [Behavioral Health Associate](https://carejobs.now/jobs/neuropsychiatric-hospitals/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Nov 25 |
 | Copa Health | [Behavioral Health Tech Intensive Support Services](https://carejobs.now/jobs/copa-health/behavioral-health-tech-intensive-support-services?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ | $17 - $18/hour | Nov 25 |
@@ -247,7 +247,7 @@ Jump to: [Social workers](#social-workers) (42), [Mental health therapists](#men
 
 ## Psychologists
 
-**14 open in Arizona. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**14 open in Arizona. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

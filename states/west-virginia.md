@@ -1,28 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in West Virginia (2027)"
-description: "92 open social work and mental health jobs in West Virginia, at WVU Medicine, Able Minds ABA, Marshall Health and others, with the pay each posting states. Updated every day."
+description: "94 open social work and mental health jobs in West Virginia, at WVU Medicine, Able Minds ABA, BetterHelp and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in West Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Huntington](../cities/huntington-wv.md) (13), [Charleston](../cities/charleston-wv.md) (8), [Morgantown](../cities/morgantown-wv.md) (7), [Martinsburg](../cities/martinsburg-wv.md) (6), [Bluefield](../cities/bluefield-wv.md) (5)
 
-Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#mental-health-therapists) (40), [Behavior analysts](#behavior-analysts) (11), [Registered behavior technicians](#registered-behavior-technicians) (8), [Behavioral health technicians](#behavioral-health-technicians) (9), [Psychologists](#psychologists) (6)
+Jump to: [Social workers](#social-workers) (19), [Mental health therapists](#mental-health-therapists) (41), [Behavior analysts](#behavior-analysts) (11), [Registered behavior technicians](#registered-behavior-technicians) (8), [Behavioral health technicians](#behavioral-health-technicians) (9), [Psychologists](#psychologists) (6)
 
 ## Social workers
 
-**18 open in West Virginia. Updated Dec 29, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open in West Virginia. Updated Dec 30, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $60-$85/hour | Dec 29 |
+| Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Chapmanville and Summersville, WV | $39,000-$96,300/yr | Dec 29 |
 | BrightSpring Health Services | [MSW / Social Worker - Home Health](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Beckley, WV |  | Dec 17 |
-| Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Chapmanville and Summersville, WV | $39,000-$96,300/yr | Dec 15 |
 | CVS Health | [Social Worker - Field Charleston, WV](https://carejobs.now/jobs/cvs-health/social-worker-field-charleston-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, WV | $43,888.00 - $91,052.00/year | Dec 8 |
 | WVU Medicine | [Social Worker Home Health](https://carejobs.now/jobs/wvu-medicine/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Moundsville, WV |  | Dec 8 |
 | Signet Health | [Social Worker - LICSW, LCSW - IOP Program](https://carejobs.now/jobs/signet-health/social-worker-licsw-lcsw-iop-program?utm_source=github&utm_medium=mental-health-jobs-list) | Bluefield, WV |  | Dec 4 |
@@ -36,15 +37,17 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 | UnitedHealth Group | [Hospice Social Worker - Petersburg, WV - Full Time](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-petersburg-wv-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Petersburg, WV | $59,760 - $89,640/year | Oct 6 |
 | Humana | [Social Worker, Home Health](https://carejobs.now/jobs/humana/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | South Charleston, WV | $57,600 - $78,800 per year | Aug 19 |
 | Hospice of Huntington | [Licensed Social Worker - Huntington, WV](https://carejobs.now/jobs/hospice-of-huntington/licensed-social-worker-huntington-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Huntington, WV |  | Jul 24 |
-| Tri-State Life Care | [Full-Time Licensed Social Worker (Hospice and Palliative) - Huntington, WV](https://carejobs.now/jobs/tri-state-life-care/full-time-licensed-social-worker-hospice-and-palliative-huntington-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Huntington, WV |  | Jun 15 |
+| Tri-State Life Care | [Licensed Social Worker (Hospice and Palliative) - Huntington, WV](https://carejobs.now/jobs/tri-state-life-care/licensed-social-worker-hospice-and-palliative-huntington-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Huntington, WV |  | Jun 15 |
 | BetterHelp | [Licensed Clinical Social Worker - Remote](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-remote?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia |  | Jun 2 |
 
 ## Mental health therapists
 
-**40 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $56.50 and $65.00, with $61.00 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $56.50 and $65.00, with $64.50 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $60-$85/hour | Dec 29 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, WV |  | Dec 17 |
 | Groups Recover Together | [Substance Use Counselor](https://carejobs.now/jobs/groups-recover-together/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Bluefield, Martinsburg and 1 more, WV | $53,041-$81,000/yr | Dec 15 |
 | Universal Health Services | [THERAPIST (MA/MSW)](https://carejobs.now/jobs/universal-health-services/therapist-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Huntington, WV |  | Dec 14 |
@@ -64,8 +67,6 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia |  | Nov 4 |
 | Marshall Health | [Therapist - Project Hope for Women and Children](https://carejobs.now/jobs/marshall-health/therapist-project-hope-for-women-and-children?utm_source=github&utm_medium=mental-health-jobs-list) | Huntington, WV |  | Jul 14 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $43 to $70 per hour | Jul 2 |
 | CommuniCare Health Services | [Therapist / Behavioral Health Care Manager (LGSW, LCSW, LICSW)](https://carejobs.now/jobs/communicare-health-services/therapist-behavioral-health-care-manager-lgsw-lcsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, Clarksburg and 6 more, WV |  | Apr 19 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - West Virginia](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-west-virginia?utm_source=github&utm_medium=mental-health-jobs-list) | Keyser, WV |  | Jan 20, 2026 |
 | Ascension Recovery Services | [Counselor/Therapist](https://carejobs.now/jobs/ascension-recovery-services/counselor-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Morgantown, WV |  | Apr 14, 2025 |
@@ -75,7 +76,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**11 open in West Virginia. Updated Dec 29, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open in West Virginia. Updated Dec 30, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -89,7 +90,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**8 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.25 and $27.50, with $24.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**8 open in West Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.25 and $27.50, with $24.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -104,7 +105,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**9 open in West Virginia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in West Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -120,7 +121,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Psychologists
 
-**6 open in West Virginia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in West Virginia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/west-virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

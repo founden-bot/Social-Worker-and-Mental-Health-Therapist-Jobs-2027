@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Magnet ABA Therapy, wit
 
 # Magnet ABA Therapy: social work and mental health jobs (2027)
 
-**24 open social work and mental health jobs at Magnet ABA Therapy on this list. Updated Dec 29, 2026.** [Magnet ABA Therapy on CareJobs.Now](https://carejobs.now/employers/magnet-aba-therapy?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**24 open social work and mental health jobs at Magnet ABA Therapy on this list. Updated Dec 30, 2026.** [Magnet ABA Therapy on CareJobs.Now](https://carejobs.now/employers/magnet-aba-therapy?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavior Technician BT or Registered Behavior Technician RBT Las Vegas NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-las-vegas-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV | $18-$25/hr | Dec 29 |
 | [Behavior Technician BT or Registered Behavior Technician RBT Tecumseh MI](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-tecumseh-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Tecumseh, MI | $18-$24/hr | Dec 28 |
 | [Behavior Technician BT or Registered Behavior Technician RBT Middletown KY](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-middletown-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Douglass Hills, KY | $18-$24/hr | Dec 24 |
 | [Behavior Technician BT or Registered Behavior Technician RBT Mosheim TN](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-mosheim-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Mosheim, TN | $18-$24/hr | Dec 24 |
@@ -36,4 +37,3 @@ description: "Open social work and mental health jobs at Magnet ABA Therapy, wit
 | [Behavior Technician BT or Registered Behavior Technician RBT Ann Arbor MI](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-ann-arbor-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Ann Arbor, MI | $18-$24/hr | Oct 29 |
 | [Behavior Technician BT or Registered Behavior Technician RBT Fallon NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-fallon-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Fernley, NV | $18-$25/hr | Oct 29 |
 | [Behavior Technician BT or Registered Behavior Technician RBT Georgetown KY](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-georgetown-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, KY | $18-$24/hr | Oct 29 |
-| [Behavior Technician BT or Registered Behavior Technician RBT Reno NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-reno-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Reno, NV | $18-$25/hr | Oct 29 |

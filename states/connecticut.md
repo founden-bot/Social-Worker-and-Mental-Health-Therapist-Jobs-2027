@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Connecticut (2027)"
-description: "683 open social work and mental health jobs in Connecticut, at Hartford HealthCare, Yale New Haven Health, Connecticut Children's and others, with the pay each posting states. Updated every day."
+description: "690 open social work and mental health jobs in Connecticut, at Hartford HealthCare, Yale New Haven Health, Connecticut Children's and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Connecticut (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Hartford](../cities/hartford-ct.md) (19), [New Haven](../cities/new-haven-ct.md) (14), [Greenwich](../cities/greenwich-ct.md) (9), [Stamford](../cities/stamford-ct.md) (9), [Bridgeport](../cities/bridgeport-ct.md) (7), [Waterbury](../cities/waterbury-ct.md) (7), [Manchester](../cities/manchester-ct.md) (6), [Norwalk](../cities/norwalk-ct.md) (5)
+By city: [Hartford](../cities/hartford-ct.md) (19), [New Haven](../cities/new-haven-ct.md) (14), [Stamford](../cities/stamford-ct.md) (9), [Greenwich](../cities/greenwich-ct.md) (8), [Manchester](../cities/manchester-ct.md) (6), [Bridgeport](../cities/bridgeport-ct.md) (5), [Norwalk](../cities/norwalk-ct.md) (5), [Waterbury](../cities/waterbury-ct.md) (5)
 
-Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#mental-health-therapists) (118), [Behavior analysts](#behavior-analysts) (69), [Registered behavior technicians](#registered-behavior-technicians) (379), [Behavioral health technicians](#behavioral-health-technicians) (55), [Psychologists](#psychologists) (12)
+Jump to: [Social workers](#social-workers) (51), [Mental health therapists](#mental-health-therapists) (119), [Behavior analysts](#behavior-analysts) (69), [Registered behavior technicians](#registered-behavior-technicians) (384), [Behavioral health technicians](#behavioral-health-technicians) (55), [Psychologists](#psychologists) (12)
 
 ## Social workers
 
-**50 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.54 and $46.85, with $44.72 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**51 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.83 and $47.01, with $45.43 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,6 +25,10 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Groton, Old Saybrook and 4 more, CT |  | Oct 29 |
 | Connecticut Children's | [Clinical Social Worker LCSW- 40hr](https://carejobs.now/jobs/connecticut-childrens/clinical-social-worker-lcsw-40hr?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Oct 5 |
 | Lumibility | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lumibility/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Middletown, New Britain and 2 more, CT | $80,000 - $88,000/year | Jul 2 |
+| Masonicare | [Social Worker BSW (DAY SHIFT)](https://carejobs.now/jobs/masonicare/social-worker-bsw-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Shelton, CT |  | Dec 29 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $60-$85/hour | Dec 29 |
+| Civita Care Center at Newington | [Social Worker](https://carejobs.now/jobs/civita-care-center-at-newington/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Newington, CT | $30-$37/hr | Dec 29 |
+| UnitedHealth Group | [Social Worker Per Diem](https://carejobs.now/jobs/unitedhealth-group/social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport, CT | $28.75-$50.30/hr | Dec 29 |
 | VITAS Healthcare | [Social Worker Inpatient](https://carejobs.now/jobs/vitas-healthcare/social-worker-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Middlebury, CT |  | Dec 28 |
 | Hartford HealthCare | [Care Coordinator (LMSW) - Community Health](https://carejobs.now/jobs/hartford-healthcare/care-coordinator-lmsw-community-health?utm_source=github&utm_medium=mental-health-jobs-list) | New Britain, CT |  | Dec 28 |
 | Wachusett Healthcare | [Social Worker](https://carejobs.now/jobs/wachusett-healthcare/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Enfield, CT |  | Dec 28 |
@@ -33,13 +37,10 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 | LifeStance Health | [Licensed Independent Clinical Social Worker (LICSW)](https://carejobs.now/jobs/lifestance-health/licensed-independent-clinical-social-worker-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Stamford and Norwalk, CT | $72,000-$141,000/yr | Dec 18 |
 | VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Glastonbury, CT |  | Dec 16 |
 | Thriveworks | [Licensed Master's Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-master-s-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | West Hartford, CT |  | Dec 16 |
-| UnitedHealth Group | [Social Worker Per Diem](https://carejobs.now/jobs/unitedhealth-group/social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport, CT | $28.75-$50.30/hr | Dec 11 |
 | Yale New Haven Health | [Clinical Social Worker I - Inpatient/ED](https://carejobs.now/jobs/yale-new-haven-health/clinical-social-worker-i-inpatient-ed?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven and Greenwich, CT | $29.23-$65.75/hr | Dec 10 |
 | VITAS Healthcare | [Social Worker In-Patient - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-in-patient-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Middlebury, CT | $35.00 - 38.00 /Hour | Dec 4 |
 | Advanced Center for Nursing and Rehabilitation | [Social Worker](https://carejobs.now/jobs/advanced-center-for-nursing-and-rehabilitation/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT |  | Dec 4 |
 | Trinity Health | [Behavioral Health Specialist / Social Worker](https://carejobs.now/jobs/trinity-health/behavioral-health-specialist-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Stafford Springs, CT | $27.35 - $45.05 per hour | Dec 4 |
-| Civita Care Center at Newington | [Social Worker](https://carejobs.now/jobs/civita-care-center-at-newington/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Newington, CT | $30-$37/hr | Nov 23 |
-| Autumn Lake Healthcare at New Britain | [Social Worker](https://carejobs.now/jobs/autumn-lake-healthcare-at-new-britain/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | New Britain, CT |  | Nov 11 |
 | Yale New Haven Health | [Licensed Clinical Social Worker/GF - Smilow](https://carejobs.now/jobs/yale-new-haven-health/licensed-clinical-social-worker-gf-smilow?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT | $29.23-$64.46/hr | Nov 10 |
 | Trinity Health | [Medical Social Worker - LCSW Oncology and Infusion](https://carejobs.now/jobs/trinity-health/medical-social-worker-lcsw-oncology-and-infusion?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $30.10 per hour - $48.15 per hour | Nov 6 |
 | iCare Health Network | [Social Worker](https://carejobs.now/jobs/icare-health-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester and Hartford, CT |  | Nov 2 |
@@ -59,10 +60,13 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**118 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.28 and $36.08, with $20.07 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**119 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.28 and $42.03, with $20.85 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hartford HealthCare | [Clinician (LCSW, LPC, LMFT) - Older Adult Inpatient](https://carejobs.now/jobs/hartford-healthcare/clinician-lcsw-lpc-lmft-older-adult-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $60-$85/hour | Dec 29 |
 | Sea Mar Community Health Centers | [Mental Health Therapist III](https://carejobs.now/jobs/sea-mar-community-health-centers/mental-health-therapist-iii?utm_source=github&utm_medium=mental-health-jobs-list) | LCN, CT |  | Dec 28 |
 | Cortica | [Child Development Therapist (Paid Training)](https://carejobs.now/jobs/cortica/child-development-therapist-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Newtown, CT | $ 20.41 to $27.39 per hour | Dec 25 |
 | Wheeler | [Mental Health Counselor](https://carejobs.now/jobs/wheeler/mental-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Waterbury, CT | $48000/yr | Dec 24 |
@@ -75,7 +79,6 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 | Yale New Haven Health | [Psychiatric Clinician (LCSW, LPC) - Adolescent Psychiatry](https://carejobs.now/jobs/yale-new-haven-health/psychiatric-clinician-lcsw-lpc-adolescent-psychiatry?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwich, CT | $29.23-$65.75/hr | Dec 16 |
 | Hartford HealthCare | [ED Crisis Clinician (LCSW, LPC, LMFT) - Emergency Department](https://carejobs.now/jobs/hartford-healthcare/ed-crisis-clinician-lcsw-lpc-lmft-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, CT |  | Dec 16 |
 | Vinfen | [IDN Counselor](https://carejobs.now/jobs/vinfen/idn-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, CT |  | Dec 16 |
-| Hartford HealthCare | [Licensed Clinician (LCSW, LPC, LMFT, LADC, PsyD) - PHP Adult](https://carejobs.now/jobs/hartford-healthcare/licensed-clinician-lcsw-lpc-lmft-ladc-psyd-php-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Groton, CT |  | Dec 15 |
 | Marrakech | [419 - Kreger Program Counselor](https://carejobs.now/jobs/marrakech/419-kreger-program-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Wolcott, CT |  | Dec 15 |
 | Marrakech | [Lead Program Counselor New Haven](https://carejobs.now/jobs/marrakech/lead-program-counselor-new-haven?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT | $20.85/hr | Dec 15 |
 | Marrakech | [Program Counselor Branford CT](https://carejobs.now/jobs/marrakech/program-counselor-branford-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Branford, CT | $19.28/hr | Dec 15 |
@@ -83,7 +86,6 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 | Fair Haven Community Health Care | [Adult Behavioral Health Clinician](https://carejobs.now/jobs/fair-haven-community-health-care/adult-behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT | $70,000 - $87,000/year | Dec 10 |
 | CVS Health | [Genetics Counselor](https://carejobs.now/jobs/cvs-health/genetics-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $88,374.00 - $190,344.00/year | Dec 8 |
 | Kids In Crisis | [Crisis Services Outreach Counselor - Greenwich, CT](https://carejobs.now/jobs/kids-in-crisis/crisis-services-outreach-counselor-greenwich-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwich, CT |  | Dec 7 |
-| Kids In Crisis | [Teen Talk Counselor - Greenwich, CT](https://carejobs.now/jobs/kids-in-crisis/teen-talk-counselor-greenwich-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwich, CT |  | Dec 4 |
 | ARC Health Partners | [Psychotherapist (Licensed or License-Eligible/Unlicensed)](https://carejobs.now/jobs/arc-health-partners/psychotherapist-licensed-or-license-eligible-unlicensed?utm_source=github&utm_medium=mental-health-jobs-list) | Darien, CT |  | Dec 1 |
 | Sasco River Center | [Psychotherapist (Licensed or License-Eligible/Unlicensed)](https://carejobs.now/jobs/sasco-river-center/psychotherapist-licensed-or-license-eligible-unlicensed?utm_source=github&utm_medium=mental-health-jobs-list) | Darien, CT |  | Dec 1 |
 | UCFS Healthcare | [Behavioral Health Clinician - MDFT](https://carejobs.now/jobs/ucfs-healthcare/behavioral-health-clinician-mdft?utm_source=github&utm_medium=mental-health-jobs-list) | Norwich, CT | $57000-$58000/yr | Nov 30 |
@@ -102,34 +104,33 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 | Fair Haven Community Health Care | [Intake Therapist](https://carejobs.now/jobs/fair-haven-community-health-care/intake-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT |  | Nov 2 |
 | Charlie Health | [Licensed Mental Health Therapist (Stamford, Connecticut)](https://carejobs.now/jobs/charlie-health/licensed-mental-health-therapist-stamford-connecticut?utm_source=github&utm_medium=mental-health-jobs-list) | Stamford, CT | $65,000 - $75,000/year | Oct 22 |
 | Thriveworks | [Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Stamford, Milford and 5 more, CT |  | Oct 19 |
-| Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Cheshire, Manchester and 5 more, CT |  | Oct 19 |
 
 ## Behavior analysts
 
-**69 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $75.00 and $104.38, with $75.00 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**69 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $75.00 and $104.38, with $75.00 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Windsor Locks, CT | $80,000-$105,000/yr | Dec 28 |
+| Applied ABC | [Board Certified Behavior Analyst - Connecticut Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-connecticut-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $75-$85/hr | Dec 29 |
+| Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Windsor Locks, CT | $80,000-$110,000/yr | Dec 29 |
 | Sevita | [Board Certified Behavior Analyst](https://carejobs.now/jobs/sevita/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | West Hartford, CT |  | Dec 16 |
 | ABA A Step at a Time Care CT | [Board Certified Behavior Analyst (BCBA) - Monroe, CT](https://carejobs.now/jobs/aba-a-step-at-a-time-care-ct/board-certified-behavior-analyst-bcba-monroe-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Monroe, CT | $80-$130/hr | Dec 15 |
 | ABA A Step at a Time Care CT | [Hybrid Board Certified Behavior Analyst (BCBA) - Southington, CT](https://carejobs.now/jobs/aba-a-step-at-a-time-care-ct/hybrid-board-certified-behavior-analyst-bcba-southington-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Southington, CT | $80-$130/hr | Dec 11 |
 | Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $85,000-$120,000/yr | Dec 8 |
-| Applied ABC | [Board Certified Behavior Analyst - Connecticut Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-connecticut-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, CT | $80-$95/hr | Dec 7 |
 | Wheeler | [Board Certified Behavior Analyst](https://carejobs.now/jobs/wheeler/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Plainville, CT | $80000/yr | Dec 3 |
 | Sasco River Center | [Part-Time Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/sasco-river-center/part-time-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Wilton, CT | $137-$157/hr | Dec 2 |
 | ARC Health Partners | [Part-Time Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/arc-health-partners/part-time-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Wilton, CT | $137-$157/hr | Dec 2 |
 | OOS Management (LBAPS) | [Behavior Technician (RBT or BT) in Enfield and Glastonbury, CT, BCBA Support on Every Case](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-rbt-or-bt-in-enfield-and-glastonbury-ct-bcba-support-on-every-case?utm_source=github&utm_medium=mental-health-jobs-list) | Glastonbury, CT | $22.00 to $25.00 per hour | Nov 24 |
 | Apple ABA | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/apple-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Stamford, CT |  | Nov 14 |
 | The Children's Center of Hamden | [Board Certified Behavior Analyst - BCBA](https://carejobs.now/jobs/the-childrens-center-of-hamden/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Hamden, CT | $75000-$95000/yr | Nov 13 |
-| Benchmark Human Services-CT | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/benchmark-human-services-ct/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport and Norwalk, CT | $70000-$85000/yr | Nov 11 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - New Haven, CT](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-new-haven-ct?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT | $75-$100/hr | Nov 2 |
 | ABA A Step at a Time Care CT | [Board Certified Behavior Analyst (BCBA) - Enfield, CT](https://carejobs.now/jobs/aba-a-step-at-a-time-care-ct/board-certified-behavior-analyst-bcba-enfield-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Enfield, CT | $80-$130/hr | Oct 29 |
 | Devereux Advanced Behavioral Health | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/devereux-advanced-behavioral-health/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Watertown, CT |  | Oct 21 |
-| AW Holdings | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/aw-holdings/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport and Norwalk, CT | $70,000-$105,000/yr | Oct 20 |
+| AW Holdings | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/aw-holdings/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Norwalk, CT | $70,000-$105,000/yr | Oct 20 |
 | Sasco River Center | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/sasco-river-center/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Wilton, CT | $85000-$90000/yr | Oct 20 |
 | ARC Health Partners | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/arc-health-partners/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Wilton, CT |  | Oct 20 |
 | STEPS Behavior Health | [Hybrid BCBA- CT- MD](https://carejobs.now/jobs/steps-behavior-health/hybrid-bcba-ct-md?utm_source=github&utm_medium=mental-health-jobs-list) | Newington, CT | $85-$95/hr | Oct 19 |
+| Benchmark Human Services-CT | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/benchmark-human-services-ct/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Norwalk, CT | $70000-$85000/yr | Oct 9 |
 | OOS Management (LBAPS) | [BCBA Across Connecticut: Part Time or Full Time / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-connecticut-part-time-or-full-time-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | up to $75.00 per hour | Sep 9 |
 | OOS Management (LBAPS) | [BCBA Across Connecticut, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-connecticut-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | up to $75.00 per hour | Sep 9 |
 | Helping Hands Family | [Board Certified Behavior Analyst-](https://carejobs.now/jobs/helping-hands-family/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Shelton, CT | $85,000 - $95,000/year | Jun 12 |
@@ -138,14 +139,14 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**379 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.50 and $23.50, with $23.50 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**384 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.50 and $23.50, with $23.50 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| OOS Management (LBAPS) | [⛄ Every Snowman Starts With One Small Snowball / ABA Behavior Technician in Canton, CT](https://carejobs.now/jobs/oos-management-lbaps/every-snowman-starts-with-one-small-snowball-aba-behavior-technician-in-canton-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Canton, CT | $20 to $25 per hour | Dec 29 |
+| OOS Management (LBAPS) | [🍪 Four O'Clock: Cookie Time for the Soul / ABA Behavior Technician in Marlborough, CT](https://carejobs.now/jobs/oos-management-lbaps/four-o-clock-cookie-time-for-the-soul-aba-behavior-technician-in-marlborough-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Marlborough, CT | $20 to $25 per hour | Dec 29 |
+| OOS Management (LBAPS) | [🐧 Waddle Together, Get There Together / ABA Behavior Technician in East Hampton, CT](https://carejobs.now/jobs/oos-management-lbaps/waddle-together-get-there-together-aba-behavior-technician-in-east-hampton-ct?utm_source=github&utm_medium=mental-health-jobs-list) | East Hampton, CT | $20 to $25 per hour | Dec 29 |
 | Autism Behavioral Health | [Behavior Technician/ ABA Therapist - Waterbury, CT](https://carejobs.now/jobs/autism-behavioral-health/behavior-technician-aba-therapist-waterbury-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Waterbury, CT | $21-$25/hr | Dec 28 |
-| OOS Management (LBAPS) | [🌻 Plant a Little Confidence After Noon / Spanish-Speaking ABA Behavior Technician in Waterbury, CT](https://carejobs.now/jobs/oos-management-lbaps/plant-a-little-confidence-after-noon-spanish-speaking-aba-behavior-technician-in?utm_source=github&utm_medium=mental-health-jobs-list) | Waterbury, CT | $20 to $25 per hour | Dec 25 |
-| OOS Management (LBAPS) | [💬 Every Voice Counts, Every Button Too / Spanish-Speaking ABA Behavior Technician in Waterbury, CT](https://carejobs.now/jobs/oos-management-lbaps/every-voice-counts-every-button-too-spanish-speaking-aba-behavior-technician-in-waterbury?utm_source=github&utm_medium=mental-health-jobs-list) | Waterbury, CT | $20 to $25 per hour | Dec 25 |
-| OOS Management (LBAPS) | [🏁 Short-Term Role, Long-Lasting High-Fives / Interim ABA Behavior Technician in Branford, CT](https://carejobs.now/jobs/oos-management-lbaps/short-term-role-long-lasting-high-fives-interim-aba-behavior-technician-in-branford-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Branford, CT | $20 to $25 per hour | Dec 25 |
 | Cortica | [Behavior Technician - Paid Training & Orientation](https://carejobs.now/jobs/cortica/behavior-technician-paid-training-orientation?utm_source=github&utm_medium=mental-health-jobs-list) | Trumbull, CT | $20.41-$30.59/hr | Dec 25 |
 | Butterfly Effects | [ABA Child Interventionist / Behavior Technician / RBT](https://carejobs.now/jobs/butterfly-effects/aba-child-interventionist-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | South Windsor, Enfield and 1 more, CT | $20-$25/hr | Dec 24 |
 | Sevita | [Behavior Technician](https://carejobs.now/jobs/sevita/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Hartford, CT |  | Dec 17 |
@@ -169,14 +170,14 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**55 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.05 and $25.29, with $22.75 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**55 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.05 and $25.29, with $22.75 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hartford HealthCare | [Psychiatric Tech](https://carejobs.now/jobs/hartford-healthcare/psychiatric-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Torrington, CT |  | Dec 28 |
 | Trinity Health | [Mental Health Worker](https://carejobs.now/jobs/trinity-health/mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Waterbury and Stafford Springs, CT |  | Dec 28 |
 | Hartford HealthCare | [Mental Health Worker Per Diem (Behavioral Health) - Psychiatry Inpatient](https://carejobs.now/jobs/hartford-healthcare/mental-health-worker-per-diem-behavioral-health-psychiatry-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Norwich, CT |  | Dec 24 |
-| Hartford HealthCare | [Psychiatric Technician - Adult Inpatient](https://carejobs.now/jobs/hartford-healthcare/psychiatric-technician-adult-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Dec 21 |
-| Hartford HealthCare | [Psychiatric Technician - Older Adult Inpatient](https://carejobs.now/jobs/hartford-healthcare/psychiatric-technician-older-adult-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Dec 17 |
+| Hartford HealthCare | [Mental Health Worker - Adolescent residential unit (per diem)](https://carejobs.now/jobs/hartford-healthcare/mental-health-worker-adolescent-residential-unit-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Mansfield Center, CT |  | Dec 23 |
 | Wheeler | [Direct Care Counselor](https://carejobs.now/jobs/wheeler/direct-care-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Plainville, CT | $21/hr | Dec 17 |
 | Vinfen | [Residential Counselor](https://carejobs.now/jobs/vinfen/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Windsor, Granby and 8 more, CT |  | Dec 17 |
 | Yale New Haven Health | [ED Crisis Psych Tech - Full Time Days](https://carejobs.now/jobs/yale-new-haven-health/ed-crisis-psych-tech-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport, CT | $19.36-$39.19/hr | Dec 16 |
@@ -197,17 +198,17 @@ Jump to: [Social workers](#social-workers) (50), [Mental health therapists](#men
 
 ## Psychologists
 
-**12 open in Connecticut. Updated Dec 29, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in Connecticut. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Stamford, CT |  | Dec 21 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Stamford, CT |  | Dec 29 |
 | Hartford HealthCare | [Psychologist (PhD, PsyD) - Tallwood Men’s Health](https://carejobs.now/jobs/hartford-healthcare/psychologist-phd-psyd-tallwood-men-s-health?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Dec 4 |
 | LifeStance Health | [Testing Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/testing-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $88,800-$165,715/yr | Dec 1 |
 | Connecticut Children's | [Licensed Psychologist - 20hrs](https://carejobs.now/jobs/connecticut-childrens/licensed-psychologist-20hrs?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Nov 30 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut |  | Nov 4 |
 | Supportive Care | [Licensed Psychologist](https://carejobs.now/jobs/supportive-care/licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | East Haven and New Britain, CT |  | Oct 29 |
-| Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, Cheshire and 5 more, CT |  | Oct 19 |
+| Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, Manchester and 5 more, CT |  | Oct 19 |
 | Hartford HealthCare | [Psychologist (PhD, PsyD) - Autism Neuro Development](https://carejobs.now/jobs/hartford-healthcare/psychologist-phd-psyd-autism-neuro-development?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Sep 22 |
 | Hartford HealthCare | [Psychologist (PhD, PsyD) - Comprehensive Weight Management](https://carejobs.now/jobs/hartford-healthcare/psychologist-phd-psyd-comprehensive-weight-management?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport, CT |  | Aug 14 |
 | Connecticut Children's | [Licensed Psychologist-Primary Care-20 Hours](https://carejobs.now/jobs/connecticut-childrens/licensed-psychologist-primary-care-20-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Farmington, CT |  | May 8 |

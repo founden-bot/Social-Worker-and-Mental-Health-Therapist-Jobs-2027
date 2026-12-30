@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Philadelphia, PA (2027)"
-description: "46 open social work and mental health jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
+description: "45 open social work and mental health jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Philadelphia, PA (2027)
 
-**46 open social work and mental health jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [social workers](https://carejobs.now/occupations/social-worker/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**45 open social work and mental health jobs in Philadelphia, PA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [social workers](https://carejobs.now/occupations/social-worker/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [All social work and mental health jobs](../README.md)
 
@@ -16,9 +16,10 @@ description: "46 open social work and mental health jobs in Philadelphia, Pennsy
 | LifeStance Health | [Licensed Clinical Social Worker in Multiple Philadelphia Clinics](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-multiple-philadelphia-clinics?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 15 |
 | Temple Health | [Social Worker (MSW)- Psychiatric - 36/hrs, Day Shifts (Temple Health Chestnut Hill Hospital)](https://carejobs.now/jobs/temple-health/social-worker-msw-psychiatric-36-hrs-day-shifts-temple-health-chestnut-hill-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
 | Temple Health | [Social Worker -Pool (Temple University Hospital)](https://carejobs.now/jobs/temple-health/social-worker-pool-temple-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
+| Merakey | [Fee For Service Outpatient Therapist](https://carejobs.now/jobs/merakey/fee-for-service-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $35/hr | Dec 30 |
+| CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $43,888-$111,351/yr | Dec 29 |
 | Merakey | [Mental Health Technician](https://carejobs.now/jobs/merakey/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Temple Health | [MENTAL HEALTH TECHNICIAN Psych 5B 24HR Night Shift, 11pm-7:30am](https://carejobs.now/jobs/temple-health/mental-health-technician-psych-5b-24hr-night-shift-11pm-7-30am?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 24 |
-| CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $43,888-$111,351/yr | Dec 23 |
 | Temple Health | [SIMULATION THERAPIST (Per Diem) - Temple Health/Fox Chase Cancer Center](https://carejobs.now/jobs/temple-health/simulation-therapist-per-diem-temple-health-fox-chase-cancer-center?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Care Options for Kids | [School-Based Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/care-options-for-kids/school-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $53-$75/hr | Dec 22 |
 | Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $43-$95/hr | Dec 22 |
@@ -26,10 +27,8 @@ description: "46 open social work and mental health jobs in Philadelphia, Pennsy
 | Preventive Measures | [Hybrid Mental Health Therapist](https://carejobs.now/jobs/preventive-measures/hybrid-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $28-$34/hr | Dec 21 |
 | Merakey | [Counselor - MMT Drug and Alcohol](https://carejobs.now/jobs/merakey/counselor-mmt-drug-and-alcohol?utm_source=github&utm_medium=mental-health-jobs-list) | $24.66 per hour | Dec 19 |
 | Merakey | [Court Psychologist](https://carejobs.now/jobs/merakey/court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 19 |
-| Merakey | [MMT D&A Therapist](https://carejobs.now/jobs/merakey/mmt-d-a-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $27.34 per hour | Dec 19 |
 | Children's Hospital of Philadelphia | [Per Diem Social Worker](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/per-diem-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Temple Health | [MENTAL HEALTH TECHNICIAN Psych 5B, 20HR Night Shift (11pm-7:30am) Episcopal Campus](https://carejobs.now/jobs/temple-health/mental-health-technician-psych-5b-20hr-night-shift-11pm-7-30am-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
-| CATCH | [Penrose Place - Therapist Primary](https://carejobs.now/jobs/catch/penrose-place-therapist-primary?utm_source=github&utm_medium=mental-health-jobs-list) | up to $26/hr | Dec 16 |
 | Temple Health | [MENTAL HEALTH TECHNICIAN, Float Dept 40HR Night Shift (11pm-7:30am) Episcopal Campus](https://carejobs.now/jobs/temple-health/mental-health-technician-float-dept-40hr-night-shift-11pm-7-30am-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | Universal Health Services | [Mental Health Technician](https://carejobs.now/jobs/universal-health-services/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
 | Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $85,000-$120,000/yr | Dec 8 |

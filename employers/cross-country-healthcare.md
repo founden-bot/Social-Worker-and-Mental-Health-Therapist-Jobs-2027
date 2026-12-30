@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Cross Country Healthcar
 
 # Cross Country Healthcare: social work and mental health jobs (2027)
 
-**28 open social work and mental health jobs at Cross Country Healthcare on this list. Updated Dec 29, 2026.** [Cross Country Healthcare on CareJobs.Now](https://carejobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**26 open social work and mental health jobs at Cross Country Healthcare on this list. Updated Dec 30, 2026.** [Cross Country Healthcare on CareJobs.Now](https://carejobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -30,14 +30,12 @@ description: "Open social work and mental health jobs at Cross Country Healthcar
 | [Travel Social Services - Social Worker - Lawrenceville, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-lawrenceville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA | $1,803-$1,812/wk | Dec 16 |
 | [Travel Social Services - Social Worker - Lynchburg, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA | $1413/wk | Dec 16 |
 | [Travel Social Services - Social Worker - Rock Springs, WY](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-rock-springs-wy?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Springs, WY | $2356/wk | Dec 15 |
-| [Travel Social Services - Social Worker - Aurora, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $1575/wk | Dec 9 |
 | [Travel Social Services - Social Worker - Kapaa, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-kapaa-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Kapaa, HI | $2,163-$2,287/wk | Dec 9 |
 | [Travel Social Services - Social Worker - Show Low, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-show-low-az?utm_source=github&utm_medium=mental-health-jobs-list) | Show Low, AZ | $2474/wk | Dec 9 |
 | [Local Contract MHT/Mental Health Technician - Concord, NH](https://carejobs.now/jobs/cross-country-healthcare/local-contract-mht-mental-health-technician-concord-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NH |  | Dec 3 |
 | [Travel Social Services - Social Worker - Pompton Plains, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-pompton-plains-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Pompton Plains, NJ | $2246/wk | Dec 3 |
 | [Travel Social Services - Social Worker - Prescott, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-prescott-az?utm_source=github&utm_medium=mental-health-jobs-list) | Prescott, AZ | $1,880-$2,441/wk | Nov 30 |
 | [Travel Mental Health Technician - Behavioral Health - Bangor, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-mental-health-technician-behavioral-health-bangor-me?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $1229/wk | Nov 25 |
-| [Travel Social Services - Social Worker MA - Henryville, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-ma-henryville-in?utm_source=github&utm_medium=mental-health-jobs-list) | Henryville, IN | $1723/wk | Nov 20 |
 | [Travel Social Services - Social Worker - Albany, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-albany-or?utm_source=github&utm_medium=mental-health-jobs-list) | Albany, OR | $2200/wk | Nov 16 |
 | [Travel Social Services - Social Worker - West Valley City, UT](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-west-valley-city-ut?utm_source=github&utm_medium=mental-health-jobs-list) | West Valley City, UT | $2007/wk | Nov 15 |
 | [Travel Mental Health Counselor - Child Life Specialist - Little Rock, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-mental-health-counselor-child-life-specialist-little-rock-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR | $1563/wk | May 13 |

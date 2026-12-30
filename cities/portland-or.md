@@ -1,19 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Portland, OR (2027)"
-description: "48 open social work and mental health jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "47 open social work and mental health jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Portland, OR (2027)
 
-**48 open social work and mental health jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oregon: [social workers](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**47 open social work and mental health jobs in Portland, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [social workers](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
+| Cascadia Health | [Mental Health Aide I or II (Secure - Faulkner Place)](https://carejobs.now/jobs/cascadia-health/mental-health-aide-i-or-ii-secure-faulkner-place?utm_source=github&utm_medium=mental-health-jobs-list) | $21.90/hr | Dec 29 |
+| Early Autism Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/early-autism-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $75,000-$111,000/yr | Dec 29 |
+| Morrison Child and Family Services | [Milieu Counselor (SAGE)](https://carejobs.now/jobs/morrison-child-and-family-services/milieu-counselor-sage?utm_source=github&utm_medium=mental-health-jobs-list) | $24.04 - $26.50 /hr | Dec 29 |
 | Cascadia Health | [Counselor III - Integrated Team Based Care (Fixed Term)](https://carejobs.now/jobs/cascadia-health/counselor-iii-integrated-team-based-care-fixed-term?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | Morrison Child and Family Services | [Mental Health Therapist (Counterpoint Day Treatment)](https://carejobs.now/jobs/morrison-child-and-family-services/mental-health-therapist-counterpoint-day-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | $28.85 - $31.75 /hr | Dec 28 |
 | Morrison Child and Family Services | [Milieu Counselor (On-call/Relief) SAGE](https://carejobs.now/jobs/morrison-child-and-family-services/milieu-counselor-on-call-relief-sage?utm_source=github&utm_medium=mental-health-jobs-list) | $24.04 - $26.50 /hr | Dec 28 |
@@ -22,7 +24,6 @@ description: "48 open social work and mental health jobs in Portland, Oregon, wi
 | Adventist Health | [Social Services Practitioner (MSW) (Home Health)](https://carejobs.now/jobs/adventist-health/social-services-practitioner-msw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | $32.03-$48.01/hr | Dec 24 |
 | Cascadia Health | [Mental Health Aide I or II (Psychiatric Secuirty Review Board - El Dorado)](https://carejobs.now/jobs/cascadia-health/mental-health-aide-i-or-ii-psychiatric-secuirty-review-board-el-dorado?utm_source=github&utm_medium=mental-health-jobs-list) | $21.90/hr | Dec 24 |
 | Brightways Counseling Group | [Mental Health Therapist](https://carejobs.now/jobs/brightways-counseling-group/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $82368-$131040/yr | Dec 22 |
-| Cascadia Health | [Mental Health Aide I or II (Multnomah Co. - Andrea Place)](https://carejobs.now/jobs/cascadia-health/mental-health-aide-i-or-ii-multnomah-co-andrea-place?utm_source=github&utm_medium=mental-health-jobs-list) | $21.90/hr | Dec 22 |
 | LifeStance Health | [Licensed Clinical Psychologist - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | $159,000 - $182,000/year | Dec 22 |
 | LifeStance Health | [Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
@@ -30,8 +31,6 @@ description: "48 open social work and mental health jobs in Portland, Oregon, wi
 | Legacy Health | [Behavioral Health Clinician - Women's Health](https://carejobs.now/jobs/legacy-health/behavioral-health-clinician-women-s-health?utm_source=github&utm_medium=mental-health-jobs-list) | $43.11-$64.22/hr | Dec 17 |
 | Morrison Child and Family Services | [Milieu Counselor (Overnight Shift) SAGE](https://carejobs.now/jobs/morrison-child-and-family-services/milieu-counselor-overnight-shift-sage?utm_source=github&utm_medium=mental-health-jobs-list) | $24.04 - $26.50 /hr | Dec 16 |
 | LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
-| Mission Healthcare | [Medical Social Worker / MSW (Hospice)](https://carejobs.now/jobs/mission-healthcare/medical-social-worker-msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
-| Morrison Child and Family Services | [Lead Milieu Counselor (Lead Youth Care Worker)- Bilingual Spanish](https://carejobs.now/jobs/morrison-child-and-family-services/lead-milieu-counselor-lead-youth-care-worker-bilingual-spanish?utm_source=github&utm_medium=mental-health-jobs-list) | $24.09 - $26.54 /hr | Dec 14 |
 | Chapters Health System | [Per Diem Hospice Social Worker](https://carejobs.now/jobs/chapters-health-system/per-diem-hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
 | Legacy Health | [Clinical Social Worker (CSWA) - Day Treatment](https://carejobs.now/jobs/legacy-health/clinical-social-worker-cswa-day-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | $40.06-$57.28/hr | Dec 10 |
 | Providence | [Social Worker MSW and Social Worker LCSW](https://carejobs.now/jobs/providence/social-worker-msw-and-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | $36.99-$64.63/hr | Dec 10 |

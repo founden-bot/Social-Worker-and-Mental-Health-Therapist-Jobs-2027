@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Las Cruces, NM (2027)"
-description: "18 open social work and mental health jobs in Las Cruces, New Mexico, with the pay each posting states. Updated every day."
+description: "17 open social work and mental health jobs in Las Cruces, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Las Cruces, NM (2027)
 
-**18 open social work and mental health jobs in Las Cruces, NM, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in New Mexico: [social workers](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**17 open social work and mental health jobs in Las Cruces, NM, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Mexico: [social workers](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New Mexico](../states/new-mexico.md) · [All social work and mental health jobs](../README.md)
 
@@ -27,7 +27,6 @@ description: "18 open social work and mental health jobs in Las Cruces, New Mexi
 | Summit BHC | [Therapist NE PRN](https://carejobs.now/jobs/summit-bhc/therapist-ne-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 18 |
 | BrightBridge ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/brightbridge-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 13 |
 | Summit BHC | [Counselor 2](https://carejobs.now/jobs/summit-bhc/counselor-2?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 6 |
-| La Clinica de Familia | [Therapist - Children's Outpatient - (111-70)](https://carejobs.now/jobs/la-clinica-de-familia/therapist-children-s-outpatient-111-70?utm_source=github&utm_medium=mental-health-jobs-list) | $58118-$78563/yr | Oct 22 |
+| La Clinica de Familia | [Therapist - ACT (New) - (76-70)](https://carejobs.now/jobs/la-clinica-de-familia/therapist-act-new-76-70?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
 | American Vision Partners | [Bilingual Premium Surgery Counselor](https://carejobs.now/jobs/american-vision-partners/bilingual-premium-surgery-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |
 | Universal Health Services | [PHP THERAPIST - Evening Coverage - Flexible Schedule](https://carejobs.now/jobs/universal-health-services/php-therapist-evening-coverage-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) |  | Sep 25 |
-| Families and Youth Innovations Plus | [Independently Licensed Clinician - Mobile Crisis Team](https://carejobs.now/jobs/families-and-youth-innovations-plus/independently-licensed-clinician-mobile-crisis-team?utm_source=github&utm_medium=mental-health-jobs-list) |  | Aug 25 |

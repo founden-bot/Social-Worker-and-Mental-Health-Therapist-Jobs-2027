@@ -1,22 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Las Vegas, NV (2027)"
-description: "35 open social work and mental health jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "36 open social work and mental health jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Las Vegas, NV (2027)
 
-**35 open social work and mental health jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Nevada: [social workers](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**36 open social work and mental health jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nevada: [social workers](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Las Vegas NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-las-vegas-nv?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Dec 29 |
 | LifeStance Health | [Licensed Marriage & Family Therapist](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | UnitedHealth Group | [MSW Social Worker - Las Vegas, NV](https://carejobs.now/jobs/unitedhealth-group/msw-social-worker-las-vegas-nv?utm_source=github&utm_medium=mental-health-jobs-list) | $60,200 - $107,400/year | Dec 23 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | LifeStance Health | [Clinical Testing Psychologist - Pediatric](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-pediatric?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | LifeStance Health | [Licensed Clinical Professional Counselor](https://carejobs.now/jobs/lifestance-health/licensed-clinical-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | AdvisaCare | [Board Certified Behavior Analyst (BCBA) - Remote 10-99](https://carejobs.now/jobs/advisacare/board-certified-behavior-analyst-bcba-remote-10-99?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |

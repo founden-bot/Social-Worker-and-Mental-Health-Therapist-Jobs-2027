@@ -1,26 +1,27 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in South Dakota (2027)"
-description: "54 open social work and mental health jobs in South Dakota, at Avera Health, Lutheran Social Services of South Dakota, Monument Health and others, with the pay each posting states. Updated every day."
+description: "56 open social work and mental health jobs in South Dakota, at Avera Health, BetterHelp, Lutheran Social Services of South Dakota and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in South Dakota (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (18), [Rapid City](../cities/rapid-city-sd.md) (7)
 
-Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#mental-health-therapists) (24), [Behavior analysts](#behavior-analysts) (5), [Behavioral health technicians](#behavioral-health-technicians) (10)
+Jump to: [Social workers](#social-workers) (16), [Mental health therapists](#mental-health-therapists) (25), [Behavior analysts](#behavior-analysts) (5), [Behavioral health technicians](#behavioral-health-technicians) (10)
 
 ## Social workers
 
-**15 open in South Dakota. Updated Dec 29, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open in South Dakota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.16 and $36.69, with $34.88 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | South Dakota | $60-$85/hour | Dec 29 |
 | Monument Health | [Social Worker CSW PIP / Behavioral Health - Rapid City, SD](https://carejobs.now/jobs/monument-health/social-worker-csw-pip-behavioral-health-rapid-city-sd?utm_source=github&utm_medium=mental-health-jobs-list) | Rapid City, SD | $72,321.60 - $90,396.80/year | Dec 17 |
 | Avera Health | [Social Worker (MSW) / Dialysis](https://carejobs.now/jobs/avera-health/social-worker-msw-dialysis?utm_source=github&utm_medium=mental-health-jobs-list) | Aberdeen, SD | $29.50 - $44.50/hour | Dec 16 |
 | Avera Health | [Social Worker (BSW or MSW)](https://carejobs.now/jobs/avera-health/social-worker-bsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Dell Rapids, Flandreau and 2 more, SD | $25.50-$44.50/hr | Dec 11 |
@@ -32,10 +33,12 @@ Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**24 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.44 and $48.06, with $38.75 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open in South Dakota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.60 and $56.50, with $38.75 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | South Dakota | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | South Dakota | $60-$85/hour | Dec 29 |
 | Avera Health | [Expressive Therapist / Behavioral Health / PRN](https://carejobs.now/jobs/avera-health/expressive-therapist-behavioral-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $23.25 - $35.00/hour | Dec 16 |
 | Sanford Health | [Integrated Health Therapist / Mental Health Services](https://carejobs.now/jobs/sanford-health/integrated-health-therapist-mental-health-services?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $31.00 - $46.50/hour | Dec 1 |
 | Avera Health | [Outpatient Therapist](https://carejobs.now/jobs/avera-health/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $31.00 - $46.50/hour | Nov 24 |
@@ -50,14 +53,12 @@ Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#men
 | Sanford Health | [Behavioral Health Therapist / 69th and Minnesota Clinic](https://carejobs.now/jobs/sanford-health/behavioral-health-therapist-69th-and-minnesota-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $31.00 - $46.50/hour | Aug 17 |
 | Monument Health | [Mental Health Counselor or Therapist / Behavioral Health - Rapid City, SD](https://carejobs.now/jobs/monument-health/mental-health-counselor-or-therapist-behavioral-health-rapid-city-sd?utm_source=github&utm_medium=mental-health-jobs-list) | Rapid City, SD | $28.74 - $39.53/hour | Jul 20 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | South Dakota | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | South Dakota | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | South Dakota | $43 to $70 per hour | Jul 2 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - South Dakota](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-south-dakota?utm_source=github&utm_medium=mental-health-jobs-list) | Watertown, SD |  | Nov 15, 2025 |
 | NOCD | [Licensed Mental Health Therapist](https://carejobs.now/jobs/nocd/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD |  | Oct 21, 2021 |
 
 ## Behavior analysts
 
-**5 open in South Dakota. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in South Dakota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -69,7 +70,7 @@ Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**10 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.25 and $27.50, with $24.06 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open in South Dakota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.25 and $27.50, with $24.06 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -1,18 +1,20 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Phoenix, AZ (2027)"
-description: "54 open social work and mental health jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
+description: "55 open social work and mental health jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Phoenix, AZ (2027)
 
-**54 open social work and mental health jobs in Phoenix, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Arizona: [social workers](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**55 open social work and mental health jobs in Phoenix, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arizona: [social workers](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arizona](../states/arizona.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| Valleywise Health System | [Licensed Master Social Worker Pool](https://carejobs.now/jobs/valleywise-health-system/licensed-master-social-worker-pool?utm_source=github&utm_medium=mental-health-jobs-list) | $40.9/hr | Dec 29 |
 | AW Holdings | [Registered Behavior Technician, RBT](https://carejobs.now/jobs/aw-holdings/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Dec 28 |
 | Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | HonorHealth | [Counselor - Admitting Services Intake](https://carejobs.now/jobs/honorhealth/counselor-admitting-services-intake?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
@@ -50,7 +52,6 @@ description: "54 open social work and mental health jobs in Phoenix, Arizona, wi
 | Axiom Care | [Behavioral Health Technician (BHT) - YHC](https://carejobs.now/jobs/axiom-care/behavioral-health-technician-bht-yhc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 17 |
 | Centria Autism | [Center-Based Board Certified Behavior Analyst](https://carejobs.now/jobs/centria-autism/center-based-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 16 |
 | UnitedHealth Group | [Field Social Worker](https://carejobs.now/jobs/unitedhealth-group/field-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $60,200 - $107,400/year | Nov 13 |
-| Aegis Healthcare | [Medical Social Worker for Home Health and Hospice - Phoenix, AZ](https://carejobs.now/jobs/aegis-healthcare/medical-social-worker-for-home-health-and-hospice-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | $30-$34/hr | Nov 12 |
 | CommonSpirit Health | [Neuropsychologist](https://carejobs.now/jobs/commonspirit-health/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $52.15-$86.05/hr | Nov 11 |
 | Alora Behavioral Health | [Board Certified Behavior Analyst (BCBA; BCBA-D) - Phoenix, AZ](https://carejobs.now/jobs/alora-behavioral-health/board-certified-behavior-analyst-bcba-bcba-d-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
 | Valleywise Health System | [Behavioral Health Tech II - ED](https://carejobs.now/jobs/valleywise-health-system/behavioral-health-tech-ii-ed?utm_source=github&utm_medium=mental-health-jobs-list) | $17.54-$25.87/hr | Nov 2 |

@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Cortica, with the pay e
 
 # Cortica: social work and mental health jobs (2027)
 
-**22 open social work and mental health jobs at Cortica on this list. Updated Dec 29, 2026.** [Cortica on CareJobs.Now](https://carejobs.now/employers/cortica?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**23 open social work and mental health jobs at Cortica on this list. Updated Dec 30, 2026.** [Cortica on CareJobs.Now](https://carejobs.now/employers/cortica?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/cortica/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Warren, NJ | $88,000 - $110,000/year | Dec 29 |
 | [ABA Behavior Technician](https://carejobs.now/jobs/cortica/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | The Woodlands, TX | $18.72 to $25.12 per hour | Dec 25 |
 | [BCBA (Preschool, clinic, and in-home based)](https://carejobs.now/jobs/cortica/bcba-preschool-clinic-and-in-home-based?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC |  | Dec 25 |
 | [Behavior Technician (Entry-Level)](https://carejobs.now/jobs/cortica/behavior-technician-entry-level?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ | $21.73 to $29.15 per hour | Dec 25 |

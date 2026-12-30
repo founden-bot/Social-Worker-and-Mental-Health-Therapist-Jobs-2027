@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Fairview Health Service
 
 # Fairview Health Services: social work and mental health jobs (2027)
 
-**7 open social work and mental health jobs at Fairview Health Services on this list. Updated Dec 29, 2026.** [Fairview Health Services on CareJobs.Now](https://carejobs.now/employers/fairview-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at Fairview Health Services on this list. Updated Dec 30, 2026.** [Fairview Health Services on CareJobs.Now](https://carejobs.now/employers/fairview-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -20,3 +20,4 @@ description: "Open social work and mental health jobs at Fairview Health Service
 | [Outpatient Clinic Therapist Masters Pro Fee Services](https://carejobs.now/jobs/fairview-health-services/outpatient-clinic-therapist-masters-pro-fee-services?utm_source=github&utm_medium=mental-health-jobs-list) | Eden Prairie, MN | $84052-$118664/yr | Nov 20 |
 | [Social Worker - BSW](https://carejobs.now/jobs/fairview-health-services/social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $30.74-$43.4/hr | Nov 16 |
 | [Outpatient Clinic Therapist - PhD](https://carejobs.now/jobs/fairview-health-services/outpatient-clinic-therapist-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Fridley, MN | $45.44-$64.15/hr | Nov 11 |
+| [Acute Social Worker-LICSW](https://carejobs.now/jobs/fairview-health-services/acute-social-worker-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $77729.6-$109740.8/yr | Nov 2 |

@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Denver Health, with the
 
 # Denver Health: social work and mental health jobs (2027)
 
-**11 open social work and mental health jobs at Denver Health on this list. Updated Dec 29, 2026.** [Denver Health on CareJobs.Now](https://carejobs.now/employers/denver-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**12 open social work and mental health jobs at Denver Health on this list. Updated Dec 30, 2026.** [Denver Health on CareJobs.Now](https://carejobs.now/employers/denver-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Float/Weekend Social Worker, LCSW - Care Management](https://carejobs.now/jobs/denver-health/float-weekend-social-worker-lcsw-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $70,400.00 - $105,600.00 / yr | Dec 29 |
 | [Therapist, Non-licensed](https://carejobs.now/jobs/denver-health/therapist-non-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $51,800.00 - $72,500.00 / yr | Dec 28 |
 | [Counselor, Addictions Specialist](https://carejobs.now/jobs/denver-health/counselor-addictions-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $24.06 - $33.68 / hr | Dec 24 |
 | [Integrated Behavioral Health Consultant, Psychologist - Lowry Family Health Center](https://carejobs.now/jobs/denver-health/integrated-behavioral-health-consultant-psychologist-lowry-family-health-center?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $117,000.00 - $139,800.00 / yr | Dec 21 |

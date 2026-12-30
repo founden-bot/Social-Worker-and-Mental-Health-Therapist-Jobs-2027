@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Washington (2027)"
-description: "756 open social work and mental health jobs in Washington, at MultiCare Health System, LifeStance Health, Kitsap Mental Health Services and others, with the pay each posting states. Updated every day."
+description: "431 open social work and mental health jobs in Washington, at MultiCare Health System, LifeStance Health, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Washington (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (36), [Vancouver](../cities/vancouver-wa.md) (19), [Tacoma](../cities/tacoma-wa.md) (13), [Bellevue](../cities/bellevue-wa.md) (11), [Everett](../cities/everett-wa.md) (10), [Spokane](../cities/spokane-wa.md) (10), [Bremerton](../cities/bremerton-wa.md) (8), [Kirkland](../cities/kirkland-wa.md) (7), [Puyallup](../cities/puyallup-wa.md) (6), [Bellingham](../cities/bellingham-wa.md) (5), [Olympia](../cities/olympia-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (34), [Vancouver](../cities/vancouver-wa.md) (21), [Tacoma](../cities/tacoma-wa.md) (14), [Bellevue](../cities/bellevue-wa.md) (11), [Spokane](../cities/spokane-wa.md) (11), [Everett](../cities/everett-wa.md) (9), [Bremerton](../cities/bremerton-wa.md) (8), [Kirkland](../cities/kirkland-wa.md) (7), [Olympia](../cities/olympia-wa.md) (6), [Bellingham](../cities/bellingham-wa.md) (5)
 
-Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#mental-health-therapists) (146), [Behavior analysts](#behavior-analysts) (82), [Registered behavior technicians](#registered-behavior-technicians) (383), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (19)
+Jump to: [Social workers](#social-workers) (86), [Mental health therapists](#mental-health-therapists) (149), [Behavior analysts](#behavior-analysts) (83), [Registered behavior technicians](#registered-behavior-technicians) (53), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (19)
 
 ## Social workers
 
-**85 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.20 and $58.11, with $50.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+**86 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.05 and $58.11, with $49.73 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/washington?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,6 +26,8 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 | Eden Health | [Hospice Social Worker](https://carejobs.now/jobs/eden-health/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane Valley, WA |  | Nov 25 |
 | EvergreenHealth | [Medical Social Worker - Weight Loss and Bariatrics](https://carejobs.now/jobs/evergreenhealth/medical-social-worker-weight-loss-and-bariatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $94,857 - $116,113/year | Sep 4 |
 | Kaiser Permanente | [Medical Social Worker/LICSW - Swedish Medical Center, First Hill](https://carejobs.now/jobs/kaiser-permanente/medical-social-worker-licsw-swedish-medical-center-first-hill?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $46.87-$69.35/hr | Aug 6 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington | $60-$85/hour | Dec 29 |
+| Woodard Creek Health & Rehabilitation | [Social Worker](https://carejobs.now/jobs/woodard-creek-health-and-rehabilitation/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Olympia, WA | $25-$40/hr | Dec 29 |
 | Providence | [Medical Care Manager MSW - Acute Care](https://carejobs.now/jobs/providence/medical-care-manager-msw-acute-care?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $32.92-$51.11/hr | Dec 28 |
 | MultiCare Health System | [Social Worker MSW - Emergency Department Case Management](https://carejobs.now/jobs/multicare-health-system/social-worker-msw-emergency-department-case-management?utm_source=github&utm_medium=mental-health-jobs-list) | Yakima, WA | $33.52 - $48.23/hour | Dec 28 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Vancouver, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-vancouver-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $1970/wk | Dec 23 |
@@ -59,25 +61,28 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 | BrightSpring Health Services | [Licensed Clinical Social Worker (LICSW) - PRN](https://carejobs.now/jobs/brightspring-health-services/licensed-clinical-social-worker-licsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bellingham, WA | $50-$60/hr | Nov 12 |
 | Salmon Creek Post Acute & Rehabilitation | [Social Worker](https://carejobs.now/jobs/salmon-creek-post-acute-and-rehabilitation/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $25-$30/hr | Nov 11 |
 | Vancouver Clinic | [Social Worker (LICSW) Long-Term Therapy](https://carejobs.now/jobs/vancouver-clinic/social-worker-licsw-long-term-therapy?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $71,213 - $106,820/year | Nov 11 |
-| Compassus | [Social Worker LICSW- PRN](https://carejobs.now/jobs/compassus/social-worker-licsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, WA | $35.81-$51.93 per hour | Nov 6 |
-| CommonSpirit Health | [Care Coordination Master Social Worker](https://carejobs.now/jobs/commonspirit-health/care-coordination-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Burien and Gig Harbor, WA | $25.42-$64.66/hr | Nov 5 |
 
 ## Mental health therapists
 
-**146 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.14 and $50.04, with $41.58 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+**149 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.01 and $50.06, with $41.58 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/washington?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Washington | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington | $60-$85/hour | Dec 29 |
+| LifeStance Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA |  | Dec 29 |
+| MultiCare Health System | [Bereavement Counselor](https://carejobs.now/jobs/multicare-health-system/bereavement-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma, WA | $72,384.00 - $104,208.00/year | Dec 29 |
+| UW Medicine | [Academic Counselor](https://carejobs.now/jobs/uw-medicine/academic-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Yakima, WA | $40.03 hourly | Dec 29 |
 | Sea Mar Community Health Centers | [Group Life Counselor I](https://carejobs.now/jobs/sea-mar-community-health-centers/group-life-counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | LCN, Seattle and 1 more, WA |  | Dec 28 |
 | Sea Mar Community Health Centers | [Integrated Mental Health Therapist Licensed - Hourly](https://carejobs.now/jobs/sea-mar-community-health-centers/integrated-mental-health-therapist-licensed-hourly?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA |  | Dec 28 |
 | Sea Mar Community Health Centers | [Mental Health Therapist III](https://carejobs.now/jobs/sea-mar-community-health-centers/mental-health-therapist-iii?utm_source=github&utm_medium=mental-health-jobs-list) | Yelm, Everett and 10 more, WA |  | Dec 28 |
+| Kaiser Permanente | [Counselor, Chemical Dependency (FT, Weekdays)](https://carejobs.now/jobs/kaiser-permanente/counselor-chemical-dependency-ft-weekdays?utm_source=github&utm_medium=mental-health-jobs-list) | Longview and Vancouver, WA | $100942.4-$150550.4/yr | Dec 25 |
 | Providence | [Masters-Level Therapist - Associate](https://carejobs.now/jobs/providence/masters-level-therapist-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $30.28-$47.04/hr | Dec 24 |
 | Providence | [Masters-Level Therapist - Licensed](https://carejobs.now/jobs/providence/masters-level-therapist-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $33.51-$54.72/hr | Dec 24 |
 | Limitlessli | [Pediatric Mental Health Therapist](https://carejobs.now/jobs/limitlessli/pediatric-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Puyallup, Tacoma and 2 more, WA | $78000-$110000/yr | Dec 24 |
 | Northpoint Recovery | [Outpatient Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/outpatient-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, WA | $28-$45/hr | Dec 23 |
 | LifeStance Health | [Licensed Marriage & Family Therapist](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, Edmonds and 6 more, WA |  | Dec 23 |
 | Seattle Children's | [Mental Health Therapist - Managing Disruptive Behavior Outpatient Program](https://carejobs.now/jobs/seattle-childrens/mental-health-therapist-managing-disruptive-behavior-outpatient-program?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $48.13 - $72.20 per hour | Dec 23 |
-| LifeStance Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA |  | Dec 22 |
 | LifePoint Health | [Therapist, Outpatient](https://carejobs.now/jobs/lifepoint-health/therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA |  | Dec 21 |
 | LifeStance Health | [Licensed Marriage and Family Therapist](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Issaquah and Gig Harbor, WA |  | Dec 21 |
 | CVS Health | [Mental Health Therapist](https://carejobs.now/jobs/cvs-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Washington | $26.01-$74.78/hr | Dec 21 |
@@ -98,23 +103,19 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 | Mood Health | [Licensed Marriage and Family Therapist (LMFT) - Remote](https://carejobs.now/jobs/mood-health/licensed-marriage-and-family-therapist-lmft-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $62-$68/hr | Dec 14 |
 | Universal Health Services | [Clinical Therapist - Outpatient (All Locations) per Diem](https://carejobs.now/jobs/universal-health-services/clinical-therapist-outpatient-all-locations-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $39.37-$55.14/hr | Dec 11 |
 | Universal Health Services | [Clinical Therapist - Outpatient (Bellevue Location)](https://carejobs.now/jobs/universal-health-services/clinical-therapist-outpatient-bellevue-location?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $39.37-$55.14/hr | Dec 11 |
-| MultiCare Health System | [Mental Health Therapist Specialty Contracts](https://carejobs.now/jobs/multicare-health-system/mental-health-therapist-specialty-contracts?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood, WA | $34.80 - $50.10/hour | Dec 10 |
 | UnitedHealth Group | [Embedded Mental Health Clinician](https://carejobs.now/jobs/unitedhealth-group/embedded-mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Mill Creek, WA | $60,200 - $107,400/year | Dec 10 |
 | Clarvida | [Mental Health Clinician](https://carejobs.now/jobs/clarvida/mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, Wenatchee and 2 more, WA | $29-$39/hr | Dec 9 |
 | Seattle Children's | [Mental Health Therapist - Odessa Brown Children's Clinic](https://carejobs.now/jobs/seattle-childrens/mental-health-therapist-odessa-brown-children-s-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $48.13 - $72.20 per hour | Dec 9 |
 | CCSWW | [Mental Health Therapist - Master's (FBH Clinician III) - Part Time](https://carejobs.now/jobs/ccsww/mental-health-therapist-master-s-fbh-clinician-iii-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma, WA | $43.31+/hour | Dec 8 |
 | Kitsap Mental Health Services | [Child and Family Outpatient Therapist- Extended Hours](https://carejobs.now/jobs/kitsap-mental-health-services/child-and-family-outpatient-therapist-extended-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Bremerton, WA | $29.88 - $37.34 per hour | Dec 7 |
-| Kitsap Mental Health Services | [Child & Family Outpatient Therapist or Behavioral Health Counselor II](https://carejobs.now/jobs/kitsap-mental-health-services/child-family-outpatient-therapist-or-behavioral-health-counselor-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Port Orchard, WA | $27.16 - $33.94 per hour | Dec 7 |
-| Nice Healthcare | [Mental Health Therapist - Remote - MST or PST](https://carejobs.now/jobs/nice-healthcare/mental-health-therapist-remote-mst-or-pst?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $80000-$85000/yr | Dec 3 |
-| The Emily Program | [Program Therapist I](https://carejobs.now/jobs/the-emily-program/program-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $30.00 - $35.00/hour | Dec 3 |
-| Televero Health | [Licensed Mental Health Therapist (LMHC,LICSW)](https://carejobs.now/jobs/televero-health/licensed-mental-health-therapist-lmhc-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $70/Hr | Nov 24 |
 
 ## Behavior analysts
 
-**82 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.86 and $59.86, with $59.86 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+**83 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.86 and $59.86, with $59.86 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/washington?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/bayada/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $85,000-$95,000/year | Dec 29 |
 | Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Auburn, WA | $43-$95/hr | Dec 22 |
 | Step Forward ABA | [Board Certified Behavior Analyst (BCBA) - Richland](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-richland?utm_source=github&utm_medium=mental-health-jobs-list) | Richland, WA | $70,000 - $115,000/year | Dec 18 |
 | Dungarvin | [Behavior Clinician III (BCBA)](https://carejobs.now/jobs/dungarvin/behavior-clinician-iii-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Olympia, WA |  | Dec 10 |
@@ -144,23 +145,23 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**383 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.82 and $20.82, with $20.82 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+**53 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.82 and $23.00, with $20.82 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/washington?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma, WA |  | Dec 29 |
 | Seattle Children's | [Certified Behavior Tech I - Early Intervention Program](https://carejobs.now/jobs/seattle-childrens/certified-behavior-tech-i-early-intervention-program?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $29.89 - $44.83 per hour | Dec 28 |
 | Sunrise ABA | [Behavior Technician (RBT)](https://carejobs.now/jobs/sunrise-aba/behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Longview and Tacoma, WA | $19.50-$31/hr | Dec 28 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma, WA |  | Dec 23 |
 | Step Forward ABA | [Certified Behavior Technician (CBT) – Vancouver](https://carejobs.now/jobs/step-forward-aba/certified-behavior-technician-cbt-vancouver?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $19-$26/hour | Dec 22 |
 | Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver and Lynnwood, WA |  | Dec 21 |
-| OOS Management (LBAPS) | [Behavior Technician (RBT/CBT) - Paid Training / $19.32-$22.32/hr / Puyallup, WA (Flexible Hours)](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-rbt-cbt-paid-training-19-32-22-32-hr-puyallup-wa-flexible-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Puyallup, WA | $19.32 to $22.32 per hour | Dec 18 |
-| OOS Management (LBAPS) | [Behavior Technician (RBT/CBT) - Paid Training / $19.32-$22.32/hr / Tacoma, WA (After School + Weekends)](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-rbt-cbt-paid-training-19-32-22-32-hr-tacoma-wa-after-school-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma, WA | $19.32 to $22.32 per hour | Dec 18 |
-| OOS Management (LBAPS) | [Behavior Technician (RBT/CBT) - Paid Training / $19.32-$22.32/hr / Puyallup, WA (Evenings + Saturday)](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-rbt-cbt-paid-training-19-32-22-32-hr-puyallup-wa-evenings-saturday?utm_source=github&utm_medium=mental-health-jobs-list) | Puyallup, WA | $19.32 to $22.32 per hour | Dec 18 |
+| OOS Management (LBAPS) | [Certified Behavior Technician (CBT) in Spokane, WA / Current WA CBT Required / $19.32-$22.32/hr](https://carejobs.now/jobs/oos-management-lbaps/certified-behavior-technician-cbt-in-spokane-wa-current-wa-cbt-required-19-32-22-32-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $19.32 to $22.32 per hour | Dec 18 |
+| OOS Management (LBAPS) | [Certified Behavior Technician (CBT) in Lacey, WA / Current WA CBT Required / $19.32-$22.32/hr](https://carejobs.now/jobs/oos-management-lbaps/certified-behavior-technician-cbt-in-lacey-wa-current-wa-cbt-required-19-32-22-32-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Lacey and Tacoma, WA | $19.32 to $22.32 per hour | Dec 18 |
 | Maxim Healthcare Services | [Certified Behavior Technician (CBT)](https://carejobs.now/jobs/maxim-healthcare-services/certified-behavior-technician-cbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood and Federal Way, WA | $24 - $27 per hour | Dec 18 |
 | Redwood Family Care Network | [Enhanced Behavior Tech - EBT -Everett](https://carejobs.now/jobs/redwood-family-care-network/enhanced-behavior-tech-ebt-everett?utm_source=github&utm_medium=mental-health-jobs-list) | Bothell, Marysville and 3 more, WA | $23/hr | Dec 9 |
 | Step Forward ABA | [Autism Support Specialist – Behavior Technician (CBT Training Provided)](https://carejobs.now/jobs/step-forward-aba/autism-support-specialist-behavior-technician-cbt-training-provided?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $19-$26/hour | Dec 5 |
 | Maxim Healthcare Services | [Certified Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/certified-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane Valley, WA | $21 - $26 / per hour | Dec 1 |
 | BrightSpring Health Services | [Certified Behavior Technician- Woodinville](https://carejobs.now/jobs/brightspring-health-services/certified-behavior-technician-woodinville?utm_source=github&utm_medium=mental-health-jobs-list) | Lynnwood, WA | $21-$25/hr | Nov 25 |
+| OOS Management (LBAPS) | [Backup Sub Behavior Technician in Silverdale, WA](https://carejobs.now/jobs/oos-management-lbaps/backup-sub-behavior-technician-in-silverdale-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $19.32 to $22.32 per hour | Nov 24 |
 | BrightSpring Health Services | [Certified Behavior Technician-in home](https://carejobs.now/jobs/brightspring-health-services/certified-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Maple Valley and Renton, WA | $21-$25/hr | Nov 19 |
 | BrightSpring Health Services | [Certified Behavior Technician-in home (Everett)](https://carejobs.now/jobs/brightspring-health-services/certified-behavior-technician-in-home-everett?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, Mountlake Terrace and 1 more, WA | $21-$25/hr | Nov 19 |
 | Kitsap Mental Health Services | [Behavior Interventionist](https://carejobs.now/jobs/kitsap-mental-health-services/behavior-interventionist?utm_source=github&utm_medium=mental-health-jobs-list) | Bremerton, WA | $ 25.19 - $ 30.86 per hour | Nov 17 |
@@ -173,11 +174,12 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**41 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.86 and $32.21, with $26.43 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.86 and $32.21, with $26.43 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/washington?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA |  | Dec 28 |
+| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA |  | Dec 29 |
+| MultiCare Health System | [Mental Health Associate II - Float Pool](https://carejobs.now/jobs/multicare-health-system/mental-health-associate-ii-float-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $21.18-$31.68/hr | Dec 29 |
 | Downtown Emergency Service Center | [Residential Counselor - Night Shift](https://carejobs.now/jobs/downtown-emergency-service-center/residential-counselor-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $32.72-$36.12/hr | Dec 24 |
 | The Emily Program | [Behavioral Health Technician I](https://carejobs.now/jobs/the-emily-program/behavioral-health-technician-i?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $22.00 - $28.00/hour | Dec 23 |
 | Downtown Emergency Service Center | [Residential Counselor - Day](https://carejobs.now/jobs/downtown-emergency-service-center/residential-counselor-day?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $32.72-$36.12/hr | Dec 23 |
@@ -189,7 +191,6 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 | Cascade Community Healthcare | [Mental Health Technician](https://carejobs.now/jobs/cascade-community-healthcare/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Centralia, WA | $20.7-$25.24/hr | Dec 16 |
 | Kitsap Mental Health Services | [Behavioral Health Tech II Youth Inpatient Unit](https://carejobs.now/jobs/kitsap-mental-health-services/behavioral-health-tech-ii-youth-inpatient-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Bremerton, WA |  | Dec 15 |
 | Kitsap Mental Health Services | [On-Call Behavioral Health Tech I Youth Inpatient Unit](https://carejobs.now/jobs/kitsap-mental-health-services/on-call-behavioral-health-tech-i-youth-inpatient-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Bremerton, WA | $ 22.90 - $ 28.05 Per Hour | Dec 14 |
-| MultiCare Health System | [Mental Health Associate II - Emergency Department - Deaconess](https://carejobs.now/jobs/multicare-health-system/mental-health-associate-ii-emergency-department-deaconess?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $21.18 - $31.68/hour | Dec 14 |
 | Universal Health Services | [Mental Health Technician - Full-Time Evening Shift - Kirkland location](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time-evening-shift-kirkland-location?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $25-$35/hr | Dec 10 |
 | Universal Health Services | [Mental Health Technician - Full-Time Day Shift - Kirkland location](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time-day-shift-kirkland-location?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $25-$35/hr | Dec 10 |
 | Universal Health Services | [Mental Health Technician - Full-Time Evening Shift - Everett location](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time-evening-shift-everett-location?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, WA | $25-$35/hr | Dec 10 |
@@ -205,13 +206,13 @@ Jump to: [Social workers](#social-workers) (85), [Mental health therapists](#men
 
 ## Psychologists
 
-**19 open in Washington. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/washington?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open in Washington. Updated Dec 30, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/washington?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Gig Harbor, Spokane and 7 more, WA |  | Dec 29 |
 | LifeStance Health | [Clinical Testing Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Bothell, Sammamish and 5 more, WA |  | Dec 23 |
 | LifeStance Health | [Licensed Clinical Psychologist - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $159,000 - $182,000/year | Dec 22 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Gig Harbor, Spokane and 7 more, WA |  | Dec 21 |
 | MultiCare Health System | [Psychologist](https://carejobs.now/jobs/multicare-health-system/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Yakima, WA | $137,000.00 - $137,000.00/year | Nov 6 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Washington |  | Nov 4 |
 | Televero Health | [Licensed Psychologist – Autism Assessment](https://carejobs.now/jobs/televero-health/licensed-psychologist-autism-assessment?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $75-$90/hr | Nov 3 |

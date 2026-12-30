@@ -1,28 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Wyoming (2027)"
-description: "33 open social work and mental health jobs in Wyoming, at BetterHelp, Cheyenne Regional Medical Center, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
+description: "35 open social work and mental health jobs in Wyoming, at BetterHelp, Cheyenne Regional Medical Center, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Wyoming (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Cheyenne](../cities/cheyenne-wy.md) (8)
 
-Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#mental-health-therapists) (18)
+Jump to: [Social workers](#social-workers) (16), [Mental health therapists](#mental-health-therapists) (19)
 
 ## Social workers
 
-**15 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.25 and $51.25, with $40.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.13 and $65.00, with $51.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Stillwater Hospice | [Hospice Social Worker](https://carejobs.now/jobs/stillwater-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Gillette, WY | $23-$34/hr | Oct 29 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Worker (LCSW) - Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-worker-lcsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Lander, WY |  | Sep 6 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $60-$85/hour | Dec 29 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Rock Springs, WY](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-rock-springs-wy?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Springs, WY | $2356/wk | Dec 15 |
 | Enhabit Home Health & Hospice | [Licensed Master Social Work (LMSW) - Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-master-social-work-lmsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY |  | Dec 14 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Work (LCSW) - Hospice - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-work-lcsw-hospice-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY |  | Dec 10 |
@@ -39,19 +40,19 @@ Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**18 open in Wyoming. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open in Wyoming. Updated Dec 30, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Cheyenne Regional Medical Center | [Inpatient Psychiatric Clinician](https://carejobs.now/jobs/cheyenne-regional-medical-center/inpatient-psychiatric-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY |  | Dec 2 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $60-$85/hour | Dec 29 |
 | Psychiatric Medical Care | [Mental Health Therapist](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Rawlins and Thermopolis, WY |  | Dec 14 |
 | Talkiatry | [Remote Therapist - Wyoming](https://carejobs.now/jobs/talkiatry/remote-therapist-wyoming?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY | $70K - $90K | Nov 18 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming |  | Nov 4 |
 | YES House | [Therapist](https://carejobs.now/jobs/yes-house/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Gillette, WY |  | Oct 6 |
 | Cheyenne Regional Medical Center | [Mental Health Therapist - Couples , Marriage and Family](https://carejobs.now/jobs/cheyenne-regional-medical-center/mental-health-therapist-couples-marriage-and-family?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY |  | Jul 22 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $43 to $70 per hour | Jul 2 |
 | Campbell County Health | [Counselor (LPC, LCSW, LAT)](https://carejobs.now/jobs/campbell-county-health/counselor-lpc-lcsw-lat?utm_source=github&utm_medium=mental-health-jobs-list) | Gillette, WY |  | May 1 |
 | Warm Valley Health Care | [Clinical Behavioral Health Therapist/Counselor-Addictions at DOYA NATSU Healing Center - Fort Washakie, WY](https://carejobs.now/jobs/warm-valley-health-care/clinical-behavioral-health-therapist-counselor-addictions-at-doya-natsu-healing-center?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Washakie, WY |  | Apr 8 |
 | Warm Valley Health Care | [Family Mental Health Therapist-DOYA Natsu Healing Center - Fort Washakie, WY](https://carejobs.now/jobs/warm-valley-health-care/family-mental-health-therapist-doya-natsu-healing-center-fort-washakie-wy?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Washakie, WY |  | Apr 8 |

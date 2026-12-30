@@ -5,19 +5,20 @@ description: "Open social work and mental health jobs at Alpha & Omega Kids Deve
 
 # Alpha & Omega Kids Developmental Services: social work and mental health jobs (2027)
 
-**27 open social work and mental health jobs at Alpha & Omega Kids Developmental Services on this list. Updated Dec 29, 2026.** [Alpha & Omega Kids Developmental Services on CareJobs.Now](https://carejobs.now/employers/alpha-and-omega-kids-developmental-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**28 open social work and mental health jobs at Alpha & Omega Kids Developmental Services on this list. Updated Dec 30, 2026.** [Alpha & Omega Kids Developmental Services on CareJobs.Now](https://carejobs.now/employers/alpha-and-omega-kids-developmental-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Board Certified Behavior Analyst (BCBA) - Remote - Queens, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-remote-queens-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Queens, NY | $80-$90/hr | Dec 29 |
+| [Registered Behavior Technician - Must have rbt certification - San Tan Valley, AZ](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/registered-behavior-technician-must-have-rbt-certification-san-tan-valley-az?utm_source=github&utm_medium=mental-health-jobs-list) | San Tan Valley, AZ | $18-$30/hr | Dec 29 |
 | [Behavior Technician - RBT – Oceanside NYC - Oceanside, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/behavior-technician-rbt-oceanside-nyc-oceanside-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Oceanside, NY | $18-$26/hr | Dec 28 |
 | [Board Certified Behavior Analyst (BCBA) - Spanish Speaker - New York, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-spanish-speaker-new-york-ny?utm_source=github&utm_medium=mental-health-jobs-list) | New York, NY | $80-$90/hr | Dec 28 |
 | [Behavior Technician - RBT – Brooklyn, NY - Brooklyn, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/behavior-technician-rbt-brooklyn-ny-brooklyn-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn, NY |  | Dec 22 |
 | [Board Certified Behavior Analyst (BCBA)- Must have Medicaid ID - Bronx, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-must-have-medicaid-id-bronx-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Bronx, NY | $80-$85/hr | Dec 18 |
-| [Board Certified Behavior Analyst (BCBA) HYBRID - Bronx, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-hybrid-bronx-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Bronx, NY |  | Dec 16 |
 | [Registered Behavior Technician - Paid training - Tucson, AZ](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/registered-behavior-technician-paid-training-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $18-$30/hr | Dec 16 |
 | [Board Certified Behavior Analyst (BCBA) - Lawrenceville, GA](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-lawrenceville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA | $90-$116/hr | Dec 15 |
 | [Board Certified Behavior Analyst (BCBA) - Part Time - Capitol Heights, MD](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-part-time-capitol-heights-md?utm_source=github&utm_medium=mental-health-jobs-list) | Capitol Heights, MD | $80-$110/hr | Dec 15 |

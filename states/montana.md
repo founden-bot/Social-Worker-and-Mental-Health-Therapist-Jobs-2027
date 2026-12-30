@@ -1,27 +1,28 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Montana (2027)"
-description: "65 open social work and mental health jobs in Montana, at BetterHelp, Advanced Therapy Clinic, Benefis Health System and others, with the pay each posting states. Updated every day."
+description: "67 open social work and mental health jobs in Montana, at BetterHelp, Advanced Therapy Clinic, Benefis Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Montana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Billings](../cities/billings-mt.md) (10), [Helena](../cities/helena-mt.md) (7), [Missoula](../cities/missoula-mt.md) (6), [Bozeman](../cities/bozeman-mt.md) (5), [Kalispell](../cities/kalispell-mt.md) (5)
 
-Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#mental-health-therapists) (38), [Behavior analysts](#behavior-analysts) (6)
+Jump to: [Social workers](#social-workers) (22), [Mental health therapists](#mental-health-therapists) (39), [Behavior analysts](#behavior-analysts) (6)
 
 ## Social workers
 
-**21 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $26.91 and $49.79, with $49.79 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.50 and $49.79, with $49.79 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Enhabit Home Health & Hospice | [Licensed Bachelor of Social Work Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-bachelor-of-social-work-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT |  | Sep 30 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $60-$85/hour | Dec 29 |
 | Compassus | [Home Health Licensed Social Worker, MSW - prn](https://carejobs.now/jobs/compassus/home-health-licensed-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Butte, MT |  | Dec 28 |
 | Compassus | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bozeman, MT |  | Dec 28 |
 | Providence | [Social Worker LCSW - Behavioral Health](https://carejobs.now/jobs/providence/social-worker-lcsw-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Missoula, MT | $33.52-$67.37/hr | Dec 24 |
@@ -44,13 +45,15 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**38 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.50 and $56.50, with $56.50 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**39 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.00 and $64.00, with $56.50 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Shelby, MT |  | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $60-$85/hour | Dec 29 |
 | Aware | [LCPC/LCSW - School-Based Services (Havre, MT)](https://carejobs.now/jobs/aware/lcpc-lcsw-school-based-services-havre-mt?utm_source=github&utm_medium=mental-health-jobs-list) | Havre, MT | $60,000.00 - $70,000.00 per year | Dec 28 |
 | Center for Mental Health | [CSCT Therapist](https://carejobs.now/jobs/center-for-mental-health/csct-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Great Falls, MT | $65,000.00/year | Dec 11 |
-| Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Shelby, MT |  | Dec 4 |
 | Center for Mental Health | [On-Call Therapist](https://carejobs.now/jobs/center-for-mental-health/on-call-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT | $40.00/hour | Nov 30 |
 | Infinity Healthcare Services | [Outpatient Therapist – Adult IDD & Sexual Behavior Counseling](https://carejobs.now/jobs/infinity-healthcare-services/outpatient-therapist-adult-idd-sexual-behavior-counseling?utm_source=github&utm_medium=mental-health-jobs-list) | Great Falls, MT | $55-$85/hr | Nov 21 |
 | Psychiatric Medical Care | [Mental Health Therapist- LCSW, LCPC, LMFT](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-lcsw-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Glendive, MT | up to $93,000/year | Nov 5 |
@@ -68,8 +71,6 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 | St. Peter's Health | [Mobile Crisis Response Therapist (PRN)](https://carejobs.now/jobs/st-peters-health/mobile-crisis-response-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT |  | Aug 3 |
 | Psychiatric Medical Care | [Mental Health Therapist or Social Worker- LCSW, LCPC or LMFT](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker-lcsw-lcpc-or-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Big Timber, MT | up to $75,000/year | Jul 20 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $43 to $70 per hour | Jul 2 |
 | OptiMindHealth | [Licensed Mental Health Professional (LPC/LMFT/LCSW/LMHC) - Belgrade, MT (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-mental-health-professional-lpc-lmft-lcsw-lmhc-belgrade-mt-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Belgrade, MT | $60000-$75000/yr | Jun 19 |
 | OptiMindHealth | [Licensed Mental Health Professional (LPC/LMFT/LCSW/LMHC) - Billings, MT (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-mental-health-professional-lpc-lmft-lcsw-lmhc-billings-mt-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Billings, MT | $60000-$75000/yr | Jun 19 |
 | OptiMindHealth | [Licensed Mental Health Professional (LPC/LMFT/LCSW/LMHC) - Bozeman, MT (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-mental-health-professional-lpc-lmft-lcsw-lmhc-bozeman-mt-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Bozeman, MT | $60000-$75000/yr | Jun 19 |
@@ -79,7 +80,7 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**6 open in Montana. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Montana. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,17 +5,17 @@ description: "8 open social work and mental health jobs in Benton, Arkansas, wit
 
 # Social Worker, Therapist and Behavioral Health Jobs in Benton, AR (2027)
 
-**8 open social work and mental health jobs in Benton, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Arkansas: [social workers](https://carejobs.now/occupations/social-worker/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**8 open social work and mental health jobs in Benton, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arkansas: [social workers](https://carejobs.now/occupations/social-worker/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arkansas](../states/arkansas.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | Sevita | [Counselor](https://carejobs.now/jobs/sevita/counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Universal Health Services | [Therapist PRN (Licensed)](https://carejobs.now/jobs/universal-health-services/therapist-prn-licensed?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |
 | University of Arkansas for Medical Sciences | [Licensed Master Social Worker - Various Shifts - PRN](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/licensed-master-social-worker-various-shifts-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 4 |
 | Universal Health Services | [Mental Health Associate- Per Diem](https://carejobs.now/jobs/universal-health-services/mental-health-associate-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 2 |
 | Universal Health Services | [Mental Health Associate; Weekend Only, Saturday and Sunday; 7a-7p](https://carejobs.now/jobs/universal-health-services/mental-health-associate-weekend-only-saturday-and-sunday-7a-7p?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 2 |

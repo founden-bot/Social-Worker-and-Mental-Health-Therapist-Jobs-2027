@@ -1,22 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Aurora, CO (2027)"
-description: "23 open social work and mental health jobs in Aurora, Colorado, with the pay each posting states. Updated every day."
+description: "22 open social work and mental health jobs in Aurora, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Aurora, CO (2027)
 
-**23 open social work and mental health jobs in Aurora, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Colorado: [social workers](https://carejobs.now/occupations/social-worker/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open social work and mental health jobs in Aurora, CO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Colorado: [social workers](https://carejobs.now/occupations/social-worker/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/colorado?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/colorado?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Colorado](../states/colorado.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Go Grow ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/go-grow-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $21-$32/hr | Dec 28 |
+| Go Grow ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/go-grow-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $21-$32/hr | Dec 29 |
 | Achieve ABA Therapy Group | [Registered Behavior Technician (RBT) / Amharic Preferred / PTO Even for Part-Time](https://carejobs.now/jobs/achieve-aba-therapy-group/registered-behavior-technician-rbt-amharic-preferred-pto-even-for-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $27-$32/hr | Dec 24 |
 | Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
-| Cross Country Healthcare | [Travel Social Services - Social Worker - Aurora, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) | $1575/wk | Dec 9 |
 | Action Behavior Centers | [Academy Social Skills BCBA - Aurora, CO](https://carejobs.now/jobs/action-behavior-centers/academy-social-skills-bcba-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
 | Action Behavior Centers | [Registered Behavior Technician (RBT) - Aurora, CO](https://carejobs.now/jobs/action-behavior-centers/registered-behavior-technician-rbt-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 1 |
 | Applied ABC | [Board Certified Behavior Analyst - Aurora Colorado](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-aurora-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | $80-$90/hr | Dec 1 |

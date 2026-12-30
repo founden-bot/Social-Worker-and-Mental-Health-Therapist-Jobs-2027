@@ -1,33 +1,35 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Tennessee (2027)"
-description: "403 open social work and mental health jobs in Tennessee, at Acadia Healthcare, Universal Health Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "404 open social work and mental health jobs in Tennessee, at Acadia Healthcare, Universal Health Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Tennessee (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Nashville](../cities/nashville-tn.md) (38), [Memphis](../cities/memphis-tn.md) (19), [Chattanooga](../cities/chattanooga-tn.md) (14), [Knoxville](../cities/knoxville-tn.md) (14), [Murfreesboro](../cities/murfreesboro-tn.md) (12), [Cleveland](../cities/cleveland-tn.md) (11), [Clarksville](../cities/clarksville-tn.md) (8), [Brentwood](../cities/brentwood-tn.md) (7), [Johnson City](../cities/johnson-city-tn.md) (6), [Louisville](../cities/louisville-tn.md) (6), [Franklin](../cities/franklin-tn.md) (5), [Kingsport](../cities/kingsport-tn.md) (5)
+By city: [Nashville](../cities/nashville-tn.md) (38), [Memphis](../cities/memphis-tn.md) (19), [Chattanooga](../cities/chattanooga-tn.md) (15), [Knoxville](../cities/knoxville-tn.md) (13), [Murfreesboro](../cities/murfreesboro-tn.md) (12), [Cleveland](../cities/cleveland-tn.md) (11), [Clarksville](../cities/clarksville-tn.md) (10), [Brentwood](../cities/brentwood-tn.md) (7), [Johnson City](../cities/johnson-city-tn.md) (6), [Louisville](../cities/louisville-tn.md) (6), [Kingsport](../cities/kingsport-tn.md) (5)
 
-Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#mental-health-therapists) (136), [Behavior analysts](#behavior-analysts) (40), [Registered behavior technicians](#registered-behavior-technicians) (93), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (15)
+Jump to: [Social workers](#social-workers) (79), [Mental health therapists](#mental-health-therapists) (134), [Behavior analysts](#behavior-analysts) (42), [Registered behavior technicians](#registered-behavior-technicians) (93), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (15)
 
 ## Social workers
 
-**78 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.42 and $37.92, with $35.92 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**79 open in Tennessee. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $37.92, with $35.92 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Johnson City, Bristol and 2 more, TN |  | Dec 22 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Johnson City, Bristol and 2 more, TN |  | Dec 29 |
 | Valor Healthcare | [Licensed Clinical Social Worker (LCSW PCMHI)](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker-lcsw-pcmhi?utm_source=github&utm_medium=mental-health-jobs-list) | Cookeville, TN |  | Dec 14 |
 | UnitedHealth Group | [MSW - Hospice](https://carejobs.now/jobs/unitedhealth-group/msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Clarksville, TN | $63,080 - $94,620/year | Dec 4 |
 | Ascension | [Licensed Clinical Social Worker](https://carejobs.now/jobs/ascension/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Centerville, TN | $69367.73-$101450.76/yr | Nov 18 |
 | UnitedHealth Group | [Licensed Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lebanon, Kingsport and 2 more, TN |  | Nov 11 |
 | UnitedHealth Group | [Medical Social Worker Hospice PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga, TN | $30.35 to $45.50 per hour | Nov 9 |
 | Valor Healthcare | [Licensed Clinical Social Worker (LCSW) - PC/MH Integration, Part-Time](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker-lcsw-pc-mh-integration-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Harriman, TN |  | Sep 29 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee | $60-$85/hour | Dec 29 |
+| PACS Group | [Social Worker](https://carejobs.now/jobs/pacs-group/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | McKenzie, TN |  | Dec 29 |
 | Compassus | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, TN |  | Dec 28 |
 | Methodist Le Bonheur Healthcare | [Social Worker I PRN I Days I North](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/social-worker-i-prn-i-days-i-north?utm_source=github&utm_medium=mental-health-jobs-list) | Memphis, TN |  | Dec 23 |
 | Alive | [Social Worker](https://carejobs.now/jobs/alive/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 22 |
@@ -59,15 +61,16 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 | Gentiva | [Social Worker BSW](https://carejobs.now/jobs/gentiva/social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, TN |  | Nov 28 |
 | Covenant Health | [Medical Social Worker, Social Services](https://carejobs.now/jobs/covenant-health/medical-social-worker-social-services?utm_source=github&utm_medium=mental-health-jobs-list) | Knoxville, TN |  | Nov 26 |
 | Tuesday Health | [Palliative Care Licensed Clinical Social Worker (CST)](https://carejobs.now/jobs/tuesday-health/palliative-care-licensed-clinical-social-worker-cst?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee |  | Nov 20 |
-| CHS (Community Health Systems) | [Behavioral Health Assessment Specialist - LCSW - Night Shift](https://carejobs.now/jobs/chs-community-health-systems/behavioral-health-assessment-specialist-lcsw-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, TN |  | Nov 18 |
-| East Tennessee Children's Hospital | [Social Worker- MSW Part Time Nights (28hrs /wk)](https://carejobs.now/jobs/east-tennessee-childrens-hospital/social-worker-msw-part-time-nights-28hrs-wk?utm_source=github&utm_medium=mental-health-jobs-list) | Knoxville, TN |  | Nov 18 |
 
 ## Mental health therapists
 
-**136 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.38 and $56.50, with $50.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**134 open in Tennessee. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.53 and $62.13, with $53.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Spero Health | [Counselor (Hybrid - Remote/On-site)](https://carejobs.now/jobs/spero-health/counselor-hybrid-remote-on-site?utm_source=github&utm_medium=mental-health-jobs-list) | Crossville, TN |  | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee | $60-$85/hour | Dec 29 |
 | Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceburg, TN |  | Dec 23 |
 | CHE Behavioral | [Licensed Mental Health Professionals (LCSW, LPC, LMFT, PhD/PsyD)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-professionals-lcsw-lpc-lmft-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 23 |
 | CHE Behavioral | [Now Hiring: Licensed Mental Health Clinician (Murfreesboro, TN)](https://carejobs.now/jobs/che-behavioral/now-hiring-licensed-mental-health-clinician-murfreesboro-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Murfreesboro, TN |  | Dec 23 |
@@ -94,9 +97,8 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 | Atlantic Vision Partners | [Surgical Counselor](https://carejobs.now/jobs/atlantic-vision-partners/surgical-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Bristol, TN |  | Dec 10 |
 | Universal Health Services | [LICENSED THERAPIST Out-Patient Child/Adol](https://carejobs.now/jobs/universal-health-services/licensed-therapist-out-patient-child-adol?utm_source=github&utm_medium=mental-health-jobs-list) | Memphis, TN |  | Dec 9 |
 | Acadia Healthcare | [Substance Use Counselor- Master's Level](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-master-s-level?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland and Chattanooga, TN |  | Dec 9 |
-| Mental Health Cooperative | [Behavioral Health Clinician - Nashville Clinic Team (Hybrid)](https://carejobs.now/jobs/mental-health-cooperative/behavioral-health-clinician-nashville-clinic-team-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 9 |
 | Health Connect America | [Therapist](https://carejobs.now/jobs/health-connect-america/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Gallatin and Dyersburg, TN |  | Dec 8 |
-| ALLY Psychiatry | [Licensed Mental Health Therapist (LPC, LCSW, LMFT) / Full-Time / Nashville, TN](https://carejobs.now/jobs/ally-psychiatry/licensed-mental-health-therapist-lpc-lcsw-lmft-full-time-nashville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN | $60000/yr | Dec 7 |
+| ALLY Psychiatry | [Licensed Mental Health Therapist (LPC, LCSW, LMFT) / Full-Time / Nashville, TN](https://carejobs.now/jobs/ally-psychiatry/licensed-mental-health-therapist-lpc-lcsw-lmft-full-time-nashville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN | $60000/yr | Dec 8 |
 | Ballad Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/ballad-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Greeneville, TN |  | Dec 7 |
 | Acadia Healthcare | [Outpatient Therapist (Days)](https://carejobs.now/jobs/acadia-healthcare/outpatient-therapist-days?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga, TN | $30.43-$40.33/hr | Dec 5 |
 | Psychiatric Medical Care | [PRN Program Therapist](https://carejobs.now/jobs/psychiatric-medical-care/prn-program-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga and Brentwood, TN | $40/hr | Dec 4 |
@@ -106,15 +108,17 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 | Cumberland Heights Foundation | [Stabilization (Detox) Counselor Mon - Fri 8:30A -5P](https://carejobs.now/jobs/cumberland-heights-foundation/stabilization-detox-counselor-mon-fri-8-30a-5p?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Nov 26 |
 | Supportive Care | [Psychologist & LCSW, LMHC, LMFT, or LPC (Bolivar, TN)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-bolivar-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Bolivar, TN | $400-$800/day | Nov 25 |
 | Supportive Care | [Psychologist & LCSW, LMHC, LMFT, or LPC (Tiptonville, TN)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-tiptonville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Tiptonville, TN | $400-$800/day | Nov 25 |
-| Lyra Health | [Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC w/ MHSP - Tennessee)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-telehealth-unrestricted-license-lcsw-lmft-lpc-w-mhsp-tennessee?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee | $70000 per year | Nov 24 |
-| LifePoint Health | [Clinical Program Therapist (LCSW) (LMSW)](https://carejobs.now/jobs/lifepoint-health/clinical-program-therapist-lcsw-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, TN |  | Nov 23 |
 
 ## Behavior analysts
 
-**40 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $63.75 and $78.75, with $73.75 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open in Tennessee. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $63.75 and $78.75, with $73.75 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hopebridge | [BCBA (Board Certified Behavior Analyst) - Chattanooga, TN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-chattanooga-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga, TN |  | Dec 29 |
+| Hopebridge | [BCBA (Board Certified Behavior Analyst) - Knoxville, TN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-knoxville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Knoxville, TN |  | Dec 29 |
+| Hopebridge | [BCBA (Board Certified Behavior Analyst) - Clarksville, TN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-clarksville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Clarksville, TN |  | Dec 29 |
+| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Hendersonville, TN |  | Dec 29 |
 | Associates in Pediatric Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/associates-in-pediatric-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, Murfreesboro and 5 more, TN |  | Dec 28 |
 | Blossom ABA Therapy | [Board Certified Behavior Analyst (BCBA) - Flexible Options!](https://carejobs.now/jobs/blossom-aba-therapy/board-certified-behavior-analyst-bcba-flexible-options?utm_source=github&utm_medium=mental-health-jobs-list) | Hendersonville, TN | $70000-$90000/yr | Dec 28 |
 | Blossom ABA Therapy | [Flexible Board Certified Behavior Analyst (BCBA) Opportunities!](https://carejobs.now/jobs/blossom-aba-therapy/flexible-board-certified-behavior-analyst-bcba-opportunities?utm_source=github&utm_medium=mental-health-jobs-list) | Bartlett, TN | $65-$105/hr | Dec 28 |
@@ -126,7 +130,6 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 | Proud Moments ABA | [BCBA- $10,000 Retention Bonus](https://carejobs.now/jobs/proud-moments-aba/bcba-10-000-retention-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga, TN |  | Dec 10 |
 | BrightSpring Health Services | [Board Certified Behavioral Analyst BCBA](https://carejobs.now/jobs/brightspring-health-services/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, TN |  | Dec 8 |
 | Sunrise ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/sunrise-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Athens, TN | $50-$63/hr | Dec 3 |
-| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Hendersonville, TN |  | Dec 2 |
 | Community Options | [Board Certified Analyst (BCBA) - Specialized Enhanced Supportive Housing (SESH)](https://carejobs.now/jobs/community-options/board-certified-analyst-bcba-specialized-enhanced-supportive-housing-sesh?utm_source=github&utm_medium=mental-health-jobs-list) | Smyrna, TN | $80,000- $95,000 per year | Nov 30 |
 | Magnet ABA Therapy | [Board Certified Behavior Analyst (BCBA) Tennessee](https://carejobs.now/jobs/magnet-aba-therapy/board-certified-behavior-analyst-bcba-tennessee?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, TN | $70000-$95000/yr | Nov 29 |
 | RCG Behavioral Health Network | [Board Certified Behavior Analyst - Nashville (In-home)](https://carejobs.now/jobs/rcg-behavioral-health-network/board-certified-behavior-analyst-nashville-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN | $88,000 - $105,000/year | Nov 25 |
@@ -146,9 +149,6 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 | Sunrise ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/sunrise-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Knoxville, Clarksville and 1 more, TN | $50-$71/hr | Oct 29 |
 | Vanderbilt University Medical Center | [Behavior Analyst](https://carejobs.now/jobs/vanderbilt-university-medical-center/behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Oct 27 |
 | Sunrise ABA | [BCBA / Board Certified Behavior Analyst, Hybrid Remote](https://carejobs.now/jobs/sunrise-aba/bcba-board-certified-behavior-analyst-hybrid-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN | $60-$65/hr | Oct 26 |
-| Hopebridge | [BCBA (Board Certified Behavior Analyst) - , Thompson's Station, TN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-thompson-s-station-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Thompson's Station, TN |  | Oct 20 |
-| Hopebridge | [BCBA (Board Certified Behavior Analyst) - Knoxville, TN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-knoxville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Knoxville, TN |  | Oct 20 |
-| Hopebridge | [BCBA (Board Certified Behavior Analyst) - , Lebanon, TN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-lebanon-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Lebanon, TN |  | Oct 20 |
 | ARC Health Partners | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/arc-health-partners/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Brentwood, TN |  | Oct 20 |
 | Covenant Health | [Board Certified Behavior Analyst, Unit C - IDD](https://carejobs.now/jobs/covenant-health/board-certified-behavior-analyst-unit-c-idd?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, TN |  | Oct 19 |
 | RHA Health Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/rha-health-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Trenton and Jackson, TN |  | Sep 11 |
@@ -156,12 +156,11 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**93 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.50 and $24.00, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**93 open in Tennessee. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $24.00, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Carry On Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/carry-on-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dresden, Oakland and 6 more, TN | $20-$24/hr | Dec 28 |
-| Carry On Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/carry-on-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Flintville, South Fulton and 1 more, TN | $20-$27/hr | Dec 28 |
+| Carry On Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/carry-on-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dresden, Clarksville and 3 more, TN | $20-$24/hr | Dec 28 |
 | Sunrise ABA | [Behavior Technician (RBT)](https://carejobs.now/jobs/sunrise-aba/behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, Athens and 1 more, TN | $19.50-$31/hr | Dec 28 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Mosheim TN](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-mosheim-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Mosheim, TN | $18-$24/hr | Dec 24 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Lafayette TN](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-lafayette-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette, TN | $18-$24/hr | Dec 23 |
@@ -196,19 +195,20 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 | RCG Behavioral Health Network | [Registered Technician (RBT) - Nashville](https://carejobs.now/jobs/rcg-behavioral-health-network/registered-technician-rbt-nashville?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN | $19.00 - $25.00/hr | Nov 25 |
 | Proud Moments ABA | [Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Memphis, TN |  | Nov 22 |
 | Mental Health Cooperative | [Registered Behavior Technician (Murfreesboro, TN)](https://carejobs.now/jobs/mental-health-cooperative/registered-behavior-technician-murfreesboro-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Murfreesboro, TN |  | Nov 16 |
-| Behavior Plus ABA | [Registered Behavior Technician](https://carejobs.now/jobs/behavior-plus-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, Shelby County and 4 more, TN | $20-$26/hr | Nov 12 |
+| Behavior Plus ABA | [Registered Behavior Technician](https://carejobs.now/jobs/behavior-plus-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville and Selmer, TN | $20-$26/hr | Nov 12 |
 | Total Care ABA - Tennessee | [RBT- ABA Therapist- MUST HAVE RBT CERTIFICATION](https://carejobs.now/jobs/total-care-aba-tennessee/rbt-aba-therapist-must-have-rbt-certification?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, TN | $18-$26/hr | Nov 9 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)-Updated](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt-updated?utm_source=github&utm_medium=mental-health-jobs-list) | Jamestown, TN | $22-$26 per hour | Nov 6 |
 | Sunrise ABA | [Behavior Technician / ABA Therapist (RBT), Paid Training](https://carejobs.now/jobs/sunrise-aba/behavior-technician-aba-therapist-rbt-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Gallatin, La Vergne and 2 more, TN | $20-$27/hr | Nov 5 |
+| Behavior Plus ABA | [RBT](https://carejobs.now/jobs/behavior-plus-aba/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Shelby County, Nashville and 3 more, TN | $20-$26/hr | Oct 31 |
 
 ## Behavioral health technicians
 
-**41 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.00 and $22.00, with $20.75 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Tennessee. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $22.00, with $20.75 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Total Care ABA - Tennessee | [Registered Behavioral Technician ABA Therapist](https://carejobs.now/jobs/total-care-aba-tennessee/registered-behavioral-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Pikeville, Selmer and 23 more, TN | $18-$27/hr | Dec 29 |
-| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Athens, TN |  | Dec 28 |
+| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Athens, TN |  | Dec 29 |
+| Total Care ABA - Tennessee | [Registered Behavioral Technician ABA Therapist](https://carejobs.now/jobs/total-care-aba-tennessee/registered-behavioral-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Pikeville, Greeneville and 23 more, TN | $18-$27/hr | Dec 29 |
 | NeuroScience & TMS | [Mental Health Treatment Technician (MHT)/Administrative Support](https://carejobs.now/jobs/neuroscience-and-tms/mental-health-treatment-technician-mht-administrative-support?utm_source=github&utm_medium=mental-health-jobs-list) | Memphis, TN | $18/hour | Dec 28 |
 | Ballad Health | [Behavioral Health Technician](https://carejobs.now/jobs/ballad-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Johnson City and Greeneville, TN |  | Dec 22 |
 | Bradford Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/bradford-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Knoxville and Memphis, TN |  | Dec 21 |
@@ -245,7 +245,7 @@ Jump to: [Social workers](#social-workers) (78), [Mental health therapists](#men
 
 ## Psychologists
 
-**15 open in Tennessee. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open in Tennessee. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

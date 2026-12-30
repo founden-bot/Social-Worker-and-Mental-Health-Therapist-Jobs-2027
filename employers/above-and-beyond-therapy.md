@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Above and Beyond Therap
 
 # Above and Beyond Therapy: social work and mental health jobs (2027)
 
-**15 open social work and mental health jobs at Above and Beyond Therapy on this list. Updated Dec 29, 2026.** [Above and Beyond Therapy on CareJobs.Now](https://carejobs.now/employers/above-and-beyond-therapy?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**15 open social work and mental health jobs at Above and Beyond Therapy on this list. Updated Dec 30, 2026.** [Above and Beyond Therapy on CareJobs.Now](https://carejobs.now/employers/above-and-beyond-therapy?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -22,7 +22,7 @@ description: "Open social work and mental health jobs at Above and Beyond Therap
 | [Registered Behavior Technician (RBT) - Afternoon/Evenings](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoon-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK | $18-23 per hour | Nov 24 |
 | [BCBA - Clinical Assessor](https://carejobs.now/jobs/above-and-beyond-therapy/bcba-clinical-assessor?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia | $95000-100000 per year | Nov 23 |
 | [Board Certified Assistant Behavior Analyst (BCABA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-assistant-behavior-analyst-bcaba?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $800000-900000 per year | Nov 23 |
-| [Board Certified Behavior Analyst (BCBA) - In Clinic](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-in-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Lincoln, NE | $90000-95000 per year | Nov 2 |
+| [Board Certified Behavior Analyst (BCBA) - In Clinic](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-in-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Conyers and Atlanta, GA | $90000-95000 per year | Nov 2 |
 | [Board Certified Behavior Analyst (BCBA) HYBRID](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Pheonix, AZ | $90,000-$120,000/yr | Oct 30 |
 | [Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-assistant-behavior-analyst-bcaba-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $90000-110000 per year | Aug 25 |
 | [Board Certified Behavior Analyst (BCBA) $90 HOURLY](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-90-hourly?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $90 per hour | Aug 25 |

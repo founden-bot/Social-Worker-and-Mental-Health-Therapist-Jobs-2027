@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Talkiatry, with the pay
 
 # Talkiatry: social work and mental health jobs (2027)
 
-**22 open social work and mental health jobs at Talkiatry on this list. Updated Dec 29, 2026.** [Talkiatry on CareJobs.Now](https://carejobs.now/employers/talkiatry?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**21 open social work and mental health jobs at Talkiatry on this list. Updated Dec 30, 2026.** [Talkiatry on CareJobs.Now](https://carejobs.now/employers/talkiatry?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -30,7 +30,6 @@ description: "Open social work and mental health jobs at Talkiatry, with the pay
 | [Remote Therapist - Montana](https://carejobs.now/jobs/talkiatry/remote-therapist-montana?utm_source=github&utm_medium=mental-health-jobs-list) | Billings, MT |  | Aug 12 |
 | [Remote Therapist - Idaho](https://carejobs.now/jobs/talkiatry/remote-therapist-idaho?utm_source=github&utm_medium=mental-health-jobs-list) | Meridian, ID |  | Mar 20 |
 | [Remote Therapist - Maine](https://carejobs.now/jobs/talkiatry/remote-therapist-maine?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME |  | Mar 20 |
-| [Remote Therapist - Nebraska](https://carejobs.now/jobs/talkiatry/remote-therapist-nebraska?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Mar 20 |
 | [Remote Therapist - Nevada](https://carejobs.now/jobs/talkiatry/remote-therapist-nevada?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV |  | Mar 20 |
 | [Remote Therapist - Rhode Island](https://carejobs.now/jobs/talkiatry/remote-therapist-rhode-island?utm_source=github&utm_medium=mental-health-jobs-list) | Cranston, RI |  | Mar 20 |
 | [Remote Therapist - Vermont](https://carejobs.now/jobs/talkiatry/remote-therapist-vermont?utm_source=github&utm_medium=mental-health-jobs-list) | Burlington, VT |  | Mar 20 |

@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Chicago, IL (2027)"
-description: "39 open social work and mental health jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "37 open social work and mental health jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Chicago, IL (2027)
 
-**39 open social work and mental health jobs in Chicago, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Illinois: [social workers](https://carejobs.now/occupations/social-worker/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**37 open social work and mental health jobs in Chicago, IL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Illinois: [social workers](https://carejobs.now/occupations/social-worker/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Illinois](../states/illinois.md) · [All social work and mental health jobs](../README.md)
 
@@ -32,13 +32,11 @@ description: "39 open social work and mental health jobs in Chicago, Illinois, w
 | Universal Health Services | [Telehealth Clinical Therapist MSW FLEX PRN](https://carejobs.now/jobs/universal-health-services/telehealth-clinical-therapist-msw-flex-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $30/hr | Dec 13 |
 | Universal Health Services | [Chemical Dependency Counselor- Degreed](https://carejobs.now/jobs/universal-health-services/chemical-dependency-counselor-degreed?utm_source=github&utm_medium=mental-health-jobs-list) | $70000-$88000/yr | Dec 12 |
 | Action Behavior Centers | [Master's Level RBT - 1700+ Hours Completed - Chicago, IL](https://carejobs.now/jobs/action-behavior-centers/master-s-level-rbt-1700-hours-completed-chicago-il?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
-| Geode Health | [Licensed Mental Health Therapist - West Loop](https://carejobs.now/jobs/geode-health/licensed-mental-health-therapist-west-loop?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
-| Endeavor Health | [Mental Health Clinical Therapist I](https://carejobs.now/jobs/endeavor-health/mental-health-clinical-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | $31.06 - $46.59/hour | Dec 10 |
+| Ascension | [Behavioral Health Technician](https://carejobs.now/jobs/ascension/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $17.39-$24.60/hr | Dec 10 |
 | Prime Healthcare | [Social Worker I - Social Services](https://carejobs.now/jobs/prime-healthcare/social-worker-i-social-services?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
 | Select Medical | [Behavior Technician (BT)](https://carejobs.now/jobs/select-medical/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | $15-$22/hr | Dec 10 |
 | Upward Health | [Licensed Clinical Social Worker (Part Time)](https://carejobs.now/jobs/upward-health/licensed-clinical-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $48 - $52/hour | Dec 8 |
 | Prime Healthcare | [Social Worker I - Outpatient Behavioral Health](https://carejobs.now/jobs/prime-healthcare/social-worker-i-outpatient-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | $28.42 to $41.17 per hour | Dec 4 |
-| Saint Anthony Hospital | [Social Worker](https://carejobs.now/jobs/saint-anthony-hospital/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $58,156.00 - $91,000.00/year | Dec 3 |
 | The Place for Children with Autism | [Board Certified Behavior Analyst (BCBA) - Mount Greenwood - $3,000 Sign-On Bonus](https://carejobs.now/jobs/the-place-for-children-with-autism/board-certified-behavior-analyst-bcba-mount-greenwood-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000 - $89,000/year | Nov 19 |
 | Lyra Health | [Neuropsychologist - Contract (1099) - Chicago, IL](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-chicago-il?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 12 |
 | Lyra Health | [Testing Psychologist - Contract (1099) - Chicago, IL](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-chicago-il?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 12 |

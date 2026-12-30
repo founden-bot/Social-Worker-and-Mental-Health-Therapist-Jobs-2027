@@ -1,28 +1,29 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Delaware (2027)"
-description: "95 open social work and mental health jobs in Delaware, at LifeStance Health, Universal Health Services, VitalCore Health Strategies and others, with the pay each posting states. Updated every day."
+description: "97 open social work and mental health jobs in Delaware, at LifeStance Health, Universal Health Services, BetterHelp and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (24), [Dover](../cities/dover-de.md) (21), [Newark](../cities/newark-de.md) (10), [New Castle](../cities/new-castle-de.md) (7)
+By city: [Wilmington](../cities/wilmington-de.md) (25), [Dover](../cities/dover-de.md) (21), [Newark](../cities/newark-de.md) (10), [New Castle](../cities/new-castle-de.md) (8)
 
-Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#mental-health-therapists) (42), [Behavior analysts](#behavior-analysts) (20), [Registered behavior technicians](#registered-behavior-technicians) (5), [Behavioral health technicians](#behavioral-health-technicians) (5), [Psychologists](#psychologists) (9)
+Jump to: [Social workers](#social-workers) (15), [Mental health therapists](#mental-health-therapists) (43), [Behavior analysts](#behavior-analysts) (20), [Registered behavior technicians](#registered-behavior-technicians) (5), [Behavioral health technicians](#behavioral-health-technicians) (5), [Psychologists](#psychologists) (9)
 
 ## Social workers
 
-**14 open in Delaware. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/social-worker/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open in Delaware. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/social-worker/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, Dover and 5 more, DE |  | Dec 22 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, Dover and 5 more, DE |  | Dec 29 |
 | Backpack Healthcare | [Licensed Clinical Social Worker](https://carejobs.now/jobs/backpack-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Dec 8 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware | $60-$85/hour | Dec 29 |
 | AccentCare | [Social Worker MSW , Hospice](https://carejobs.now/jobs/accentcare/social-worker-msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, DE |  | Dec 15 |
 | Universal Health Services | [Social Worker (MA/MSW)](https://carejobs.now/jobs/universal-health-services/social-worker-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, DE |  | Dec 11 |
 | Nemours Children's Health | [Social Worker -Fetal Care Center](https://carejobs.now/jobs/nemours/social-worker-fetal-care-center?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE |  | Dec 10 |
@@ -38,15 +39,16 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**42 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.00 and $56.50, with $39.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**43 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.00 and $56.50, with $56.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Licensed Therapist (LMSW / LAMFT)](https://carejobs.now/jobs/lifestance-health/licensed-therapist-lmsw-lamft?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, New Castle and 1 more, DE |  | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware | $60-$85/hour | Dec 29 |
 | LifeStance Health | [Licensed Marriage Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Rehoboth Beach, DE |  | Dec 22 |
-| Kolmac Integrated Behavioral Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE | $34 to $44 per hour | Dec 15 |
 | Kolmac Integrated Behavioral Health | [Addiction Counselor / ADT, CSC-AD, or CAC-AD](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/addiction-counselor-adt-csc-ad-or-cac-ad?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE | $25-$33/hr | Dec 15 |
 | LifeStance Health | [Licensed Professional Counselor of Mental Health (LPCMH)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-of-mental-health-lpcmh?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, Dover and 5 more, DE |  | Dec 15 |
-| LifeStance Health | [Licensed Marriage & Family Therapist (LMFT) - Couples & Family Therapy](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft-couples-family-therapy?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, Rehoboth Beach and 4 more, DE |  | Dec 15 |
 | Children and Families First Delaware | [Counselor II, Therapist](https://carejobs.now/jobs/children-and-families-first-delaware/counselor-ii-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Seaford, DE |  | Dec 11 |
 | Delaware Guidance Services | [Mobile Youth Crisis Clinician](https://carejobs.now/jobs/delaware-guidance-services/mobile-youth-crisis-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, Seaford and 3 more, DE |  | Dec 11 |
 | Delaware Guidance Services | [Crisis Bed Therapist and Clinical Coordinator](https://carejobs.now/jobs/delaware-guidance-services/crisis-bed-therapist-and-clinical-coordinator?utm_source=github&utm_medium=mental-health-jobs-list) | Lewes, DE | $58219.74-$87329.6/yr | Dec 11 |
@@ -62,24 +64,23 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 | Supportive Care | [Psychologist & LCSW, LMHC, LMFT, or LPC (Newark, DE)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-newark-de?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, DE | $400-$800/day | Oct 29 |
 | Supportive Care | [Psychologist & LCSW, LMHC, LMFT, or LPC (Wilmington, DE)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-wilmington-de?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE | $400-$800/day | Oct 29 |
 | Universal Health Services | [PHP Outpatient Therapist (PRN)](https://carejobs.now/jobs/universal-health-services/php-outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE |  | Oct 26 |
+| Kolmac Integrated Behavioral Health | [Mental Health Therapist](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE |  | Oct 23 |
 | Thriveworks | [Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington and Dover, DE |  | Oct 19 |
 | Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Oct 19 |
 | Talkiatry | [Remote Therapist - Delaware](https://carejobs.now/jobs/talkiatry/remote-therapist-delaware?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE |  | Aug 12 |
 | VitalCore Health Strategies | [Mental Health Clinician - LCSW, LPCMH, PsyD](https://carejobs.now/jobs/vitalcore-health-strategies/mental-health-clinician-lcsw-lpcmh-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE | $93000-$98000/yr | Aug 3 |
 | VitalCore Health Strategies | [Mental Health Clinician (LCSW, LPCMH, PsyD or equivalent)](https://carejobs.now/jobs/vitalcore-health-strategies/mental-health-clinician-lcsw-lpcmh-psyd-or-equivalent?utm_source=github&utm_medium=mental-health-jobs-list) | Smyrna and New Castle, DE | $93000-$98000/yr | Aug 3 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware | $43 to $70 per hour | Jul 2 |
-| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware | $43-$70/hr | Jul 2 |
-| BetterHelp | [Online Mental Health Therapist](https://carejobs.now/jobs/betterhelp/online-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware | $43 to $70 per hour | Jul 2 |
 | Westside Family Healthcare | [Behavioral Health Counselor](https://carejobs.now/jobs/westside-family-healthcare/behavioral-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE |  | Dec 23, 2025 |
 | NOCD | [Licensed Mental Health Therapist](https://carejobs.now/jobs/nocd/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE |  | Oct 21, 2021 |
 
 ## Behavior analysts
 
-**20 open in Delaware. Updated Dec 29, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open in Delaware. Updated Dec 30, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Applied ABC | [Board Certified Behavior Analyst - Delaware Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-delaware-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, DE | $80-$95/hr | Dec 7 |
+| Applied ABC | [Board Certified Behavior Analyst - Delaware Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-delaware-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE | $85-$95/hr | Dec 29 |
 | Blue Gems ABA - BCBA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/blue-gems-aba-bcba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE | $100000-$115000/yr | Dec 2 |
 | ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Bear](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-bear?utm_source=github&utm_medium=mental-health-jobs-list) | Bear, DE | $80000-$115000/yr | Nov 10 |
 | ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Claymont](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-claymont?utm_source=github&utm_medium=mental-health-jobs-list) | Claymont, DE | $80000-$115000/yr | Nov 10 |
@@ -92,7 +93,7 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**5 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.50 and $27.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $27.00, with $22.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -104,7 +105,7 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**5 open in Delaware. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in Delaware. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -116,11 +117,11 @@ Jump to: [Social workers](#social-workers) (14), [Mental health therapists](#men
 
 ## Psychologists
 
-**9 open in Delaware. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in Delaware. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, New Castle and 4 more, DE |  | Dec 21 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, New Castle and 4 more, DE |  | Dec 29 |
 | LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Dec 15 |
 | LifeStance Health | [Neuropsychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/neuropsychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Dec 15 |
 | ChristianaCare | [Psychologist II, Psychosocial Oncology, Newark](https://carejobs.now/jobs/christianacare/psychologist-ii-psychosocial-oncology-newark?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, DE | $49.11 - $78.58/hour | Nov 6 |

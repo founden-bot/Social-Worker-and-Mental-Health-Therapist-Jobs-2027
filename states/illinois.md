@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Illinois (2027)"
-description: "666 open social work and mental health jobs in Illinois, at Endeavor Health, Action Behavior Centers, Northwestern Medicine and others, with the pay each posting states. Updated every day."
+description: "667 open social work and mental health jobs in Illinois, at Endeavor Health, Action Behavior Centers, Northwestern Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Illinois (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (39), [Naperville](../cities/naperville-il.md) (17), [Decatur](../cities/decatur-il.md) (8), [Arlington Heights](../cities/arlington-heights-il.md) (6), [Champaign](../cities/champaign-il.md) (6), [Peoria](../cities/peoria-il.md) (6), [Aurora](../cities/aurora-il.md) (5), [Cahokia Heights](../cities/cahokia-heights-il.md) (5), [Oak Lawn](../cities/oak-lawn-il.md) (5), [Quincy](../cities/quincy-il.md) (5), [Springfield](../cities/springfield-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (37), [Naperville](../cities/naperville-il.md) (16), [Decatur](../cities/decatur-il.md) (8), [Peoria](../cities/peoria-il.md) (8), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Aurora](../cities/aurora-il.md) (5), [Cahokia Heights](../cities/cahokia-heights-il.md) (5), [Champaign](../cities/champaign-il.md) (5), [Oak Lawn](../cities/oak-lawn-il.md) (5), [Quincy](../cities/quincy-il.md) (5), [Springfield](../cities/springfield-il.md) (5)
 
-Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#mental-health-therapists) (277), [Behavior analysts](#behavior-analysts) (59), [Registered behavior technicians](#registered-behavior-technicians) (118), [Behavioral health technicians](#behavioral-health-technicians) (47), [Psychologists](#psychologists) (48)
+Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#mental-health-therapists) (281), [Behavior analysts](#behavior-analysts) (58), [Registered behavior technicians](#registered-behavior-technicians) (117), [Behavioral health technicians](#behavioral-health-technicians) (46), [Psychologists](#psychologists) (48)
 
 ## Social workers
 
-**117 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.13 and $41.37, with $38.60 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**117 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.13 and $41.59, with $38.60 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,8 +25,10 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Advocate Health | [Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Barrington and Downers Grove, IL | $30.7-$46.05/hr | Dec 17 |
 | VITAS Healthcare | [PRN Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/prn-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Palatine, IL | $35.00 - 39.00 /Hour | Dec 7 |
 | Advocate Health | [Complex Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/complex-inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Barrington and Oak Lawn, IL | $33.05-$49.6/hr | Nov 25 |
-| Advocate Health | [Medical Social Worker](https://carejobs.now/jobs/advocate-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Park Ridge and Oak Lawn, IL | $30.7-$46.05/hr | Nov 19 |
+| Advocate Health | [Medical Social Worker](https://carejobs.now/jobs/advocate-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Park Ridge and Oak Lawn, IL | $26.55-$46.05/hr | Nov 19 |
 | Family Home Health and Hospice | [Hospice Social Worker](https://carejobs.now/jobs/family-home-health-and-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | McHenry and Addison, IL |  | Nov 11 |
+| BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Illinois | $60-$85/hour | Dec 29 |
+| McDonough District Hospital | [Social WRKR/Masters-LSW](https://carejobs.now/jobs/mcdonough-district-hospital/social-wrkr-masters-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Macomb, IL | $26.06 - $39.09/hour | Dec 29 |
 | City of Hope | [Oncology Social Worker](https://carejobs.now/jobs/city-of-hope/oncology-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Zion, IL |  | Dec 28 |
 | Northwestern Medicine | [Social Worker Care Coordination Full Time Days](https://carejobs.now/jobs/northwestern-medicine/social-worker-care-coordination-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, IL |  | Dec 26 |
 | Carease Health - IL | [Care companion/ Social worker](https://carejobs.now/jobs/carease-health-il/care-companion-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Elmwood Park, Bloomington and 1 more, IL | $11,000-$37,000/yr | Dec 23 |
@@ -59,15 +61,18 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Prime Healthcare | [Social Worker I - Outpatient Behavioral Health](https://carejobs.now/jobs/prime-healthcare/social-worker-i-outpatient-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $28.42 to $41.17 per hour | Dec 4 |
 | DaVita | [Social Worker (MSW) - Awaiting Credentials](https://carejobs.now/jobs/davita/social-worker-msw-awaiting-credentials?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, IL | $57784-$85000/yr | Dec 4 |
 | Mercyhealth | [Case Management Social Worker, Emergency Department - Full Time](https://carejobs.now/jobs/mercyhealth/case-management-social-worker-emergency-department-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Freeport, IL | $28.26 - $43.81/hour | Dec 3 |
-| Saint Anthony Hospital | [Social Worker](https://carejobs.now/jobs/saint-anthony-hospital/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $58,156.00 - $91,000.00/year | Dec 3 |
-| Therapy Spot | [Full-Time School-Based Social Worker (PEL) - Gurnee](https://carejobs.now/jobs/therapy-spot/full-time-school-based-social-worker-pel-gurnee?utm_source=github&utm_medium=mental-health-jobs-list) | Gurnee, IL | $40-$48/hr | Dec 2 |
 
 ## Mental health therapists
 
-**277 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.83 and $41.55, with $38.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**281 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.00 and $41.55, with $38.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| MPAC Healthcare | [Licensed Clinician - (LCSW, LCPC, LMFT)- Peoria, IL](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lcsw-lcpc-lmft-peoria-il?utm_source=github&utm_medium=mental-health-jobs-list) | Peoria, IL | $80000-$85000/yr | Dec 29 |
+| BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Illinois | $43-$85/hr | Dec 29 |
+| BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Illinois | $60-$85/hour | Dec 29 |
+| Brightli | [Job Profile IL Clinically Licensed Therapist](https://carejobs.now/jobs/brightli/job-profile-il-clinically-licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Alton, IL |  | Dec 29 |
+| Clarvida | [Pre-Licensed Therapist](https://carejobs.now/jobs/clarvida/pre-licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Peoria, IL | $28-$39/hr | Dec 29 |
 | Ascension | [Behavioral Health Counselor](https://carejobs.now/jobs/ascension/behavioral-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Hoffman Estates and Broadview, IL | $26.11-$50.92/hr | Dec 28 |
 | Octave | [Mental Health Therapist, 1099 - Illinois](https://carejobs.now/jobs/octave/mental-health-therapist-1099-illinois?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $85-$133/hr | Dec 28 |
 | MPAC Healthcare | [Licensed Clinician - (LCSW, LCPC, LMFT)- Pekin, IL](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lcsw-lcpc-lmft-pekin-il?utm_source=github&utm_medium=mental-health-jobs-list) | Pekin, IL | $80000-$85000/yr | Dec 28 |
@@ -98,40 +103,35 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Lyra Health | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Illinois](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-illinois?utm_source=github&utm_medium=mental-health-jobs-list) | Illinois |  | Dec 17 |
 | Geode Health | [Licensed Mental Health Therapist - Lakeview](https://carejobs.now/jobs/geode-health/licensed-mental-health-therapist-lakeview?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL |  | Dec 17 |
 | MPAC Healthcare | [Licensed Clinician - (LCSW, LCPC, LMFT)- Collinsville, IL](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lcsw-lcpc-lmft-collinsville-il?utm_source=github&utm_medium=mental-health-jobs-list) | Collinsville, IL | $80000-$85000/yr | Dec 15 |
-| MPAC Healthcare | [Licensed Clinician - (LCSW, LCPC, LMFT)- Lincolnwood, IL](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lcsw-lcpc-lmft-lincolnwood-il?utm_source=github&utm_medium=mental-health-jobs-list) | Lincolnwood, IL | $80000-$85000/yr | Dec 14 |
 | CVS Health | [Behavioral Health Specialist Requires LCSW LCPC or LMFT Bilingual Spanish Required](https://carejobs.now/jobs/cvs-health/behavioral-health-specialist-requires-lcsw-lcpc-or-lmft-bilingual-spanish-required?utm_source=github&utm_medium=mental-health-jobs-list) | Elgin, IL | $66,575.00 - $142,576.00/year | Dec 14 |
 | Northwestern Medicine | [Behavioral Health Counselor-Addictions](https://carejobs.now/jobs/northwestern-medicine/behavioral-health-counselor-addictions?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, IL |  | Dec 14 |
 | Universal Health Services | [Telehealth Clinical Therapist MSW FLEX PRN](https://carejobs.now/jobs/universal-health-services/telehealth-clinical-therapist-msw-flex-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $30/hr | Dec 13 |
 | Universal Health Services | [Chemical Dependency Counselor- Degreed](https://carejobs.now/jobs/universal-health-services/chemical-dependency-counselor-degreed?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $70000-$88000/yr | Dec 12 |
 | Nexus Family Healing | [Mental Health Therapist](https://carejobs.now/jobs/nexus-family-healing/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Manteno, IL | $64,000-$90,000/yr | Dec 11 |
-| Geode Health | [Licensed Mental Health Therapist - West Loop](https://carejobs.now/jobs/geode-health/licensed-mental-health-therapist-west-loop?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL |  | Dec 11 |
-| Carle Health | [Addictions Counselor (LSW/LPC) - CARC](https://carejobs.now/jobs/carle-health/addictions-counselor-lsw-lpc-carc?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign, IL | $28.76per hour - $48.03per hour | Dec 10 |
-| Endeavor Health | [Mental Health Clinical Therapist I](https://carejobs.now/jobs/endeavor-health/mental-health-clinical-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $31.06 - $46.59/hour | Dec 10 |
-| Trinity Services | [Day Treatment Counselor](https://carejobs.now/jobs/trinity-services/day-treatment-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | New Lenox, IL |  | Dec 9 |
 
 ## Behavior analysts
 
-**59 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $55.13 and $73.13, with $67.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**58 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $55.13 and $73.13, with $67.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mosaic | [BCBA - Behavior Coordinator](https://carejobs.now/jobs/mosaic/bcba-behavior-coordinator?utm_source=github&utm_medium=mental-health-jobs-list) | Bushnell, Macomb and 1 more, IL |  | Dec 30 |
 | The Hope Institute for Children and Families | [Board Certified Behavior Analyst Opening for National Nonprofit!](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/board-certified-behavior-analyst-opening-for-national-nonprofit?utm_source=github&utm_medium=mental-health-jobs-list) | Vernon Hills, IL | $75000-$85000/yr | Dec 28 |
 | The Hope Institute for Children and Families | [Board Certified Behavior Analyst - Case Manager / Melrose Park](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/board-certified-behavior-analyst-case-manager-melrose-park?utm_source=github&utm_medium=mental-health-jobs-list) | Melrose Park, IL | $75000-$90000/yr | Dec 21 |
 | The Hope Institute for Children and Families | [School-Based BCBA / Part-Time in Glen Carbon, IL!](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/school-based-bcba-part-time-in-glen-carbon-il?utm_source=github&utm_medium=mental-health-jobs-list) | Edwardsville, IL | $40000-$70000/yr | Dec 17 |
 | Instructional ABA Consultants | [Board Certified Behavior Analyst (BCBA) - Naperville, IL](https://carejobs.now/jobs/instructional-aba-consultants/board-certified-behavior-analyst-bcba-naperville-il?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL |  | Dec 11 |
 | Lighthouse Autism Center | [Board Certified Behavior Analyst (BCBA) - $10k Sign On Bonus](https://carejobs.now/jobs/lighthouse-autism-center/board-certified-behavior-analyst-bcba-10k-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign and Decatur, IL | $80,000-$99,000/yr | Dec 9 |
 | Lighthouse Autism Center | [Hybrid Board Certified Behavior Analyst (BCBA) - $10k Sign On Bonus](https://carejobs.now/jobs/lighthouse-autism-center/hybrid-board-certified-behavior-analyst-bcba-10k-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 1 more, IL | $80,000-$98,000/yr | Dec 9 |
-| Mosaic | [BCBA - Behavior Coordinator](https://carejobs.now/jobs/mosaic/bcba-behavior-coordinator?utm_source=github&utm_medium=mental-health-jobs-list) | Macomb, IL |  | Dec 9 |
 | Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Illinois | $85,000-$120,000/yr | Dec 8 |
 | Envision Unlimited | [SSH Board Certified Behavior Analyst](https://carejobs.now/jobs/envision-unlimited/ssh-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Park Forest, IL | $80000/yr | Dec 4 |
 | Majestic Care ABA | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/majestic-care-aba/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Buffalo Grove, Arlington Heights and 1 more, IL | $85,000-$130,000/yr | Dec 3 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Arlington Heights, IL](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-arlington-heights-il?utm_source=github&utm_medium=mental-health-jobs-list) | Arlington Heights, IL |  | Dec 2 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Gurnee, IL](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-gurnee-il?utm_source=github&utm_medium=mental-health-jobs-list) | Gurnee, IL |  | Dec 2 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Joilet, IL](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-joilet-il?utm_source=github&utm_medium=mental-health-jobs-list) | Joilet, IL |  | Dec 2 |
-| The Place for Children with Autism | [Board Certified Behavior Analyst (BCBA) - Orland Park - $3,000 Sign-On Bonus](https://carejobs.now/jobs/the-place-for-children-with-autism/board-certified-behavior-analyst-bcba-orland-park-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Orland Park, IL | $80,000 - $89,000/year | Nov 23 |
 | Select Medical | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/select-medical/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, St. Charles and 1 more, IL | $75,000-$87,000/yr | Nov 20 |
 | The Place for Children with Autism | [Board Certified Behavior Analyst (BCBA) - Mount Greenwood - $3,000 Sign-On Bonus](https://carejobs.now/jobs/the-place-for-children-with-autism/board-certified-behavior-analyst-bcba-mount-greenwood-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $80,000 - $89,000/year | Nov 19 |
 | The Place for Children with Autism | [Board Certified Behavior Analyst (BCBA) - Elgin - $3,000 Sign-On Bonus](https://carejobs.now/jobs/the-place-for-children-with-autism/board-certified-behavior-analyst-bcba-elgin-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Elgin, IL | $84,000 - $92,500/year | Nov 19 |
+| The Place for Children with Autism | [Board Certified Behavior Analyst (BCBA) - Cicero - $3,000 Sign-On Bonus](https://carejobs.now/jobs/the-place-for-children-with-autism/board-certified-behavior-analyst-bcba-cicero-3-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Cicero, IL | $80,000 - $89,000/year | Nov 19 |
 | Easterseals Central Illinois | [Board Certified Behavior Analyst](https://carejobs.now/jobs/easterseals-central-illinois/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, IL | $68,000 - $75,000/year | Nov 18 |
 | Apple ABA | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/apple-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville and Lincolnwood, IL |  | Nov 14 |
 | Behavioral Perspective | [Board Certified Behavior Analyst (BCBA) BPI Champaign](https://carejobs.now/jobs/behavioral-perspective/board-certified-behavior-analyst-bcba-bpi-champaign?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign, IL | $75000-$85000/yr | Nov 13 |
@@ -158,18 +158,20 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 
 ## Registered behavior technicians
 
-**118 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.00 and $23.25, with $21.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**117 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.00 and $23.50, with $21.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Gracent | [Behavior Technician](https://carejobs.now/jobs/gracent/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Wheaton, Woodridge and 3 more, IL | $18-$19/hr | Dec 29 |
+| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 1 more, IL | $18-$23/hr | Dec 29 |
+| Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 2 more, IL | $18-$22/hr | Dec 29 |
+| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 2 more, IL | $18-$22/hr | Dec 29 |
+| The Hope Institute for Children and Families | [Full-Time RBT - Registered Behavior Technician / Northfield, IL](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/full-time-rbt-registered-behavior-technician-northfield-il?utm_source=github&utm_medium=mental-health-jobs-list) | Northfield, IL | $20/hr | Dec 29 |
 | Ivy Rehab | [Behavior Technician - Chicago, IL](https://carejobs.now/jobs/ivy-rehab/behavior-technician-chicago-il?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL |  | Dec 29 |
 | The Hope Institute for Children and Families | [School-Based Registered Behavior Technician / Full-Time!](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/school-based-registered-behavior-technician-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, IL | $20/hr | Dec 28 |
 | Optimal Care Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/optimal-care-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, Hickory Hills and 6 more, IL |  | Dec 28 |
 | Cortica | [Behavior Therapist (Paid Training)](https://carejobs.now/jobs/cortica/behavior-therapist-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Elmhurst, IL | $20.21-$31.69/hr | Dec 25 |
 | Cortica | [Behavior Technician (Paid-training)](https://carejobs.now/jobs/cortica/behavior-technician-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, IL | $20.08-$33.37/hr | Dec 25 |
-| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 2 more, IL | $18-$22/hr | Dec 23 |
-| Lighthouse Autism Center | [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 2 more, IL |  | Dec 23 |
-| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | East Moline, Decatur and 1 more, IL | $18-$23/hr | Dec 23 |
 | The Hope Institute for Children and Families | [BT/RBT - Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/bt-rbt-behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | O'Fallon, Glen Carbon and 2 more, IL | $16-$22/hr | Dec 21 |
 | Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, Westmont and 2 more, IL |  | Dec 21 |
 | Optimal Care Therapy | [Registered Behavior Technician (RBT) - Part-time & Full-time Options](https://carejobs.now/jobs/optimal-care-therapy/registered-behavior-technician-rbt-part-time-full-time-options?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $30000-$40000/yr | Dec 21 |
@@ -186,7 +188,7 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | ABA Midwest | [Registered Behavior Technician - Romeoville, IL 60446](https://carejobs.now/jobs/aba-midwest/registered-behavior-technician-romeoville-il-60446?utm_source=github&utm_medium=mental-health-jobs-list) | Romeoville, IL | $19.00 - $31.00 per hour | Dec 8 |
 | In2Great Pediatric Therapy | [Registered Behavior Technician RBT with $500 Sign Bonus](https://carejobs.now/jobs/in2great-pediatric-therapy/registered-behavior-technician-rbt-with-500-sign-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Buffalo Grove, IL | $18-$25/hr | Dec 8 |
 | Majestic Care ABA | [RBT (Registered Behavior Technician)](https://carejobs.now/jobs/majestic-care-aba/rbt-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Mundelein, IL | $19-$25/hr | Dec 8 |
-| The Place for Children with Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/the-place-for-children-with-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign, Joliet and 4 more, IL | $17.05 - $23.00 per hour | Dec 4 |
+| The Place for Children with Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/the-place-for-children-with-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign, Joliet and 5 more, IL | $17.05 - $23.00 per hour | Dec 4 |
 | Select Medical | [Behavior Technician](https://carejobs.now/jobs/select-medical/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL | $19-$22/hr | Dec 4 |
 | ABA Midwest | [Behavior Technician - Glenview, IL 60025](https://carejobs.now/jobs/aba-midwest/behavior-technician-glenview-il-60025?utm_source=github&utm_medium=mental-health-jobs-list) | Glenview, IL | $19.00 - $30.00 per hour | Dec 3 |
 | ABA Midwest | [Behavior Technician - Aurora, IL 60542](https://carejobs.now/jobs/aba-midwest/behavior-technician-aurora-il-60542?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, IL | $19.00 - $40.00 per hour | Dec 2 |
@@ -196,16 +198,14 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Instructional ABA Consultants | [Behavior Technician (RBT) - Des Plaines, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-des-plaines-il?utm_source=github&utm_medium=mental-health-jobs-list) | Des Plaines, IL | $19-$21/hr | Dec 1 |
 | Instructional ABA Consultants | [Behavior Technician (RBT) - Naperville, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-naperville-il?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL | $19-$21/hr | Dec 1 |
 | Instructional ABA Consultants | [Behavior Technician (RBT) - Oak Lawn, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-oak-lawn-il?utm_source=github&utm_medium=mental-health-jobs-list) | Oak Lawn, IL | $19-$21/hr | Dec 1 |
-| Gracent | [Behavior Technician](https://carejobs.now/jobs/gracent/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, Elmhurst and 3 more, IL | $18-$19/hr | Nov 30 |
 | Step Forward ABA | [Registered Behavior Technician (RBT) – Streator](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-streator?utm_source=github&utm_medium=mental-health-jobs-list) | Streator, IL | $20-$28/hour | Nov 27 |
 | Step Forward ABA | [Registered Behavior Technician (RBT) – Woodridge](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-woodridge?utm_source=github&utm_medium=mental-health-jobs-list) | Woodridge, IL | $20-$28/hour | Nov 27 |
 | Step Forward ABA | [Registered Behavior Technician (RBT) – Glenview](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-glenview?utm_source=github&utm_medium=mental-health-jobs-list) | Glenview, IL | $20-$28/hour | Nov 25 |
 | Acorn Health | [Behavior Technician](https://carejobs.now/jobs/acorn-health/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jerseyville and Scott Air Force Base, IL | $17-$22.25/hr | Nov 25 |
-| Acorn Health | [Registered Behavior Technician](https://carejobs.now/jobs/acorn-health/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jerseyville and Scott Air Force Base, IL |  | Nov 25 |
 
 ## Behavioral health technicians
 
-**47 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.55 and $31.70, with $25.85 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**46 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.40 and $31.70, with $25.85 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -213,17 +213,16 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Endeavor Health | [Mental Health Technician - Geriatric - Night Shift](https://carejobs.now/jobs/endeavor-health/mental-health-technician-geriatric-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL | $21.10 - $30.60/hour | Dec 23 |
 | Endeavor Health | [Mental Health Associate I - Outpatient - Day Shift](https://carejobs.now/jobs/endeavor-health/mental-health-associate-i-outpatient-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL | $25.36 - $38.04/hour | Dec 22 |
 | Sevita | [Registered Behavioral Technician](https://carejobs.now/jobs/sevita/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Prospect, IL |  | Dec 21 |
-| Ascension | [Behavioral Health Assistant](https://carejobs.now/jobs/ascension/behavioral-health-assistant?utm_source=github&utm_medium=mental-health-jobs-list) | Broadview and Arlington Heights, IL | $18.78-$23.22/hr | Dec 18 |
 | Prime Healthcare | [Mental Health Worker - Psych Acute](https://carejobs.now/jobs/prime-healthcare/mental-health-worker-psych-acute?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, IL |  | Dec 17 |
 | Monte Nido & Affiliates | [Residential Counselor (Eating Disorders)](https://carejobs.now/jobs/monte-nido-and-affiliates/residential-counselor-eating-disorders?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, IL | $17-$22/hr | Dec 16 |
 | Prime Healthcare | [Mental Health Worker - Psych Child and Adolescent](https://carejobs.now/jobs/prime-healthcare/mental-health-worker-psych-child-and-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, IL |  | Dec 16 |
 | Prime Healthcare | [Mental Health Worker - Adults](https://carejobs.now/jobs/prime-healthcare/mental-health-worker-adults?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $18.65 to $27.01 per hour | Dec 15 |
 | Universal Health Services | [Mental Health Technician](https://carejobs.now/jobs/universal-health-services/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign, IL |  | Dec 11 |
 | OSF HealthCare | [Behavioral Health Associate](https://carejobs.now/jobs/osf-healthcare/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Urbana, IL | $19.46 - $22.89/hour | Dec 11 |
+| Ascension | [Behavioral Health Technician](https://carejobs.now/jobs/ascension/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hoffman Estates and Chicago, IL | $17.39-$24.60/hr | Dec 10 |
 | Universal Health Services | [Behavioral Health Technician (BHT) Various Shifts](https://carejobs.now/jobs/universal-health-services/behavioral-health-technician-bht-various-shifts?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, IL | $18-$28.5/hr | Dec 9 |
 | Touchette Regional Hospital | [Behavioral Health Tech I](https://carejobs.now/jobs/touchette-regional-hospital/behavioral-health-tech-i?utm_source=github&utm_medium=mental-health-jobs-list) | Cahokia Heights, IL |  | Dec 9 |
 | Monte Nido & Affiliates | [Eating Disorder Residential Counselor](https://carejobs.now/jobs/monte-nido-and-affiliates/eating-disorder-residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield and Naperville, IL |  | Dec 8 |
-| Ascension | [Behavioral Health Technician](https://carejobs.now/jobs/ascension/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Broadview and Elk Grove Village, IL | $19.23-$24.6/hr | Dec 2 |
 | AdventHealth | [Behavioral Health Technician](https://carejobs.now/jobs/adventhealth/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hinsdale and Glendale Heights, IL | $17.64 - $28.22/hour | Nov 25 |
 | Carle Health | [Mental Health Associate - Addiction Recovery Center](https://carejobs.now/jobs/carle-health/mental-health-associate-addiction-recovery-center?utm_source=github&utm_medium=mental-health-jobs-list) | Peoria, IL | $23.3per hour - $38.91per hour | Nov 24 |
 | AdventHealth | [Behavioral Health Technician Acute Adult Unit](https://carejobs.now/jobs/adventhealth/behavioral-health-technician-acute-adult-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale Heights, IL | $17.64 - $28.22/hour | Nov 24 |
@@ -231,8 +230,8 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Hoyleton Youth & Family Services | [Youth Care Worker - Schippel](https://carejobs.now/jobs/hoyleton-youth-and-family-services/youth-care-worker-schippel?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, IL | $20.4/hr | Nov 21 |
 | Hoyleton Youth & Family Services | [Youth Care Worker - 2nd Shift](https://carejobs.now/jobs/hoyleton-youth-and-family-services/youth-care-worker-2nd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Hoyleton, IL | $20.4/hr | Nov 20 |
 | Blessing Hospital | [Psychiatric Tech](https://carejobs.now/jobs/blessing-hospital/psychiatric-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, IL | $16.45 - $22.21/hour | Nov 16 |
+| Brightli | [Behavioral Health Technician- Full-Time & Part-Time](https://carejobs.now/jobs/brightli/behavioral-health-technician-full-time-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, IL |  | Oct 19 |
 | Universal Health Services | [Mental Health Technician - Residential Treatment Center](https://carejobs.now/jobs/universal-health-services/mental-health-technician-residential-treatment-center?utm_source=github&utm_medium=mental-health-jobs-list) | Champaign, IL | $16-$24/hr | Oct 13 |
-| Brightli | [Behavioral Health Technician- Full-Time & Part-Time](https://carejobs.now/jobs/brightli/behavioral-health-technician-full-time-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, IL |  | Oct 13 |
 | Touchette Regional Hospital | [Behavioral Health Tech](https://carejobs.now/jobs/touchette-regional-hospital/behavioral-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Cahokia Heights, IL | $16.50-$26.13/hr | Oct 7 |
 | Carle Health | [BH Milieu Specialist - Adolescent Behavioral Health - Young Minds](https://carejobs.now/jobs/carle-health/bh-milieu-specialist-adolescent-behavioral-health-young-minds?utm_source=github&utm_medium=mental-health-jobs-list) | West Peoria, IL | $24.04per hour - $40.15per hour | Oct 6 |
 | Carle Health | [Mental Health Associate - Adolescent Behavioral Health](https://carejobs.now/jobs/carle-health/mental-health-associate-adolescent-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | West Peoria, IL | $23.3per hour - $38.91per hour | Oct 5 |
@@ -241,7 +240,7 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 
 ## Psychologists
 
-**48 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $51.50 and $57.50, with $57.50 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**48 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $51.50 and $57.50, with $57.50 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

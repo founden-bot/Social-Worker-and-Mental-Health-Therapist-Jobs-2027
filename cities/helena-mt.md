@@ -5,9 +5,9 @@ description: "7 open social work and mental health jobs in Helena, Montana, with
 
 # Social Worker, Therapist and Behavioral Health Jobs in Helena, MT (2027)
 
-**7 open social work and mental health jobs in Helena, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Montana: [social workers](https://carejobs.now/occupations/social-worker/montana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/montana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open social work and mental health jobs in Helena, MT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Montana: [social workers](https://carejobs.now/occupations/social-worker/montana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/montana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Montana](../states/montana.md) · [All social work and mental health jobs](../README.md)
 

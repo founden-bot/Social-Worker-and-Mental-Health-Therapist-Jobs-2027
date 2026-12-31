@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (45), [Bethlehem](../cities/bethlehem-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Harrisburg](../cities/harrisburg-pa.md) (8), [Pittsburgh](../cities/pittsburgh-pa.md) (8), [Doylestown](../cities/doylestown-pa.md) (5), [Erie](../cities/erie-pa.md) (5), [York](../cities/york-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (45), [Bethlehem](../cities/bethlehem-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Harrisburg](../cities/harrisburg-pa.md) (8), [Pittsburgh](../cities/pittsburgh-pa.md) (8), [York](../cities/york-pa.md) (6), [Doylestown](../cities/doylestown-pa.md) (5), [Erie](../cities/erie-pa.md) (5)
 
 Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#mental-health-therapists) (354), [Behavior analysts](#behavior-analysts) (82), [Registered behavior technicians](#registered-behavior-technicians) (93), [Behavioral health technicians](#behavioral-health-technicians) (161), [Psychologists](#psychologists) (43)
 
@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | King of Prussia and York, PA |  | Dec 30 |
 | Concordia Lutheran Ministries | [Medical Social Worker](https://carejobs.now/jobs/concordia-lutheran-ministries/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ligonier and Oakmont, PA |  | Dec 10 |
 | Geisinger | [Social Worker BSW or MSW - Inpatient Care Management](https://carejobs.now/jobs/geisinger/social-worker-bsw-or-msw-inpatient-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Lewistown, PA |  | Nov 16 |
 | LifeStance Health | [Licensed Clinical Social Worker in West Chester, PA](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-west-chester-pa?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester, PA |  | Nov 15 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | St. Francis Center for Rehabilitation & Healthcare | [Social Worker SW](https://carejobs.now/jobs/st-francis-center-for-rehabilitation-and-healthcare/social-worker-sw?utm_source=github&utm_medium=mental-health-jobs-list) | Darby, PA |  | Dec 18 |
 | Children's Hospital of Philadelphia | [Per Diem Social Worker](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/per-diem-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 17 |
 | Penn State Health | [Inpatient Social Worker I - Social Services](https://carejobs.now/jobs/penn-state-health/inpatient-social-worker-i-social-services?utm_source=github&utm_medium=mental-health-jobs-list) | Hershey, PA |  | Dec 17 |
-| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Blue Bell, PA |  | Dec 16 |
 
 ## Mental health therapists
 

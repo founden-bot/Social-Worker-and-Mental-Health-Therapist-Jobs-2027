@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (26), [San Diego](../cities/san-diego-ca.md) (11), [San Jose](../cities/san-jose-ca.md) (9), [San Francisco](../cities/san-francisco-ca.md) (7), [Escondido](../cities/escondido-ca.md) (6), [Oceanside](../cities/oceanside-ca.md) (6), [Orange](../cities/orange-ca.md) (6), [Sacramento](../cities/sacramento-ca.md) (6), [La Mesa](../cities/la-mesa-ca.md) (5), [Vallejo](../cities/vallejo-ca.md) (5)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (26), [San Diego](../cities/san-diego-ca.md) (11), [San Jose](../cities/san-jose-ca.md) (9), [Orange](../cities/orange-ca.md) (7), [San Francisco](../cities/san-francisco-ca.md) (7), [Escondido](../cities/escondido-ca.md) (6), [Oceanside](../cities/oceanside-ca.md) (6), [Sacramento](../cities/sacramento-ca.md) (6), [La Mesa](../cities/la-mesa-ca.md) (5), [Vallejo](../cities/vallejo-ca.md) (5)
 
 Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#mental-health-therapists) (381), [Behavior analysts](#behavior-analysts) (103), [Registered behavior technicians](#registered-behavior-technicians) (273), [Behavioral health technicians](#behavioral-health-technicians) (106), [Psychologists](#psychologists) (84)
 
@@ -21,6 +21,8 @@ Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Roseville, Orange and 2 more, CA |  | Dec 30 |
+| Amergis Healthcare Staffing | [Medical Social Worker](https://carejobs.now/jobs/amergis/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lompoc, CA |  | Dec 30 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos and Escondido, CA |  | Dec 29 |
 | Kaiser Permanente | [Psychiatric Social Worker](https://carejobs.now/jobs/kaiser-permanente/psychiatric-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Riverside, CA | $108212-$138141.12/yr | Dec 24 |
 | Sweetwater Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/sweetwater-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fresno, CA | $125,000-$150,000/yr | Dec 21 |
@@ -59,8 +61,6 @@ Jump to: [Social workers](#social-workers) (277), [Mental health therapists](#me
 | Kaiser Permanente | [Medical Social Worker II- Grade 10](https://carejobs.now/jobs/kaiser-permanente/medical-social-worker-ii-grade-10?utm_source=github&utm_medium=mental-health-jobs-list) | Vallejo and Fremont, CA | $63.61-$74.94/hr | Dec 29 |
 | Agile Occupational Medicine | [Licensed Clinical Social Worker LCSW](https://carejobs.now/jobs/agile-occupational-medicine/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Salinas and Glendale, CA | $60-$70/hr | Dec 28 |
 | UCLA Health | [Clinical Social Worker, Per Diem (weekends)](https://carejobs.now/jobs/ucla-health/clinical-social-worker-per-diem-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Los Angeles, CA | $56.66-$73.11/hr | Dec 28 |
-| Providence | [Care Manager MSW - Full- time Day](https://carejobs.now/jobs/providence/care-manager-msw-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Torrance, Burbank and 1 more, CA | $38.56-$59.88/hr | Dec 28 |
-| Providence | [Social Worker MSW - Cancer Center Full-time Day](https://carejobs.now/jobs/providence/social-worker-msw-cancer-center-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Monica, CA | $38.56-$59.88/hr | Dec 28 |
 
 ## Mental health therapists
 

@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (34), [Vancouver](../cities/vancouver-wa.md) (21), [Tacoma](../cities/tacoma-wa.md) (14), [Bellevue](../cities/bellevue-wa.md) (11), [Spokane](../cities/spokane-wa.md) (11), [Everett](../cities/everett-wa.md) (9), [Bremerton](../cities/bremerton-wa.md) (8), [Kirkland](../cities/kirkland-wa.md) (7), [Olympia](../cities/olympia-wa.md) (6), [Bellingham](../cities/bellingham-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (35), [Vancouver](../cities/vancouver-wa.md) (20), [Tacoma](../cities/tacoma-wa.md) (14), [Bellevue](../cities/bellevue-wa.md) (11), [Spokane](../cities/spokane-wa.md) (11), [Everett](../cities/everett-wa.md) (9), [Bremerton](../cities/bremerton-wa.md) (8), [Kirkland](../cities/kirkland-wa.md) (8), [Olympia](../cities/olympia-wa.md) (6), [Bellingham](../cities/bellingham-wa.md) (5)
 
 Jump to: [Social workers](#social-workers) (86), [Mental health therapists](#mental-health-therapists) (149), [Behavior analysts](#behavior-analysts) (83), [Registered behavior technicians](#registered-behavior-technicians) (53), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (19)
 
@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (86), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, Kirkland and 1 more, WA |  | Dec 30 |
 | UnitedHealth Group | [Licensed Medical Social Worker PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bellevue, WA | $30.35-$55.05/hr | Dec 23 |
 | LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Issaquah, Federal Way and 2 more, WA |  | Dec 17 |
 | Eden Health | [Hospice Social Worker](https://carejobs.now/jobs/eden-health/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane Valley, WA |  | Nov 25 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (86), [Mental health therapists](#men
 | Universal Health Services | [Inpatient Social Worker - Sat/Sun](https://carejobs.now/jobs/universal-health-services/inpatient-social-worker-sat-sun?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $35.99-$53.99/hr | Nov 16 |
 | BrightSpring Health Services | [Licensed Clinical Social Worker (LICSW) - PRN](https://carejobs.now/jobs/brightspring-health-services/licensed-clinical-social-worker-licsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bellingham, WA | $50-$60/hr | Nov 12 |
 | Salmon Creek Post Acute & Rehabilitation | [Social Worker](https://carejobs.now/jobs/salmon-creek-post-acute-and-rehabilitation/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $25-$30/hr | Nov 11 |
-| Vancouver Clinic | [Social Worker (LICSW) Long-Term Therapy](https://carejobs.now/jobs/vancouver-clinic/social-worker-licsw-long-term-therapy?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $71,213 - $106,820/year | Nov 11 |
 
 ## Mental health therapists
 

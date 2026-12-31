@@ -13,10 +13,10 @@ description: "74 open social work and mental health jobs in Washington, District
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Applied ABC | [Board Certified Behavior Analyst - District of Columbia Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-district-of-columbia-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$95/hr | Dec 29 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Kolmac Integrated Behavioral Health | [Licensed Mental Health Therapist IOP](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/licensed-mental-health-therapist-iop?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
 | Kolmac Integrated Behavioral Health | [Outpatient Mental Health Therapist (Adult)](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/outpatient-mental-health-therapist-adult?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |

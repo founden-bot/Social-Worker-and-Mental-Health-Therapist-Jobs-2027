@@ -1,11 +1,11 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Chicago, IL (2027)"
-description: "37 open social work and mental health jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "38 open social work and mental health jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Chicago, IL (2027)
 
-**37 open social work and mental health jobs in Chicago, IL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Illinois: [social workers](https://carejobs.now/occupations/social-worker/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
+**38 open social work and mental health jobs in Chicago, IL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Illinois: [social workers](https://carejobs.now/occupations/social-worker/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/illinois?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/illinois?utm_source=github&utm_medium=mental-health-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "37 open social work and mental health jobs in Chicago, Illinois, w
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Amergis Healthcare Staffing | [Medical Social Worker](https://carejobs.now/jobs/amergis/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Ivy Rehab | [Behavior Technician - Chicago, IL](https://carejobs.now/jobs/ivy-rehab/behavior-technician-chicago-il?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Endeavor Health | [Expressive Therapist](https://carejobs.now/jobs/endeavor-health/expressive-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $25.36 - $38.04/hour | Dec 28 |
 | Octave | [Mental Health Therapist, 1099 - Illinois](https://carejobs.now/jobs/octave/mental-health-therapist-1099-illinois?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$133/hr | Dec 28 |

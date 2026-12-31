@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (37), [Naperville](../cities/naperville-il.md) (16), [Decatur](../cities/decatur-il.md) (8), [Peoria](../cities/peoria-il.md) (8), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Aurora](../cities/aurora-il.md) (5), [Cahokia Heights](../cities/cahokia-heights-il.md) (5), [Champaign](../cities/champaign-il.md) (5), [Oak Lawn](../cities/oak-lawn-il.md) (5), [Quincy](../cities/quincy-il.md) (5), [Springfield](../cities/springfield-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (38), [Naperville](../cities/naperville-il.md) (16), [Decatur](../cities/decatur-il.md) (8), [Peoria](../cities/peoria-il.md) (8), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Aurora](../cities/aurora-il.md) (5), [Cahokia Heights](../cities/cahokia-heights-il.md) (5), [Champaign](../cities/champaign-il.md) (5), [Oak Lawn](../cities/oak-lawn-il.md) (5), [Springfield](../cities/springfield-il.md) (5)
 
 Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#mental-health-therapists) (281), [Behavior analysts](#behavior-analysts) (58), [Registered behavior technicians](#registered-behavior-technicians) (117), [Behavioral health technicians](#behavioral-health-technicians) (46), [Psychologists](#psychologists) (48)
 
@@ -21,9 +21,10 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | McHenry, IL |  | Dec 30 |
+| Amergis Healthcare Staffing | [Medical Social Worker](https://carejobs.now/jobs/amergis/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago and Hines, IL |  | Dec 30 |
 | Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Kankakee, IL | $26-35 per hour | Dec 28 |
 | Advocate Health | [Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Barrington and Downers Grove, IL | $30.7-$46.05/hr | Dec 17 |
-| VITAS Healthcare | [PRN Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/prn-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Palatine, IL | $35.00 - 39.00 /Hour | Dec 7 |
 | Advocate Health | [Complex Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/complex-inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Barrington and Oak Lawn, IL | $33.05-$49.6/hr | Nov 25 |
 | Advocate Health | [Medical Social Worker](https://carejobs.now/jobs/advocate-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Park Ridge and Oak Lawn, IL | $26.55-$46.05/hr | Nov 19 |
 | Family Home Health and Hospice | [Hospice Social Worker](https://carejobs.now/jobs/family-home-health-and-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | McHenry and Addison, IL |  | Nov 11 |
@@ -58,9 +59,8 @@ Jump to: [Social workers](#social-workers) (117), [Mental health therapists](#me
 | Upward Health | [Licensed Clinical Social Worker (Part Time)](https://carejobs.now/jobs/upward-health/licensed-clinical-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $48 - $52/hour | Dec 8 |
 | Endeavor Health | [Care Coordinator MSW](https://carejobs.now/jobs/endeavor-health/care-coordinator-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Highland Park, Naperville and 3 more, IL | $31.06 - $46.59/hour | Dec 8 |
 | Lurie Children's Hospital of Chicago | [Medical Social Worker - Emergency Department](https://carejobs.now/jobs/lurie-childrens/medical-social-worker-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | Streeterville, IL | $65,520.00 - $107,120.00/year | Dec 8 |
+| VITAS Healthcare | [PRN Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/prn-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Palatine, IL | $35.00 - 39.00 /Hour | Dec 7 |
 | Prime Healthcare | [Social Worker I - Outpatient Behavioral Health](https://carejobs.now/jobs/prime-healthcare/social-worker-i-outpatient-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $28.42 to $41.17 per hour | Dec 4 |
-| DaVita | [Social Worker (MSW) - Awaiting Credentials](https://carejobs.now/jobs/davita/social-worker-msw-awaiting-credentials?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, IL | $57784-$85000/yr | Dec 4 |
-| Mercyhealth | [Case Management Social Worker, Emergency Department - Full Time](https://carejobs.now/jobs/mercyhealth/case-management-social-worker-emergency-department-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Freeport, IL | $28.26 - $43.81/hour | Dec 3 |
 
 ## Mental health therapists
 

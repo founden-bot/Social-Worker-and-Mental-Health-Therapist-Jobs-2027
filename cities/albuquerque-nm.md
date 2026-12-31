@@ -1,11 +1,11 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Albuquerque, NM (2027)"
-description: "42 open social work and mental health jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
+description: "43 open social work and mental health jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Albuquerque, NM (2027)
 
-**42 open social work and mental health jobs in Albuquerque, NM, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Mexico: [social workers](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**43 open social work and mental health jobs in Albuquerque, NM, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Mexico: [social workers](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "42 open social work and mental health jobs in Albuquerque, New Mex
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Centria Autism | [Behavior Technician - Work with Kids - Training Provided](https://carejobs.now/jobs/centria-autism/behavior-technician-work-with-kids-training-provided?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$24/hr | Dec 29 |
 | Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 29 |
 | UNM Health | [Counselor Social Worker](https://carejobs.now/jobs/unm-health/counselor-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |

@@ -2066,6 +2066,47 @@
   },
   {
    "title": "Licensed Clinical Social Worker (LCSW)",
+   "employer": "Amergis Healthcare Staffing",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Roseville, Orange and 2 more, CA",
+   "states": [
+    "CA",
+    "CO",
+    "FL",
+    "IL",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "OR",
+    "PA",
+    "WA",
+    "WI"
+   ],
+   "specialty": "LCSW",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Medical Social Worker",
+   "employer": "Amergis Healthcare Staffing",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Lompoc, CA",
+   "states": [
+    "CA",
+    "IL",
+    "MD"
+   ],
+   "specialty": "Medical social worker",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Licensed Clinical Social Worker (LCSW)",
    "employer": "LifeStance Health",
    "kinds": [
     "social-worker"
@@ -2617,35 +2658,6 @@
    "url": "https://carejobs.now/jobs/ucla-health/clinical-social-worker-per-diem-weekends?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Care Manager MSW - Full- time Day",
-   "employer": "Providence",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Torrance, Burbank and 1 more, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$38.56-$59.88/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/providence/care-manager-msw-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Social Worker MSW - Cancer Center Full-time Day",
-   "employer": "Providence",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Santa Monica, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$38.56-$59.88/hr",
-   "specialty": "Medical social worker",
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/providence/social-worker-msw-cancer-center-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Licensed Clinical Social Worker (LCSW)",
    "employer": "National Jewish Health",
    "kinds": [
@@ -3136,20 +3148,6 @@
    "url": "https://carejobs.now/jobs/adventhealth/social-worker-evenings-ed?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Full Time Social Worker",
-   "employer": "Adara Living",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Broomfield, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$28-$33/hr",
-   "posted_on": "2026-11-17",
-   "url": "https://carejobs.now/jobs/adara-living/full-time-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Licensed Clinical Social Worker (LCSW only) part time",
    "employer": "Benchmark Human Services-CT",
    "kinds": [
@@ -3334,7 +3332,6 @@
     "IL",
     "MO",
     "NJ",
-    "PA",
     "WI"
    ],
    "specialty": "Medical social worker",
@@ -4470,21 +4467,6 @@
    "url": "https://carejobs.now/jobs/trinity-health/licensed-clinical-social-worker-neuroscience?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Inpatient Social Worker",
-   "employer": "Moffitt Cancer Center",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Tampa, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$30.47 - $46.49/hour",
-   "specialty": "Medical social worker",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/moffitt-cancer-center/inpatient-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "PRN Hospice Social Worker (MSW or LCSW) for Christian provider",
    "employer": "Empyrean Hospice",
    "kinds": [
@@ -5334,21 +5316,6 @@
    "url": "https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "PRN Social Worker - Hospice",
-   "employer": "VITAS Healthcare",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Palatine, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$35.00 - 39.00 /Hour",
-   "specialty": "Medical social worker",
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/vitas-healthcare/prn-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Complex Inpatient Medical Social Worker",
    "employer": "Advocate Health",
    "kinds": [
@@ -5775,6 +5742,21 @@
    "url": "https://carejobs.now/jobs/lurie-childrens/medical-social-worker-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
+   "title": "PRN Social Worker - Hospice",
+   "employer": "VITAS Healthcare",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Palatine, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$35.00 - 39.00 /Hour",
+   "specialty": "Medical social worker",
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/vitas-healthcare/prn-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
    "title": "Social Worker I - Outpatient Behavioral Health",
    "employer": "Prime Healthcare",
    "kinds": [
@@ -5787,35 +5769,6 @@
    "pay": "$28.42 to $41.17 per hour",
    "posted_on": "2026-12-04",
    "url": "https://carejobs.now/jobs/prime-healthcare/social-worker-i-outpatient-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Social Worker (MSW) - Awaiting Credentials",
-   "employer": "DaVita",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Quincy, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$57784-$85000/yr",
-   "posted_on": "2026-12-04",
-   "url": "https://carejobs.now/jobs/davita/social-worker-msw-awaiting-credentials?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Case Management Social Worker, Emergency Department - Full Time",
-   "employer": "Mercyhealth",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Freeport, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$28.26 - $43.81/hour",
-   "specialty": "Medical social worker",
-   "posted_on": "2026-12-03",
-   "url": "https://carejobs.now/jobs/mercyhealth/case-management-social-worker-emergency-department-full-time?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Hospice Masters Social Worker",
@@ -8421,20 +8374,6 @@
    "pay": "$33.60 - $60.48/Hr",
    "posted_on": "2026-11-13",
    "url": "https://carejobs.now/jobs/mercy-medical-center-baltimore/behavioral-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Licensed Social Worker",
-   "employer": "Montcare Wheaton",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Wheaton-Glenmont, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$76000-$82000/yr",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/montcare-wheaton/licensed-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Clinical Social Worker, LCSW",
@@ -11710,6 +11649,21 @@
    "url": "https://carejobs.now/jobs/bayada/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
+   "title": "Licensed Clinical Social Worker (LCSW)",
+   "employer": "Link Rehab and Wellness",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Lakewood Township, Galloway Township and 8 more, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$58000-103000 per year",
+   "specialty": "LCSW",
+   "posted_on": "2026-10-14",
+   "url": "https://carejobs.now/jobs/link-rehab-and-wellness/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
    "title": "Licensed Clinical Social Worker",
    "employer": "Hackensack Meridian Health",
    "kinds": [
@@ -12108,34 +12062,6 @@
    "pay": "$21.43/hr",
    "posted_on": "2026-12-03",
    "url": "https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/part-time-school-social-worker-30-hrs?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Clinician - ICMS (MSW)",
-   "employer": "Catholic Charities of the Archdiocese of Newark",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Cranford Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/clinician-icms-msw?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Licensed Clinical Social Worker (LCSW) - Part-Time",
-   "employer": "CHE Behavioral",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Clifton, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$60000-$80000/yr",
-   "specialty": "LCSW",
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "LMSW - Hospice - Full Time",
@@ -16273,20 +16199,6 @@
    "url": "https://carejobs.now/jobs/aspen-medical/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "PRN Medical Social Worker Wichita Falls",
-   "employer": "Kinder Hearts Home Health",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Wichita Falls, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "Medical social worker",
-   "posted_on": "2025-05-13",
-   "url": "https://carejobs.now/jobs/kinder-hearts-home-health/prn-medical-social-worker-wichita-falls?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Social Worker MSW I",
    "employer": "Baylor Scott & White Health",
    "kinds": [
@@ -16539,6 +16451,19 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/angels-care-home-health/social-worker-wichita-falls-tx?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Service Cood Adv Social Work",
+   "employer": "Texas Children's",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Bellaire, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/texas-childrens/service-cood-adv-social-work?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Licensed Social Worker (LSW) - Outpatient practice",
@@ -17711,21 +17636,6 @@
    "url": "https://carejobs.now/jobs/salmon-creek-post-acute-and-rehabilitation/social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Social Worker (LICSW) Long-Term Therapy",
-   "employer": "Vancouver Clinic",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Vancouver, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$71,213 - $106,820/year",
-   "specialty": "LCSW",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/vancouver-clinic/social-worker-licsw-long-term-therapy?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Social Worker - Field Charleston, WV",
    "employer": "CVS Health",
    "kinds": [
@@ -18266,20 +18176,6 @@
    "specialty": "Medical social worker",
    "posted_on": "2026-11-20",
    "url": "https://carejobs.now/jobs/medical-college-of-wisconsin/social-worker-trauma-recovery-center-surgery?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Social Worker/Referral Specialist",
-   "employer": "Illuminus",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Hazel Green, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$67,000 - $84,000/year",
-   "posted_on": "2026-11-14",
-   "url": "https://carejobs.now/jobs/illuminus/social-worker-referral-specialist?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Licensed Clinical Social Worker (LCSW) - Hospice - PRN",
@@ -36308,19 +36204,6 @@
    "url": "https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-tiptonville-tn?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Outpatient Therapist PRN",
-   "employer": "LifePoint Health",
-   "kinds": [
-    "mental-health-therapist"
-   ],
-   "where": "Conroe, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Mental Health Clinician (MHC) - Ney Unit",
    "employer": "UTMB Health",
    "kinds": [
@@ -36560,6 +36443,19 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/eating-recovery-center/primary-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Outpatient Therapist PRN",
+   "employer": "LifePoint Health",
+   "kinds": [
+    "mental-health-therapist"
+   ],
+   "where": "Conroe, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Therapist - 1 Acute",
@@ -52612,20 +52508,6 @@
    "url": "https://carejobs.now/jobs/total-education-solutions/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Registered Behavior Technician (RBT)",
-   "employer": "Woven Care",
-   "kinds": [
-    "registered-behavior-technician"
-   ],
-   "where": "Pueblo, Colorado Springs and 1 more, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$19–$24/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Registered Behavior Technician RBT",
    "employer": "Budding Futures",
    "kinds": [
@@ -52827,6 +52709,20 @@
    "pay": "$22–$25/hr",
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/oos-management-lbaps/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Registered Behavior Technician (RBT)",
+   "employer": "Woven Care",
+   "kinds": [
+    "registered-behavior-technician"
+   ],
+   "where": "Pueblo, Colorado Springs and 1 more, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$19–$24/hr",
+   "posted_on": "2026-12-04",
+   "url": "https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Registered Behavior Technician (RBT) - Aurora, CO",

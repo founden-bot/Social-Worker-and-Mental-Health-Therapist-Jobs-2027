@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Manchester](../cities/manchester-nh.md) (30), [Concord](../cities/concord-nh.md) (14), [Bedford](../cities/bedford-nh.md) (10), [Nashua](../cities/nashua-nh.md) (10), [Keene](../cities/keene-nh.md) (8), [Exeter](../cities/exeter-nh.md) (7), [Hampstead](../cities/hampstead-nh.md) (5)
+By city: [Manchester](../cities/manchester-nh.md) (30), [Concord](../cities/concord-nh.md) (14), [Bedford](../cities/bedford-nh.md) (10), [Nashua](../cities/nashua-nh.md) (10), [Keene](../cities/keene-nh.md) (9), [Exeter](../cities/exeter-nh.md) (7), [Hampstead](../cities/hampstead-nh.md) (5)
 
 Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#mental-health-therapists) (63), [Behavior analysts](#behavior-analysts) (48), [Registered behavior technicians](#registered-behavior-technicians) (54), [Behavioral health technicians](#behavioral-health-technicians) (9), [Psychologists](#psychologists) (16)
 
@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Dec 30 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Jaffrey, Lee and 1 more, NH |  | Oct 29 |
 | Supportive Care | [Licensed Clinicall Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinicall-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Merrimack, NH |  | Oct 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire | $60-$85/hour | Dec 29 |

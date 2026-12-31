@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Newark](../cities/newark-nj.md) (13), [Jersey City](../cities/jersey-city-nj.md) (8), [Toms River Township](../cities/toms-river-township-nj.md) (8), [Morristown](../cities/morristown-nj.md) (7), [Cherry Hill Township](../cities/cherry-hill-township-nj.md) (6), [Edison Township](../cities/edison-township-nj.md) (6), [Bayonne](../cities/bayonne-nj.md) (5), [Boonton Township](../cities/boonton-township-nj.md) (5), [Freehold](../cities/freehold-nj.md) (5), [N/a](../cities/n-a-nj.md) (5)
+By city: [Newark](../cities/newark-nj.md) (14), [Jersey City](../cities/jersey-city-nj.md) (8), [Toms River Township](../cities/toms-river-township-nj.md) (8), [Morristown](../cities/morristown-nj.md) (7), [Cherry Hill Township](../cities/cherry-hill-township-nj.md) (6), [Edison Township](../cities/edison-township-nj.md) (6), [Bayonne](../cities/bayonne-nj.md) (5), [Boonton Township](../cities/boonton-township-nj.md) (5), [Freehold](../cities/freehold-nj.md) (5), [N/a](../cities/n-a-nj.md) (5)
 
 Jump to: [Social workers](#social-workers) (114), [Mental health therapists](#mental-health-therapists) (173), [Behavior analysts](#behavior-analysts) (122), [Registered behavior technicians](#registered-behavior-technicians) (456), [Behavioral health technicians](#behavioral-health-technicians) (83), [Psychologists](#psychologists) (23)
 
@@ -21,10 +21,12 @@ Jump to: [Social workers](#social-workers) (114), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, NJ |  | Dec 30 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Piscataway Township, Manalapan Township and 5 more, NJ |  | Dec 29 |
 | Hunterdon Health Care System | [Clinical Social Worker](https://carejobs.now/jobs/hunterdon-health-care-system/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Flemington, NJ |  | Dec 22 |
 | BAYADA Home Health Care | [Medical Social Worker](https://carejobs.now/jobs/bayada/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Toms River Township and Westampton Township, NJ |  | Nov 20 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Freehold, NJ |  | Oct 29 |
+| Link Rehab and Wellness | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/link-rehab-and-wellness/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood Township, Galloway Township and 8 more, NJ | $58000-103000 per year | Oct 14 |
 | Hackensack Meridian Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/hackensack-meridian-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hackensack, NJ | $54,662-$91,104/yr | Oct 7 |
 | Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | West Orange Township, NJ |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Jersey | $60-$85/hour | Dec 29 |
@@ -59,8 +61,6 @@ Jump to: [Social workers](#social-workers) (114), [Mental health therapists](#me
 | CentraState Healthcare System | [Social Worker LSW / MSW](https://carejobs.now/jobs/centrastate-healthcare-system/social-worker-lsw-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Freehold, NJ | $64,350 - $102,960/year | Dec 4 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Pompton Plains, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-pompton-plains-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Pompton Plains, NJ | $2246/wk | Dec 3 |
 | Catholic Charities of the Archdiocese of Newark | [Part Time School Social Worker (30 hrs)](https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/part-time-school-social-worker-30-hrs?utm_source=github&utm_medium=mental-health-jobs-list) | Newark, NJ | $21.43/hr | Dec 3 |
-| Catholic Charities of the Archdiocese of Newark | [Clinician - ICMS (MSW)](https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/clinician-icms-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Cranford Township, NJ |  | Dec 2 |
-| CHE Behavioral | [Licensed Clinical Social Worker (LCSW) - Part-Time](https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Clifton, NJ | $60000-$80000/yr | Dec 2 |
 
 ## Mental health therapists
 

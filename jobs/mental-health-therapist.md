@@ -78,7 +78,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Community Bridges | [Outpatient Counselor](https://carejobs.now/jobs/community-bridges/outpatient-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Mesa, AZ |  | Dec 20 |
-| LifePoint Health | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | Advocates | [Fee-for-Service Outpatient Clinician](https://carejobs.now/jobs/advocates/fee-for-service-outpatient-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Waltham and Framingham, MA | $28.00-$40.00/hour | Dec 15 |
 | GRO Community | [Licensed FTWO Therapist](https://carejobs.now/jobs/gro-community/licensed-ftwo-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX |  | Dec 15 |
 | Cheyenne Regional Medical Center | [Inpatient Psychiatric Clinician](https://carejobs.now/jobs/cheyenne-regional-medical-center/inpatient-psychiatric-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY |  | Dec 2 |
@@ -277,3 +276,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | University of Mississippi Medical Center | [Provisionally Licensed Professional Counselor - Psychiatry Psychology Research - Full time](https://carejobs.now/jobs/university-of-mississippi-medical-center/provisionally-licensed-professional-counselor-psychiatry-psychology-research-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Dec 24 |
 | Wheeler | [Mental Health Counselor](https://carejobs.now/jobs/wheeler/mental-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Waterbury, CT | $48000/yr | Dec 24 |
 | Advantis Medical | [Travel Psych Therapist - Holyoke, MA](https://carejobs.now/jobs/advantis-medical/travel-psych-therapist-holyoke-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $2211/wk | Dec 23 |
+| Allina Health | [Outpatient Therapist (LICSW) / Champlin, MN](https://carejobs.now/jobs/allina-health/outpatient-therapist-licsw-champlin-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Champlin, MN | $105,000 to $120,000 per year | Dec 23 |

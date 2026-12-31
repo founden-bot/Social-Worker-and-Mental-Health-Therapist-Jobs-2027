@@ -1,11 +1,11 @@
 ---
 title: "Medical Social Worker Jobs (2027)"
-description: "404 open jobs whose title says medical social worker, with the place and the pay each posting states. Updated every day."
+description: "401 open jobs whose title says medical social worker, with the place and the pay each posting states. Updated every day."
 ---
 
 # Medical Social Worker Jobs (2027)
 
-**404 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Dec 30, 2026.**
+**401 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,7 @@ description: "404 open jobs whose title says medical social worker, with the pla
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Medical Social Worker](https://carejobs.now/jobs/amergis/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lompoc, CA |  | Dec 30 |
 | INTEGRIS Health | [Medical Social Worker](https://carejobs.now/jobs/integris-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Kankakee, IL | $26-35 per hour | Dec 28 |
 | Phoenix Home Care and Hospice | [Home Health Social Worker - LCSW or MSW](https://carejobs.now/jobs/phoenix-home-care-and-hospice/home-health-social-worker-lcsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Hutchinson, KS |  | Dec 24 |
@@ -37,7 +38,6 @@ description: "404 open jobs whose title says medical social worker, with the pla
 | Children's Nebraska | [Medical Social Worker](https://carejobs.now/jobs/childrens-nebraska/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 8 |
 | Circle of Life | [Social Worker Inpatient - PRN - Bentonville, AR](https://carejobs.now/jobs/circle-of-life/social-worker-inpatient-prn-bentonville-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Bentonville, AR |  | Dec 7 |
 | Humana | [Home Health Social Worker](https://carejobs.now/jobs/humana/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL | $64,000 - $87,500 per year | Dec 7 |
-| VITAS Healthcare | [PRN Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/prn-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Palatine, IL | $35.00 - 39.00 /Hour | Dec 7 |
 | UnitedHealth Group | [Hospice Medical Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI | $30.35 to $45.50 per hour | Dec 4 |
 | UnitedHealth Group | [MSW - Hospice](https://carejobs.now/jobs/unitedhealth-group/msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Clarksville, TN | $63,080 - $94,620/year | Dec 4 |
 | AdventHealth | [Acute Care Social Worker](https://carejobs.now/jobs/adventhealth/acute-care-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ocala, FL | $23.94 - $44.53/hour | Dec 3 |
@@ -112,7 +112,6 @@ description: "404 open jobs whose title says medical social worker, with the pla
 | Westchester Medical Center Health Network | [Medical Social Worker](https://carejobs.now/jobs/westchester-medical-center-health-network/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Poughkeepsie, NY | $73445-$92331/yr | Jun 17 |
 | National Church Residences | [FT Palliative Social Worker](https://carejobs.now/jobs/national-church-residences/ft-palliative-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Southern Ohio Hospice, Westerville and 7 more, OH |  | Apr 7 |
 | Alameda Care Hospice | [Medical Social Worker (MSW) - Hospice](https://carejobs.now/jobs/alameda-care-hospice/medical-social-worker-msw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | San Francisco, San Jose and 2 more, CA |  | Dec 12, 2025 |
-| Kinder Hearts Home Health | [PRN Medical Social Worker Wichita Falls](https://carejobs.now/jobs/kinder-hearts-home-health/prn-medical-social-worker-wichita-falls?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita Falls, TX |  | May 13, 2025 |
 | Ennoble Care | [Hospice Social Worker](https://carejobs.now/jobs/ennoble-care/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Jul 11, 2023 |
 | Hope At Home Health Care | [Home Health Medical Social Worker](https://carejobs.now/jobs/hope-at-home-health-care/home-health-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI |  | Aug 3, 2022 |
 | Optalis Health & Rehabilitation | [Amber Hospice Social Worker WITH $5,000 SIGN ON BONUS](https://carejobs.now/jobs/optalis-health-and-rehabilitation/amber-hospice-social-worker-with-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Novi, MI |  | Dec 30 |
@@ -141,7 +140,6 @@ description: "404 open jobs whose title says medical social worker, with the pla
 | Nationwide Children's Hospital | [Clinical Medical Social Worker- Nephrology, Hemodialysis and Outpatient Peritoneal Dialysis](https://carejobs.now/jobs/nationwide-childrens-hospital/clinical-medical-social-worker-nephrology-hemodialysis-and-outpatient-peritoneal-dialysis?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 28 |
 | Owensboro Health | [Social Worker - Home Health](https://carejobs.now/jobs/owensboro-health/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Owensboro, KY |  | Dec 28 |
 | Providence | [Medical Care Manager MSW - Acute Care](https://carejobs.now/jobs/providence/medical-care-manager-msw-acute-care?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $32.92-$51.11/hr | Dec 28 |
-| Providence | [Social Worker MSW - Cancer Center Full-time Day](https://carejobs.now/jobs/providence/social-worker-msw-cancer-center-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Monica, CA | $38.56-$59.88/hr | Dec 28 |
 | UnitedHealth Group | [Licensed Medical Social Worker Home Health](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, SC |  | Dec 28 |
 | VCU Health | [Clinical Social Worker - Inpatient - PRN](https://carejobs.now/jobs/vcu-health/clinical-social-worker-inpatient-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA |  | Dec 28 |
 | VCU Health | [Clinical Social Worker - Inpatient Float - Part Time Weekends](https://carejobs.now/jobs/vcu-health/clinical-social-worker-inpatient-float-part-time-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA |  | Dec 28 |
@@ -198,7 +196,6 @@ description: "404 open jobs whose title says medical social worker, with the pla
 | Kootenai Health | [Medical Social Worker I](https://carejobs.now/jobs/kootenai-health/medical-social-worker-i?utm_source=github&utm_medium=mental-health-jobs-list) | Coeur d'Alene, ID |  | Dec 18 |
 | Kootenai Health | [Medical Social Worker, BSW](https://carejobs.now/jobs/kootenai-health/medical-social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | Coeur d'Alene, ID |  | Dec 18 |
 | Luminary Hospice | [PRN Medical Social Worker (MSW)](https://carejobs.now/jobs/luminary-hospice/prn-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Warsaw and South Bend, IN |  | Dec 18 |
-| Moffitt Cancer Center | [Inpatient Social Worker](https://carejobs.now/jobs/moffitt-cancer-center/inpatient-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL | $30.47 - $46.49/hour | Dec 18 |
 | Montefiore Einstein | [Social Work Care Manager-Inpatient](https://carejobs.now/jobs/montefiore-einstein/social-work-care-manager-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | New York | $37.4850 - $48.1950/hour | Dec 18 |
 | Providence | [Social Worker MSW - Oncology - Providence Anchorage](https://carejobs.now/jobs/providence/social-worker-msw-oncology-providence-anchorage?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $36.99-$57.44/hr | Dec 18 |
 | UnitedHealth Group | [MSW Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/msw-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, GA | $31.90 to $47.90 per hour | Dec 18 |
@@ -213,3 +210,6 @@ description: "404 open jobs whose title says medical social worker, with the pla
 | Penn State Health | [Inpatient Social Worker I - Social Services](https://carejobs.now/jobs/penn-state-health/inpatient-social-worker-i-social-services?utm_source=github&utm_medium=mental-health-jobs-list) | Hershey, PA |  | Dec 17 |
 | Shalom Hospice | [Hospice Social Worker MSW per diem](https://carejobs.now/jobs/shalom-hospice/hospice-social-worker-msw-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI |  | Dec 17 |
 | UnitedHealth Group | [Licensed Medical Social Worker - Part-time](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $59,760 - $89,640/year | Dec 17 |
+| UnitedHealth Group | [Medical Social Worker MSW](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, TN | $59,760 - $70,640/year | Dec 17 |
+| Vanderbilt University Medical Center | [LMSW or LCSW-PHP Psych Inpatient](https://carejobs.now/jobs/vanderbilt-university-medical-center/lmsw-or-lcsw-php-psych-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 17 |
+| Zion's Way Home Health and Hospice | [Medical Social Worker](https://carejobs.now/jobs/zions-way-home-health-and-hospice/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar City, UT | $28.00 - $31.00 per hour | Dec 17 |

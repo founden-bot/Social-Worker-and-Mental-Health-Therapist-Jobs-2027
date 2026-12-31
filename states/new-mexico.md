@@ -11,16 +11,17 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Albuquerque](../cities/albuquerque-nm.md) (42), [Las Cruces](../cities/las-cruces-nm.md) (17), [Santa Fe](../cities/santa-fe-nm.md) (11), [Rio Rancho](../cities/rio-rancho-nm.md) (9)
+By city: [Albuquerque](../cities/albuquerque-nm.md) (43), [Las Cruces](../cities/las-cruces-nm.md) (17), [Santa Fe](../cities/santa-fe-nm.md) (11), [Rio Rancho](../cities/rio-rancho-nm.md) (9)
 
 Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#mental-health-therapists) (86), [Behavior analysts](#behavior-analysts) (40), [Registered behavior technicians](#registered-behavior-technicians) (23), [Behavioral health technicians](#behavioral-health-technicians) (6), [Psychologists](#psychologists) (9)
 
 ## Social workers
 
-**34 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.35 and $46.13, with $42.45 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**34 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.35 and $46.13, with $42.45 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Dec 30 |
 | Enhabit Home Health & Hospice | [LMSW - Hospice - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/lmsw-hospice-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 16 |
 | CHRISTUS Health | [Social Worker MSW Senior - Acute Psychiatric Adult - Alamogordo, NM](https://carejobs.now/jobs/christus-health/social-worker-msw-senior-acute-psychiatric-adult-alamogordo-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Alamogordo, NM |  | Dec 7 |
 | Valor Healthcare | [\*Licensed Clinical Social Worker](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cannon AFB, NM |  | Nov 3 |

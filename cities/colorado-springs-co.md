@@ -13,7 +13,6 @@ description: "24 open social work and mental health jobs in Colorado Springs, Co
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Woven Care | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$24/hr | Dec 4 |
 | OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Colorado Springs, CO (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-colorado-springs-co-remote?utm_source=github&utm_medium=mental-health-jobs-list) | $62000-$80000/yr | Jun 19 |
 | Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | BlueSky Telepsych | [Psychotherapist](https://carejobs.now/jobs/bluesky-telepsych/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | $60-$70/hr | Dec 19 |
@@ -24,6 +23,7 @@ description: "24 open social work and mental health jobs in Colorado Springs, Co
 | Rehab For All | [Registered Behavior Technician - RBT](https://carejobs.now/jobs/rehab-for-all/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$25/hr | Dec 7 |
 | Step Forward ABA | [Board Certified Behavior Analyst (BCBA) - Colorado Springs](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-colorado-springs?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000 - $125,000/year | Dec 7 |
 | BrightSpring Health Services | [Social Worker - Home Health](https://carejobs.now/jobs/brightspring-health-services/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 4 |
+| Woven Care | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$24/hr | Dec 4 |
 | LifeStance Health | [Licensed Clinical Social Worker (Mental Health Therapist)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $72000-115000 per year | Dec 2 |
 | LifeStance Health | [Testing Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/testing-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $88,800-$165,715/yr | Dec 1 |
 | Total Care ABA - Colorado | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/total-care-aba-colorado/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $25-$35/hr | Nov 30 |

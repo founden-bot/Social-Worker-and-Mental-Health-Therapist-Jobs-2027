@@ -13,7 +13,6 @@ description: "Open social work and mental health jobs at LifePoint Health, with 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 29 |
 | [Outpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH |  | Dec 29 |
 | [Therapist](https://carejobs.now/jobs/lifepoint-health/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Youngstown, OH |  | Dec 29 |
@@ -21,6 +20,7 @@ description: "Open social work and mental health jobs at LifePoint Health, with 
 | [Social Worker (LMSW)](https://carejobs.now/jobs/lifepoint-health/social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Marquette, MI |  | Dec 24 |
 | [Social Worker - Oncology Clinic, Acute](https://carejobs.now/jobs/lifepoint-health/social-worker-oncology-clinic-acute?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, KY |  | Dec 23 |
 | [Therapist, Outpatient](https://carejobs.now/jobs/lifepoint-health/therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Parker, CO |  | Dec 21 |
+| [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | [Activity Therapist, PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Gilbert, AZ |  | Dec 17 |
 | [Social Worker, PRN](https://carejobs.now/jobs/lifepoint-health/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Louisburg and Sanford, NC |  | Dec 17 |
 | [Therapist, PRN, Behavioral Health Inpatient](https://carejobs.now/jobs/lifepoint-health/therapist-prn-behavioral-health-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $30.00 - $40.00 per hour | Dec 17 |

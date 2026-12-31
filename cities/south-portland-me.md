@@ -13,9 +13,9 @@ description: "8 open social work and mental health jobs in South Portland, Maine
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Elara Caring | [Medical Social Worker (MSW) PRN](https://carejobs.now/jobs/elara-caring/medical-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 18 |
 | LifeStance Health | [Licensed Clinical Professional Counselor](https://carejobs.now/jobs/lifestance-health/licensed-clinical-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
-| LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | BrightSpring Health Services | [LCSW / Licensed Clinical Social Worker](https://carejobs.now/jobs/brightspring-health-services/lcsw-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
 | LifeStance Health | [Clinical Psychologist Therapy or Testing (PsyD or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-therapy-or-testing-psyd-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | $145,000 - $155,000/year | Dec 1 |
 | LifeStance Health | [Licensed Mental Health Therapist (LCSW, LCPC LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lcsw-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | $95,000 - $131,000/year | Dec 1 |

@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tampa](../cities/tampa-fl.md) (20), [Jacksonville](../cities/jacksonville-fl.md) (18), [Orlando](../cities/orlando-fl.md) (13), [Miami](../cities/miami-fl.md) (11), [Ocala](../cities/ocala-fl.md) (8), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (7), [Gainesville](../cities/gainesville-fl.md) (6), [Hollywood](../cities/hollywood-fl.md) (6), [Pensacola](../cities/pensacola-fl.md) (6), [Bradenton](../cities/bradenton-fl.md) (5), [Tallahassee](../cities/tallahassee-fl.md) (5)
+By city: [Tampa](../cities/tampa-fl.md) (19), [Jacksonville](../cities/jacksonville-fl.md) (18), [Orlando](../cities/orlando-fl.md) (13), [Miami](../cities/miami-fl.md) (11), [Ocala](../cities/ocala-fl.md) (8), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (7), [Gainesville](../cities/gainesville-fl.md) (6), [Hollywood](../cities/hollywood-fl.md) (6), [Pensacola](../cities/pensacola-fl.md) (6), [Bradenton](../cities/bradenton-fl.md) (5), [Tallahassee](../cities/tallahassee-fl.md) (5)
 
 Jump to: [Social workers](#social-workers) (201), [Mental health therapists](#mental-health-therapists) (275), [Behavior analysts](#behavior-analysts) (81), [Registered behavior technicians](#registered-behavior-technicians) (46), [Behavioral health technicians](#behavioral-health-technicians) (71), [Psychologists](#psychologists) (145)
 
@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (201), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Butler, FL |  | Dec 30 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Port Orange, FL |  | Dec 23 |
 | PeopleOne Health Medical Group PA | [Licensed Clinical Social Worker](https://carejobs.now/jobs/peopleone-health-medical-group-pa/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa and Orlando, FL | $66453-$99679/yr | Dec 22 |
 | AdventHealth | [Licensed Clinical Social Worker](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Eustis and Orange City, FL |  | Dec 22 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (201), [Mental health therapists](#me
 | Cleveland Clinic | [Social Worker - Palliative Care](https://carejobs.now/jobs/cleveland-clinic/social-worker-palliative-care?utm_source=github&utm_medium=mental-health-jobs-list) | Stuart, FL |  | Dec 21 |
 | Tampa General Hospital | [Social Worker- ED, Outpatient](https://carejobs.now/jobs/tampa-general-hospital/social-worker-ed-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 21 |
 | Trinity Health | [Licensed Clinical Social Worker - Neuroscience](https://carejobs.now/jobs/trinity-health/licensed-clinical-social-worker-neuroscience?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Lauderdale, FL |  | Dec 21 |
-| Moffitt Cancer Center | [Inpatient Social Worker](https://carejobs.now/jobs/moffitt-cancer-center/inpatient-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL | $30.47 - $46.49/hour | Dec 18 |
 
 ## Mental health therapists
 

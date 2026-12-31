@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (27), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Tecumseh, NE |  | Dec 30 |
 | Children's Nebraska | [Medical Social Worker](https://carejobs.now/jobs/childrens-nebraska/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Dec 8 |
 | UnitedHealth Group | [Part-Time Medical Social Work - Hospice (York, NE)](https://carejobs.now/jobs/unitedhealth-group/part-time-medical-social-work-hospice-york-ne?utm_source=github&utm_medium=mental-health-jobs-list) | York, NE | $59,760 - $89,640/year | Nov 19 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Nebraska | $60-$85/hour | Dec 29 |

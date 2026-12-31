@@ -21,10 +21,10 @@ Jump to: [Social workers](#social-workers) (20), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 23 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | District of Columbia | $60-$85/hour | Dec 29 |
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
 | Universal Health Services | [Social Worker (LCSW/LICSW)](https://carejobs.now/jobs/universal-health-services/social-worker-lcsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $39.96-$57.94/hr | Dec 17 |
 | MedStar Health | [LMSW/LGSW Inpatient Case Manager PRN](https://carejobs.now/jobs/medstar-health/lmsw-lgsw-inpatient-case-manager-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 16 |
 | UnitedHealth Group | [Social Worker Field Care Coordinator - Care at Home - DC, MD, VA](https://carejobs.now/jobs/unitedhealth-group/social-worker-field-care-coordinator-care-at-home-dc-md-va?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $60,200 - $107,400/year | Dec 8 |

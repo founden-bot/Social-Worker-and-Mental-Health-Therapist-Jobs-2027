@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Madison](../cities/madison-wi.md) (16), [Milwaukee](../cities/milwaukee-wi.md) (16), [Brookfield](../cities/brookfield-wi.md) (9), [Green Bay](../cities/green-bay-wi.md) (7), [Oconomowoc](../cities/oconomowoc-wi.md) (7), [Janesville](../cities/janesville-wi.md) (6), [Middleton](../cities/middleton-wi.md) (6), [Eau Claire](../cities/eau-claire-wi.md) (5)
+By city: [Madison](../cities/madison-wi.md) (16), [Milwaukee](../cities/milwaukee-wi.md) (16), [Brookfield](../cities/brookfield-wi.md) (9), [Green Bay](../cities/green-bay-wi.md) (8), [Oconomowoc](../cities/oconomowoc-wi.md) (7), [Janesville](../cities/janesville-wi.md) (6), [Middleton](../cities/middleton-wi.md) (6), [Eau Claire](../cities/eau-claire-wi.md) (5)
 
 Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#mental-health-therapists) (141), [Behavior analysts](#behavior-analysts) (6), [Behavioral health technicians](#behavioral-health-technicians) (24), [Psychologists](#psychologists) (32)
 
@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Dec 30 |
 | Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hudson and Madison, WI | $26-35 per hour | Dec 28 |
 | Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Rice Lake, WI | $26-35 per hour | Dec 28 |
 | Advocate Health | [Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cudahy, Milwaukee and 1 more, WI | $30.7-$46.05/hr | Dec 17 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 | Beloit Health System | [Care Coordinator / Social Worker - Per Diem](https://carejobs.now/jobs/beloit-health-system/care-coordinator-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Beloit, WI | $28.8-$43.2/hr | Nov 24 |
 | St. Croix Valley Shared Services | [Social Worker (BSW) - Full Time](https://carejobs.now/jobs/st-croix-valley-shared-services/social-worker-bsw-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Baldwin, WI | $23.54-$30/hr | Nov 22 |
 | Medical College of Wisconsin | [Social Worker - Trauma Recovery Center, Surgery](https://carejobs.now/jobs/medical-college-of-wisconsin/social-worker-trauma-recovery-center-surgery?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Nov 20 |
-| Illuminus | [Social Worker/Referral Specialist](https://carejobs.now/jobs/illuminus/social-worker-referral-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Hazel Green, WI | $67,000 - $84,000/year | Nov 14 |
 
 ## Mental health therapists
 

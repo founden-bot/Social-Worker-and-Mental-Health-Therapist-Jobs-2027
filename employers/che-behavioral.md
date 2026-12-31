@@ -5,7 +5,7 @@ description: "Open social work and mental health jobs at CHE Behavioral, with th
 
 # CHE Behavioral: social work and mental health jobs (2027)
 
-**30 open social work and mental health jobs at CHE Behavioral on this list. Updated Dec 30, 2026.** [CHE Behavioral on CareJobs.Now](https://carejobs.now/employers/che-behavioral?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**29 open social work and mental health jobs at CHE Behavioral on this list. Updated Dec 30, 2026.** [CHE Behavioral on CareJobs.Now](https://carejobs.now/employers/che-behavioral?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -29,7 +29,6 @@ description: "Open social work and mental health jobs at CHE Behavioral, with th
 | [Licensed Clinical Social Worker (LCSW) - Part-Time- Passaic, NJ](https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time-passaic-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Passaic, NJ | $70000-$90000/yr | Dec 8 |
 | [Licensed Professional Counselor (LPC) - Flexible Scheduling Opportunities- Washington Township, NJ](https://carejobs.now/jobs/che-behavioral/licensed-professional-counselor-lpc-flexible-scheduling-opportunities-washington-township?utm_source=github&utm_medium=mental-health-jobs-list) | Mantua Township, NJ | $75000-$90000/yr | Dec 8 |
 | [Licensed Professional Counselor (LPC) - Flexible Scheduling Opportunities, Sewell, NJ](https://carejobs.now/jobs/che-behavioral/licensed-professional-counselor-lpc-flexible-scheduling-opportunities-sewell-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Gloucester County, NJ | $80000-$118000/yr | Dec 4 |
-| [Licensed Clinical Social Worker (LCSW) - Part-Time](https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Clifton, NJ | $60000-$80000/yr | Dec 2 |
 | [Licensed Psychologist-Flexible Schedule, Whittier, CA](https://carejobs.now/jobs/che-behavioral/licensed-psychologist-flexible-schedule-whittier-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Whittier, CA | $100000.00 - $110000 per year | Dec 2 |
 | [Licensed Clinical Psychologist (Ph.D. or Psy.D.)- Keene, NH](https://carejobs.now/jobs/che-behavioral/licensed-clinical-psychologist-ph-d-or-psy-d-keene-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH | $70000-$140000/yr | Nov 19 |
 | [Licensed Psychologist-Flexible Schedule](https://carejobs.now/jobs/che-behavioral/licensed-psychologist-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | San Dimas, Los Angeles and 15 more, CA |  | Nov 14 |

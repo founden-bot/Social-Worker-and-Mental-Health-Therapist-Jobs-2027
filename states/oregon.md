@@ -17,10 +17,11 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 
 ## Social workers
 
-**35 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.76 and $50.63, with $47.47 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**35 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.76 and $50.63, with $47.47 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Corvallis, OR |  | Dec 30 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Gresham, Corvallis and 2 more, OR |  | Dec 29 |
 | UnitedHealth Group | [Licensed Medical Social Worker PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $30.35-$55.05/hr | Dec 23 |
 | Columbia Memorial Hospital | [Clinical Social Worker - CSWA/LCSW](https://carejobs.now/jobs/columbia-memorial-hospital/clinical-social-worker-cswa-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Astoria, OR | $41.51 - $62.66/hour | Nov 25 |

@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (71), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Sterling and Cañon City, CO |  | Dec 30 |
 | National Jewish Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/national-jewish-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $67454.4-$89208.44/yr | Dec 21 |
 | Sweetwater Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/sweetwater-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo and Morrison, CO | $125,000-$150,000/yr | Dec 21 |
 | Sweetwater Care | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/sweetwater-care/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $125000-$145000/yr | Nov 12 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (71), [Mental health therapists](#men
 | Universal Health Services | [Hospital Social Worker (Master's Degree Required) - Part-Time Weekends (Saturday & Sunday)](https://carejobs.now/jobs/universal-health-services/hospital-social-worker-master-s-degree-required-part-time-weekends-saturday-sunday?utm_source=github&utm_medium=mental-health-jobs-list) | Highlands Ranch, CO | $30-$43.27/hr | Dec 1 |
 | Denver Health | [Social Worker II](https://carejobs.now/jobs/denver-health/social-worker-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $70,400.00 - $105,600.00 / yr | Nov 24 |
 | AdventHealth | [Social Worker evenings ED](https://carejobs.now/jobs/adventhealth/social-worker-evenings-ed?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $29.86 - $55.55/hour | Nov 21 |
-| Adara Living | [Full Time Social Worker](https://carejobs.now/jobs/adara-living/full-time-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Broomfield, CO | $28-$33/hr | Nov 17 |
 
 ## Mental health therapists
 
@@ -162,7 +162,6 @@ Jump to: [Social workers](#social-workers) (71), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Woven Care | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, Colorado Springs and 1 more, CO | $19-$24/hr | Dec 4 |
 | Budding Futures | [Registered Behavior Technician RBT](https://carejobs.now/jobs/budding-futures/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lochbuie, Firestone and 9 more, CO | $22-$30/hr | Dec 29 |
 | Go Grow ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/go-grow-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $21-$32/hr | Dec 29 |
 | Achieve ABA Therapy Group | [Registered Behavior Technician (RBT) / Amharic Preferred / PTO Even for Part-Time](https://carejobs.now/jobs/achieve-aba-therapy-group/registered-behavior-technician-rbt-amharic-preferred-pto-even-for-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $27-$32/hr | Dec 24 |
@@ -179,6 +178,7 @@ Jump to: [Social workers](#social-workers) (71), [Mental health therapists](#men
 | Majestic Care ABA | [RBT (Registered Behavior Technician)](https://carejobs.now/jobs/majestic-care-aba/rbt-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette and Loveland, CO | $19-$25/hr | Dec 8 |
 | Rehab For All | [Registered Behavior Technician - RBT](https://carejobs.now/jobs/rehab-for-all/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs and Pueblo, CO | $20-$25/hr | Dec 7 |
 | OOS Management (LBAPS) | [Behavior Technician](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $22-$25/hr | Dec 7 |
+| Woven Care | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, Colorado Springs and 1 more, CO | $19-$24/hr | Dec 4 |
 | Action Behavior Centers | [Registered Behavior Technician (RBT) - Aurora, CO](https://carejobs.now/jobs/action-behavior-centers/registered-behavior-technician-rbt-aurora-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO |  | Dec 1 |
 | Action Behavior Centers | [Registered Behavior Technician (RBT) - Aurora South, CO](https://carejobs.now/jobs/action-behavior-centers/registered-behavior-technician-rbt-aurora-south-co?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora South, CO |  | Dec 1 |
 | Total Care ABA - Colorado | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/total-care-aba-colorado/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Simla, Colorado Springs and 2 more, CO | $25-$35/hr | Nov 30 |

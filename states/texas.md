@@ -35,7 +35,6 @@ Jump to: [Social workers](#social-workers) (196), [Mental health therapists](#me
 | AdventHealth | [Licensed Clinical Social Worker- Women's](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker-women-s?utm_source=github&utm_medium=mental-health-jobs-list) | Mansfield, TX |  | Sep 18 |
 | AdventHealth | [Clinical Social Worker Behavioral Health](https://carejobs.now/jobs/adventhealth/clinical-social-worker-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Killeen, TX | $27.18 - $50.55/hour | Sep 2 |
 | Aspen Medical | [Licensed Clinical Social Worker](https://carejobs.now/jobs/aspen-medical/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX |  | Aug 12 |
-| Kinder Hearts Home Health | [PRN Medical Social Worker Wichita Falls](https://carejobs.now/jobs/kinder-hearts-home-health/prn-medical-social-worker-wichita-falls?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita Falls, TX |  | May 13, 2025 |
 | VitalCaring | [Hospice Medical Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Leander and Houston, TX |  | Dec 30 |
 | Baylor Scott & White Health | [Social Worker MSW I](https://carejobs.now/jobs/baylor-scott-and-white-health/social-worker-msw-i?utm_source=github&utm_medium=mental-health-jobs-list) | Temple, McKinney and 4 more, TX |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Texas | $60-$85/hour | Dec 29 |
@@ -61,6 +60,7 @@ Jump to: [Social workers](#social-workers) (196), [Mental health therapists](#me
 | University Health System - San Antonio | [Master Social Worker](https://carejobs.now/jobs/university-health-system-san-antonio/master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX | $26.50-$45/hr | Dec 22 |
 | VitalCaring | [Hospice Medical Social Worker, MSW - PRN](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Kyle, TX |  | Dec 21 |
 | Angels Care Home Health | [Social Worker - Wichita Falls, TX](https://carejobs.now/jobs/angels-care-home-health/social-worker-wichita-falls-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita Falls, TX |  | Dec 21 |
+| Texas Children's | [Service Cood Adv Social Work](https://carejobs.now/jobs/texas-childrens/service-cood-adv-social-work?utm_source=github&utm_medium=mental-health-jobs-list) | Bellaire, TX |  | Dec 21 |
 
 ## Mental health therapists
 
@@ -68,7 +68,6 @@ Jump to: [Social workers](#social-workers) (196), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | UTMB Health | [Mental Health Clinician (MHC) - Ney Unit](https://carejobs.now/jobs/utmb-health/mental-health-clinician-mhc-ney-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Hondo, TX |  | Oct 27 |
 | GRO Community | [Licensed FTWO Therapist](https://carejobs.now/jobs/gro-community/licensed-ftwo-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX |  | Dec 15 |
 | Discovery Behavioral Health | [Mental Health Therapist](https://carejobs.now/jobs/discovery-behavioral-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX | $52,000-$87,000/yr | Dec 29 |
@@ -96,6 +95,7 @@ Jump to: [Social workers](#social-workers) (196), [Mental health therapists](#me
 | UTMB Health | [Mental Health Clinician (MHC) - Skyview Unit](https://carejobs.now/jobs/utmb-health/mental-health-clinician-mhc-skyview-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Rusk, TX |  | Dec 22 |
 | Eating Recovery Center | [Primary Therapist I](https://carejobs.now/jobs/eating-recovery-center/primary-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | Round Rock, TX |  | Dec 21 |
 | BlueSky Telepsych | [Psychotherapist](https://carejobs.now/jobs/bluesky-telepsych/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Texas City, TX | $60-$70/hr | Dec 19 |
+| LifePoint Health | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | Summit BHC | [Therapist - 1 Acute](https://carejobs.now/jobs/summit-bhc/therapist-1-acute?utm_source=github&utm_medium=mental-health-jobs-list) | Harlingen, TX |  | Dec 18 |
 | LifePoint Health | [Activity Therapist, PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney, TX |  | Dec 17 |
 | Neuropsychiatric Hospitals | [IOP Therapist](https://carejobs.now/jobs/neuropsychiatric-hospitals/iop-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Clear Lake, TX |  | Dec 17 |

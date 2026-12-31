@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (57), [Salisbury](../cities/salisbury-md.md) (10), [Columbia](../cities/columbia-md.md) (9), [Silver Spring](../cities/silver-spring-md.md) (9), [Rockville](../cities/rockville-md.md) (8), [Towson](../cities/towson-md.md) (7), [Annapolis](../cities/annapolis-md.md) (6), [Bel Air](../cities/bel-air-md.md) (6), [Bowie](../cities/bowie-md.md) (6), [Frederick](../cities/frederick-md.md) (5), [Glen Burnie](../cities/glen-burnie-md.md) (5), [Prince Frederick](../cities/prince-frederick-md.md) (5), [Upper Marlboro](../cities/upper-marlboro-md.md) (5), [Waldorf](../cities/waldorf-md.md) (5), [White Marsh](../cities/white-marsh-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (57), [Salisbury](../cities/salisbury-md.md) (10), [Columbia](../cities/columbia-md.md) (9), [Silver Spring](../cities/silver-spring-md.md) (9), [Rockville](../cities/rockville-md.md) (8), [Towson](../cities/towson-md.md) (7), [Annapolis](../cities/annapolis-md.md) (6), [Bel Air](../cities/bel-air-md.md) (6), [Bowie](../cities/bowie-md.md) (6), [Glen Burnie](../cities/glen-burnie-md.md) (6), [Frederick](../cities/frederick-md.md) (5), [Prince Frederick](../cities/prince-frederick-md.md) (5), [Upper Marlboro](../cities/upper-marlboro-md.md) (5), [Waldorf](../cities/waldorf-md.md) (5), [White Marsh](../cities/white-marsh-md.md) (5)
 
 Jump to: [Social workers](#social-workers) (88), [Mental health therapists](#mental-health-therapists) (184), [Behavior analysts](#behavior-analysts) (268), [Registered behavior technicians](#registered-behavior-technicians) (229), [Behavioral health technicians](#behavioral-health-technicians) (63), [Psychologists](#psychologists) (21)
 
@@ -21,13 +21,14 @@ Jump to: [Social workers](#social-workers) (88), [Mental health therapists](#men
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Medical Social Worker](https://carejobs.now/jobs/amergis/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Glen Burnie, MD |  | Dec 30 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Chevy Chase, Arnold and 3 more, MD |  | Dec 29 |
 | JSSA | [Hospice and Mental Health Clinical Social Workers and Therapists](https://carejobs.now/jobs/jssa/hospice-and-mental-health-clinical-social-workers-and-therapists?utm_source=github&utm_medium=mental-health-jobs-list) | Rockville, MD | $60,000 - $90,000/year | Dec 9 |
 | University of Maryland Medical System | [Clinical Social Worker II PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/clinical-social-worker-ii-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bel Air, MD | $33.36-$52.64/hr | Oct 8 |
 | University of Maryland Medical System | [Social Worker II Shift Diff Elig Inpatient Psychiatry](https://carejobs.now/jobs/university-of-maryland-medical-system/social-worker-ii-shift-diff-elig-inpatient-psychiatry?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Aug 13 |
 | University of Maryland Medical System | [Social Worker II Shift Diff Elig Inpatient Dept Care Management](https://carejobs.now/jobs/university-of-maryland-medical-system/social-worker-ii-shift-diff-elig-inpatient-dept-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Jun 17 |
 | University of Maryland Medical System | [Clinical Social Worker III Shift Diff Elig](https://carejobs.now/jobs/university-of-maryland-medical-system/clinical-social-worker-iii-shift-diff-elig?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Mar 23 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Maryland | $60-$85/hour | Dec 29 |
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Chevy Chase, Arnold and 3 more, MD |  | Dec 29 |
 | Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Annapolis, MD | $39,000-$96,300/yr | Dec 29 |
 | Johns Hopkins Medicine | [Social Worker Lead - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/social-worker-lead-baltimore-md?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Dec 29 |
 | TidalHealth | [LCSW-C Therapist](https://carejobs.now/jobs/tidalhealth/lcsw-c-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Salisbury, MD | $68057.6-$105476.8/yr | Dec 29 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (88), [Mental health therapists](#men
 | BrightSpring Health Services | [LCSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/lcsw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $35-$37/hr | Nov 21 |
 | Blue Point Nursing and Rehab Center | [Social Worker](https://carejobs.now/jobs/blue-point-nursing-and-rehab-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $75000-$85000/yr | Nov 18 |
 | Mercy Medical Center Baltimore | [Behavioral Health Social Worker](https://carejobs.now/jobs/mercy-medical-center-baltimore/behavioral-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $33.60 - $60.48/Hr | Nov 13 |
-| Montcare Wheaton | [Licensed Social Worker](https://carejobs.now/jobs/montcare-wheaton/licensed-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Wheaton-Glenmont, MD | $76000-$82000/yr | Nov 11 |
 
 ## Mental health therapists
 

@@ -14,8 +14,8 @@ description: "14 open social work and mental health jobs in Portland, Maine, wit
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
-| LifeStance Health | [Licensed Clinical Professional Counselor](https://carejobs.now/jobs/lifestance-health/licensed-clinical-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
+| LifeStance Health | [Licensed Clinical Professional Counselor](https://carejobs.now/jobs/lifestance-health/licensed-clinical-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | LifeStance Health | [Clinical Psychologist Therapy or Testing (PsyD or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-therapy-or-testing-psyd-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | $145,000 - $155,000/year | Dec 1 |
 | LifeStance Health | [Licensed Mental Health Therapist (LCSW, LCPC LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lcsw-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | $95,000 - $131,000/year | Dec 1 |
 | Milestone Recovery | [Lead Counselor, Detox - LADC, CCS ($5000 Sign-on)](https://carejobs.now/jobs/milestone-recovery/lead-counselor-detox-ladc-ccs-5000-sign-on?utm_source=github&utm_medium=mental-health-jobs-list) | $29-$32/hr | Oct 23 |

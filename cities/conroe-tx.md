@@ -13,8 +13,8 @@ description: "5 open social work and mental health jobs in Conroe, Texas, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |
 | Four Pillars Hospice | [PRN Medical Social Worker](https://carejobs.now/jobs/four-pillars-hospice/prn-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
+| LifePoint Health | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |
 | PAM Health | [Mental Health Technician (MHT) - FT Days / Voyages Conroe](https://carejobs.now/jobs/pam-health/mental-health-technician-mht-ft-days-voyages-conroe?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |
 | Nexus Health Systems | [Neuropsychologist](https://carejobs.now/jobs/nexus-health-systems/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 13 |

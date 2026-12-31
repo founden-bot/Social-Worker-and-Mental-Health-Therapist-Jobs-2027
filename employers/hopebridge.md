@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Hopebridge, with the pa
 
 # Hopebridge: social work and mental health jobs (2027)
 
-**40 open social work and mental health jobs at Hopebridge on this list. Updated Dec 30, 2026.** [Hopebridge on CareJobs.Now](https://carejobs.now/employers/hopebridge?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**39 open social work and mental health jobs at Hopebridge on this list. Updated Dec 31, 2026.** [Hopebridge on CareJobs.Now](https://carejobs.now/employers/hopebridge?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -33,7 +33,6 @@ description: "Open social work and mental health jobs at Hopebridge, with the pa
 | [BCBA (Board Certified Behavior Analyst) - Kokomo, IN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-kokomo-in?utm_source=github&utm_medium=mental-health-jobs-list) | Kokomo, IN | $77000-$119000/yr | Dec 3 |
 | [BCBA (Board Certified Behavior Analyst) - Munster, IN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-munster-in?utm_source=github&utm_medium=mental-health-jobs-list) | Munster, IN | $77,000-$119,000/yr | Nov 23 |
 | [Telehealth Licensed Psychologist - Birmingham, AL](https://carejobs.now/jobs/hopebridge/telehealth-licensed-psychologist-birmingham-al?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Nov 2 |
-| [Travel BCBA (Board Certified Behavior Analyst) - , Oklahoma City, OK](https://carejobs.now/jobs/hopebridge/travel-bcba-board-certified-behavior-analyst-oklahoma-city-ok?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Oct 27 |
 | [BCBA (Board Certified Behavior Analyst) - Yukon, OK](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-yukon-ok?utm_source=github&utm_medium=mental-health-jobs-list) | Yukon, OK | $77000-$119000/yr | Oct 21 |
 | [BCBA (Board Certified Behavior Analyst) - , Mason, OH](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-mason-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Mason, OH |  | Oct 20 |
 | [BCBA (Board Certified Behavior Analyst) - Lexington, KY](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-lexington-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, KY |  | Oct 20 |

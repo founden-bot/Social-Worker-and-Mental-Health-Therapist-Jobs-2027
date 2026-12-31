@@ -5,15 +5,15 @@ description: "Open social work and mental health jobs at RWJBarnabas Health, wit
 
 # RWJBarnabas Health: social work and mental health jobs (2027)
 
-**11 open social work and mental health jobs at RWJBarnabas Health on this list. Updated Dec 30, 2026.** [RWJBarnabas Health on CareJobs.Now](https://carejobs.now/employers/rwjbarnabas-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**11 open social work and mental health jobs at RWJBarnabas Health on this list. Updated Dec 31, 2026.** [RWJBarnabas Health on CareJobs.Now](https://carejobs.now/employers/rwjbarnabas-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Mental Health Associate](https://carejobs.now/jobs/rwjbarnabas-health/mental-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Somerville, Belleville Township and 2 more, NJ | $21.96-$27.83/hr | Dec 28 |
+| [Mental Health Associate](https://carejobs.now/jobs/rwjbarnabas-health/mental-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Somerville, Belleville Township and 1 more, NJ | $21.96-$27.83/hr | Dec 28 |
 | [Psychotherapist](https://carejobs.now/jobs/rwjbarnabas-health/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Hamilton Township and Union Township, NJ | $80000-$105000/yr | Dec 23 |
 | [Social Worker MSW](https://carejobs.now/jobs/rwjbarnabas-health/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Belleville Township, Livingston Township and 6 more, NJ |  | Dec 23 |
 | [Therapist I](https://carejobs.now/jobs/rwjbarnabas-health/therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | Somerville, NJ | $74700-$93400/yr | Dec 21 |

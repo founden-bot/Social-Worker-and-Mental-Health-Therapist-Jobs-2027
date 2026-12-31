@@ -5,15 +5,15 @@ description: "Open social work and mental health jobs at Monte Nido & Affiliates
 
 # Monte Nido & Affiliates: social work and mental health jobs (2027)
 
-**10 open social work and mental health jobs at Monte Nido & Affiliates on this list. Updated Dec 30, 2026.** [Monte Nido & Affiliates on CareJobs.Now](https://carejobs.now/employers/monte-nido-and-affiliates?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Monte Nido & Affiliates on this list. Updated Dec 31, 2026.** [Monte Nido & Affiliates on CareJobs.Now](https://carejobs.now/employers/monte-nido-and-affiliates?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Primary Therapist](https://carejobs.now/jobs/monte-nido-and-affiliates/primary-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Medford, MA |  | Dec 16 |
+| [Primary Therapist](https://carejobs.now/jobs/monte-nido-and-affiliates/primary-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Dec 16 |
 | [Residential Counselor (Eating Disorders)](https://carejobs.now/jobs/monte-nido-and-affiliates/residential-counselor-eating-disorders?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, IL | $17-$22/hr | Dec 16 |
 | [Mental Health Technician](https://carejobs.now/jobs/monte-nido-and-affiliates/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | South Salem, Northport and 1 more, NY | $17-$22/hr | Dec 15 |
 | [Eating Disorder Therapist](https://carejobs.now/jobs/monte-nido-and-affiliates/eating-disorder-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR |  | Dec 9 |

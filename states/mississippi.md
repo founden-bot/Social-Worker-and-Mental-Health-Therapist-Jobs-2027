@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Mississippi (2027)"
-description: "100 open social work and mental health jobs in Mississippi, at University of Mississippi Medical Center, Universal Health Services, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "101 open social work and mental health jobs in Mississippi, at Universal Health Services, University of Mississippi Medical Center, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (11), [Gulfport](../cities/gulfport-ms.md) (10), [Hattiesburg](../cities/hattiesburg-ms.md) (8), [Biloxi](../cities/biloxi-ms.md) (5), [Flowood](../cities/flowood-ms.md) (5), [Oxford](../cities/oxford-ms.md) (5)
+By city: [Jackson](../cities/jackson-ms.md) (11), [Gulfport](../cities/gulfport-ms.md) (10), [Hattiesburg](../cities/hattiesburg-ms.md) (7), [Flowood](../cities/flowood-ms.md) (5), [Oxford](../cities/oxford-ms.md) (5)
 
-Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#mental-health-therapists) (42), [Behavior analysts](#behavior-analysts) (7), [Behavioral health technicians](#behavioral-health-technicians) (15), [Psychologists](#psychologists) (5)
+Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#mental-health-therapists) (42), [Behavior analysts](#behavior-analysts) (7), [Behavioral health technicians](#behavioral-health-technicians) (15), [Psychologists](#psychologists) (6)
 
 ## Social workers
 
-**31 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.82 and $46.57, with $36.92 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
+**31 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.82 and $46.57, with $36.92 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -51,13 +51,14 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**42 open in Mississippi. Updated Dec 30, 2026.** The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open in Mississippi. Updated Dec 31, 2026.** The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi | $60-$85/hour | Dec 29 |
-| University of Mississippi Medical Center | [Provisionally Licensed Professional Counselor - Psychiatry Psychology Research - Full time](https://carejobs.now/jobs/university-of-mississippi-medical-center/provisionally-licensed-professional-counselor-psychiatry-psychology-research-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Dec 24 |
+| iDEAL Hire | [Therapist Social Worker - Beverly, MS](https://carejobs.now/jobs/ideal-hire/therapist-social-worker-beverly-ms?utm_source=github&utm_medium=mental-health-jobs-list) | Beverly, MS | $2520/wk | Dec 28 |
 | Region 8 MH-MR | [Therapist (Behavioral Specialist)](https://carejobs.now/jobs/region-8-mh-mr/therapist-behavioral-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Brandon, MS | $50,000 per year | Dec 23 |
 | Memorial Health System (Gulfport) | [Multi Skilled Technician - Cardiac Telemetry - Nights - MFT](https://carejobs.now/jobs/memorial-health-system-gulfport/multi-skilled-technician-cardiac-telemetry-nights-mft?utm_source=github&utm_medium=mental-health-jobs-list) | Gulfport, MS |  | Dec 21 |
 | Memorial Health System (Gulfport) | [Clinical Technician - Emergency Services Medical - Variable - MFT](https://carejobs.now/jobs/memorial-health-system-gulfport/clinical-technician-emergency-services-medical-variable-mft?utm_source=github&utm_medium=mental-health-jobs-list) | Gulfport and Biloxi, MS |  | Dec 16 |
@@ -76,11 +77,10 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 | North Mississippi Commission on Mental Illness & M | [Outpatient Therapist](https://carejobs.now/jobs/north-mississippi-commission-on-mental-illness-and-m/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Oxford, Pittsboro and 3 more, MS |  | Nov 16 |
 | Bradford Health Services | [Therapist](https://carejobs.now/jobs/bradford-health-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Southaven, Lucedale and 3 more, MS |  | Nov 11 |
 | Universal Health Services | [Licensed Therapist (Full Time)](https://carejobs.now/jobs/universal-health-services/licensed-therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Flowood, MS |  | Nov 4 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi |  | Nov 4 |
 | Universal Health Services | [PRN Program Therapist (LMSW, LCSW, LPC)](https://carejobs.now/jobs/universal-health-services/prn-program-therapist-lmsw-lcsw-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Gulfport, MS |  | Oct 29 |
 | Forrest General Hospital | [Licensed Clinical Therapist](https://carejobs.now/jobs/forrest-general-hospital/licensed-clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Hattiesburg, MS |  | Oct 20 |
-| Thriveworks | [Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Flowood, Hattiesburg and 2 more, MS |  | Oct 19 |
-| Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Flowood, Biloxi and 2 more, MS |  | Oct 19 |
+| Thriveworks | [Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, Flowood and 2 more, MS |  | Oct 19 |
+| Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, Flowood and 2 more, MS |  | Oct 19 |
 | Equip | [Fully Licensed Therapist- Remote (Mississippi)](https://carejobs.now/jobs/equip/fully-licensed-therapist-remote-mississippi?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi | $71K - $92K • Offers Bonus | Oct 16 |
 | Region 8 MH-MR | [Therapist (TRACE)](https://carejobs.now/jobs/region-8-mh-mr/therapist-trace?utm_source=github&utm_medium=mental-health-jobs-list) | Canton, MS | $50,000 / year | Oct 14 |
 | Baptist Memorial Health Care | [Therapist-Behavioral Health](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, MS |  | Sep 24 |
@@ -91,7 +91,7 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**7 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -105,14 +105,14 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**15 open in Mississippi. Updated Dec 30, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open in Mississippi. Updated Dec 31, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Baptist Memorial Health Care | [Technician-Psychiatric- Baptist Rankin Nights](https://carejobs.now/jobs/baptist-memorial-health-care/technician-psychiatric-baptist-rankin-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Brandon, MS |  | Dec 23 |
 | Bradford Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/bradford-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Southaven, Lucedale and 1 more, MS |  | Dec 21 |
-| CHS (Community Health Systems) | [Mental Health Tech-PRN- Nights](https://carejobs.now/jobs/chs-community-health-systems/mental-health-tech-prn-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Dec 11 |
 | Universal Health Services | [Mental Health Technician- Full-Time (Days)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Olive Branch, MS |  | Dec 7 |
+| GLC Group (GLC On-The-Go) | [Behavioral Health Technician - Etta, MS](https://carejobs.now/jobs/glc-on-the-go/behavioral-health-technician-etta-ms?utm_source=github&utm_medium=mental-health-jobs-list) | Etta, MS |  | Nov 30 |
 | Universal Health Services | [Mental Health Tech- Evenings](https://carejobs.now/jobs/universal-health-services/mental-health-tech-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Gulfport, MS |  | Nov 19 |
 | Universal Health Services | [Mental Health Tech - (Nights)](https://carejobs.now/jobs/universal-health-services/mental-health-tech-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Gulfport, MS |  | Nov 16 |
 | Baptist Memorial Health Care | [Technician-Psychiatric](https://carejobs.now/jobs/baptist-memorial-health-care/technician-psychiatric?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, MS |  | Nov 5 |
@@ -122,13 +122,14 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Psychologists
 
-**5 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/mississippi?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi |  | Nov 4 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Mississippi |  | Dec 30 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Flowood, Biloxi and 2 more, MS |  | Oct 19 |
 | VitalCore Health Strategies | [Counseling/Clinical Psychologist -REMOTE](https://carejobs.now/jobs/vitalcore-health-strategies/counseling-clinical-psychologist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwood, MS |  | Oct 13 |
 | University of Mississippi Medical Center | [Clinical Psychologist](https://carejobs.now/jobs/university-of-mississippi-medical-center/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Oct 7 |
+| VieMed Healthcare Staffing | [Psychologist - Tutwiler, MS](https://carejobs.now/jobs/viemed-healthcare-staffing/psychologist-tutwiler-ms?utm_source=github&utm_medium=mental-health-jobs-list) | Tutwiler, MS | $122/hour | Aug 6 |
 | Forrest General Hospital | [PSYCHOLOGIST](https://carejobs.now/jobs/forrest-general-hospital/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Hattiesburg, MS |  | Feb 18, 2025 |
 

@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Blue Gems ABA - BCBA, w
 
 # Blue Gems ABA - BCBA: social work and mental health jobs (2027)
 
-**7 open social work and mental health jobs at Blue Gems ABA - BCBA on this list. Updated Dec 30, 2026.** [Blue Gems ABA - BCBA on CareJobs.Now](https://carejobs.now/employers/blue-gems-aba-bcba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**7 open social work and mental health jobs at Blue Gems ABA - BCBA on this list. Updated Dec 31, 2026.** [Blue Gems ABA - BCBA on CareJobs.Now](https://carejobs.now/employers/blue-gems-aba-bcba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 

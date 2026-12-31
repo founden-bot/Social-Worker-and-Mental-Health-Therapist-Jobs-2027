@@ -5,17 +5,17 @@ description: "Open social work and mental health jobs at Avenues Recovery, with 
 
 # Avenues Recovery: social work and mental health jobs (2027)
 
-**26 open social work and mental health jobs at Avenues Recovery on this list. Updated Dec 30, 2026.** [Avenues Recovery on CareJobs.Now](https://carejobs.now/employers/avenues-recovery?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**26 open social work and mental health jobs at Avenues Recovery on this list. Updated Dec 31, 2026.** [Avenues Recovery on CareJobs.Now](https://carejobs.now/employers/avenues-recovery?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 30 |
 | [Behavioral Health Technicians (BHTs)- Evening Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technicians-bhts-evening-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown, PA |  | Dec 29 |
 | [BHT - Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/bht-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN |  | Dec 25 |
-| [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO |  | Dec 25 |
 | [Behavioral Health Technician (BHT) - Overnight Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician-bht-overnight-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Ariel, PA |  | Dec 25 |
 | [Behavioral Health Technician- BHT](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Baton Rouge, LA |  | Dec 25 |
 | [Behavioral Health Technician-Second Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician-second-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $17-$20/hr | Dec 25 |

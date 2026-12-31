@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at BrightSpring Health Ser
 
 # BrightSpring Health Services: social work and mental health jobs (2027)
 
-**44 open social work and mental health jobs at BrightSpring Health Services on this list. Updated Dec 30, 2026.** [BrightSpring Health Services on CareJobs.Now](https://carejobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**42 open social work and mental health jobs at BrightSpring Health Services on this list. Updated Dec 31, 2026.** [BrightSpring Health Services on CareJobs.Now](https://carejobs.now/employers/brightspring-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -45,13 +45,11 @@ description: "Open social work and mental health jobs at BrightSpring Health Ser
 | [Certified Behavior Technician- Woodinville](https://carejobs.now/jobs/brightspring-health-services/certified-behavior-technician-woodinville?utm_source=github&utm_medium=mental-health-jobs-list) | Lynnwood, WA | $21-$25/hr | Nov 25 |
 | [Fully Remote Board Certified Behavior Analyst](https://carejobs.now/jobs/brightspring-health-services/fully-remote-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Sterling Heights, MI | $80,000.00 - $95,000.00 /Yr | Nov 24 |
 | [Therapist](https://carejobs.now/jobs/brightspring-health-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Prestonsburg, KY |  | Nov 24 |
-| [LCSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/lcsw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $35-$37/hr | Nov 21 |
 | [Virtual BCBA - Board Certified Behavior Analyst](https://carejobs.now/jobs/brightspring-health-services/virtual-bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Jefferson City, MO | $60-$65/hr | Nov 20 |
 | [Virtual BCBA - Board Certified Behavior Analyst (Missouri Licensed)](https://carejobs.now/jobs/brightspring-health-services/virtual-bcba-board-certified-behavior-analyst-missouri-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $55-$60/hr | Nov 20 |
 | [Certified Behavior Technician-in home](https://carejobs.now/jobs/brightspring-health-services/certified-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Maple Valley and Renton, WA | $21-$25/hr | Nov 19 |
 | [Certified Behavior Technician-in home (Everett)](https://carejobs.now/jobs/brightspring-health-services/certified-behavior-technician-in-home-everett?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, Mountlake Terrace and 1 more, WA | $21-$25/hr | Nov 19 |
 | [RBT Behavior Technician](https://carejobs.now/jobs/brightspring-health-services/rbt-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Paintsville, KY | $25/hr | Nov 19 |
-| [Licensed Clinical Social Worker (LICSW) - PRN](https://carejobs.now/jobs/brightspring-health-services/licensed-clinical-social-worker-licsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bellingham, WA | $50-$60/hr | Nov 12 |
 | [Social Worker / MSW - Home Health](https://carejobs.now/jobs/brightspring-health-services/social-worker-msw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Ashland, KY |  | Nov 4 |
 | [Board Certified Behavior Analyst (BCBA/BMS)-Monroe County-Hybrid](https://carejobs.now/jobs/brightspring-health-services/board-certified-behavior-analyst-bcba-bms-monroe-county-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Southgate, MI | $80,000.00 - $95,000.00 / Year | Oct 19 |
 | [LCSW Licensed Clinical Social Worker (PRN)](https://carejobs.now/jobs/brightspring-health-services/lcsw-licensed-clinical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Rockland, ME |  | Oct 19 |

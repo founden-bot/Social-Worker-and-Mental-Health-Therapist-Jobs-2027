@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Oregon (2027)"
-description: "247 open social work and mental health jobs in Oregon, at Legacy Health, LifeStance Health, OOS Management (LBAPS) and others, with the pay each posting states. Updated every day."
+description: "257 open social work and mental health jobs in Oregon, at Legacy Health, LifeStance Health, OOS Management (LBAPS) and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Oregon (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (47), [Salem](../cities/salem-or.md) (11), [Bend](../cities/bend-or.md) (9), [Eugene](../cities/eugene-or.md) (9), [Roseburg](../cities/roseburg-or.md) (6), [Oregon City](../cities/oregon-city-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (43), [Salem](../cities/salem-or.md) (14), [Bend](../cities/bend-or.md) (9), [Oregon City](../cities/oregon-city-or.md) (9), [Eugene](../cities/eugene-or.md) (8), [Roseburg](../cities/roseburg-or.md) (5), [West Linn](../cities/west-linn-or.md) (5)
 
-Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#mental-health-therapists) (96), [Behavior analysts](#behavior-analysts) (27), [Registered behavior technicians](#registered-behavior-technicians) (30), [Behavioral health technicians](#behavioral-health-technicians) (42), [Psychologists](#psychologists) (17)
+Jump to: [Social workers](#social-workers) (46), [Mental health therapists](#mental-health-therapists) (97), [Behavior analysts](#behavior-analysts) (26), [Registered behavior technicians](#registered-behavior-technicians) (29), [Behavioral health technicians](#behavioral-health-technicians) (42), [Psychologists](#psychologists) (17)
 
 ## Social workers
 
-**35 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.76 and $50.63, with $47.47 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**46 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $44.20 and $51.21, with $47.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,10 +26,17 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 | UnitedHealth Group | [Licensed Medical Social Worker PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $30.35-$55.05/hr | Dec 23 |
 | Columbia Memorial Hospital | [Clinical Social Worker - CSWA/LCSW](https://carejobs.now/jobs/columbia-memorial-hospital/clinical-social-worker-cswa-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Astoria, OR | $41.51 - $62.66/hour | Nov 25 |
 | UnitedHealth Group | [Licensed Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR |  | Nov 11 |
+| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR |  | Dec 30 |
+| Concentric Healthcare Solutions | [OR\\SAHS Ontario\\Social Worker](https://carejobs.now/jobs/concentric-healthcare-solutions/or-sahs-ontario-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ontario, OR |  | Dec 30 |
+| Converdia Health Staffing | [Travel Social Worker](https://carejobs.now/jobs/converdia-health-staffing/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $1,619-$2,690/wk | Dec 30 |
+| Modern Healthcare Solutions | [Travel Social Worker](https://carejobs.now/jobs/modern-healthcare-solutions/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $2,157-$2,508/wk | Dec 30 |
+| TGL MedStaff | [Travel Social Worker](https://carejobs.now/jobs/tgl-medstaff/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $1,261-$2,268/wk | Dec 30 |
+| Amare Medical Network | [Travel Mental Health - Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | West Linn, OR | $58.48-$66.67/hr | Dec 30 |
 | Providence | [Mental Health Professional MSW or PC](https://carejobs.now/jobs/providence/mental-health-professional-msw-or-pc?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $35.32 - $54.82/hour | Dec 30 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Klamath Falls, OR |  | Dec 30 |
+| DaVita | [Social Worker- Home Hemodialysis](https://carejobs.now/jobs/davita/social-worker-home-hemodialysis?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon | $60-$85/hour | Dec 29 |
 | Adventist Health | [Social Services Practitioner (MSW) (Home Health)](https://carejobs.now/jobs/adventist-health/social-services-practitioner-msw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $32.03-$48.01/hr | Dec 24 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Klamath Falls, OR |  | Dec 23 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Roseburg, OR |  | Dec 23 |
 | Ventura MedStaff | [Travel Social Worker - Oregon City, OR](https://carejobs.now/jobs/ventura-medstaff/travel-social-worker-oregon-city-or?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $2063/wk | Dec 19 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Oregon City, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-oregon-city-or?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $2050/wk | Dec 17 |
@@ -45,30 +52,33 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 | Providence | [Social Worker LCSW - Hematology/Oncology](https://carejobs.now/jobs/providence/social-worker-lcsw-hematology-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $41.63-$64.63/hr | Dec 1 |
 | Compassus | [Home Health Social Worker](https://carejobs.now/jobs/compassus/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Medford, OR |  | Nov 25 |
 | Legacy Health | [Crisis Intervention Specialist I/II (CSWA / LCSW)](https://carejobs.now/jobs/legacy-health/crisis-intervention-specialist-i-ii-cswa-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $41.24-$58.96/hr | Nov 19 |
+| GLC Group (GLC On-The-Go) | [LCSW - Clinic - Oregon City, OR](https://carejobs.now/jobs/glc-on-the-go/lcsw-clinic-oregon-city-or?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR |  | Nov 18 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Albany, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-albany-or?utm_source=github&utm_medium=mental-health-jobs-list) | Albany, OR | $2200/wk | Nov 16 |
 | Adventist Health | [Social Worker (LCSW) (Outpatient)](https://carejobs.now/jobs/adventist-health/social-worker-lcsw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $34.67-$51.97/hr | Oct 29 |
+| Holt International Children's Services | [Adoption Social Worker - Portland (PDX area), Oregon](https://carejobs.now/jobs/holt-international-childrens-services/adoption-social-worker-portland-pdx-area-oregon?utm_source=github&utm_medium=mental-health-jobs-list) | Eugene, OR | $27-$30/hour | Oct 20 |
 | Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Tigard, OR |  | Oct 19 |
 | CommonSpirit Health | [Social Worker Behavioral Health](https://carejobs.now/jobs/commonspirit-health/social-worker-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Roseburg, OR | $38.72-$56.14/hr | Oct 7 |
+| GLC Group (GLC On-The-Go) | [Social Worker - Rehabilitation - Bend, OR](https://carejobs.now/jobs/glc-on-the-go/social-worker-rehabilitation-bend-or?utm_source=github&utm_medium=mental-health-jobs-list) | Bend, OR | $2,067 - $2,176/week | Sep 23 |
 | Good Shepherd Health Care System | [Case Manager MSW](https://carejobs.now/jobs/good-shepherd-health-care-system/case-manager-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Hermiston, OR | $40.69/Hr | Sep 15 |
 | Riverside Home Health Care and Hospice | [Riverside Home Health and Hospice / Hospice Social Worker (MSW/LCSW) / Full Time EX / Jackson County](https://carejobs.now/jobs/riverside-home-health-care-and-hospice/riverside-home-health-and-hospice-hospice-social-worker-msw-lcsw-full-time-ex-jackson?utm_source=github&utm_medium=mental-health-jobs-list) | Medford, OR | $45.00 - $50.00 per hour | Aug 31 |
-| Holt International Children's Services | [Adoption Social Worker - Portland (PDX area), Oregon](https://carejobs.now/jobs/holt-international-childrens-services/adoption-social-worker-portland-pdx-area-oregon?utm_source=github&utm_medium=mental-health-jobs-list) | Eugene, OR | $27-$30/hour | Aug 11 |
-| BetterHelp | [Licensed Clinical Social Worker - Remote](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Jun 2 |
-| LifePoint Health | [Social Worker (LMSW )Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/social-worker-lmsw-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=mental-health-jobs-list) | Bend, OR |  | May 31 |
-| CommonSpirit Health | [Social Worker Care Coordination](https://carejobs.now/jobs/commonspirit-health/social-worker-care-coordination?utm_source=github&utm_medium=mental-health-jobs-list) | Roseburg, OR | $38.72-$56.14/hr | Jan 22, 2026 |
 
 ## Mental health therapists
 
-**96 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.65 and $62.02, with $53.67 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**97 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.49 and $63.64, with $53.67 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Dec 30 |
+| Amare Medical Network | [Travel Mental Health - Licensed Professional Clinical Counselor (LPCC)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-professional-clinical-counselor-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | West Linn, OR | $58.47-$70.17/hr | Dec 30 |
+| Shangri-La | [Mental Health Therapist - Unlicensed](https://carejobs.now/jobs/shangri-la/mental-health-therapist-unlicensed?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $5967.86/month | Dec 30 |
+| Cyti Clinics | [Licensed Mental Health Therapist (LMFT, LCSW, LPC, PsyD) – Salem, OR](https://carejobs.now/jobs/cyti-clinics/licensed-mental-health-therapist-lmft-lcsw-lpc-psyd-salem-or?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $80000-$115000/yr | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon | $60-$85/hour | Dec 29 |
 | LifeStance Health | [Licensed Mental Health Therapist](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Beaverton, Happy Valley and 5 more, OR |  | Dec 29 |
-| Cascadia Health | [Counselor III - Integrated Team Based Care (Fixed Term)](https://carejobs.now/jobs/cascadia-health/counselor-iii-integrated-team-based-care-fixed-term?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR |  | Dec 28 |
 | Morrison Child and Family Services | [Mental Health Therapist (Counterpoint Day Treatment)](https://carejobs.now/jobs/morrison-child-and-family-services/mental-health-therapist-counterpoint-day-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $28.85 - $31.75 /hr | Dec 28 |
 | Klamath Tribal Health and Family Services | [Substance Treatment Counselor (1)](https://carejobs.now/jobs/klamath-tribal-health-and-family-services/substance-treatment-counselor-1?utm_source=github&utm_medium=mental-health-jobs-list) | Klamath Falls, OR | $24.77-$43/hr | Dec 24 |
 | Columbia Care Services | [Residential Therapist - 5906](https://carejobs.now/jobs/columbia-care-services/residential-therapist-5906?utm_source=github&utm_medium=mental-health-jobs-list) | Eugene, OR | $72000-$87000/yr | Dec 23 |
+| Cascadia Health | [Counselor III - Integrated Team Based Care (Fixed Term)](https://carejobs.now/jobs/cascadia-health/counselor-iii-integrated-team-based-care-fixed-term?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR |  | Dec 23 |
 | LifeStance Health | [Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Portland and West Linn, OR |  | Dec 22 |
 | LifeStance Health | [Licensed Mental Health Therapist (LPC, LCSW, LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lpc-lcsw-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Tualatin, OR | $123,000 - $141,000/year | Dec 22 |
 | Aviva Health | [Outpatient Behavioral Health Therapist](https://carejobs.now/jobs/aviva-health/outpatient-behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Roseburg, OR | $77000-$120000/yr | Dec 22 |
@@ -98,21 +108,16 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 | Rimrock Trails Treatment Services | [Residential Behavioral Health Clinician (32-hour work week)](https://carejobs.now/jobs/rimrock-trails-treatment-services/residential-behavioral-health-clinician-32-hour-work-week?utm_source=github&utm_medium=mental-health-jobs-list) | Prineville, OR | $109000-$116000/yr | Dec 1 |
 | Advantage Dental+ | [Dental Therapist](https://carejobs.now/jobs/advantage-dental/dental-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Coos Bay and Roseburg, OR |  | Dec 1 |
 | Rimrock Trails Treatment Services | [Residential Behavioral Health Counselor (Weekend)](https://carejobs.now/jobs/rimrock-trails-treatment-services/residential-behavioral-health-counselor-weekend?utm_source=github&utm_medium=mental-health-jobs-list) | Prineville, OR | $40-$70/hr | Dec 1 |
-| Brightways Counseling Group | [Associate Mental Health Therapist](https://carejobs.now/jobs/brightways-counseling-group/associate-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Eugene and Portland, OR | $90558/yr | Dec 1 |
-| Providence | [Licensed Professional Counselor, Mental Health Therapist LMFT and Social Worker LCSW](https://carejobs.now/jobs/providence/licensed-professional-counselor-mental-health-therapist-lmft-and-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $41.63 - $64.63/hour | Nov 30 |
-| Columbia Care Services | [Residential Therapist - 5884](https://carejobs.now/jobs/columbia-care-services/residential-therapist-5884?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $72000-$87000/yr | Nov 24 |
-| BestCare Treatment Services | [Mental Health Clinician & ACT Team Lead](https://carejobs.now/jobs/bestcare-treatment-services/mental-health-clinician-act-team-lead?utm_source=github&utm_medium=mental-health-jobs-list) | Prineville, OR | $61597-$87728/yr | Nov 21 |
 
 ## Behavior analysts
 
-**27 open in Oregon. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in Oregon. Updated Dec 31, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Early Autism Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/early-autism-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, Beaverton and 1 more, OR | $75,000-$111,000/yr | Dec 29 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $85,000-$120,000/yr | Dec 8 |
 | Early Autism Services | [BCBA](https://carejobs.now/jobs/early-autism-services/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Eugene, OR | $82,000-$106,000/yr | Nov 9 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) HYBRID](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon City, OR | $90,000-$120,000/yr | Oct 30 |
+| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) HYBRID](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon | $90,000-$120,000/yr | Oct 30 |
 | OOS Management (LBAPS) | [BCBA Across Oregon: Big Impact, Real Support / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-oregon-big-impact-real-support-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | up to $84.00 per hour | Oct 29 |
 | OOS Management (LBAPS) | [BCBA Across Oregon, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-oregon-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Salem and Portland, OR | $55.00 to $84.00 per hour | Oct 29 |
 | OOS Management (LBAPS) | [BCBA Alert Across Oregon: Grow With Us / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-alert-across-oregon-grow-with-us-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | up to $84.00 per hour | Oct 29 |
@@ -123,19 +128,18 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**30 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.19 and $23.50, with $22.75 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**29 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.13 and $23.50, with $22.50 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Wilsonville, Molalla and 13 more, OR | $16-$29/hr | Dec 29 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Wilsonville, Molalla and 21 more, OR | $16-$29/hr | Dec 29 |
-| Centria Autism | [Behavior Technician - Work with Kids - Training Provided](https://carejobs.now/jobs/centria-autism/behavior-technician-work-with-kids-training-provided?utm_source=github&utm_medium=mental-health-jobs-list) | Wilsonville, Molalla and 23 more, OR | $16-$24/hr | Dec 29 |
+| Step Forward ABA | [Behavior Technician (ABA) - Salem](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-salem?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $23.00-$27.00 per hour | Dec 31 |
+| Step Forward ABA | [Behavior Technician (ABA) - Portland](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-portland?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $23.00-$27.00 per hour | Dec 31 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Molalla, Troutdale and 13 more, OR | $16-$29/hr | Dec 30 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Molalla, Happy Valley and 21 more, OR | $16-$29/hr | Dec 30 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Molalla, Happy Valley and 23 more, OR |  | Dec 30 |
 | Sunrise ABA | [Behavior Technician (RBT)](https://carejobs.now/jobs/sunrise-aba/behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, Salem and 1 more, OR | $19.50-$31/hr | Dec 28 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Gresham and Portland, OR |  | Dec 17 |
-| Step Forward ABA | [Behavior Technician (ABA) - Portland](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-portland?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $23.00-$27.00 per hour | Nov 30 |
 | Greater Oregon Behavioral Health | [Behavior Interventionist (Onsite Pendleton)](https://carejobs.now/jobs/greater-oregon-behavioral-health/behavior-interventionist-onsite-pendleton?utm_source=github&utm_medium=mental-health-jobs-list) | Pendleton, OR | $20.00 per hour | Nov 23 |
-| Step Forward ABA | [Behavior Technician (ABA) - Salem](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-salem?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, OR | $23.00-$27.00 per hour | Nov 17 |
-| Step Forward ABA | [Behavior Technician (ABA) - Clatskanie](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-clatskanie?utm_source=github&utm_medium=mental-health-jobs-list) | Clatskanie, OR | $23.00-$27.00 per hour | Nov 17 |
 | Early Autism Services | [ABA Therapist](https://carejobs.now/jobs/early-autism-services/aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, Eugene and 2 more, OR | $18-$28/hr | Nov 9 |
 | OOS Management (LBAPS) | [Behavior Technician in Boardman, OR, Mornings, Afternoons or Weekends](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-in-boardman-or-mornings-afternoons-or-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Boardman and Forest Grove, OR | $22.00 to $25.00 per hour | Nov 4 |
 | OOS Management (LBAPS) | [Behavior Technician (RBT or BT) in Hermiston, OR, Supportive Clinical Team](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician-rbt-or-bt-in-hermiston-or-supportive-clinical-team?utm_source=github&utm_medium=mental-health-jobs-list) | Forest Grove, Hermiston and 1 more, OR | $14.55 per hour | Nov 4 |
@@ -145,7 +149,7 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**42 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.90 and $25.33, with $24.66 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.90 and $25.33, with $24.66 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -174,16 +178,16 @@ Jump to: [Social workers](#social-workers) (35), [Mental health therapists](#men
 
 ## Psychologists
 
-**17 open in Oregon. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**17 open in Oregon. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Dec 30 |
 | LifeStance Health | [Licensed Clinical Psychologist - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, Corvallis and 3 more, OR | $159,000 - $182,000/year | Dec 22 |
 | Legacy Health | [Psychologist - Women's Health](https://carejobs.now/jobs/legacy-health/psychologist-women-s-health?utm_source=github&utm_medium=mental-health-jobs-list) | Silverton, OR | $55.01-$81.97/hr | Dec 17 |
 | LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, Beaverton and 2 more, OR |  | Dec 15 |
 | Legacy Health | [Psychologist - Cancer](https://carejobs.now/jobs/legacy-health/psychologist-cancer?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $57.75-$86.05/hr | Nov 26 |
 | Legacy Health | [Psychologist](https://carejobs.now/jobs/legacy-health/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $57.75-$86.05/hr | Nov 20 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Nov 4 |
 | Lyra Health | [Neuropsychologist - Contract (1099) - Oregon](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-oregon?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Oct 19 |
 | Lyra Health | [Testing Psychologist - Contract (1099) - Oregon](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-oregon?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Oct 19 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Tigard, OR |  | Oct 19 |

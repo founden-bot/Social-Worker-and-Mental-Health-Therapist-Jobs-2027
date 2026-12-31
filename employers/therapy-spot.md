@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Therapy Spot, with the 
 
 # Therapy Spot: social work and mental health jobs (2027)
 
-**24 open social work and mental health jobs at Therapy Spot on this list. Updated Dec 30, 2026.** [Therapy Spot on CareJobs.Now](https://carejobs.now/employers/therapy-spot?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**23 open social work and mental health jobs at Therapy Spot on this list. Updated Dec 31, 2026.** [Therapy Spot on CareJobs.Now](https://carejobs.now/employers/therapy-spot?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -34,6 +34,5 @@ description: "Open social work and mental health jobs at Therapy Spot, with the 
 | [Bilingual School Psychologist (Spanish)- Part-Time](https://carejobs.now/jobs/therapy-spot/bilingual-school-psychologist-spanish-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MD | $55-$76/hr | Nov 2 |
 | [Full-Time School Psychologist - On-Site - School Setting](https://carejobs.now/jobs/therapy-spot/full-time-school-psychologist-on-site-school-setting?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford Heights, OH | $50-$65/hr | Oct 23 |
 | [Licensed School Psychologist](https://carejobs.now/jobs/therapy-spot/licensed-school-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Dauphin, PA | $50-$70/hr | Aug 18 |
-| [Bilingual School Psychologist](https://carejobs.now/jobs/therapy-spot/bilingual-school-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Bastrop, TX | $50-$59/hr | May 22 |
 | [Hybrid School Psychologist](https://carejobs.now/jobs/therapy-spot/hybrid-school-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Bowie, Hagerstown and 1 more, MD | $50-$85/hr | Nov 20, 2025 |
 | [Board Certified Behavior Analyst (BCBA) Duval County, FL](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba-duval-county-fl?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $40-$48/hr | Feb 28, 2025 |

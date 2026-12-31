@@ -1,29 +1,31 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Rhode Island (2027)"
-description: "122 open social work and mental health jobs in Rhode Island, at Brown University Health, Care New England, BetterHelp and others, with the pay each posting states. Updated every day."
+description: "125 open social work and mental health jobs in Rhode Island, at Brown University Health, Care New England, BetterHelp and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Rhode Island (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (29), [Warwick](../cities/warwick-ri.md) (8), [Cranston](../cities/cranston-ri.md) (6), [East Greenwich](../cities/east-greenwich-ri.md) (5), [Middletown](../cities/middletown-ri.md) (5)
+By city: [Providence](../cities/providence-ri.md) (29), [Warwick](../cities/warwick-ri.md) (9), [Cranston](../cities/cranston-ri.md) (6), [East Greenwich](../cities/east-greenwich-ri.md) (5), [Middletown](../cities/middletown-ri.md) (5)
 
-Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#mental-health-therapists) (42), [Behavior analysts](#behavior-analysts) (5), [Registered behavior technicians](#registered-behavior-technicians) (9), [Behavioral health technicians](#behavioral-health-technicians) (21), [Psychologists](#psychologists) (6)
+Jump to: [Social workers](#social-workers) (40), [Mental health therapists](#mental-health-therapists) (44), [Behavior analysts](#behavior-analysts) (5), [Registered behavior technicians](#registered-behavior-technicians) (9), [Behavioral health technicians](#behavioral-health-technicians) (21), [Psychologists](#psychologists) (6)
 
 ## Social workers
 
-**39 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.55 and $57.52, with $49.68 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**40 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.55 and $57.52, with $49.68 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Warwick, RI |  | Dec 23 |
 | Brown University Health | [Licensed Clinical Social Worker - East Providence, RI](https://carejobs.now/jobs/brown-university-health/licensed-clinical-social-worker-east-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) | East Providence, RI |  | Oct 9 |
+| South County Hospital | [Medical Social Worker (MSW)](https://carejobs.now/jobs/south-county-hospital/medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Narragansett, RI | $28.35 - $38.97/hour | Sep 2 |
 | Brown University Health | [Licensed Ind Clinical Social Worker-Clinician - East Providence, RI](https://carejobs.now/jobs/brown-university-health/licensed-ind-clinical-social-worker-clinician-east-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) | East Providence, RI |  | Aug 27 |
+| Trustaff | [Social Worker](https://carejobs.now/jobs/trustaff/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Westerly, RI | $1,516-$2,775/wk | Dec 31 |
 | Pathways Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/pathways-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Cranston, RI |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island | $60-$85/hour | Dec 29 |
 | Brown University Health | [Licensed Ind Clinical Social Worker-Clinician - East Greenwich, RI](https://carejobs.now/jobs/brown-university-health/licensed-ind-clinical-social-worker-clinician-east-greenwich-ri?utm_source=github&utm_medium=mental-health-jobs-list) | East Greenwich, RI |  | Dec 29 |
@@ -50,15 +52,15 @@ Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#men
 | CharterCARE Health Partners | [MSW Clinical Oncology](https://carejobs.now/jobs/chartercare-health-partners/msw-clinical-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Sep 24 |
 | Care New England | [Clinical Social Worker, Emergency Department (Part Time, Nights)](https://carejobs.now/jobs/care-new-england/clinical-social-worker-emergency-department-part-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Warwick, RI |  | Sep 14 |
 | CharterCARE Health Partners | [Social Worker, MSW (NE) - SJH](https://carejobs.now/jobs/chartercare-health-partners/social-worker-msw-ne-sjh?utm_source=github&utm_medium=mental-health-jobs-list) | North Providence, RI |  | Sep 11 |
-| South County Hospital | [Medical Social Worker (MSW)](https://carejobs.now/jobs/south-county-hospital/medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Narragansett, RI | $28.35 - $38.97/hour | Sep 2 |
 | BetterHelp | [Licensed Clinical Social Worker - Remote](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island |  | Jun 2 |
 
 ## Mental health therapists
 
-**42 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $50.50 and $60.25, with $56.50 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**44 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $50.50 and $60.25, with $56.50 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island | $60-$85/hour | Dec 29 |
 | Newport County Community Mental Health Center | [Co-Occurring Therapist](https://carejobs.now/jobs/newport-county-community-mental-health-center/co-occurring-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Middletown, RI | $90000-$93000/yr | Dec 22 |
@@ -71,7 +73,6 @@ Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#men
 | Brown University Health | [Independent Licensed Behavioral Health Clinician - Adult Outpatient - Charlestown, RI](https://carejobs.now/jobs/brown-university-health/independent-licensed-behavioral-health-clinician-adult-outpatient-charlestown-ri?utm_source=github&utm_medium=mental-health-jobs-list) | Charlestown, RI |  | Dec 2 |
 | LifeStance Health | [Licensed Mental Health Counselor (LMHC)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-counselor-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | East Greenwich, Providence and 7 more, RI |  | Nov 24 |
 | Newport County Community Mental Health Center | [Therapist - Integrated Health Home](https://carejobs.now/jobs/newport-county-community-mental-health-center/therapist-integrated-health-home?utm_source=github&utm_medium=mental-health-jobs-list) | Middletown, RI | $90000-$100000/yr | Nov 20 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island |  | Nov 4 |
 | American Addiction Centers | [Recovery Support Counselor (Full-time)](https://carejobs.now/jobs/american-addiction-centers/recovery-support-counselor-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | North Kingstown, RI |  | Oct 31 |
 | Supportive Care | [Licensed Mental Health Counselor](https://carejobs.now/jobs/supportive-care/licensed-mental-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Little Compton, RI |  | Oct 29 |
 | Supportive Care | [Licensed Professional Counselor](https://carejobs.now/jobs/supportive-care/licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Oct 29 |
@@ -81,13 +82,15 @@ Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#men
 | Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Oct 19 |
 | Zinnia Health | [Therapist (talent pipeline)](https://carejobs.now/jobs/zinnia-health/therapist-talent-pipeline?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter, RI |  | Oct 16 |
 | Key Program | [Part-Time Outpatient Clinician (Fee-for-Service) Providence, RI](https://carejobs.now/jobs/key-program/part-time-outpatient-clinician-fee-for-service-providence-ri?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI | $42-$47/hr | Oct 13 |
+| C3 Wellbeing | [Substitute Student Assistance Counselor (Per Diem)](https://carejobs.now/jobs/c3-wellbeing/substitute-student-assistance-counselor-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Warwick, RI |  | Oct 5 |
+| C3 Wellbeing | [Student Assistance Counselor](https://carejobs.now/jobs/c3-wellbeing/student-assistance-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Newport, RI | $22,053-$75,230/yr | Aug 26 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island | $43 to $70 per hour | Jul 2 |
 | Talkiatry | [Remote Therapist - Rhode Island](https://carejobs.now/jobs/talkiatry/remote-therapist-rhode-island?utm_source=github&utm_medium=mental-health-jobs-list) | Cranston, RI |  | Mar 20 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - Rhode Island](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-rhode-island?utm_source=github&utm_medium=mental-health-jobs-list) | Cumberland, RI |  | Nov 15, 2025 |
 
 ## Behavior analysts
 
-**5 open in Rhode Island. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in Rhode Island. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -99,22 +102,22 @@ Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**9 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.00 and $24.90, with $23.50 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.00 and $24.90, with $23.50 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Butterfly Effects | [Registered Behavior Technician (RBT) - Part Time](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-rbt-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Pawtucket, RI | $20-$27/hr | Dec 14 |
+| Butterfly Effects | [Registered Behavior Technician / RBT - Part Time](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-rbt-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Pawtucket, RI | $20-$27/hr | Dec 30 |
 | Family Behavior Solutions | [Clinic ABA Behavior Technician](https://carejobs.now/jobs/family-behavior-solutions/clinic-aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Woonsocket, RI | $22-$24/hr | Dec 12 |
 | Family Behavior Solutions | [Preschool Behavior Technician](https://carejobs.now/jobs/family-behavior-solutions/preschool-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Foster, RI | $22-$25/hr | Dec 4 |
 | Applied ABC | [Registered Behavior Technician](https://carejobs.now/jobs/applied-abc/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Warwick, RI | $22-$38/hr | Nov 25 |
 | Autism Care Partners | [Behavior Technician](https://carejobs.now/jobs/autism-care-partners/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Cranston, RI | $19-$22.50/hr | Nov 14 |
 | J Arthur Trudeau Memorial Center | [Behavior Therapist](https://carejobs.now/jobs/j-arthur-trudeau-memorial-center/behavior-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Warwick, RI | $25.5/hr | Nov 6 |
-| J Arthur Trudeau Memorial Center | [Lead Behavior Technician](https://carejobs.now/jobs/j-arthur-trudeau-memorial-center/lead-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Coventry, RI | $24.9/hr | Oct 27 |
+| J Arthur Trudeau Memorial Center | [Lead Behavior Technician](https://carejobs.now/jobs/j-arthur-trudeau-memorial-center/lead-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Coventry, RI | $24.90/hr | Oct 27 |
 | Family Behavior Solutions | [Clinic- Based ABA Behavior Technician](https://carejobs.now/jobs/family-behavior-solutions/clinic-based-aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, RI | $22-$24/hr | Oct 20 |
 
 ## Behavioral health technicians
 
-**21 open in Rhode Island. Updated Dec 30, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**21 open in Rhode Island. Updated Dec 31, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -134,13 +137,13 @@ Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#men
 
 ## Psychologists
 
-**6 open in Rhode Island. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Rhode Island. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/rhode-island?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, Warwick and 7 more, RI |  | Dec 29 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island |  | Dec 30 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, Warwick and 7 more, RI |  | Dec 30 |
 | LifeStance Health | [Testing Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/testing-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Warwick, South Kingstown and 1 more, RI | $88,800-$165,715/yr | Dec 1 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Rhode Island |  | Nov 4 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Oct 19 |
 | Care New England | [Outpatient/Inpatient Child-Adolescent Neuropsychologists at Butler Behavioral Health](https://carejobs.now/jobs/care-new-england/outpatient-inpatient-child-adolescent-neuropsychologists-at-butler-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Aug 4 |
 | Bierman Autism Centers | [Diagnostician / Licensed Psychologist](https://carejobs.now/jobs/bierman-autism-centers/diagnostician-licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Warwick, RI | $100000-$125000/yr | Feb 9, 2026 |

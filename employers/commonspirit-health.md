@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at CommonSpirit Health, wi
 
 # CommonSpirit Health: social work and mental health jobs (2027)
 
-**26 open social work and mental health jobs at CommonSpirit Health on this list. Updated Dec 30, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**24 open social work and mental health jobs at CommonSpirit Health on this list. Updated Dec 31, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -26,7 +26,6 @@ description: "Open social work and mental health jobs at CommonSpirit Health, wi
 | [Behavioral Health Social Worker](https://carejobs.now/jobs/commonspirit-health/behavioral-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | West Valley City, Layton and 1 more, UT | $30.10-$46.90/hr | Dec 10 |
 | [Medical Social Worker Hospice](https://carejobs.now/jobs/commonspirit-health/medical-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Durango, CO | $26.70-$46.37/hr | Dec 8 |
 | [Social Worker BSW](https://carejobs.now/jobs/commonspirit-health/social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | Dickinson and Williston, ND | $22.51-$42.84/hr | Dec 8 |
-| [Masters Social Worker](https://carejobs.now/jobs/commonspirit-health/masters-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $45.71-$69.44/hr | Dec 3 |
 | [Mental Health Therapist](https://carejobs.now/jobs/commonspirit-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Council Bluffs, IA | $32.85-$39.07/hr | Nov 17 |
 | [Mental Health Worker](https://carejobs.now/jobs/commonspirit-health/mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | West Valley City, UT | $17-$28.02/hr | Nov 13 |
 | [Care Coordination Social Worker](https://carejobs.now/jobs/commonspirit-health/care-coordination-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Prescott, AZ | $44.2/hr | Nov 12 |
@@ -38,4 +37,3 @@ description: "Open social work and mental health jobs at CommonSpirit Health, wi
 | [Therapist Inpatient](https://carejobs.now/jobs/commonspirit-health/therapist-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $27.97-$41.6/hr | Oct 15 |
 | [Social Worker Behavioral Health](https://carejobs.now/jobs/commonspirit-health/social-worker-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Roseburg, OR | $38.72-$56.14/hr | Oct 7 |
 | [Mental Health Therapist Outpatient](https://carejobs.now/jobs/commonspirit-health/mental-health-therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, Kearney and 1 more, NE | $32.85-$39.07/hr | Jul 30 |
-| [Social Worker Care Coordination](https://carejobs.now/jobs/commonspirit-health/social-worker-care-coordination?utm_source=github&utm_medium=mental-health-jobs-list) | Roseburg, OR | $38.72-$56.14/hr | Jan 22, 2026 |

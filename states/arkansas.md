@@ -1,31 +1,32 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Arkansas (2027)"
-description: "141 open social work and mental health jobs in Arkansas, at Universal Health Services, Saint Bernards Medical Center, University of Arkansas for Medical Sciences and others, with the pay each posting states. Updated every day."
+description: "144 open social work and mental health jobs in Arkansas, at Universal Health Services, Saint Bernards Medical Center, University of Arkansas for Medical Sciences and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Arkansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (23), [Jonesboro](../cities/jonesboro-ar.md) (12), [Springdale](../cities/springdale-ar.md) (9), [Benton](../cities/benton-ar.md) (8), [Bentonville](../cities/bentonville-ar.md) (8), [Fayetteville](../cities/fayetteville-ar.md) (6), [Searcy](../cities/searcy-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (23), [Jonesboro](../cities/jonesboro-ar.md) (12), [Springdale](../cities/springdale-ar.md) (9), [Benton](../cities/benton-ar.md) (8), [Bentonville](../cities/bentonville-ar.md) (8), [Fayetteville](../cities/fayetteville-ar.md) (6), [Fort Smith](../cities/fort-smith-ar.md) (5), [Searcy](../cities/searcy-ar.md) (5)
 
-Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#mental-health-therapists) (50), [Behavior analysts](#behavior-analysts) (9), [Registered behavior technicians](#registered-behavior-technicians) (22), [Behavioral health technicians](#behavioral-health-technicians) (26), [Psychologists](#psychologists) (6)
+Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#mental-health-therapists) (52), [Behavior analysts](#behavior-analysts) (9), [Registered behavior technicians](#registered-behavior-technicians) (22), [Behavioral health technicians](#behavioral-health-technicians) (26), [Psychologists](#psychologists) (6)
 
 ## Social workers
 
-**28 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.98 and $59.27, with $46.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**29 open in Arkansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $39.98 and $59.27, with $46.04 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Circle of Life | [Social Worker Inpatient - PRN - Bentonville, AR](https://carejobs.now/jobs/circle-of-life/social-worker-inpatient-prn-bentonville-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Bentonville, AR |  | Dec 7 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Harrison, AR |  | Oct 29 |
+| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Dec 30 |
+| UnitedHealth Group | [Hospice Social Worker](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Smith, AR | $59,772 - $71,500/year | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas | $60-$85/hour | Dec 29 |
 | Circle of Life | [Bereavement Social Worker - (LMSW or LCSW) - Springdale, AR](https://carejobs.now/jobs/circle-of-life/bereavement-social-worker-lmsw-or-lcsw-springdale-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Springdale, AR |  | Dec 28 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Dec 23 |
 | BrightSpring Health Services | [MSW / Social Worker - Home Health](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Dec 17 |
 | BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Hot Springs, AR |  | Dec 17 |
 | CommonSpirit Health | [Social Worker MSW](https://carejobs.now/jobs/commonspirit-health/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR | $27.97-$64.11/hr | Dec 16 |
@@ -43,7 +44,7 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Saint Bernards Medical Center | [Social Worker - BSW - UM](https://carejobs.now/jobs/saint-bernards-medical-center/social-worker-bsw-um?utm_source=github&utm_medium=mental-health-jobs-list) | Jonesboro, AR |  | Nov 9 |
 | Baptist Memorial Health Care | [Social Worker LMSW](https://carejobs.now/jobs/baptist-memorial-health-care/social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Jonesboro, AR |  | Nov 3 |
 | Universal Health Services | [Assessment Coordinator (MA/MSW) / Per Diem](https://carejobs.now/jobs/universal-health-services/assessment-coordinator-ma-msw-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Oct 22 |
-| Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Jonesboro, Bentonville and 3 more, AR |  | Oct 19 |
+| Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Bentonville, Jonesboro and 3 more, AR |  | Oct 19 |
 | UnitedHealth Group | [LMSW Hospice PRN](https://carejobs.now/jobs/unitedhealth-group/lmsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Mountain Home, AR | $27.15 to $40.70 per hour | Sep 28 |
 | White River Health | [Social Worker](https://carejobs.now/jobs/white-river-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Batesville, AR |  | Sep 2 |
 | BetterHelp | [Licensed Clinical Social Worker - Remote](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas |  | Jun 2 |
@@ -52,16 +53,19 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**50 open in Arkansas. Updated Dec 30, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**52 open in Arkansas. Updated Dec 31, 2026.** The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas |  | Dec 30 |
+| Youth Villages | [In-Home Counselor/Social Worker (Serving Garland, Perry, and Saline)](https://carejobs.now/jobs/youth-villages/in-home-counselor-social-worker-serving-garland-perry-and-saline?utm_source=github&utm_medium=mental-health-jobs-list) | Hot Springs, AR | $51,000 - $59,000 per year | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas | $60-$85/hour | Dec 29 |
 | University of Arkansas for Medical Sciences | [Clinical Therapist - BHSL Walker Family Clinic](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/clinical-therapist-bhsl-walker-family-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Dec 22 |
 | Spero Health | [Counselor (Social Worker)](https://carejobs.now/jobs/spero-health/counselor-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AR |  | Dec 21 |
 | Sevita | [Counselor](https://carejobs.now/jobs/sevita/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 21 |
 | Arkansas Children's | [Behavioral Health Clinician II](https://carejobs.now/jobs/arkansas-childrens/behavioral-health-clinician-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Springdale, AR |  | Dec 21 |
+| VieMed Healthcare Staffing | [Licensed Psychological Examiner (or LPC, LMSW, LCSW) - Booneville, AR!! - Booneville, AR](https://carejobs.now/jobs/viemed-healthcare-staffing/licensed-psychological-examiner-or-lpc-lmsw-lcsw-booneville-ar-booneville-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Booneville, AR | $48/hr | Dec 18 |
 | Acadia Healthcare | [Inpatient Therapist](https://carejobs.now/jobs/acadia-healthcare/inpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Conway, AR |  | Dec 17 |
 | Saint Bernards Medical Center | [Therapist - LMSW - Behavioral Health](https://carejobs.now/jobs/saint-bernards-medical-center/therapist-lmsw-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Jonesboro, AR |  | Dec 16 |
 | Universal Health Services | [Therapist (Licensed)](https://carejobs.now/jobs/universal-health-services/therapist-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, AR |  | Dec 15 |
@@ -73,7 +77,6 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Universal Health Services | [Therapist (Licensed) PRN](https://carejobs.now/jobs/universal-health-services/therapist-licensed-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, AR |  | Nov 19 |
 | Talkiatry | [Remote Therapist - Arkansas](https://carejobs.now/jobs/talkiatry/remote-therapist-arkansas?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, AR | $70K - $90K | Nov 18 |
 | Baptist Health (Arkansas) | [Psychotherapist](https://carejobs.now/jobs/baptist-health-arkansas/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Nov 5 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas |  | Nov 4 |
 | Supportive Care | [Psychologist & LCSW-LMHC & LPC](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Yellville, Heber Springs and 1 more, AR |  | Oct 29 |
 | Medical Associates of NWA | [Licensed Professional Counselor (LPC, LMFT or LCSW)](https://carejobs.now/jobs/medical-associates-of-nwa/licensed-professional-counselor-lpc-lmft-or-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Springdale, AR |  | Oct 19 |
 | Youth Villages | [In-Home Counselor/Social Worker (serving Baxter, Boone, and Marion counties)](https://carejobs.now/jobs/youth-villages/in-home-counselor-social-worker-serving-baxter-boone-and-marion-counties?utm_source=github&utm_medium=mental-health-jobs-list) | Conway, AR | $51,000 - $59,000 per year | Oct 19 |
@@ -96,7 +99,7 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**9 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -112,7 +115,7 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**22 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.00 and $21.00, with $21.00 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open in Arkansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.00 and $21.00, with $21.00 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -129,37 +132,37 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**26 open in Arkansas. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in Arkansas. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 30 |
 | Baptist Health (Arkansas) | [Mental Health Technician I](https://carejobs.now/jobs/baptist-health-arkansas/mental-health-technician-i?utm_source=github&utm_medium=mental-health-jobs-list) | Malvern and Little Rock, AR |  | Dec 29 |
 | Perimeter Healthcare | [Lead Mental Health Technician](https://carejobs.now/jobs/perimeter-healthcare/lead-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Memphis, AR |  | Dec 29 |
 | Perimeter Healthcare | [Mental Health Technician 7a-7p](https://carejobs.now/jobs/perimeter-healthcare/mental-health-technician-7a-7p?utm_source=github&utm_medium=mental-health-jobs-list) | Springdale, AR |  | Dec 24 |
 | Baptist Health (Arkansas) | [Mental Health Technician I - Recover/Adult Psych](https://carejobs.now/jobs/baptist-health-arkansas/mental-health-technician-i-recover-adult-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Dec 22 |
 | Universal Health Services | [Mental Health Associate- Days](https://carejobs.now/jobs/universal-health-services/mental-health-associate-days?utm_source=github&utm_medium=mental-health-jobs-list) | North Little Rock, AR |  | Dec 11 |
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 5 |
 | Universal Health Services | [Mental Health Associate- Per Diem](https://carejobs.now/jobs/universal-health-services/mental-health-associate-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 2 |
 | Universal Health Services | [Mental Health Associate; Weekend Only, Saturday and Sunday; 7a-7p](https://carejobs.now/jobs/universal-health-services/mental-health-associate-weekend-only-saturday-and-sunday-7a-7p?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 2 |
 | Unity Health | [Mental Health Tech, FT](https://carejobs.now/jobs/unity-health/mental-health-tech-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Searcy, AR |  | Nov 25 |
 | Perimeter Healthcare | [Mental Health Technician - Full time](https://carejobs.now/jobs/perimeter-healthcare/mental-health-technician-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | West Memphis, AR |  | Nov 24 |
 | LifePoint Health | [Behavioral Health Technician - PRN](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Nov 19 |
+| Arkansas Children's | [Behavioral Health Technician](https://carejobs.now/jobs/arkansas-childrens/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR | $15.30-$19.10 per hour | Nov 11 |
 | Saint Bernards Medical Center | [Behavioral Health-Mental Health Assistant- Adult/Psych](https://carejobs.now/jobs/saint-bernards-medical-center/behavioral-health-mental-health-assistant-adult-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Jonesboro, AR |  | Oct 30 |
-| Arkansas Children's | [Behavioral Health Technician](https://carejobs.now/jobs/arkansas-childrens/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR | $15.30-$19.10 per hour | Oct 23 |
 | Baptist Health (Arkansas) | [Mental Health Technician - Recover/Adult Psych](https://carejobs.now/jobs/baptist-health-arkansas/mental-health-technician-recover-adult-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR |  | Sep 30 |
 | Unity Health | [Mental Health Tech, FT, Nights](https://carejobs.now/jobs/unity-health/mental-health-tech-ft-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Searcy, AR |  | Sep 17 |
 | Unity Health | [Mental Health Tech, FT, Days](https://carejobs.now/jobs/unity-health/mental-health-tech-ft-days?utm_source=github&utm_medium=mental-health-jobs-list) | Searcy, AR |  | Sep 17 |
 
 ## Psychologists
 
-**6 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/arkansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ALLY Psychiatry | [Part-Time Psychologist – Psychological Testing](https://carejobs.now/jobs/ally-psychiatry/part-time-psychologist-psychological-testing?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Smith, AR |  | Dec 16 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas |  | Dec 30 |
+| ALLY Psychiatry | [Part-Time Psychologist – Psychological Testing](https://carejobs.now/jobs/ally-psychiatry/part-time-psychologist-psychological-testing?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | University of Arkansas for Medical Sciences | [Psychologist](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, AR |  | Nov 25 |
 | Lyra Health | [Testing Psychologist - Contract (1099) - Bentonville, AR](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-bentonville-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Bentonville, AR |  | Nov 12 |
 | Lyra Health | [Neuropsychologist - Contract (1099) - Bentonville, AR](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-bentonville-ar?utm_source=github&utm_medium=mental-health-jobs-list) | Bentonville, AR |  | Nov 12 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Arkansas |  | Nov 4 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Jonesboro, Bentonville and 3 more, AR |  | Oct 19 |
 

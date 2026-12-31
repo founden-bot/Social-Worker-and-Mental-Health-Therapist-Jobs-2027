@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Center for Social Dynam
 
 # Center for Social Dynamics: social work and mental health jobs (2027)
 
-**17 open social work and mental health jobs at Center for Social Dynamics on this list. Updated Dec 30, 2026.** [Center for Social Dynamics on CareJobs.Now](https://carejobs.now/employers/center-for-social-dynamics?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**14 open social work and mental health jobs at Center for Social Dynamics on this list. Updated Dec 31, 2026.** [Center for Social Dynamics on CareJobs.Now](https://carejobs.now/employers/center-for-social-dynamics?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -24,9 +24,6 @@ description: "Open social work and mental health jobs at Center for Social Dynam
 | [Hybrid In-Person / Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-in-person-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Olympia, WA | $90,000 - $100,000/year | Dec 9 |
 | [Remote BCBA: Family Experience Specialist](https://carejobs.now/jobs/center-for-social-dynamics/remote-bcba-family-experience-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $75,000 - $89,000 per year | Dec 9 |
 | [Remote BCBA: Mountain Time Zone](https://carejobs.now/jobs/center-for-social-dynamics/remote-bcba-mountain-time-zone?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $75,000 - $89,000/year | Dec 8 |
-| [Behavior Specialist / RBT – Northeast Colorado](https://carejobs.now/jobs/center-for-social-dynamics/behavior-specialist-rbt-northeast-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Julesburg, CO | $20-$25 per hour | Nov 5 |
-| [Behavior Specialist / RBT – Southeast Colorado](https://carejobs.now/jobs/center-for-social-dynamics/behavior-specialist-rbt-southeast-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, CO | $20-$25 per hour | Nov 5 |
-| [Behavior Specialist / RBT – Western Colorado](https://carejobs.now/jobs/center-for-social-dynamics/behavior-specialist-rbt-western-colorado?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Junction, CO | $20-$25 per hour | Nov 5 |
 | [Hybrid Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane, WA | $80,000-$105,000/yr | Oct 19 |
 | [Hybrid Remote Licensed Assistant Behavior Analyst (LaBA)](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-remote-licensed-assistant-behavior-analyst-laba?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma and Arlington, WA | $30-$40/hr | Oct 19 |
 | [Hybrid RBT-Nambe, NM](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-rbt-nambe-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Fe, NM | $23-$25 per hour | Oct 13 |

@@ -1,22 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Kalamazoo, MI (2027)"
-description: "12 open social work and mental health jobs in Kalamazoo, Michigan, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in Kalamazoo, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Kalamazoo, MI (2027)
 
-**12 open social work and mental health jobs in Kalamazoo, MI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in Kalamazoo, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Michigan](../states/michigan.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 29 |
-| Lighthouse Autism Center | [ABA Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$21/hr | Dec 29 |
-| Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$22/hr | Dec 29 |
-| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$23/hr | Dec 29 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$29/hr | Dec 30 |
+| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$22/hr | Dec 30 |
+| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$23/hr | Dec 30 |
 | Integrated Services of Kalamazoo | [Care Coordinator, LMSW, LPC](https://carejobs.now/jobs/integrated-services-of-kalamazoo/care-coordinator-lmsw-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | $57740/yr | Dec 28 |
 | LifeStance Health | [Clinical Testing Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Optimal Care Evergreen | [Medical Social Worker - Southwest Michigan Talent Pool](https://carejobs.now/jobs/optimal-care-evergreen/medical-social-worker-southwest-michigan-talent-pool?utm_source=github&utm_medium=mental-health-jobs-list) | $70,000 - $75,000/year | Dec 23 |

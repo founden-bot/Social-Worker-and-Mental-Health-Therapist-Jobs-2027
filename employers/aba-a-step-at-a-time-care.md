@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at ABA A Step at a Time Ca
 
 # ABA A Step at a Time Care: social work and mental health jobs (2027)
 
-**24 open social work and mental health jobs at ABA A Step at a Time Care on this list. Updated Dec 30, 2026.** [ABA A Step at a Time Care on CareJobs.Now](https://carejobs.now/employers/aba-a-step-at-a-time-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**24 open social work and mental health jobs at ABA A Step at a Time Care on this list. Updated Dec 31, 2026.** [ABA A Step at a Time Care on CareJobs.Now](https://carejobs.now/employers/aba-a-step-at-a-time-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -29,11 +29,11 @@ description: "Open social work and mental health jobs at ABA A Step at a Time Ca
 | [Board Certified Behavior Analyst (BCBA) - Hampton](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-hampton?utm_source=github&utm_medium=mental-health-jobs-list) | Hampton, NH | $80000-$115000/yr | Nov 10 |
 | [Board Certified Behavior Analyst (BCBA) - Harrisburg](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-harrisburg?utm_source=github&utm_medium=mental-health-jobs-list) | Harrisburg, SD | $80000-$115000/yr | Nov 10 |
 | [Board Certified Behavior Analyst (BCBA) - Juneau](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-juneau?utm_source=github&utm_medium=mental-health-jobs-list) | Juneau, AK | $80000-$115000/yr | Nov 10 |
+| [Board Certified Behavior Analyst (BCBA) - Las Cruces](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-las-cruces?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM | $80000-$115000/yr | Nov 10 |
 | [Board Certified Behavior Analyst (BCBA) - Milford](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-milford?utm_source=github&utm_medium=mental-health-jobs-list) | Milford, NH | $80000-$115000/yr | Nov 10 |
+| [Board Certified Behavior Analyst (BCBA) - Rio Rancho](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-rio-rancho?utm_source=github&utm_medium=mental-health-jobs-list) | Rio Rancho, NM | $80000-$115000/yr | Nov 10 |
 | [Board Certified Behavior Analyst (BCBA) - Sioux Falls](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-sioux-falls?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $80000-$115000/yr | Nov 10 |
-| [Board Certified Behavior Analyst (BCBA) - Anthony](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-anthony?utm_source=github&utm_medium=mental-health-jobs-list) | Anthony, NM | $80000-$115000/yr | Nov 9 |
 | [Board Certified Behavior Analyst (BCBA) - Bountiful](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-bountiful?utm_source=github&utm_medium=mental-health-jobs-list) | Bountiful, UT | $80000-$115000/yr | Nov 9 |
 | [Board Certified Behavior Analyst (BCBA) - Cedar City](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-cedar-city?utm_source=github&utm_medium=mental-health-jobs-list) | Cedar City, UT | $80000-$115000/yr | Nov 9 |
 | [Board Certified Behavior Analyst (BCBA) - Cottonwood Heights](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-cottonwood-heights?utm_source=github&utm_medium=mental-health-jobs-list) | Cottonwood Heights, UT | $80000-$115000/yr | Nov 9 |
-| [Board Certified Behavior Analyst (BCBA) - Española](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-espanola?utm_source=github&utm_medium=mental-health-jobs-list) | Española, NM | $80000-$115000/yr | Nov 9 |
 | [Board Certified Behavior Analyst (BCBA) - Washington DC Metro](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-washington-dc-metro?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $80000-$135000/yr | Nov 7 |

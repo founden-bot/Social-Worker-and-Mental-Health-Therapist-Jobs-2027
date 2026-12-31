@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in New Orleans, LA (2027)"
-description: "20 open social work and mental health jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
+description: "21 open social work and mental health jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in New Orleans, LA (2027)
 
-**20 open social work and mental health jobs in New Orleans, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [social workers](https://carejobs.now/occupations/social-worker/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**21 open social work and mental health jobs in New Orleans, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [social workers](https://carejobs.now/occupations/social-worker/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All social work and mental health jobs](../README.md)
 
@@ -21,6 +21,7 @@ description: "20 open social work and mental health jobs in New Orleans, Louisia
 | Clarvida | [Licensed Mental Health Professional (PLPC, LPC, PLMFT, LMFT, LMSW, LCSW)](https://carejobs.now/jobs/clarvida/licensed-mental-health-professional-plpc-lpc-plmft-lmft-lmsw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | $54,000-67,273/year | Dec 7 |
 | Universal Health Services | [Licensed Therapist (Inpatient)](https://carejobs.now/jobs/universal-health-services/licensed-therapist-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 1 |
 | Talkiatry | [Remote Therapist - Louisiana](https://carejobs.now/jobs/talkiatry/remote-therapist-louisiana?utm_source=github&utm_medium=mental-health-jobs-list) | $70K - $90K | Nov 18 |
+| LCMC Health | [ThriveKids Outpatient Therapist (LPC/LCSW)](https://carejobs.now/jobs/lcmc-health/thrivekids-outpatient-therapist-lpc-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 11 |
 | Boys Town | [Youth Care Worker - Part Time Sun & Mon](https://carejobs.now/jobs/boys-town/youth-care-worker-part-time-sun-mon?utm_source=github&utm_medium=mental-health-jobs-list) | $18.00/hour | Nov 10 |
 | HCO Behavioral Health | [Licensed Mental Health Assessor - LMHP](https://carejobs.now/jobs/hco-behavioral-health/licensed-mental-health-assessor-lmhp?utm_source=github&utm_medium=mental-health-jobs-list) | $105/hr | Nov 5 |
 | Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |

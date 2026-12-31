@@ -1,33 +1,35 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Kansas (2027)"
-description: "318 open social work and mental health jobs in Kansas, at The University of Kansas Health System, Integrated Behavioral Technologies, Aluma Care KS and others, with the pay each posting states. Updated every day."
+description: "320 open social work and mental health jobs in Kansas, at The University of Kansas Health System, Integrated Behavioral Technologies, AdventHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Kansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wichita](../cities/wichita-ks.md) (19), [Overland Park](../cities/overland-park-ks.md) (14), [Topeka](../cities/topeka-ks.md) (12), [Kansas City](../cities/kansas-city-ks.md) (9), [Leavenworth](../cities/leavenworth-ks.md) (9), [Olathe](../cities/olathe-ks.md) (6), [Hays](../cities/hays-ks.md) (5), [Lenexa](../cities/lenexa-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (21), [Topeka](../cities/topeka-ks.md) (13), [Overland Park](../cities/overland-park-ks.md) (12), [Kansas City](../cities/kansas-city-ks.md) (9), [Leavenworth](../cities/leavenworth-ks.md) (9), [Olathe](../cities/olathe-ks.md) (7), [Lenexa](../cities/lenexa-ks.md) (5)
 
-Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#mental-health-therapists) (64), [Behavior analysts](#behavior-analysts) (23), [Registered behavior technicians](#registered-behavior-technicians) (156), [Behavioral health technicians](#behavioral-health-technicians) (25), [Psychologists](#psychologists) (16)
+Jump to: [Social workers](#social-workers) (36), [Mental health therapists](#mental-health-therapists) (67), [Behavior analysts](#behavior-analysts) (22), [Registered behavior technicians](#registered-behavior-technicians) (155), [Behavioral health technicians](#behavioral-health-technicians) (24), [Psychologists](#psychologists) (16)
 
 ## Social workers
 
-**34 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.67 and $38.09, with $34.67 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**36 open in Kansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.67 and $38.09, with $34.67 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Phoenix Home Care and Hospice | [Home Health Social Worker - LCSW or MSW](https://carejobs.now/jobs/phoenix-home-care-and-hospice/home-health-social-worker-lcsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Hutchinson, KS |  | Dec 24 |
 | The University of Kansas Health System | [Hospice Social Worker - PRN](https://carejobs.now/jobs/the-university-of-kansas-health-system/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 17 |
+| Compassus | [Hospice Social Worker LMSW - PRN](https://carejobs.now/jobs/compassus/hospice-social-worker-lmsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 31 |
+| Interim HealthCare of Wichita | [Licensed Medical Social Worker (LMSW)](https://carejobs.now/jobs/interim-healthcare-of-wichita/licensed-medical-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 30 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield and Haven, KS |  | Dec 30 |
+| Lifespace Communities | [Qualified Social Worker](https://carejobs.now/jobs/lifespace-communities/qualified-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Prairie Village, KS | $56,700-$79,900/yr | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas | $60-$85/hour | Dec 29 |
-| Lifespace Communities | [Qualified Social Worker](https://carejobs.now/jobs/lifespace-communities/qualified-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Prairie Village, KS | $56,700-$79,900/yr | Dec 29 |
 | Compassus | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 28 |
 | AdventHealth | [Emergency Room Care Management Social Worker](https://carejobs.now/jobs/adventhealth/emergency-room-care-management-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Shawnee Mission, KS | $24.24 - $45.09/hour | Dec 24 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield and Haven, KS |  | Dec 23 |
 | Stormont Vail Health | [Acute Care Social Worker - Behavioral Health Adult - FT - Day](https://carejobs.now/jobs/stormont-vail-health/acute-care-social-worker-behavioral-health-adult-ft-day?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka, KS |  | Dec 23 |
 | Ascension | [Social Worker](https://carejobs.now/jobs/ascension/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $46,905-$83,843/yr | Dec 22 |
 | Ascension | [Social Worker Case Management Services](https://carejobs.now/jobs/ascension/social-worker-case-management-services?utm_source=github&utm_medium=mental-health-jobs-list) | Manhattan, KS | $57,329-$88,256/yr | Dec 21 |
@@ -53,10 +55,18 @@ Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**64 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.51 and $56.50, with $47.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**67 open in Kansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $36.79 and $58.38, with $47.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Wyandot Behavioral Health Network | [Therapist – Assertive Community Treatment (ACT)](https://carejobs.now/jobs/wyandot-behavioral-health-network/therapist-assertive-community-treatment-act?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Dec 30 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LSCSW, LCMFT, LCPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lscsw-lcmft-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas |  | Dec 30 |
+| LifeStance Health | [Licensed Clinical Therapist (LCPC) (LSCSW) (LCMFT) Sign-on Bonus $5,000](https://carejobs.now/jobs/lifestance-health/licensed-clinical-therapist-lcpc-lscsw-lcmft-sign-on-bonus-5-000?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Dec 30 |
+| LifeStance Health | [Licensed Clinical Therapist (LCPC) (LSCSW) (LCMFT)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-therapist-lcpc-lscsw-lcmft?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita and Lawrence, KS | $85000-116000 per year | Dec 30 |
+| VitalCore Health Strategies | [Activity Therapist](https://carejobs.now/jobs/vitalcore-health-strategies/activity-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka and Lansing, KS | $23-$30/hr | Dec 30 |
+| Amare Medical Network | [Travel Mental Health - Licensed Professional Clinical Counselor (LPCC)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-professional-clinical-counselor-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS | $58.47-$70.17/hr | Dec 30 |
+| AdventHealth | [Expressive Therapist PRN Days](https://carejobs.now/jobs/adventhealth/expressive-therapist-prn-days?utm_source=github&utm_medium=mental-health-jobs-list) | Shawnee Mission, KS | $24.24 - $45.09/hour | Dec 30 |
+| Brightli | [Therapist - TN Cohen Clinic Licensed](https://carejobs.now/jobs/brightli/therapist-tn-cohen-clinic-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Manhattan, KS |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas | $60-$85/hour | Dec 29 |
 | Crosswinds Counseling & Wellness | [Outpatient Therapist (Coffey C)](https://carejobs.now/jobs/crosswinds-counseling-and-wellness/outpatient-therapist-coffey-c?utm_source=github&utm_medium=mental-health-jobs-list) | New Strawn, KS | $73,959/year | Dec 28 |
@@ -76,31 +86,23 @@ Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#men
 | Signet Health | [Licensed Mental Health Therapist (Outpatient)](https://carejobs.now/jobs/signet-health/licensed-mental-health-therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Satanta, KS |  | Dec 5 |
 | The Guidance Center (Leavenworth, KS) | [Outpatient Clinician I - SUD Specialist](https://carejobs.now/jobs/the-guidance-center-leavenworth-ks/outpatient-clinician-i-sud-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS | $81769.64-$86919.64/yr | Dec 4 |
 | Mainstream Nonprofit Solutions | [Therapist](https://carejobs.now/jobs/mainstream-nonprofit-solutions/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Ottawa, Emporia and 3 more, KS | $56,216-$61,797/yr | Dec 3 |
-| VitalCore Health Strategies | [Activity Therapist](https://carejobs.now/jobs/vitalcore-health-strategies/activity-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, KS | $23-$30/hr | Dec 3 |
 | LifePoint Health | [Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 2 |
-| Pawnee Mental Health | [Clinical Mental Health Therapist](https://carejobs.now/jobs/pawnee-mental-health/clinical-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Junction City, KS |  | Dec 1 |
-| LifeStance Health | [Licensed Clinical Therapist (LSCSW, LCPC, LCMFT) Sign-on Bonus $5,000](https://carejobs.now/jobs/lifestance-health/licensed-clinical-therapist-lscsw-lcpc-lcmft-sign-on-bonus-5-000?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park and Wichita, KS | $85,619-$116,826/yr | Nov 24 |
+| Pawnee Mental Health | [Clinical Mental Health Therapist](https://carejobs.now/jobs/pawnee-mental-health/clinical-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Junction City, KS |  | Dec 2 |
 | AdventHealth | [Outpatient Behavioral Health Counselor](https://carejobs.now/jobs/adventhealth/outpatient-behavioral-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Prairie Village, Overland Park and 2 more, KS | $61,006.40 - $113,464.00/year | Nov 21 |
 | Crosswinds Counseling & Wellness | [Outpatient Therapist (Lyon C)](https://carejobs.now/jobs/crosswinds-counseling-and-wellness/outpatient-therapist-lyon-c?utm_source=github&utm_medium=mental-health-jobs-list) | Emporia, KS | $68,959/year | Nov 20 |
+| The Guidance Center (Leavenworth, KS) | [Licensed Addictions Counselor - SB123](https://carejobs.now/jobs/the-guidance-center-leavenworth-ks/licensed-addictions-counselor-sb123?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS | $72038.2-$77188.2/yr | Nov 20 |
 | Talkiatry | [Remote Therapist - Kansas](https://carejobs.now/jobs/talkiatry/remote-therapist-kansas?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS | $70K - $90K | Nov 18 |
-| The Guidance Center (Leavenworth, KS) | [Licensed Addictions Counselor - SB123](https://carejobs.now/jobs/the-guidance-center-leavenworth-ks/licensed-addictions-counselor-sb123?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS | $72038.2-$77188.2/yr | Nov 16 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - Wichita, KS](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-wichita-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Nov 10 |
 | Signet Health | [Therapists - Full and Part-Time](https://carejobs.now/jobs/signet-health/therapists-full-and-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Wamego, KS |  | Nov 7 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LSCSW, LCMFT, LCPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lscsw-lcmft-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas |  | Nov 4 |
 | The University of Kansas Health System | [Expressive Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/expressive-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 31 |
 | The Guidance Center (Leavenworth, KS) | [Crisis Clinician - Daytime](https://carejobs.now/jobs/the-guidance-center-leavenworth-ks/crisis-clinician-daytime?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS | $86919-$92069/yr | Oct 29 |
 | Wyandot Behavioral Health Network | [Therapist - Young Adult Intervention](https://carejobs.now/jobs/wyandot-behavioral-health-network/therapist-young-adult-intervention?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 28 |
 | Coalition Life | [Part-Time Sidewalk Counselor](https://carejobs.now/jobs/coalition-life/part-time-sidewalk-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Oct 20 |
 | Key Rehabilitation | [Clinical Psychologist, LCPC, or LCSW (PRN)](https://carejobs.now/jobs/key-rehabilitation/clinical-psychologist-lcpc-or-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, Overbrook and 1 more, KS |  | Oct 19 |
-| Key Rehabilitation | [LPC, LCSW, or Clinical Psychologist (PRN)](https://carejobs.now/jobs/key-rehabilitation/lpc-lcsw-or-clinical-psychologist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, KS |  | Oct 19 |
-| The University of Kansas Health System | [Behavioral Health Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Oct 19 |
-| The University of Kansas Health System | [Clinical Therapist - Adult Psychiatry](https://carejobs.now/jobs/the-university-of-kansas-health-system/clinical-therapist-adult-psychiatry?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 19 |
-| Hutchinson Regional Healthcare System | [Outpatient Therapist - Horizons - FT](https://carejobs.now/jobs/hutchinson-regional-healthcare-system/outpatient-therapist-horizons-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Horizons Reno County, KS |  | Oct 19 |
-| Hutchinson Regional Healthcare System | [Substance Use Treatment Counselor - Horizons - FT](https://carejobs.now/jobs/hutchinson-regional-healthcare-system/substance-use-treatment-counselor-horizons-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Horizons Reno County, KS |  | Oct 19 |
 
 ## Behavior analysts
 
-**23 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $66.50 and $82.50, with $70.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open in Kansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $66.50 and $82.50, with $70.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -119,7 +121,6 @@ Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#men
 | All The Way ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/all-the-way-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, KS | $90-$100/hr | Oct 29 |
 | Shining Steps ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/shining-steps-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Oct 29 |
 | Apple ABA | [Board Certified Behavioral Analyst (BCBA) - Remote](https://carejobs.now/jobs/apple-aba/board-certified-behavioral-analyst-bcba-remote?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, KS | $75-$85/hr | Oct 29 |
-| Care Options for Kids | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/care-options-for-kids/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS |  | Oct 27 |
 | Shining Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/shining-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lenexa and Johnson County, KS | $80000-$100000/yr | Oct 21 |
 | Willow ABA Services | [Board Certified Behavior Analyst (BCBA) - Clinic-Based](https://carejobs.now/jobs/willow-aba-services/board-certified-behavior-analyst-bcba-clinic-based?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS | $65000-$90000/yr | Sep 24 |
 | Integrated Behavioral Technologies | [Board-Certified Behavior Analyst (BCBA) - Consultant (Wichita, KS)](https://carejobs.now/jobs/integrated-behavioral-technologies/board-certified-behavior-analyst-bcba-consultant-wichita-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Park City, KS |  | Sep 9 |
@@ -127,24 +128,23 @@ Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**156 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $21.50, with $21.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**155 open in Kansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $21.50, with $21.50 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT) / ABA Therapist](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lenexa, KS | $21-$30/hr | Dec 30 |
 | Supportive Care ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Leawood, Kansas City and 4 more, KS | $18-$28/hr | Dec 30 |
 | Behavioral Health Allies | [RBT - Early Intervention Clinic](https://carejobs.now/jobs/behavioral-health-allies/rbt-early-intervention-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Leawood, KS | $19.00 per hour | Dec 23 |
 | Care Options for Kids | [Registered Behavior Technician](https://carejobs.now/jobs/care-options-for-kids/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS |  | Dec 22 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Dec 17 |
 | Little Stars Therapy Services | [Behavior Technician - Wichita, KS](https://carejobs.now/jobs/little-stars-therapy-services/behavior-technician-wichita-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $16-$20/hr | Dec 17 |
-| Care Options for Kids | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/care-options-for-kids/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS | $25-$33/hr | Dec 11 |
 | Aluma Care KS | [RBT Registered Behavior Technician - Topeka, KS- part-time (evening and weekend) ABA experience required](https://carejobs.now/jobs/aluma-care-ks/rbt-registered-behavior-technician-topeka-ks-part-time-evening-and-weekend-aba-experience?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka, KS | $20-$25/hr | Dec 8 |
 | Heartspring | [Behavior Technician (ABA Therapy), RBT Certification Available](https://carejobs.now/jobs/heartspring/behavior-technician-aba-therapy-rbt-certification-available?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $16.32-$23.49/hr | Dec 5 |
-| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT) / ABA Therapist](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lenexa, KS | $21-$30/hr | Dec 1 |
 | Aluma Care KS | [RBT Registered Behavior Technician - Edwardsville, Kansas (part-time)](https://carejobs.now/jobs/aluma-care-ks/rbt-registered-behavior-technician-edwardsville-kansas-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Edwardsville, KS | $18-$25/hr | Nov 25 |
 | Aluma Care KS | [RBT Registered Behavior Technician -Washington, Kansas](https://carejobs.now/jobs/aluma-care-ks/rbt-registered-behavior-technician-washington-kansas?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, KS | $20-$25/hr | Nov 16 |
 | Avion ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/avion-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Gardner, Lenexa and 5 more, KS | $18-$32/hr | Oct 29 |
-| Apple ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/apple-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, Overland Park and 3 more, KS | $20-$27/hr | Oct 29 |
-| Willow ABA Services | [Registered Behavior Technician (RBT) - Clinic-Based](https://carejobs.now/jobs/willow-aba-services/registered-behavior-technician-rbt-clinic-based?utm_source=github&utm_medium=mental-health-jobs-list) | Lenexa, KS | $17.50-$24/hr | Oct 29 |
+| Apple ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/apple-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, Wichita and 3 more, KS | $20-$27/hr | Oct 29 |
+| Willow ABA Services | [Registered Behavior Technician (RBT) - Clinic-Based](https://carejobs.now/jobs/willow-aba-services/registered-behavior-technician-rbt-clinic-based?utm_source=github&utm_medium=mental-health-jobs-list) | Lenexa, KS | $18.50-$24/hr | Oct 29 |
 | Astro ABA | [Registered Behavior Technician](https://carejobs.now/jobs/astro-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka, Junction City and 1 more, KS | $20-$26/hr | Oct 22 |
 | Astro ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/astro-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, Gardner and 2 more, KS | $20-$26/hr | Oct 4 |
 | Integrated Behavioral Technologies | [Afterschool Behavior Technician / Direct Service Provider; Part-time (Pittsburg, KS)](https://carejobs.now/jobs/integrated-behavioral-technologies/afterschool-behavior-technician-direct-service-provider-part-time-pittsburg-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburg, KS | $15/hour | Jul 31 |
@@ -153,19 +153,17 @@ Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**25 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.00 and $21.00, with $19.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**24 open in Kansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $21.00, with $20.00 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | The University of Kansas Health System | [Behavioral Health Technician- Adult](https://carejobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-technician-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 27 |
-| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 29 |
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 30 |
 | Brightli | [Behavioral Health Technician](https://carejobs.now/jobs/brightli/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, KS |  | Dec 29 |
 | Mainstream Nonprofit Solutions | [Youth Care Worker I -PRN](https://carejobs.now/jobs/mainstream-nonprofit-solutions/youth-care-worker-i-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka, KS | $18/hr | Dec 21 |
 | Mainstream Nonprofit Solutions | [Youth Care Worker I](https://carejobs.now/jobs/mainstream-nonprofit-solutions/youth-care-worker-i?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrence and Topeka, KS | $18/hr | Dec 21 |
-| High Plains Mental Health Center | [Behavioral Health Technician (PRN)](https://carejobs.now/jobs/high-plains-mental-health-center/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Hays, KS | $19 per hour | Dec 15 |
-| High Plains Mental Health Center | [Behavioral Health Technician](https://carejobs.now/jobs/high-plains-mental-health-center/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hays, KS | $19 per hour | Dec 15 |
+| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 17 |
 | Ascension | [Behavioral Health Technician](https://carejobs.now/jobs/ascension/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $17.39-$24.60/hr | Dec 10 |
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 5 |
 | Arista Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/arista-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Paola, KS |  | Nov 5 |
 | Arista Recovery | [Mental Health Technician](https://carejobs.now/jobs/arista-recovery/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Paola, KS | $18-$24/hr | Nov 5 |
 | Summit BHC | [PRN Behavioral Health Associate](https://carejobs.now/jobs/summit-bhc/prn-behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Bel Aire, KS |  | Oct 26 |
@@ -178,21 +176,22 @@ Jump to: [Social workers](#social-workers) (34), [Mental health therapists](#men
 | KVC Health Systems | [Behavioral Health Technician - Full Time Evenings](https://carejobs.now/jobs/kvc-health-systems/behavioral-health-technician-full-time-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Hays, KS | $17-$21/hr | Apr 22 |
 | KVC Health Systems | [Behavioral Health Technician - Full-Time Mornings](https://carejobs.now/jobs/kvc-health-systems/behavioral-health-technician-full-time-mornings?utm_source=github&utm_medium=mental-health-jobs-list) | Hays, KS | $17-$21/hr | Apr 15 |
 | Integrated Behavioral Technologies | [Intensive Acute Behavioral Technician (Sedgwick County, KS)](https://carejobs.now/jobs/integrated-behavioral-technologies/intensive-acute-behavioral-technician-sedgwick-county-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $20 per hour | Mar 27 |
+| AB Staffing Solutions | [Mental Health Worker - Leavenworth, KS](https://carejobs.now/jobs/ab-staffing-solutions/mental-health-worker-leavenworth-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Leavenworth, KS |  | Mar 11 |
 | Florence Crittenton Services | [Youth Counselor 2nd Shift](https://carejobs.now/jobs/florence-crittenton-services/youth-counselor-2nd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka, KS |  | Feb 11, 2019 |
 
 ## Psychologists
 
-**16 open in Kansas. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open in Kansas. Updated Dec 31, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Clinical Testing PNT Psychologist (PhD, PsyD) Sign on $7,500](https://carejobs.now/jobs/lifestance-health/clinical-testing-pnt-psychologist-phd-psyd-sign-on-7-500?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 30 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas |  | Dec 30 |
 | The University of Kansas Health System | [Psychologist - Obesity Medicine](https://carejobs.now/jobs/the-university-of-kansas-health-system/psychologist-obesity-medicine?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Dec 16 |
 | University of Kansas Medical Center | [Clinical Psychologist](https://carejobs.now/jobs/university-of-kansas-medical-center/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Dec 4 |
-| LifeStance Health | [Clinical Testing PNT Psychologist (PhD, PsyD) Sign on $7,500](https://carejobs.now/jobs/lifestance-health/clinical-testing-pnt-psychologist-phd-psyd-sign-on-7-500?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Nov 12 |
 | R3 Continuum | [Independent Contract Clinical Psychologist - KS - 200](https://carejobs.now/jobs/r3-continuum/independent-contract-clinical-psychologist-ks-200?utm_source=github&utm_medium=mental-health-jobs-list) | Dodge City, KS |  | Nov 12 |
 | R3 Continuum | [Independent Contractor Psychologist - KS - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-psychologist-ks-200?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas |  | Nov 12 |
 | Integrated Behavioral Technologies | [Bilingual Psychologist (Master's or Doctoral Level)](https://carejobs.now/jobs/integrated-behavioral-technologies/bilingual-psychologist-master-s-or-doctoral-level?utm_source=github&utm_medium=mental-health-jobs-list) | Basehor, KS |  | Nov 12 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas |  | Nov 4 |
 | The University of Kansas Health System | [Psychologist - Clinical Psychologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/psychologist-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Nov 4 |
 | Warrior Vets Medical Services | [Psychologist - WarriorVets Medical Services, PLLC - Topeka, KS](https://carejobs.now/jobs/warrior-vets-medical-services/psychologist-warriorvets-medical-services-pllc-topeka-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Topeka, KS | up to $150 per hour | Oct 20 |
 | The University of Kansas Health System | [Clinical Health Psychologist - Parkinson's and Movement Disorders Specialty](https://carejobs.now/jobs/the-university-of-kansas-health-system/clinical-health-psychologist-parkinson-s-and-movement-disorders-specialty?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 19 |

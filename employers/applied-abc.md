@@ -5,18 +5,21 @@ description: "Open social work and mental health jobs at Applied ABC, with the p
 
 # Applied ABC: social work and mental health jobs (2027)
 
-**63 open social work and mental health jobs at Applied ABC on this list. Updated Dec 30, 2026.** [Applied ABC on CareJobs.Now](https://carejobs.now/employers/applied-abc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**64 open social work and mental health jobs at Applied ABC on this list. Updated Dec 31, 2026.** [Applied ABC on CareJobs.Now](https://carejobs.now/employers/applied-abc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Glendale and 1 more, AZ |  | Dec 30 |
+| [Board Certified Behavior Analyst - Bronx, New York Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bronx-new-york-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Bronx, NY | $95000-$100000/yr | Dec 30 |
+| [Board Certified Behavior Analyst - Brooklyn, New York Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-brooklyn-new-york-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn, NY | $95000-$110000/yr | Dec 30 |
+| [Board Certified Behavior Analyst - Pikesville, Maryland Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-pikesville-maryland-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Pikesville, MD | $105000-$110000/yr | Dec 30 |
 | [Behavior Technician - Ashburn, VA](https://carejobs.now/jobs/applied-abc/behavior-technician-ashburn-va?utm_source=github&utm_medium=mental-health-jobs-list) | Ashburn, VA | $20-$28/hr | Dec 29 |
 | [Board Certified Assistant Behavior Analyst - Tucson, AZ](https://carejobs.now/jobs/applied-abc/board-certified-assistant-behavior-analyst-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $55-$65/hr | Dec 29 |
-| [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Glendale and 1 more, AZ |  | Dec 29 |
-| [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Stone Mountain, GA |  | Dec 29 |
+| [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Stone Mountain, GA | $80-$95/hr | Dec 29 |
 | [Board Certified Behavior Analyst - Connecticut Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-connecticut-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $75-$85/hr | Dec 29 |
 | [Board Certified Behavior Analyst - Delaware Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-delaware-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE | $85-$95/hr | Dec 29 |
 | [Board Certified Behavior Analyst - District of Columbia Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-district-of-columbia-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $85-$95/hr | Dec 29 |
@@ -27,7 +30,7 @@ description: "Open social work and mental health jobs at Applied ABC, with the p
 | [Board Certified Behavior Analyst - New Hampshire School Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-hampshire-school-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $80-$90/hr | Dec 29 |
 | [Board Certified Behavior Analyst - Pearl City, Hawaii School Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-pearl-city-hawaii-school-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Pearl City, HI | $70-$80/hr | Dec 29 |
 | [Board Certified Behavior Analyst - Rhode Island Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-rhode-island-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI | $80-$90/hr | Dec 29 |
-| [Board Certified Behavior Analyst - San Diego, CA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-san-diego-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Diego, CA | $75-$85/hr | Dec 29 |
+| [Board Certified Behavior Analyst - San Diego, CA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-san-diego-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Diego, CA | $85-$95/hr | Dec 29 |
 | [Board Certified Behavior Analyst - San Jose, CA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-san-jose-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Jose, CA | $85-$95/hr | Dec 29 |
 | [Board Certified Behavior Analyst - Springfield, VA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-springfield-va?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, VA | $75-$85/hr | Dec 29 |
 | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/applied-abc/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Raleigh, NC | $55-$65/hr | Dec 29 |
@@ -63,7 +66,6 @@ description: "Open social work and mental health jobs at Applied ABC, with the p
 | [Board Certified Behavior Analyst - New Jersey Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-jersey-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Jersey City, NJ | $100000-$110000/yr | Dec 1 |
 | [Board Certified Behavior Analyst - New Jersey Home Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-jersey-home-based?utm_source=github&utm_medium=mental-health-jobs-list) | Union City, NJ | $80-$95/hr | Dec 1 |
 | [Board Certified Behavior Analyst - New Mexico Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-mexico-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Rio Rancho, NM | $50-$70/hr | Dec 1 |
-| [Board Certified Behavior Analyst - Silver Spring Maryland Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-silver-spring-maryland-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Silver Spring, MD | $100000-$120000/yr | Dec 1 |
 | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Russellville, KY | $20-$30/hr | Nov 30 |
 | [Registered Behavior Technician](https://carejobs.now/jobs/applied-abc/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, Mililani and 4 more, HI | $22-$38/hr | Nov 25 |
 | [School Based Psychologist](https://carejobs.now/jobs/applied-abc/school-based-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Bastrop, TX |  | Nov 25 |
@@ -72,7 +74,6 @@ description: "Open social work and mental health jobs at Applied ABC, with the p
 | [Registered Behavior Technician - Florence, KY](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-florence-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, KY | $20-$27/hr | Nov 11 |
 | [Registered Behavior Technician - Goshen, KY](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-goshen-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Goshen, KY |  | Nov 11 |
 | [Registered Behavior Technician - Mason, OH](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-mason-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Mason, OH | $23-$27/hr | Nov 5 |
-| [Behavior Technician - New Mexico](https://carejobs.now/jobs/applied-abc/behavior-technician-new-mexico?utm_source=github&utm_medium=mental-health-jobs-list) | Rio Rancho, NM |  | Oct 29 |
 | [Board Certified Behavior Analyst - Des Moines IA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-des-moines-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Des Moines, IA | $55-$65/hr | Oct 29 |
 | [Lead Registered Behavioral Technician](https://carejobs.now/jobs/applied-abc/lead-registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $55000-$60000/yr | Oct 29 |
-| [RBT](https://carejobs.now/jobs/applied-abc/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mililani, HI | $20-$30/hr | Oct 29 |
+| [RBT](https://carejobs.now/jobs/applied-abc/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mililani, HI | $27-$35/hr | Oct 29 |

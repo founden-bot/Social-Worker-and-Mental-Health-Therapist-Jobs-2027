@@ -1,19 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Minneapolis, MN (2027)"
-description: "17 open social work and mental health jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
+description: "19 open social work and mental health jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Minneapolis, MN (2027)
 
-**17 open social work and mental health jobs in Minneapolis, MN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Minnesota: [social workers](https://carejobs.now/occupations/social-worker/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open social work and mental health jobs in Minneapolis, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Minnesota: [social workers](https://carejobs.now/occupations/social-worker/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Minnesota](../states/minnesota.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Hennepin Healthcare | [Social Worker II - Inpatient & ED](https://carejobs.now/jobs/hennepin-healthcare/social-worker-ii-inpatient-ed?utm_source=github&utm_medium=mental-health-jobs-list) | $37.61-$48.87/hr | Nov 5 |
+| M Physicians | [Child Psychologist: Birth to Three Program at MIBD](https://carejobs.now/jobs/m-physicians/child-psychologist-birth-to-three-program-at-mibd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| The Villas at Bryn Mawr | [Mental Health Technician](https://carejobs.now/jobs/the-villas-at-bryn-mawr/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20.59-$23.46/hr | Dec 30 |
 | Children's Minnesota | [Behavioral Health Clinician](https://carejobs.now/jobs/childrens-minnesota/behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | $75800-$100000/yr | Dec 29 |
 | The Lorenz Clinic | [Licensed Psychologist](https://carejobs.now/jobs/the-lorenz-clinic/licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $116000-$160000/yr | Dec 28 |
 | Catholic Charities of St. Paul and Minneapolis | [Social Worker I](https://carejobs.now/jobs/catholic-charities-of-st-paul-and-minneapolis/social-worker-i?utm_source=github&utm_medium=mental-health-jobs-list) | $56000-$63000/yr | Dec 22 |

@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Supportive Care, with t
 
 # Supportive Care: social work and mental health jobs (2027)
 
-**19 open social work and mental health jobs at Supportive Care on this list. Updated Dec 30, 2026.** [Supportive Care on CareJobs.Now](https://carejobs.now/employers/supportive-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**17 open social work and mental health jobs at Supportive Care on this list. Updated Dec 31, 2026.** [Supportive Care on CareJobs.Now](https://carejobs.now/employers/supportive-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -18,8 +18,6 @@ description: "Open social work and mental health jobs at Supportive Care, with t
 | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Harrison, AR |  | Oct 29 |
 | [Licensed Clinicall Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinicall-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Merrimack, NH |  | Oct 29 |
 | [Psychologist & LCSW, LMHC, LMFT, or LPC (Giddings, TX)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-giddings-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Giddings, TX | $400-$800/day | Dec 28 |
-| [Psychologist & LCSW, LMHC, LMFT, or LPC (Bolivar, TN)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-bolivar-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Bolivar, TN | $400-$800/day | Nov 25 |
-| [Psychologist & LCSW, LMHC, LMFT, or LPC (Tiptonville, TN)](https://carejobs.now/jobs/supportive-care/psychologist-lcsw-lmhc-lmft-or-lpc-tiptonville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Tiptonville, TN | $400-$800/day | Nov 25 |
 | [Licensed Mental Health Counselor](https://carejobs.now/jobs/supportive-care/licensed-mental-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Little Compton, RI |  | Oct 29 |
 | [Licensed Professional Counselor](https://carejobs.now/jobs/supportive-care/licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Providence, RI |  | Oct 29 |
 | [Licensed Psychologist](https://carejobs.now/jobs/supportive-care/licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | East Haven and New Britain, CT |  | Oct 29 |

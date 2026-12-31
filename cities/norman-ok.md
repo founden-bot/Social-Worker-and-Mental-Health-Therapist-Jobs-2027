@@ -1,18 +1,19 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Norman, OK (2027)"
-description: "8 open social work and mental health jobs in Norman, Oklahoma, with the pay each posting states. Updated every day."
+description: "9 open social work and mental health jobs in Norman, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Norman, OK (2027)
 
-**8 open social work and mental health jobs in Norman, OK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open social work and mental health jobs in Norman, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Oklahoma Department of Mental Health and Substance Abuse Services | [Mental Health Technician - Griffin Memorial Hospital](https://carejobs.now/jobs/oklahoma-department-of-mental-health-and-substance-abuse/mental-health-technician-griffin-memorial-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | $29328-$31799/yr | Dec 30 |
 | Oklahoma Department of Mental Health and Substance Abuse Services | [Mental Health Technician](https://carejobs.now/jobs/oklahoma-department-of-mental-health-and-substance-abuse/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $29,328.20+/year | Dec 23 |
 | State of OK JD McCarty Center | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/state-of-ok-jd-mccarty-center/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | $70000/yr | Dec 23 |
 | State of OK JD McCarty Center | [BCaBA (Board Certified Assistant Behavior Analyst)](https://carejobs.now/jobs/state-of-ok-jd-mccarty-center/bcaba-board-certified-assistant-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |

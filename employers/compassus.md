@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Compassus, with the pay
 
 # Compassus: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at Compassus on this list. Updated Dec 30, 2026.** [Compassus on CareJobs.Now](https://carejobs.now/employers/compassus?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Compassus on this list. Updated Dec 31, 2026.** [Compassus on CareJobs.Now](https://carejobs.now/employers/compassus?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Hospice Social Worker LMSW - PRN](https://carejobs.now/jobs/compassus/hospice-social-worker-lmsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 31 |
 | [Hospice Social Work Full-time](https://carejobs.now/jobs/compassus/hospice-social-work-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Gaylord, MI |  | Dec 29 |
 | [Home Health Licensed Social Worker, MSW - prn](https://carejobs.now/jobs/compassus/home-health-licensed-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Butte, MT |  | Dec 28 |
 | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 28 |

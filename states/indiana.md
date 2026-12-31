@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Indiana (2027)"
-description: "377 open social work and mental health jobs in Indiana, at Deaconess Health System, Damar Services, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "381 open social work and mental health jobs in Indiana, at Deaconess Health System, Damar Services, Universal Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Indiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (45), [Fort Wayne](../cities/fort-wayne-in.md) (14), [South Bend](../cities/south-bend-in.md) (14), [Evansville](../cities/evansville-in.md) (8), [Terre Haute](../cities/terre-haute-in.md) (8), [Valparaiso](../cities/valparaiso-in.md) (7), [Carmel](../cities/carmel-in.md) (6), [Jeffersonville](../cities/jeffersonville-in.md) (6), [Crown Point](../cities/crown-point-in.md) (5), [Elkhart](../cities/elkhart-in.md) (5), [Greenfield](../cities/greenfield-in.md) (5), [Jasper](../cities/jasper-in.md) (5), [Kokomo](../cities/kokomo-in.md) (5), [Lawrence](../cities/lawrence-in.md) (5), [Mishawaka](../cities/mishawaka-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (44), [Fort Wayne](../cities/fort-wayne-in.md) (14), [South Bend](../cities/south-bend-in.md) (14), [Evansville](../cities/evansville-in.md) (9), [Terre Haute](../cities/terre-haute-in.md) (8), [Jeffersonville](../cities/jeffersonville-in.md) (7), [Carmel](../cities/carmel-in.md) (6), [Crown Point](../cities/crown-point-in.md) (5), [Elkhart](../cities/elkhart-in.md) (5), [Greenfield](../cities/greenfield-in.md) (5), [Kokomo](../cities/kokomo-in.md) (5), [Lawrence](../cities/lawrence-in.md) (5), [Mishawaka](../cities/mishawaka-in.md) (5), [Richmond](../cities/richmond-in.md) (5), [Valparaiso](../cities/valparaiso-in.md) (5)
 
-Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#mental-health-therapists) (123), [Behavior analysts](#behavior-analysts) (54), [Registered behavior technicians](#registered-behavior-technicians) (79), [Behavioral health technicians](#behavioral-health-technicians) (31), [Psychologists](#psychologists) (29)
+Jump to: [Social workers](#social-workers) (62), [Mental health therapists](#mental-health-therapists) (124), [Behavior analysts](#behavior-analysts) (54), [Registered behavior technicians](#registered-behavior-technicians) (80), [Behavioral health technicians](#behavioral-health-technicians) (31), [Psychologists](#psychologists) (30)
 
 ## Social workers
 
-**61 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.50 and $33.67, with $33.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**62 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.50 and $33.67, with $33.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,11 +28,11 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | UnitedHealth Group | [Licensed Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Terre Haute, IN |  | Nov 11 |
 | Deaconess Health System | [Outpatient Licensed Social Worker (LSW) - Southwest Indiana](https://carejobs.now/jobs/deaconess-health-system/outpatient-licensed-social-worker-lsw-southwest-indiana?utm_source=github&utm_medium=mental-health-jobs-list) | Jasper, IN |  | Nov 10 |
 | UnitedHealth Group | [Social Work Hospice, Part-Time](https://carejobs.now/jobs/unitedhealth-group/social-work-hospice-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, IN | $63,080 - $94,620/year | Nov 10 |
-| Deaconess Health System | [Licensed Clinical Social Worker (LCSW) - Deaconess Clinic Behavioral Health Outpatient F-T 80 hrs./pay](https://carejobs.now/jobs/deaconess-health-system/licensed-clinical-social-worker-lcsw-deaconess-clinic-behavioral-health-outpatient-f-t-80?utm_source=github&utm_medium=mental-health-jobs-list) | Jasper, IN |  | Nov 7 |
 | Hickory House Recovery | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/hickory-house-recovery/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, IN |  | Oct 29 |
 | CommonSpirit Health | [Medical Social Worker-PRN](https://carejobs.now/jobs/commonspirit-health/medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Evansville, IN | $26.7-$39.71/hr | Aug 25 |
+| Heart to Heart Hospice | [Social Worker](https://carejobs.now/jobs/heart-to-heart-hospice/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Terre Haute and Evansville, IN |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana | $60-$85/hour | Dec 29 |
-| IU Health | [Social Worker-MSW LSW](https://carejobs.now/jobs/iu-health/social-worker-msw-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis and Fort Wayne, IN |  | Dec 28 |
+| IU Health | [Social Worker-MSW LSW](https://carejobs.now/jobs/iu-health/social-worker-msw-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 28 |
 | Parkview Health | [Social Worker Rehab](https://carejobs.now/jobs/parkview-health/social-worker-rehab?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN |  | Dec 28 |
 | Optimal Care Evergreen | [Medical Social Worker - Central Indiana Talent Pool](https://carejobs.now/jobs/optimal-care-evergreen/medical-social-worker-central-indiana-talent-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Carmel, IN | $70,000 - $75,000/year | Dec 23 |
 | Luminary Hospice | [PRN Medical Social Worker (MSW)](https://carejobs.now/jobs/luminary-hospice/prn-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Warsaw and South Bend, IN |  | Dec 18 |
@@ -49,13 +49,13 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | IU Health | [Social Worker-MSW LCSW](https://carejobs.now/jobs/iu-health/social-worker-msw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 10 |
 | IU Health | [Social Worker-MSW LSW-Nights](https://carejobs.now/jobs/iu-health/social-worker-msw-lsw-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 9 |
 | Universal Health Services | [Inpatient Social Worker](https://carejobs.now/jobs/universal-health-services/inpatient-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Jeffersonville, IN |  | Dec 8 |
-| Heart to Heart Hospice | [Social Worker](https://carejobs.now/jobs/heart-to-heart-hospice/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Terre Haute and Evansville, IN |  | Dec 8 |
 | Deaconess Health System | [Social Worker II; (DC at Work Boonville)](https://carejobs.now/jobs/deaconess-health-system/social-worker-ii-dc-at-work-boonville?utm_source=github&utm_medium=mental-health-jobs-list) | Boonville, IN |  | Dec 7 |
 | Deaconess Health System | [Social Worker II](https://carejobs.now/jobs/deaconess-health-system/social-worker-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Jasper, IN |  | Dec 4 |
 | Gentiva | [Social Worker: LBSW, LMSW, LCSW](https://carejobs.now/jobs/gentiva/social-worker-lbsw-lmsw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Mishawaka, IN |  | Dec 3 |
 | Universal Health Services | [Assessment Coord (MA/MSW)](https://carejobs.now/jobs/universal-health-services/assessment-coord-ma-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Kouts, IN |  | Dec 2 |
 | Marion Health | [Social Worker - MSW](https://carejobs.now/jobs/marion-health/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Marion, IN |  | Nov 30 |
 | Gentiva | [Social Worker LMSW, LCSW, LBSW](https://carejobs.now/jobs/gentiva/social-worker-lmsw-lcsw-lbsw?utm_source=github&utm_medium=mental-health-jobs-list) | Kokomo, IN |  | Nov 20 |
+| GLC Group (GLC On-The-Go) | [Psychiatry Social Worker - Psychiatric - Henryville, IN](https://carejobs.now/jobs/glc-on-the-go/psychiatry-social-worker-psychiatric-henryville-in?utm_source=github&utm_medium=mental-health-jobs-list) | Henryville, IN |  | Nov 19 |
 | Norton Healthcare | [Social Worker WOW, Clinical Resource Management, 8a-8:30p Weekends](https://carejobs.now/jobs/norton-healthcare/social-worker-wow-clinical-resource-management-8a-8-30p-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Jeffersonville, IN |  | Nov 17 |
 | Stillwater Hospice (Fort Wayne, IN) | [Social Worker, As Needed (PRN), Evening & Weekend Hours](https://carejobs.now/jobs/stillwater-hospice-fort-wayne-in/social-worker-as-needed-prn-evening-weekend-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN | $22.08-$34.68/hr | Nov 13 |
 | Sevita | [Case Management Social Worker](https://carejobs.now/jobs/sevita/case-management-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Merrillville, IN |  | Nov 13 |
@@ -64,11 +64,16 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**123 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $57.25, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**124 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.00 and $57.25, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Deaconess Health System | [PRN Clinical Therapist Outpatient (Brentwood)](https://carejobs.now/jobs/deaconess-health-system/prn-clinical-therapist-outpatient-brentwood?utm_source=github&utm_medium=mental-health-jobs-list) | Newburgh, IN |  | Sep 23 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana |  | Dec 30 |
+| Spero Health | [Counselor](https://carejobs.now/jobs/spero-health/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, Bloomington and 1 more, IN |  | Dec 30 |
+| Recovery Centers of America | [Outpatient Therapist](https://carejobs.now/jobs/recovery-centers-of-america/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| LifeStance Health | [Licensed Therapist (LCSW, LMHC, LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-therapist-lcsw-lmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Evansville, Brownsburg and 5 more, IN |  | Dec 30 |
+| Family Ark | [Clinical Therapist, Family Preservation](https://carejobs.now/jobs/family-ark/clinical-therapist-family-preservation?utm_source=github&utm_medium=mental-health-jobs-list) | Jeffersonville, IN |  | Dec 30 |
 | IU Health | [Counselor-Behavioral Health MS-PRN](https://carejobs.now/jobs/iu-health/counselor-behavioral-health-ms-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 29 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana | $60-$85/hour | Dec 29 |
@@ -77,7 +82,6 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | Avenues Recovery | [Substance Abuse Counselor - Residential Treatment](https://carejobs.now/jobs/avenues-recovery/substance-abuse-counselor-residential-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN |  | Dec 25 |
 | Beacon Health System | [Patient Fin Counselor (BHS)](https://carejobs.now/jobs/beacon-health-system/patient-fin-counselor-bhs?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN |  | Dec 23 |
 | Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 23 |
-| Spero Health | [Counselor](https://carejobs.now/jobs/spero-health/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, Bloomington and 1 more, IN |  | Dec 22 |
 | Recovery Centers of America | [Therapist](https://carejobs.now/jobs/recovery-centers-of-america/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 21 |
 | Spero Health | [Counselor (Social Worker)](https://carejobs.now/jobs/spero-health/counselor-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Elkhart and Kokomo, IN |  | Dec 21 |
 | Stillwater Hospice (Fort Wayne, IN) | [Chaplain / Spiritual Care Counselor, Part Time, 2 days per Week](https://carejobs.now/jobs/stillwater-hospice-fort-wayne-in/chaplain-spiritual-care-counselor-part-time-2-days-per-week?utm_source=github&utm_medium=mental-health-jobs-list) | Auburn, Churubusco and 2 more, IN | $25-$30/hr | Dec 18 |
@@ -101,29 +105,23 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | LifeStance Health | [Licensed Therapist (LCSW, LMHC, LMFT) $5k+ Signing Bonus](https://carejobs.now/jobs/lifestance-health/licensed-therapist-lcsw-lmhc-lmft-5k-signing-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN | $84000-107001 per year | Dec 2 |
 | Parkview Health | [Lead Therapist](https://carejobs.now/jobs/parkview-health/lead-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Wabash, IN |  | Dec 1 |
 | LifeStance Health | [Part-Time Licensed Therapist (LCSW, LMHC, LMFT)](https://carejobs.now/jobs/lifestance-health/part-time-licensed-therapist-lcsw-lmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Mishawaka, IN |  | Dec 1 |
-| LifeStance Health | [Licensed Therapist (LCSW, LMHC, LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-therapist-lcsw-lmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Brownsburg, Zionsville and 4 more, IN |  | Dec 1 |
 | Action Behavior Centers | [Child Autism Therapist (Bachelor's Degree Required) - Merrillville, IN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-bachelor-s-degree-required-merrillville-in?utm_source=github&utm_medium=mental-health-jobs-list) | Merrillville, IN |  | Dec 1 |
 | Action Behavior Centers | [Child Autism Therapist (Bachelor's Degree Required) - Saint John, IN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-bachelor-s-degree-required-saint-john-in?utm_source=github&utm_medium=mental-health-jobs-list) | St. John, IN |  | Dec 1 |
 | Johnson Memorial Hospital | [Behavioral Health Therapist I- Full Time](https://carejobs.now/jobs/johnson-memorial-hospital/behavioral-health-therapist-i-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, IN |  | Nov 30 |
-| Lyra Health | [Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LMHC - Indiana)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-full-time-telehealth-unrestricted-license-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana | $70000-78000 per year | Nov 24 |
-| HealthNet | [Therapist (LCSW, LMFT, LMHC or LCAC) - Child & Adolescent](https://carejobs.now/jobs/healthnet/therapist-lcsw-lmft-lmhc-or-lcac-child-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Nov 23 |
-| IU Health | [Behavioral Health Therapist-Team Lead](https://carejobs.now/jobs/iu-health/behavioral-health-therapist-team-lead?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Nov 13 |
 
 ## Behavior analysts
 
-**54 open in Indiana. Updated Dec 30, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**54 open in Indiana. Updated Dec 31, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Lighthouse Autism Center | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/lighthouse-autism-center/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, Richmond and 1 more, IN | $72,000-$105,000/yr | Dec 28 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Carmel, IN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-carmel-in?utm_source=github&utm_medium=mental-health-jobs-list) | Carmel, IN | $85000-$110000/yr | Dec 22 |
 | Lighthouse Autism Center | [Remote Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/lighthouse-autism-center/remote-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Hobart, IN | $80000-$85000/yr | Dec 21 |
-| Sycamore Rehabilitation | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/sycamore-rehabilitation/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, IN |  | Dec 21 |
 | Circle City ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/circle-city-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | New Albany, IN |  | Dec 19 |
 | Lighthouse Autism Center | [Hybrid Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/lighthouse-autism-center/hybrid-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield and Indianapolis, IN | $72,000-$105,000/yr | Dec 15 |
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, Indianapolis and 4 more, IN |  | Dec 12 |
 | Golden Steps ABA | [Clinic Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/clinic-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 9 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $85,000-$120,000/yr | Dec 8 |
 | Proud Moments ABA | [Hybrid BCBA - Part Time](https://carejobs.now/jobs/proud-moments-aba/hybrid-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana |  | Dec 4 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Kokomo, IN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-kokomo-in?utm_source=github&utm_medium=mental-health-jobs-list) | Kokomo, IN | $77000-$119000/yr | Dec 3 |
 | Majestic Care ABA | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/majestic-care-aba/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | La Porte and Crown Point, IN | $85,000-$130,000/yr | Dec 3 |
@@ -131,10 +129,12 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | Adapt for Life: Center for ABA Therapy and Autism | [Board Certified Behavior Analyst (BCBA) – Hourly / Flexible Scheduling](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/board-certified-behavior-analyst-bcba-hourly-flexible-scheduling?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Nov 24 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Munster, IN](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-munster-in?utm_source=github&utm_medium=mental-health-jobs-list) | Munster, IN | $77,000-$119,000/yr | Nov 23 |
 | Damar Services | [BCBA](https://carejobs.now/jobs/damar-services/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis and East Chicago, IN |  | Nov 21 |
+| All Med Search | [Board Certified Behavior Analyst (BCBA) - Indianapolis, IN](https://carejobs.now/jobs/all-med-search/board-certified-behavior-analyst-bcba-indianapolis-in?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $75000-$85000/yr | Nov 12 |
 | Adapt for Life: Center for ABA Therapy and Autism | [BCBA Board Certified Behavior Analyst](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Jeffersonville, Evansville and 1 more, IN | $70000-$89000/yr | Nov 11 |
 | Adapt for Life: Center for ABA Therapy and Autism | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN | $65,000-$99,000/yr | Nov 11 |
 | Integrity Learning Center | [Board Certified Behavior Analyst (BCBA) - Danville, IN](https://carejobs.now/jobs/integrity-learning-center/board-certified-behavior-analyst-bcba-danville-in?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, IN | $70000-$80000/yr | Nov 3 |
-| Magical Moments ABA - GA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/magical-moments-aba-ga/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Gary, Kokomo and 5 more, IN | $85,000-$110,000/yr | Oct 29 |
+| Magical Moments ABA - GA | [BCBA](https://carejobs.now/jobs/magical-moments-aba-ga/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Avon, IN | $85000-$95000/yr | Oct 29 |
+| Magical Moments ABA - GA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/magical-moments-aba-ga/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Gary, Kokomo and 4 more, IN | $85,000-$110,000/yr | Oct 29 |
 | Links ABA Therapy (Charlotte, NC) | [Board Certified Behavior Analyst (BCBA)- Hybrid Position](https://carejobs.now/jobs/links-aba-therapy-charlotte-nc/board-certified-behavior-analyst-bcba-hybrid-position?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Oct 29 |
 | Logan Community Resources | [Board Certified Behavior Analyst - Indiana](https://carejobs.now/jobs/logan-community-resources/board-certified-behavior-analyst-indiana?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN | $64000-$70000/yr | Oct 28 |
 | School-Based Behavior Consultation | [Board Certified Assistant Behavior Analyst (BCaBA)](https://carejobs.now/jobs/school-based-behavior-consultation/board-certified-assistant-behavior-analyst-bcaba?utm_source=github&utm_medium=mental-health-jobs-list) | Gas City, IN | $29.4-$37.4/hr | Oct 20 |
@@ -152,27 +152,27 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**79 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.40 and $23.31, with $20.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**80 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.40 and $23.22, with $20.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Associates in Pediatric Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/associates-in-pediatric-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Terre Haute, IN |  | Dec 30 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 30 |
+| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 30 |
+| Centria Autism | [Center-Based Behavior Technician](https://carejobs.now/jobs/centria-autism/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 30 |
+| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 30 |
+| Centria Autism | [Spanish Speaking Center-Based Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrence, IN | $16-$25/hr | Dec 30 |
+| Lighthouse Autism Center | [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | La Porte, Hobart and 15 more, IN |  | Dec 30 |
+| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | La Porte, Hobart and 14 more, IN | $18-$23/hr | Dec 30 |
+| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portage, Valparaiso and 14 more, IN | $18-$22/hr | Dec 30 |
 | Supportive Care ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Memphis, Georgetown and 8 more, IN | $18-$28/hr | Dec 30 |
 | Unlocking the Spectrum | [Registered Behavior Technician / In-Home / Part-Time Afternoon](https://carejobs.now/jobs/unlocking-the-spectrum/registered-behavior-technician-in-home-part-time-afternoon?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 29 |
-| Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portage, Valparaiso and 14 more, IN | $18-$23/hr | Dec 29 |
-| Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portage, Valparaiso and 12 more, IN | $18-$22/hr | Dec 29 |
-| Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portage, Valparaiso and 14 more, IN | $18-$22/hr | Dec 29 |
-| Total Care ABA - Indiana | [Registered Behavior Technician](https://carejobs.now/jobs/total-care-aba-indiana/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Corydon, Logansport and 18 more, IN | $18-$27/hr | Dec 29 |
+| Total Care ABA - Indiana | [Registered Behavior Technician](https://carejobs.now/jobs/total-care-aba-indiana/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Corydon, Columbus and 14 more, IN | $18-$27/hr | Dec 29 |
 | Heartlinks ABA IN | [Register Behavior Technician (RBT) AFTERNOON Position at Fishers](https://carejobs.now/jobs/heartlinks-aba-in/register-behavior-technician-rbt-afternoon-position-at-fishers?utm_source=github&utm_medium=mental-health-jobs-list) | Fishers, IN | $22-$30/hr | Dec 28 |
 | Heartlinks ABA IN | [Register Behavior Technician (RBT) EVENING Position at Monrovia](https://carejobs.now/jobs/heartlinks-aba-in/register-behavior-technician-rbt-evening-position-at-monrovia?utm_source=github&utm_medium=mental-health-jobs-list) | Monrovia, IN | $22-$30/hr | Dec 28 |
 | Heartlinks ABA IN | [Register Behavior Technician (RBT) DAYTIME Position at Shelbyville](https://carejobs.now/jobs/heartlinks-aba-in/register-behavior-technician-rbt-daytime-position-at-shelbyville?utm_source=github&utm_medium=mental-health-jobs-list) | Shelbyville, IN | $22-$30/hr | Dec 24 |
-| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 23 |
-| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 23 |
-| Centria Autism | [Center-Based Behavior Technician](https://carejobs.now/jobs/centria-autism/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 23 |
-| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Speedway, Lawrence and 2 more, IN | $16-$26/hr | Dec 23 |
-| Centria Autism | [Spanish Speaking Center-Based Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrence, IN | $16-$25/hr | Dec 23 |
-| Above and Beyond Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Bluffton, South Bend and 8 more, IN | $18-$30/hr | Dec 18 |
+| Above and Beyond Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, Merrillville and 4 more, IN | $20-$30/hr | Dec 16 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Elkhart, Anderson and 6 more, IN |  | Dec 15 |
-| Associates in Pediatric Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/associates-in-pediatric-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Terre Haute, IN |  | Dec 12 |
 | Golden Steps ABA | [Clinic Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/clinic-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Elkhart, Fort Wayne and 1 more, IN |  | Dec 12 |
 | AW Holdings | [Behavior Technician (ESN)](https://carejobs.now/jobs/aw-holdings/behavior-technician-esn?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN | $17-$18/hr | Dec 10 |
 | Benchmark Human Services-IN | [Behavior Technician (ESN)](https://carejobs.now/jobs/benchmark-human-services-in/behavior-technician-esn?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN | $17-$18/hr | Dec 10 |
@@ -186,7 +186,7 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | Alphabet Soup ABA Pediatric Behavioral Services | [Registered Behavior Technician (RBT)-Marion](https://carejobs.now/jobs/alphabet-soup-aba-pediatric-behavioral-services/registered-behavior-technician-rbt-marion?utm_source=github&utm_medium=mental-health-jobs-list) | Marion, IN |  | Nov 17 |
 | Total Care ABA - Indiana | [Bilingual Registered Behavior Technician (RBT)](https://carejobs.now/jobs/total-care-aba-indiana/bilingual-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $20-$27/hr | Nov 17 |
 | School-Based Behavior Consultation | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/school-based-behavior-consultation/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Kokomo, New Palestine and 2 more, IN | $18-$24/hr | Nov 12 |
-| Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwood, Muncie and 5 more, IN | $16-$25/hr | Nov 11 |
+| Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, Greenwood and 5 more, IN | $16-$25/hr | Nov 11 |
 | Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician- Part Time](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $20-$25/hr | Nov 11 |
 | Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician - Weekly Pay](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician-weekly-pay?utm_source=github&utm_medium=mental-health-jobs-list) | Evansville and Fishers, IN | $16-$25/hr | Nov 11 |
 | Majestic Care ABA | [Afternoon RBT (Registered Behavior Technician) / 3:00 PM - 6:30 PM](https://carejobs.now/jobs/majestic-care-aba/afternoon-rbt-registered-behavior-technician-3-00-pm-6-30-pm?utm_source=github&utm_medium=mental-health-jobs-list) | Crown Point, IN | $19-$25/hr | Nov 3 |
@@ -199,24 +199,25 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**31 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.13 and $21.50, with $21.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**31 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.13 and $21.50, with $21.00 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette, IN |  | Dec 29 |
-| IU Health | [\*Behavioral Health Technician-PRN](https://carejobs.now/jobs/iu-health/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 28 |
+| Deaconess Health System | [PRN Mental Health Technician](https://carejobs.now/jobs/deaconess-health-system/prn-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jasper, IN |  | Dec 30 |
 | Avenues Recovery | [Behavioral Health Technicians - All Shifts](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technicians-all-shifts?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 25 |
 | Avenues Recovery | [Behavioral Health Technicians - Overnight Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technicians-overnight-shift?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN |  | Dec 25 |
 | Avenues Recovery | [BHT - Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/bht-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN |  | Dec 25 |
+| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Lafayette, IN |  | Dec 17 |
 | Summit BHC | [Behavioral Health Associate - Addiction Recovery](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-addiction-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN |  | Dec 16 |
 | Norton Healthcare | [Behavioral Health Associate, Acute Crisis Mental Health, 7p-7a](https://carejobs.now/jobs/norton-healthcare/behavioral-health-associate-acute-crisis-mental-health-7p-7a?utm_source=github&utm_medium=mental-health-jobs-list) | Jeffersonville, IN |  | Dec 14 |
 | Johnson Memorial Hospital | [Mental Health Technician (Full-Time, Nights)](https://carejobs.now/jobs/johnson-memorial-hospital/mental-health-technician-full-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, IN |  | Dec 14 |
+| Deaconess Health System | [Mental Health Technician](https://carejobs.now/jobs/deaconess-health-system/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Evansville, IN |  | Dec 14 |
 | Acadia Healthcare | [Behavioral Health Associate](https://carejobs.now/jobs/acadia-healthcare/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 12 |
+| GLC Group (GLC On-The-Go) | [Behavioral Health Tech - Drug-Alcohol-Detox - Indianapolis, IN](https://carejobs.now/jobs/glc-on-the-go/behavioral-health-tech-drug-alcohol-detox-indianapolis-in?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $1,207 - $1,270/week | Dec 11 |
 | Majestic Care ABA | [Registered Behavioral Technician (RBT)](https://carejobs.now/jobs/majestic-care-aba/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Wheatfield, IN | $19-$25/hr | Dec 9 |
 | Deaconess Health System | [Mental Health Technician - Brentwood](https://carejobs.now/jobs/deaconess-health-system/mental-health-technician-brentwood?utm_source=github&utm_medium=mental-health-jobs-list) | Newburgh, IN |  | Dec 8 |
 | Universal Health Services | [Mental Health Technician - PRN / Per Diem](https://carejobs.now/jobs/universal-health-services/mental-health-technician-prn-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Kouts, IN |  | Dec 2 |
 | Damar Services | [Behavioral Health Technician](https://carejobs.now/jobs/damar-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, IN | $15.25/hour | Dec 2 |
-| Deaconess Health System | [Mental Health Technician](https://carejobs.now/jobs/deaconess-health-system/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Newburgh and Evansville, IN |  | Nov 26 |
 | Neuropsychiatric Hospitals | [Behavioral Health Associate](https://carejobs.now/jobs/neuropsychiatric-hospitals/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Crown Point, Greenwood and 3 more, IN |  | Nov 25 |
 | Ascension Recovery Services | [Behavioral Health Technician](https://carejobs.now/jobs/ascension-recovery-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Muncie, IN |  | Nov 23 |
 | The Methodist Hospitals | [Mental Health Tech-Adult](https://carejobs.now/jobs/the-methodist-hospitals/mental-health-tech-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Gary, IN |  | Nov 13 |
@@ -225,7 +226,6 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | Tangram | [Registered Behavioral Technician](https://carejobs.now/jobs/tangram/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $18-$24/hr | Nov 11 |
 | Porter-Starke 701 | [Psych Tech](https://carejobs.now/jobs/porter-starke-701/psych-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Valparaiso, IN |  | Nov 11 |
 | Universal Health Services | [Mental Health Technician (Full Time)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Kouts, IN |  | Oct 31 |
-| Deaconess Health System | [PRN Mental Health Technician](https://carejobs.now/jobs/deaconess-health-system/prn-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jasper, IN |  | Oct 29 |
 | Hickory House Recovery | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/hickory-house-recovery/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, IN |  | Oct 29 |
 | Hickory House Recovery | [Mental Health Technician](https://carejobs.now/jobs/hickory-house-recovery/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, IN |  | Oct 29 |
 | Beacon Health System | [Mental Health Tech/Sec](https://carejobs.now/jobs/beacon-health-system/mental-health-tech-sec?utm_source=github&utm_medium=mental-health-jobs-list) | Elkhart, IN |  | Oct 16 |
@@ -236,10 +236,13 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 
 ## Psychologists
 
-**29 open in Indiana. Updated Dec 30, 2026.** The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**30 open in Indiana. Updated Dec 31, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/indiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Jane Pauley Community Health Center | [Psychologist](https://carejobs.now/jobs/jane-pauley-community-health-center/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, IN |  | Dec 30 |
+| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, IN | $62-$125/hr | Dec 30 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana |  | Dec 30 |
 | LifeStance Health | [Clinical Testing Psychologist (PsyD, PhD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-psyd-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Brownsburg and Mishawaka, IN |  | Dec 29 |
 | LifeStance Health | [Clinical Testing Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN |  | Dec 23 |
 | Therapy Spot | [Full-Time School Psychologist - School-Based - Carmel](https://carejobs.now/jobs/therapy-spot/full-time-school-psychologist-school-based-carmel?utm_source=github&utm_medium=mental-health-jobs-list) | Carmel, IN | $45-$60/hr | Dec 11 |
@@ -250,7 +253,6 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | Damar Services | [Clinical Psychologist](https://carejobs.now/jobs/damar-services/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, IN |  | Dec 3 |
 | Deaconess Health System | [Clinical Psychologist - Deaconess Cross Pointe - F-T; 80 hrs./pay](https://carejobs.now/jobs/deaconess-health-system/clinical-psychologist-deaconess-cross-pointe-f-t-80-hrs-pay?utm_source=github&utm_medium=mental-health-jobs-list) | Evansville, IN |  | Nov 16 |
 | R3 Continuum | [Independent Contract Clinical Psychologist - IN - 200](https://carejobs.now/jobs/r3-continuum/independent-contract-clinical-psychologist-in-200?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana |  | Nov 12 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana |  | Nov 4 |
 | Warrior Vets Medical Services | [Psychologist - WarriorVets Medical Services, PLLC - 100% Domestic Travel](https://carejobs.now/jobs/warrior-vets-medical-services/psychologist-warriorvets-medical-services-pllc-100-domestic-travel?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Oct 20 |
 | CommuniCare Health Services | [Lead Clinical Psychologist (PsyD)](https://carejobs.now/jobs/communicare-health-services/lead-clinical-psychologist-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Oct 19 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Carmel, Lafayette and 1 more, IN |  | Oct 19 |
@@ -259,7 +261,6 @@ Jump to: [Social workers](#social-workers) (61), [Mental health therapists](#men
 | Action Behavior Centers | [Pediatric Psychologist - Indianapolis, IN](https://carejobs.now/jobs/action-behavior-centers/pediatric-psychologist-indianapolis-in?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Jul 10 |
 | Action Behavior Centers | [Remote Licensed Psychologist - Indianapolis, IN](https://carejobs.now/jobs/action-behavior-centers/remote-licensed-psychologist-indianapolis-in?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Jul 10 |
 | Beacon Health System | [Clinical Psychologist (BMG)](https://carejobs.now/jobs/beacon-health-system/clinical-psychologist-bmg?utm_source=github&utm_medium=mental-health-jobs-list) | South Bend, IN |  | Jun 1 |
-| Jane Pauley Community Health Center | [Psychologist](https://carejobs.now/jobs/jane-pauley-community-health-center/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, IN |  | Apr 29 |
 | Bierman Autism Centers | [Diagnostician / Licensed Psychologist](https://carejobs.now/jobs/bierman-autism-centers/diagnostician-licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $100000-$125000/yr | Feb 9, 2026 |
 | Union Health | [Psychologist HSPP-Behavioral Health](https://carejobs.now/jobs/union-health/psychologist-hspp-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Terre Haute, IN |  | Oct 10, 2024 |
 

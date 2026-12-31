@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Roanoke, VA (2027)"
-description: "12 open social work and mental health jobs in Roanoke, Virginia, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in Roanoke, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Roanoke, VA (2027)
 
-**12 open social work and mental health jobs in Roanoke, VA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in Roanoke, VA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Virginia](../states/virginia.md) · [All social work and mental health jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "12 open social work and mental health jobs in Roanoke, Virginia, w
 | Intercept Health | [Certified Substance Abuse Counselor (CSAC) or CSAC Supervisee - Roanoke, VA](https://carejobs.now/jobs/intercept-health/certified-substance-abuse-counselor-csac-or-csac-supervisee-roanoke-va?utm_source=github&utm_medium=mental-health-jobs-list) | $55000-$58000/yr | Dec 18 |
 | Acadia Healthcare | [Lead Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/lead-substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $32-$36.50/hr | Dec 17 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
-| Maxim Healthcare Services | [BCBA - $5,000 Sign-on Bonus](https://carejobs.now/jobs/maxim-healthcare-services/bcba-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | $90,000 - $95,000/year | Dec 17 |
 | VIA Centers for Neurodevelopment | [Club & Hub Behavior Technician](https://carejobs.now/jobs/via-centers-for-neurodevelopment/club-hub-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Carilion Clinic | [Psychiatric Technician - 7Mtn](https://carejobs.now/jobs/carilion-clinic/psychiatric-technician-7mtn?utm_source=github&utm_medium=mental-health-jobs-list) | $17.39 - $24.35/hour | Dec 15 |
 | James River Home Health & Hospice | [Hospice Social Worker (MSW)](https://carejobs.now/jobs/james-river-home-health-and-hospice/hospice-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | $36-$40/hr | Dec 11 |

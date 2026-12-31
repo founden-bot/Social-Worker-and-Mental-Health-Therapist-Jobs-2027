@@ -5,31 +5,28 @@ description: "Open social work and mental health jobs at Fresenius Medical Care,
 
 # Fresenius Medical Care: social work and mental health jobs (2027)
 
-**27 open social work and mental health jobs at Fresenius Medical Care on this list. Updated Dec 30, 2026.** [Fresenius Medical Care on CareJobs.Now](https://carejobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**24 open social work and mental health jobs at Fresenius Medical Care on this list. Updated Dec 31, 2026.** [Fresenius Medical Care on CareJobs.Now](https://carejobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Master Social Worker - MSW - Camp Hill, PA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-camp-hill-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Camp Hill, PA |  | Dec 31 |
 | [Master Social Worker - MSW - Houston, TX](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 29 |
 | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
-| [Master Social Worker- MSW - Orange, CA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-orange-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Orange, CA |  | Dec 29 |
 | [Master Social Worker - MSW - Milwaukee, WI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-milwaukee-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Dec 24 |
 | [Master Social Worker - MSW - Part time - Perrysburg, OH](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-part-time-perrysburg-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Perrysburg, OH |  | Dec 22 |
 | [Master Social Worker - MSW - Oklahoma City, OK](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-oklahoma-city-ok?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 21 |
 | [Master Social Worker - Dodge City, KS](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-dodge-city-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Dodge City, KS |  | Dec 18 |
 | [Master Social Worker - MSW - Ewa Beach, HI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-ewa-beach-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Ewa Beach, HI |  | Dec 18 |
 | [Prelicensed Social Worker - Detroit, MI](https://carejobs.now/jobs/fresenius-medical-care/prelicensed-social-worker-detroit-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Detroit, MI |  | Dec 17 |
-| [Master Social Worker - MSW - Riverdale, GA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-riverdale-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Riverdale, GA |  | Dec 16 |
 | [social worker - Canton, MS](https://carejobs.now/jobs/fresenius-medical-care/social-worker-canton-ms?utm_source=github&utm_medium=mental-health-jobs-list) | Canton, MS |  | Dec 16 |
 | [Master Social Worker - MSW - Part time - Mobile, AL](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-part-time-mobile-al?utm_source=github&utm_medium=mental-health-jobs-list) | Mobile, AL |  | Dec 15 |
 | [Master Social Worker - MSW - Skokie, IL](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-skokie-il?utm_source=github&utm_medium=mental-health-jobs-list) | Skokie, IL |  | Dec 15 |
-| [Master Social Worker - MSW - Rome, GA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-rome-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Rome, GA |  | Dec 9 |
 | [Social Worker - Nashville, TN](https://carejobs.now/jobs/fresenius-medical-care/social-worker-nashville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 9 |
 | [Master Social Worker - MSW - Baltimore, MD](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-baltimore-md?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Dec 8 |
-| [Master Social Worker - MSW - Benton Harbor, MI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-benton-harbor-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Benton Harbor, MI |  | Dec 8 |
 | [Dialysis Social Worker - Harriman, TN](https://carejobs.now/jobs/fresenius-medical-care/dialysis-social-worker-harriman-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Harriman, TN |  | Dec 4 |
 | [Master Social Worker - MSW - Ashland, WI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-ashland-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Ashland, WI |  | Dec 3 |
 | [Master Social Worker - MSW - Morgantown, WV](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-morgantown-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Morgantown, WV |  | Dec 3 |

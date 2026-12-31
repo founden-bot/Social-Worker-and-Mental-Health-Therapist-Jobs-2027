@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at CHE Behavioral, with th
 
 # CHE Behavioral: social work and mental health jobs (2027)
 
-**29 open social work and mental health jobs at CHE Behavioral on this list. Updated Dec 30, 2026.** [CHE Behavioral on CareJobs.Now](https://carejobs.now/employers/che-behavioral?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**27 open social work and mental health jobs at CHE Behavioral on this list. Updated Dec 31, 2026.** [CHE Behavioral on CareJobs.Now](https://carejobs.now/employers/che-behavioral?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -26,12 +26,10 @@ description: "Open social work and mental health jobs at CHE Behavioral, with th
 | [Hiring Licensed Mental Health Professional – (Psychologist, LCSW, LMHC, LMFT) Staten Island](https://carejobs.now/jobs/che-behavioral/hiring-licensed-mental-health-professional-psychologist-lcsw-lmhc-lmft-staten-island?utm_source=github&utm_medium=mental-health-jobs-list) | Staten Island, NY | $93000-$149000/yr | Dec 21 |
 | [Licensed Mental Health Clinician (LMHC/LMFT/Psychologist)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-clinician-lmhc-lmft-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Lakeland, FL |  | Dec 16 |
 | [Licensed Mental Health Professionals (Clinical Psychologist, LMHC, LMFT)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-professionals-clinical-psychologist-lmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Clearwater, FL |  | Dec 16 |
-| [Licensed Clinical Social Worker (LCSW) - Part-Time- Passaic, NJ](https://carejobs.now/jobs/che-behavioral/licensed-clinical-social-worker-lcsw-part-time-passaic-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Passaic, NJ | $70000-$90000/yr | Dec 8 |
 | [Licensed Professional Counselor (LPC) - Flexible Scheduling Opportunities- Washington Township, NJ](https://carejobs.now/jobs/che-behavioral/licensed-professional-counselor-lpc-flexible-scheduling-opportunities-washington-township?utm_source=github&utm_medium=mental-health-jobs-list) | Mantua Township, NJ | $75000-$90000/yr | Dec 8 |
 | [Licensed Professional Counselor (LPC) - Flexible Scheduling Opportunities, Sewell, NJ](https://carejobs.now/jobs/che-behavioral/licensed-professional-counselor-lpc-flexible-scheduling-opportunities-sewell-nj?utm_source=github&utm_medium=mental-health-jobs-list) | Gloucester County, NJ | $80000-$118000/yr | Dec 4 |
 | [Licensed Psychologist-Flexible Schedule, Whittier, CA](https://carejobs.now/jobs/che-behavioral/licensed-psychologist-flexible-schedule-whittier-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Whittier, CA | $100000.00 - $110000 per year | Dec 2 |
 | [Licensed Clinical Psychologist (Ph.D. or Psy.D.)- Keene, NH](https://carejobs.now/jobs/che-behavioral/licensed-clinical-psychologist-ph-d-or-psy-d-keene-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH | $70000-$140000/yr | Nov 19 |
-| [Licensed Psychologist-Flexible Schedule](https://carejobs.now/jobs/che-behavioral/licensed-psychologist-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | San Dimas, Los Angeles and 15 more, CA |  | Nov 14 |
 | [Licensed Mental Health Clinician (New Haven CT)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-clinician-new-haven-ct?utm_source=github&utm_medium=mental-health-jobs-list) | New Haven, CT | $90000-$160000/yr | Nov 4 |
 | [Licensed Mental Health Clinician (Vernon, CT)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-clinician-vernon-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Vernon, CT | $90000-$160000/yr | Nov 4 |
 | [Hiring Licensed Mental Health Professional – In-Person SNF Services (Psychologist, or LCMHC)](https://carejobs.now/jobs/che-behavioral/hiring-licensed-mental-health-professional-in-person-snf-services-psychologist-or-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, NH | $93000-$149000/yr | Oct 29 |

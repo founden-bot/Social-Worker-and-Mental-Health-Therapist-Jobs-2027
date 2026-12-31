@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at The University of Kansa
 
 # The University of Kansas Health System: social work and mental health jobs (2027)
 
-**13 open social work and mental health jobs at The University of Kansas Health System on this list. Updated Dec 30, 2026.** [The University of Kansas Health System on CareJobs.Now](https://carejobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**11 open social work and mental health jobs at The University of Kansas Health System on this list. Updated Dec 31, 2026.** [The University of Kansas Health System on CareJobs.Now](https://carejobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -23,6 +23,4 @@ description: "Open social work and mental health jobs at The University of Kansa
 | [Psychologist - Clinical Psychologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/psychologist-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Nov 4 |
 | [Expressive Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/expressive-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 31 |
 | [Behavioral Health Technician- Youth/Adolescent](https://carejobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-technician-youth-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Oct 19 |
-| [Behavioral Health Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS |  | Oct 19 |
 | [Clinical Health Psychologist - Parkinson's and Movement Disorders Specialty](https://carejobs.now/jobs/the-university-of-kansas-health-system/clinical-health-psychologist-parkinson-s-and-movement-disorders-specialty?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 19 |
-| [Clinical Therapist - Adult Psychiatry](https://carejobs.now/jobs/the-university-of-kansas-health-system/clinical-therapist-adult-psychiatry?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, KS |  | Oct 19 |

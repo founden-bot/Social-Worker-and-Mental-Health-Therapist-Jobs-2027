@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Ohio (2027)"
-description: "649 open social work and mental health jobs in Ohio, at Cleveland Clinic, University Hospitals, April ABA and others, with the pay each posting states. Updated every day."
+description: "653 open social work and mental health jobs in Ohio, at Cleveland Clinic, University Hospitals, April ABA and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Ohio (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cleveland](../cities/cleveland-oh.md) (41), [Columbus](../cities/columbus-oh.md) (22), [Cincinnati](../cities/cincinnati-oh.md) (17), [Akron](../cities/akron-oh.md) (8), [Toledo](../cities/toledo-oh.md) (8), [Dayton](../cities/dayton-oh.md) (6), [Westerville](../cities/westerville-oh.md) (5)
+By city: [Cleveland](../cities/cleveland-oh.md) (40), [Columbus](../cities/columbus-oh.md) (22), [Cincinnati](../cities/cincinnati-oh.md) (18), [Toledo](../cities/toledo-oh.md) (9), [Akron](../cities/akron-oh.md) (8), [Westerville](../cities/westerville-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6)
 
-Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#mental-health-therapists) (309), [Behavior analysts](#behavior-analysts) (26), [Registered behavior technicians](#registered-behavior-technicians) (54), [Behavioral health technicians](#behavioral-health-technicians) (58), [Psychologists](#psychologists) (52)
+Jump to: [Social workers](#social-workers) (155), [Mental health therapists](#mental-health-therapists) (307), [Behavior analysts](#behavior-analysts) (25), [Registered behavior technicians](#registered-behavior-technicians) (56), [Behavioral health technicians](#behavioral-health-technicians) (57), [Psychologists](#psychologists) (53)
 
 ## Social workers
 
-**150 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.50 and $35.41, with $31.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**155 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $31.50 and $35.00, with $31.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -32,6 +32,10 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | The Centers | [Clinical Social Worker or Therapist - 3rd Shift 11:00pm-7:30am](https://carejobs.now/jobs/the-centers/clinical-social-worker-or-therapist-3rd-shift-11-00pm-7-30am?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $55,309.50 - $78,986.50/year | Sep 11 |
 | LifeStance Health | [Licensed Independent Social Worker - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-independent-social-worker-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $83000-113000 per year | Aug 18 |
 | National Church Residences | [FT Palliative Social Worker](https://carejobs.now/jobs/national-church-residences/ft-palliative-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Southern Ohio Hospice, Westerville and 7 more, OH |  | Apr 7 |
+| Concentric Healthcare Solutions | [TH VMS Chambers, Tiara Social Worker](https://carejobs.now/jobs/concentric-healthcare-solutions/th-vms-chambers-tiara-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Dec 30 |
+| Cincinnati Children's Hospital Medical Center | [Social Worker for Inpatient Psych](https://carejobs.now/jobs/cincinnati-childrens/social-worker-for-inpatient-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH | $51,983.36/year | Dec 30 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Hilliard, OH |  | Dec 30 |
+| PACS Group | [Social Worker Designee](https://carejobs.now/jobs/pacs-group/social-worker-designee?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Dec 30 |
 | Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Youngstown, OH |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio | $60-$85/hour | Dec 29 |
 | CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, Columbus and 1 more, OH | $43,888-$111,351/yr | Dec 29 |
@@ -42,7 +46,6 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | Addus HomeCare | [Hospice Social Worker-MSW](https://carejobs.now/jobs/addus-homecare/hospice-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Mason, OH |  | Dec 24 |
 | Mercy Health (Ohio and Kentucky) | [Social Worker - Care Manager - Anderson Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/social-worker-care-manager-anderson-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH |  | Dec 24 |
 | Optimal Care Evergreen | [Hospice Medical Social Worker - Northwest Ohio Talent Pool](https://carejobs.now/jobs/optimal-care-evergreen/hospice-medical-social-worker-northwest-ohio-talent-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Maumee, OH | $70,000 - $75,000/year | Dec 23 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hilliard, OH |  | Dec 23 |
 | Genesis HealthCare System | [Social Worker BSW](https://carejobs.now/jobs/genesis-healthcare-system/social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | Genesis Hospice, OH |  | Dec 23 |
 | Lima Memorial Health System | [Social Worker II - Care Coordination](https://carejobs.now/jobs/lima-memorial-health-system/social-worker-ii-care-coordination?utm_source=github&utm_medium=mental-health-jobs-list) | Lima, OH |  | Dec 23 |
 | University Hospitals | [Social Worker 2 - Adult Inpatient: PRN](https://carejobs.now/jobs/university-hospitals/social-worker-2-adult-inpatient-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Westlake, OH |  | Dec 23 |
@@ -58,17 +61,21 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | PACS Group | [Licensed Social Worker-LSW](https://carejobs.now/jobs/pacs-group/licensed-social-worker-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Dec 18 |
 | Trinity Health | [LISW - Clinical Social Worker/Counselor](https://carejobs.now/jobs/trinity-health/lisw-clinical-social-worker-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 18 |
 | TriHealth | [Social Worker II-Good Sam Care Mgmt-Emergency](https://carejobs.now/jobs/trihealth/social-worker-ii-good-sam-care-mgmt-emergency?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH |  | Dec 17 |
-| Gentiva | [Social Worker MSW](https://carejobs.now/jobs/gentiva/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Marion, OH |  | Dec 17 |
-| BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Troy, OH |  | Dec 17 |
-| UC Health (Cincinnati) | [Social Worker (MSW), Full-Time, First Shift, Shift, Care Management](https://carejobs.now/jobs/uc-health-cincinnati/social-worker-msw-full-time-first-shift-shift-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH |  | Dec 16 |
 
 ## Mental health therapists
 
-**309 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.38 and $56.50, with $38.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**307 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.38 and $56.50, with $38.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Meridian HealthCare | [Independently Licensed Clinician](https://carejobs.now/jobs/meridian-healthcare/independently-licensed-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Youngstown, OH |  | Oct 27 |
+| Integrated Services for Behavioral Health | [Intensive Home-Based Therapist](https://carejobs.now/jobs/integrated-services-for-behavioral-health/intensive-home-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster, New Lexington and 3 more, OH | $70,000-$74,295.45/year | Dec 31 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LISW, IMFT, LPCC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lisw-imft-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio |  | Dec 30 |
+| Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Akron, Cleveland and 1 more, OH |  | Dec 30 |
+| Lighthouse Behavioral Health Solutions | [Licensed Clinical Therapist - Detox](https://carejobs.now/jobs/lighthouse-behavioral-health-solutions/licensed-clinical-therapist-detox?utm_source=github&utm_medium=mental-health-jobs-list) | Whitehall, OH | $50,000 - $57,500/year | Dec 30 |
+| LifePoint Health | [Inpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/inpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus and West Chester Township, OH |  | Dec 30 |
+| The Ohio State University Wexner Medical Center | [Clinical Therapist - Cancer Research - Columbus, OH](https://carejobs.now/jobs/ohio-state-wexner-medical-center/clinical-therapist-cancer-research-columbus-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 30 |
+| Youth Villages | [Community Based Family Counselor - Cincinnati, OH](https://carejobs.now/jobs/youth-villages/community-based-family-counselor-cincinnati-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH | $56,000 - $64,000/year | Dec 30 |
 | LifePoint Health | [Outpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH |  | Dec 29 |
 | Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Washington Court House, OH |  | Dec 29 |
 | Zepf | [Criminal Justice Counselor](https://carejobs.now/jobs/zepf/criminal-justice-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 29 |
@@ -77,9 +84,7 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio | $60-$85/hour | Dec 29 |
 | Nationwide Children's Hospital | [Outpatient Crisis Clinician - CATC](https://carejobs.now/jobs/nationwide-childrens-hospital/outpatient-crisis-clinician-catc?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 29 |
 | Quality Moments Behavioral Health | [Therapist (LSW) - Arbors at Woodsfield](https://carejobs.now/jobs/quality-moments-behavioral-health/therapist-lsw-arbors-at-woodsfield?utm_source=github&utm_medium=mental-health-jobs-list) | Woodsfield, OH | $28-$35/hr | Dec 29 |
-| Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Akron, Cleveland and 1 more, OH |  | Dec 28 |
 | University Hospitals | [Licensed Professional Counselor 2 - ER Psych: Nights](https://carejobs.now/jobs/university-hospitals/licensed-professional-counselor-2-er-psych-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH |  | Dec 26 |
-| Integrated Services for Behavioral Health | [Intensive Home-Based Therapist](https://carejobs.now/jobs/integrated-services-for-behavioral-health/intensive-home-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | New Lexington, Columbus and 3 more, OH | $70,000-$74,295.45/year | Dec 24 |
 | Zepf | [Mental Health Professional, LSW/LPC/LISW/LPCC; Emergency Services - Contingent](https://carejobs.now/jobs/zepf/mental-health-professional-lsw-lpc-lisw-lpcc-emergency-services-contingent?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 23 |
 | Axess Family Services | [Residential Therapist/Case Manager - Root House - Full-Time](https://carejobs.now/jobs/axess-family-services/residential-therapist-case-manager-root-house-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Ravenna, OH | $21.00-$23.00/Hour | Dec 23 |
 | DeCoach Recovery Centre | [Behavioral Health Counselor - Assessor (LPC or LSW required)](https://carejobs.now/jobs/decoach-recovery-centre/behavioral-health-counselor-assessor-lpc-or-lsw-required?utm_source=github&utm_medium=mental-health-jobs-list) | Xenia, OH | $60000/yr | Dec 23 |
@@ -101,26 +106,19 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | DeCoach Recovery Centre | [Behavioral Health Counselor (LPC or LSW required)](https://carejobs.now/jobs/decoach-recovery-centre/behavioral-health-counselor-lpc-or-lsw-required?utm_source=github&utm_medium=mental-health-jobs-list) | Hamilton, OH |  | Dec 18 |
 | Integrated Services for Behavioral Health | [Licensed Counselor or Social Worker](https://carejobs.now/jobs/integrated-services-for-behavioral-health/licensed-counselor-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Chillicothe, Jackson and 11 more, OH | $47,609.67 to $71,675.95 per year | Dec 18 |
 | Akron Children's | [Mental Health Therapist - PIRC](https://carejobs.now/jobs/akron-childrens/mental-health-therapist-pirc?utm_source=github&utm_medium=mental-health-jobs-list) | Akron and Boardman Township, OH |  | Dec 18 |
-| LifePoint Health | [Activity Therapist, PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH |  | Dec 17 |
 | GRO Community | [Therapist (Licensed Behavioral Health Professional)](https://carejobs.now/jobs/gro-community/therapist-licensed-behavioral-health-professional?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati and Cleveland, OH | $65.00 per billable hour | Dec 17 |
 | Anew Behavioral Health, Ohio | [MH Therapist -School-Based](https://carejobs.now/jobs/anew-behavioral-health-ohio/mh-therapist-school-based?utm_source=github&utm_medium=mental-health-jobs-list) | Xenia, OH |  | Dec 17 |
-| Anew Behavioral Health, Ohio | [MH Therapist](https://carejobs.now/jobs/anew-behavioral-health-ohio/mh-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Xenia, Ashtabula and 2 more, OH |  | Dec 17 |
-| Child Focus | [School Based Mental Health Therapist](https://carejobs.now/jobs/child-focus/school-based-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Ripley, OH |  | Dec 17 |
-| Neuropsychiatric Hospitals | [Therapist](https://carejobs.now/jobs/neuropsychiatric-hospitals/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Huber Heights, OH |  | Dec 17 |
-| The Ohio State University Wexner Medical Center | [Lead Behavioral Health Clinician, Inpatient - Columbus, OH](https://carejobs.now/jobs/ohio-state-wexner-medical-center/lead-behavioral-health-clinician-inpatient-columbus-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 17 |
 
 ## Behavior analysts
 
-**26 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.38 and $71.25, with $65.00 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $59.38 and $70.63, with $65.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Behavioral Health Works | [Full-Time Center-Based BCBA](https://carejobs.now/jobs/behavioral-health-works/full-time-center-based-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $75,000 - $90,000/year | Dec 23 |
 | BlueSprig | [Board Certified Behavior Analyst (BCBA) - Cincinnati, OH (Hybrid)](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-cincinnati-oh-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Mason, OH | $75,000 - $88,000/year | Dec 12 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Akron, OH](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-akron-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Akron, OH |  | Dec 10 |
 | April ABA | [Board Certified Behavioral Analyst (BCBA)-Hybrid - Cleveland, OH](https://carejobs.now/jobs/april-aba/board-certified-behavioral-analyst-bcba-hybrid-cleveland-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH |  | Dec 10 |
 | April ABA | [Board Certified Behavioral Analyst (BCBA)- Remote - Toledo, OH](https://carejobs.now/jobs/april-aba/board-certified-behavioral-analyst-bcba-remote-toledo-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 10 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $85,000-$120,000/yr | Dec 8 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Columbus, OH](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-columbus-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 2 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Dublin, OH](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-dublin-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Dublin, OH |  | Dec 2 |
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Westerville, OH](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-westerville-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Dec 2 |
@@ -134,25 +132,26 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | BlueSprig | [Board Certified Behavior Analyst (BCBA) - Columbus, OH (Hybrid)](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-columbus-oh-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Blacklick, OH | $80,000-$90,000/year | Oct 19 |
 | Bellefaire JCB | [Monarch School Board Certified Behavior Analyst](https://carejobs.now/jobs/bellefaire-jcb/monarch-school-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Shaker Heights, OH | $60000/yr | Oct 16 |
 | Childwise ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childwise-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rocky River, Akron and 1 more, OH | $75,000-$100,000/yr | Sep 24 |
-| Advanced Behavioral Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/advanced-behavioral-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH | $70-$80/hr | Aug 25 |
+| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $85,000-$110,000/yr | Aug 25 |
+| Advanced Behavioral Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/advanced-behavioral-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH | $85000-$105000/yr | Aug 25 |
 | Childwise ABA | [Board certified behavior analyst (BCBA) Remote](https://carejobs.now/jobs/childwise-aba/board-certified-behavior-analyst-bcba-remote?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, OH | $55-$65/hr | Aug 25 |
-| Advanced Behavioral Therapy | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/advanced-behavioral-therapy/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH |  | Jul 21 |
+| Advanced Behavioral Therapy | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/advanced-behavioral-therapy/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $70-$75/hr | Jul 21 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Milford, OH](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-milford-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Milford, OH | $77000-$119000/yr | Jun 5 |
 
 ## Registered behavior technicians
 
-**54 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.63 and $22.00, with $21.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**56 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.75 and $22.00, with $21.00 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Behavioral Health Works | [Registered Behavior Technician (Full Time & Part Time) + Bonus Up To $2,000](https://carejobs.now/jobs/behavioral-health-works/registered-behavior-technician-full-time-part-time-bonus-up-to-2-000?utm_source=github&utm_medium=mental-health-jobs-list) | Sharonville and Cleveland, OH | $20.00/hr - $25.00/hr | Dec 30 |
+| Childwise ABA | [Experienced Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/experienced-behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | South Euclid and Seville, OH | $18-$22/hr | Dec 30 |
+| Personal Growth Counseling Services | [Registered Behavior Technician](https://carejobs.now/jobs/personal-growth-counseling-services/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 30 |
 | Applied ABC | [Registered Behavior Technician - Galena, OH](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-galena-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Galena, OH | $25-$30/hr | Dec 29 |
-| Childwise ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, Seven Hills and 4 more, OH | $17-$30.01/hr | Dec 29 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Sidney OH](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-sidney-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Sidney, OH | $18-$24/hr | Dec 23 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Washington Court House OH](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-washington-court-house-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Washington Court House, OH | $18-$24/hr | Dec 23 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Springfield OH](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-springfield-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, OH | $18-$24/hr | Dec 20 |
-| Behavioral Health Works | [Registered Behavior Technician (Full Time & Part Time) + Bonus Up To $2,000](https://carejobs.now/jobs/behavioral-health-works/registered-behavior-technician-full-time-part-time-bonus-up-to-2-000?utm_source=github&utm_medium=mental-health-jobs-list) | Sharonville and Cleveland, OH | $20.00/hr - $25.00/hr | Dec 18 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Westlake, Blacklick and 4 more, OH |  | Dec 17 |
-| Childwise ABA | [Experienced Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/experienced-behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Seville, OH | $18-$22/hr | Dec 17 |
 | Advanced Behavioral Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/advanced-behavioral-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Canal Winchester, Solon and 1 more, OH |  | Dec 16 |
 | Ruby ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/ruby-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH | $18-$23/hr | Dec 14 |
 | Ivy Rehab | [Registered Behavior Technician - West Chester, OH](https://carejobs.now/jobs/ivy-rehab/registered-behavior-technician-west-chester-oh?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH | $19.5-$25/hr | Dec 9 |
@@ -162,6 +161,7 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | Nationwide Children's Hospital | [Registered Behavior Technician](https://carejobs.now/jobs/nationwide-childrens-hospital/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Nov 11 |
 | Advanced Behavioral Therapy | [Behavior Therapist (RBT)](https://carejobs.now/jobs/advanced-behavioral-therapy/behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus and Cleveland, OH | $19-$32/hr | Nov 6 |
 | Applied ABC | [Registered Behavior Technician - Mason, OH](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-mason-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Mason, OH | $23-$27/hr | Nov 5 |
+| Childwise ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, Seven Hills and 3 more, OH | $17-$30.01/hr | Oct 29 |
 | April ABA | [Registered Behavior Technician (RBT) - Dayton, OH](https://carejobs.now/jobs/april-aba/registered-behavior-technician-rbt-dayton-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Dayton, OH | $20-$24/hr | Oct 29 |
 | Ivy Rehab | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/ivy-rehab/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Milford, OH | $21.50 - $25.00 per hour | Oct 28 |
 | Astro ABA | [Registered Behavior Technician](https://carejobs.now/jobs/astro-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dayton and Delaware, OH | $20-$26/hr | Oct 22 |
@@ -176,10 +176,11 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 
 ## Behavioral health technicians
 
-**58 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.00 and $20.68, with $20.63 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**57 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $20.68, with $20.63 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH |  | Dec 30 |
 | Integrated Services for Behavioral Health | [Community Behavioral Health Worker](https://carejobs.now/jobs/integrated-services-for-behavioral-health/community-behavioral-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Circleville, McConnelsville and 14 more, OH | $19-$22.26/hr | Dec 30 |
 | Zepf | [Behavioral Health Tech; Safety Net - Contingent](https://carejobs.now/jobs/zepf/behavioral-health-tech-safety-net-contingent?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 29 |
 | Dayton Children's Hospital | [Mental Health Tech I - Mental Health Unit - Full time - Days](https://carejobs.now/jobs/dayton-childrens-hospital/mental-health-tech-i-mental-health-unit-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio |  | Dec 28 |
@@ -189,7 +190,7 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | Sevita | [Behavioral Technician](https://carejobs.now/jobs/sevita/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH |  | Dec 17 |
 | Integrated Services for Behavioral Health | [Community Behavioral Health Worker (Housing)](https://carejobs.now/jobs/integrated-services-for-behavioral-health/community-behavioral-health-worker-housing?utm_source=github&utm_medium=mental-health-jobs-list) | Athens, OH | $19.00 - $22.26/hour | Dec 17 |
 | OhioHealth | [Psychiatric Technician (Behavioral Health) Mansfield](https://carejobs.now/jobs/ohiohealth/psychiatric-technician-behavioral-health-mansfield?utm_source=github&utm_medium=mental-health-jobs-list) | Mansfield, OH | $19.50 - $22.17 Per hour | Dec 17 |
-| Integrated Services for Behavioral Health | [Community Behavioral Health Worker (Youth and Family Connections)](https://carejobs.now/jobs/integrated-services-for-behavioral-health/community-behavioral-health-worker-youth-and-family-connections?utm_source=github&utm_medium=mental-health-jobs-list) | Chillicothe, Columbus and 9 more, OH | $19.00 to $22.26 per hour | Dec 16 |
+| Integrated Services for Behavioral Health | [Community Behavioral Health Worker (Youth and Family Connections)](https://carejobs.now/jobs/integrated-services-for-behavioral-health/community-behavioral-health-worker-youth-and-family-connections?utm_source=github&utm_medium=mental-health-jobs-list) | Chillicothe, Columbus and 8 more, OH | $19.00 to $22.26 per hour | Dec 16 |
 | Zepf | [Behavioral Health Tech - Youth - day shift](https://carejobs.now/jobs/zepf/behavioral-health-tech-youth-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 15 |
 | ScionHealth | [Behavioral Health Technician - FT Days](https://carejobs.now/jobs/scionhealth/behavioral-health-technician-ft-days?utm_source=github&utm_medium=mental-health-jobs-list) | Dayton, OH |  | Dec 15 |
 | Universal Health Services | [Mental Health Tech Full Time Nights](https://carejobs.now/jobs/universal-health-services/mental-health-tech-full-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Maumee, OH |  | Dec 14 |
@@ -197,7 +198,6 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | Universal Health Services | [Mental Health Technician](https://carejobs.now/jobs/universal-health-services/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Willoughby, OH |  | Dec 11 |
 | Zepf | [Behavioral Health Tech, CSU - 12 hour night shift](https://carejobs.now/jobs/zepf/behavioral-health-tech-csu-12-hour-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Toledo, OH |  | Dec 9 |
 | OhioHealth | [Psychiatric Technician (Behavior Health)](https://carejobs.now/jobs/ohiohealth/psychiatric-technician-behavior-health?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 7 |
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH |  | Dec 5 |
 | Cleveland Clinic | [Registered Behavioral Technician - Autism Outpatient](https://carejobs.now/jobs/cleveland-clinic/registered-behavioral-technician-autism-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Cuyahoga Falls, OH |  | Dec 2 |
 | Bluestone Child & Adolescent Psychiatric Hospital | [Mental Health Technician- Day/Evening](https://carejobs.now/jobs/bluestone-child-and-adolescent-psychiatric-hospital/mental-health-technician-day-evening?utm_source=github&utm_medium=mental-health-jobs-list) | University Heights, OH | $18 per hour | Dec 2 |
 | Dove Recovery | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/dove-recovery/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $21-$23/hr | Nov 30 |
@@ -223,10 +223,12 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 
 ## Psychologists
 
-**52 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $57.50 and $57.50, with $57.50 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**53 open in Ohio. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $57.50 and $57.50, with $57.50 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio |  | Dec 30 |
+| Gifted Healthcare | [Local School Psychologist - Tiffin, OH](https://carejobs.now/jobs/gifted-healthcare/local-school-psychologist-tiffin-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Tiffin, OH | $55-$60 per hour | Dec 30 |
 | Therapy Spot | [Full-Time School Psychologist - Canal Winchester](https://carejobs.now/jobs/therapy-spot/full-time-school-psychologist-canal-winchester?utm_source=github&utm_medium=mental-health-jobs-list) | Canal Winchester, OH | $45-$55/hr | Dec 29 |
 | HelloHero | [North Carolina State School Psychologist (Remote)](https://carejobs.now/jobs/hellohero/north-carolina-state-school-psychologist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, OH | $60-$71/hr | Dec 28 |
 | Nationwide Children's Hospital | [IPC Psychologist](https://carejobs.now/jobs/nationwide-childrens-hospital/ipc-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 28 |
@@ -241,7 +243,6 @@ Jump to: [Social workers](#social-workers) (150), [Mental health therapists](#me
 | The MetroHealth System | [Academic Research Psychologist/Clinical Psychologist for Autism Program - Cleveland, OH](https://carejobs.now/jobs/the-metrohealth-system/academic-research-psychologist-clinical-psychologist-for-autism-program-cleveland-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH |  | Nov 12 |
 | LifeStance Health | [Clinical Psychologist (PhD, PsyD) - Outpatient](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-phd-psyd-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $111000-150000 per year | Nov 6 |
 | Dayton Children's Hospital | [Pediatric Neuropsychologist - Dayton Children's Hospital](https://carejobs.now/jobs/dayton-childrens-hospital/pediatric-neuropsychologist-dayton-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Dayton Children's, OH |  | Nov 6 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Ohio |  | Nov 4 |
 | Sojourn at Seneca Behavioral Hospital | [Psychologist](https://carejobs.now/jobs/sojourn-at-seneca-behavioral-hospital/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Tiffin, OH |  | Oct 29 |
 | Psychosocial Therapies | [Clinical Psychologist](https://carejobs.now/jobs/psychosocial-therapies/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Youngstown and Cleveland, OH |  | Oct 29 |
 | Therapy Spot | [Full-Time School Psychologist - On-Site - School Setting](https://carejobs.now/jobs/therapy-spot/full-time-school-psychologist-on-site-school-setting?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford Heights, OH | $50-$65/hr | Oct 23 |

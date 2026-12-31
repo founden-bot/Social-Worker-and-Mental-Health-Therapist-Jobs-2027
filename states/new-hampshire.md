@@ -1,33 +1,35 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in New Hampshire (2027)"
-description: "214 open social work and mental health jobs in New Hampshire, at SolutionHealth, LifeStance Health, Aluma Care NH and others, with the pay each posting states. Updated every day."
+description: "223 open social work and mental health jobs in New Hampshire, at SolutionHealth, LifeStance Health, Aluma Care NH and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in New Hampshire (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Manchester](../cities/manchester-nh.md) (30), [Concord](../cities/concord-nh.md) (14), [Bedford](../cities/bedford-nh.md) (10), [Nashua](../cities/nashua-nh.md) (10), [Keene](../cities/keene-nh.md) (9), [Exeter](../cities/exeter-nh.md) (7), [Hampstead](../cities/hampstead-nh.md) (5)
+By city: [Manchester](../cities/manchester-nh.md) (30), [Concord](../cities/concord-nh.md) (13), [Nashua](../cities/nashua-nh.md) (12), [Bedford](../cities/bedford-nh.md) (10), [Keene](../cities/keene-nh.md) (10), [Hampstead](../cities/hampstead-nh.md) (5), [Portsmouth](../cities/portsmouth-nh.md) (5), [Salem](../cities/salem-nh.md) (5)
 
-Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#mental-health-therapists) (63), [Behavior analysts](#behavior-analysts) (48), [Registered behavior technicians](#registered-behavior-technicians) (54), [Behavioral health technicians](#behavioral-health-technicians) (9), [Psychologists](#psychologists) (16)
+Jump to: [Social workers](#social-workers) (27), [Mental health therapists](#mental-health-therapists) (66), [Behavior analysts](#behavior-analysts) (48), [Registered behavior technicians](#registered-behavior-technicians) (54), [Behavioral health technicians](#behavioral-health-technicians) (12), [Psychologists](#psychologists) (16)
 
 ## Social workers
 
-**24 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.86 and $46.12, with $36.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**27 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.86 and $46.12, with $36.16 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Dec 30 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Jaffrey, Lee and 1 more, NH |  | Oct 29 |
 | Supportive Care | [Licensed Clinicall Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinicall-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Merrimack, NH |  | Oct 29 |
+| Interim HealthCare - NH & Maine | [Medical Social Worker - Per Diem - Home Health](https://carejobs.now/jobs/interim-healthcare-nh-and-maine/medical-social-worker-per-diem-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, NH |  | Dec 30 |
+| Amergis Healthcare Staffing | [Unlicensed Social Worker/Counselor](https://carejobs.now/jobs/amergis/unlicensed-social-worker-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Dec 30 |
+| LifeStance Health | [Licensed Independent Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-independent-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, Peterborough and 8 more, NH |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire | $60-$85/hour | Dec 29 |
 | Compassus | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH |  | Dec 28 |
 | Cheshire Medical Center | [Resource Specialist Social Worker - Mobile Integrated Health](https://carejobs.now/jobs/cheshire-medical-center/resource-specialist-social-worker-mobile-integrated-health?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH | $23.88 - $37.03/hour | Dec 24 |
-| LifeStance Health | [Licensed Independent Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-independent-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, Exeter and 8 more, NH |  | Dec 21 |
 | Concord Hospital | [Inpatient Social Worker 2 / Per Diem](https://carejobs.now/jobs/concord-hospital/inpatient-social-worker-2-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NH |  | Dec 15 |
 | BrightSpring Health Services | [LCSW / Licensed Clinical Social Worker](https://carejobs.now/jobs/brightspring-health-services/lcsw-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Concord and Manchester, NH |  | Dec 8 |
 | Easterseals New Hampshire and Vermont | [Clinician (LICSW or LCMHC)](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/clinician-licsw-or-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $71,492.00 - $76,492.00/year | Dec 4 |
@@ -49,10 +51,17 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**63 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.00 and $56.50, with $27.68 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**66 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.00 and $56.50, with $27.68 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Greater Nashua Mental Health | [Co Occurring Disorder Therapist, Assertive Community Treatment Team (ACT)](https://carejobs.now/jobs/greater-nashua-mental-health/co-occurring-disorder-therapist-assertive-community-treatment-team-act?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH | $54433-$81952/yr | Dec 30 |
+| Greater Nashua Mental Health | [Therapist, Adult Services](https://carejobs.now/jobs/greater-nashua-mental-health/therapist-adult-services?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH | $54433-$81952/yr | Dec 30 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LCMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire |  | Dec 30 |
+| Senior Care Therapy | [Mental Health Therapist (LCMHC)](https://carejobs.now/jobs/senior-care-therapy/mental-health-therapist-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Littleton, NH | $70000-$90000/yr | Dec 30 |
+| LifeStance Health | [Licensed Clinical Mental Health Counselor (LCMHC)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-mental-health-counselor-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Londonderry, NH | $95,000 - $130,000/year | Dec 30 |
+| LifeStance Health | [Licensed Clinical Mental Health Counselor](https://carejobs.now/jobs/lifestance-health/licensed-clinical-mental-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, Dover and 7 more, NH | $95,000 - $130,000/year | Dec 30 |
+| LifeStance Health | [Licensed Behavioral Health Therapist-Telehealth Only](https://carejobs.now/jobs/lifestance-health/licensed-behavioral-health-therapist-telehealth-only?utm_source=github&utm_medium=mental-health-jobs-list) | Londonderry, NH | $95,000-$131,000/yr | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire | $60-$85/hour | Dec 29 |
 | Avenues Recovery | [Substance Abuse Counselor](https://carejobs.now/jobs/avenues-recovery/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Keene and Dublin, NH |  | Dec 25 |
@@ -63,15 +72,11 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 | Center for Life Management | [Children’s Community Support Counselor](https://carejobs.now/jobs/center-for-life-management/children-s-community-support-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Derry, NH | $24/hr | Dec 16 |
 | Greater Nashua Mental Health | [Mental Health Court Therapist](https://carejobs.now/jobs/greater-nashua-mental-health/mental-health-court-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH | $54430-$81950/yr | Dec 9 |
 | Easterseals New Hampshire and Vermont | [Residential Support Counselor](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/residential-support-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Weare, NH | $24 hourly | Dec 8 |
-| LifeStance Health | [Licensed Mental Health Therapist (LCMHC, LICSW, LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lcmhc-licsw-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NH | $95,000 - $130,000/year | Dec 1 |
-| LifeStance Health | [Licensed Mental Health Therapist (LMFT, LICSW, LCMHC)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lmft-licsw-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter and Manchester, NH | $95,000 - $130,000/year | Dec 1 |
-| LifeStance Health | [Licensed Clinical Mental Health Counselor](https://carejobs.now/jobs/lifestance-health/licensed-clinical-mental-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter, Salem and 7 more, NH | $95,000 - $130,000/year | Dec 1 |
 | Advantis Medical | [Travel Psych Therapist - Hampstead, NH](https://carejobs.now/jobs/advantis-medical/travel-psych-therapist-hampstead-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Hampstead, NH | $1758/wk | Dec 1 |
 | SolutionHealth | [1:1 Crisis Counselor - ACCESS Team - Per Diem](https://carejobs.now/jobs/solutionhealth/1-1-crisis-counselor-access-team-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH |  | Dec 1 |
 | SolutionHealth | [Therapist](https://carejobs.now/jobs/solutionhealth/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Nov 20 |
 | Beth Israel Lahey Health | [Behavioral Health Primary Care Clinician (LICSW/LMHC), Collaborative Care in Seabrook and Newburyport](https://carejobs.now/jobs/beth-israel-lahey-health/behavioral-health-primary-care-clinician-licsw-lmhc-collaborative-care-in-seabrook-and?utm_source=github&utm_medium=mental-health-jobs-list) | Seabrook, NH | $26,312.00 - $44,584.80/year | Nov 17 |
 | Dartmouth Health | [Counselor I](https://carejobs.now/jobs/dartmouth-health/counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | Hampstead, NH |  | Nov 10 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LCMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire |  | Nov 4 |
 | CHE Behavioral | [Licensed Clinical Mental Health Counselor (LCMHC)](https://carejobs.now/jobs/che-behavioral/licensed-clinical-mental-health-counselor-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, Bedford and 5 more, NH | $60,000-$138,000/yr | Oct 29 |
 | Dartmouth Health | [Counselor II](https://carejobs.now/jobs/dartmouth-health/counselor-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Hampstead, NH |  | Oct 23 |
 | Achieving Stars Therapy | [Registered Behavioral Therapist (RBT)](https://carejobs.now/jobs/achieving-stars-therapy/registered-behavioral-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, NH | $19-$26/hr | Oct 22 |
@@ -79,9 +84,9 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 | The Mental Health Center of Greater Manchester | [Behavioral Health Therapist - Rapid Response](https://carejobs.now/jobs/the-mental-health-center-of-greater-manchester/behavioral-health-therapist-rapid-response?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $64251-$94515/yr | Oct 19 |
 | The Mental Health Center of Greater Manchester | [Per Diem Counselor - Cypress Center](https://carejobs.now/jobs/the-mental-health-center-of-greater-manchester/per-diem-counselor-cypress-center?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $24.94-$30.42/hr | Oct 19 |
 | Dartmouth Health | [Behavioral Health Clinician - Embedded Psych Services, Hybrid](https://carejobs.now/jobs/dartmouth-health/behavioral-health-clinician-embedded-psych-services-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Lebanon, NH |  | Oct 19 |
+| Easterseals New Hampshire and Vermont | [Outpatient Mental Health Clinician](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/outpatient-mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Oct 19 |
 | Thriveworks | [Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH |  | Oct 19 |
 | Thriveworks | [Part-Time Licensed Talk Therapist - Fee For Service](https://carejobs.now/jobs/thriveworks/part-time-licensed-talk-therapist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH |  | Oct 19 |
-| Easterseals New Hampshire and Vermont | [Outpatient Mental Health Clinician](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/outpatient-mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Oct 14 |
 | Beth Israel Lahey Health | [Clinician (LICSW/LMHC), Primary Care for Collaborative Care at Hampton Health](https://carejobs.now/jobs/beth-israel-lahey-health/clinician-licsw-lmhc-primary-care-for-collaborative-care-at-hampton-health?utm_source=github&utm_medium=mental-health-jobs-list) | Hampton, NH | $78,229.00 - $95,368.00/year | Oct 7 |
 | Beth Israel Lahey Health | [Clinician (LICSW/LMHC), Primary Care for Collaborative Care at Plaistow & Epping Pediatrics](https://carejobs.now/jobs/beth-israel-lahey-health/clinician-licsw-lmhc-primary-care-for-collaborative-care-at-plaistow-epping-pediatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Plaistow, NH | $78,229.00 - $95,368.00/year | Oct 7 |
 | UnitedHealth Group | [Outpatient Therapist - LICSW, LCMHC, LMFT](https://carejobs.now/jobs/unitedhealth-group/outpatient-therapist-licsw-lcmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter and Bedford, NH | $69,100 - $103,800/year | Sep 24 |
@@ -90,13 +95,10 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 | Monadnock Family Services | [Mobile Crisis Clinician - Awake Overnight](https://carejobs.now/jobs/monadnock-family-services/mobile-crisis-clinician-awake-overnight?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Sep 9 |
 | Monadnock Family Services | [First Episode Psychosis Family Therapist](https://carejobs.now/jobs/monadnock-family-services/first-episode-psychosis-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Sep 9 |
 | Lyra Health | [Mental Health Therapist - 1099 Contractor - Hanover, New Hampshire](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-hanover-new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list) | Hanover, NH |  | Sep 2 |
-| BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire | $43 to $70 per hour | Jul 2 |
-| North Country Healthcare | [Masters Licensed Alcohol and Drug Counselor (Full Time)](https://carejobs.now/jobs/north-country-healthcare/masters-licensed-alcohol-and-drug-counselor-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Berlin, NH |  | Jun 15 |
-| UnitedHealth Group | [Senior Behavioral Health Clinician](https://carejobs.now/jobs/unitedhealth-group/senior-behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH | $52,000 - $78,100/year | Mar 18 |
 
 ## Behavior analysts
 
-**48 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $68.22 and $71.68, with $69.22 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**48 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $68.22 and $71.68, with $69.22 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -124,11 +126,11 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**54 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $23.63, with $21.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**54 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $23.63, with $21.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Achieving Stars Therapy | [Behavior Technician](https://carejobs.now/jobs/achieving-stars-therapy/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Milford, Littleton and 4 more, NH |  | Dec 23 |
+| Achieving Stars Therapy | [Behavior Technician](https://carejobs.now/jobs/achieving-stars-therapy/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Brookline, Milford and 4 more, NH |  | Dec 30 |
 | Achieving Stars Therapy | [Registered Behavior Technician (Male)](https://carejobs.now/jobs/achieving-stars-therapy/registered-behavior-technician-male?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $19-$26/hr | Dec 15 |
 | Crown ABA | [In-Home Registered Behavior Technician (RBT)](https://carejobs.now/jobs/crown-aba/in-home-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | New Ipswich and Hooksett, NH | $23-$36/hr | Dec 15 |
 | Crown ABA | [Behavior Technician - No Experience Needed, Paid Training](https://carejobs.now/jobs/crown-aba/behavior-technician-no-experience-needed-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $20-$23/hr | Dec 14 |
@@ -150,15 +152,18 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**9 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.50 and $23.00, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.00 and $23.00, with $21.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dublin and Keene, NH |  | Dec 25 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NH |  | Dec 30 |
+| Amergis Healthcare Staffing | [Youth Counselor](https://carejobs.now/jobs/amergis/youth-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $23/hr | Dec 30 |
+| Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dublin and Keene, NH |  | Dec 30 |
 | Cross Country Healthcare | [Local Contract MHT/Mental Health Technician - Concord, NH](https://carejobs.now/jobs/cross-country-healthcare/local-contract-mht-mental-health-technician-concord-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NH |  | Dec 3 |
 | Center for Life Management | [Residential Counselor - Part Time Weekend](https://carejobs.now/jobs/center-for-life-management/residential-counselor-part-time-weekend?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, NH | $21.00 per hour | Nov 19 |
 | SolutionHealth | [Mental Health Technician - PEP Unit - Full Time - Days](https://carejobs.now/jobs/solutionhealth/mental-health-technician-pep-unit-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Nov 17 |
 | Amatus Health | [Behavioral Health Technician - NHD](https://carejobs.now/jobs/amatus-health/behavioral-health-technician-nhd?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, NH | $18-$22/hr | Nov 11 |
+| Center for Life Management | [Residential Counselor - 2nd Shift](https://carejobs.now/jobs/center-for-life-management/residential-counselor-2nd-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Salem, NH | $21.00 per hour | Oct 28 |
 | Westbridge | [Awake Overnight Residential Counselor](https://carejobs.now/jobs/westbridge/awake-overnight-residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Oct 20 |
 | SolutionHealth | [Behavioral Health Worker - Inpatient Behavioral Health Unit - Per Diem](https://carejobs.now/jobs/solutionhealth/behavioral-health-worker-inpatient-behavioral-health-unit-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH |  | Jul 2 |
 | Interim HealthCare - NH & Maine | [Registered Behavioral Technician (RBT)](https://carejobs.now/jobs/interim-healthcare-nh-and-maine/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, NH | $25/hr | May 27 |
@@ -166,18 +171,18 @@ Jump to: [Social workers](#social-workers) (24), [Mental health therapists](#men
 
 ## Psychologists
 
-**16 open in New Hampshire. Updated Dec 30, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open in New Hampshire. Updated Dec 31, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/new-hampshire?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire |  | Dec 30 |
+| LifeStance Health | [Clinical Psychologist-Testing or Therapy (PhD or PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-phd-or-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Salem and Dover, NH | $145,000 - $155,000/year | Dec 30 |
+| LifeStance Health | [Clinical Psychologist Testing or Therapy (PsyD or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-psyd-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH | $145,000 - $155,000/year | Dec 30 |
+| LifeStance Health | [Clinical Psychologist Testing or Therapy (Psy D or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-psy-d-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter, NH | $145,000 - $155,000/year | Dec 30 |
 | Boothby Therapy Services | [School Psychologist - Merrimack, NH](https://carejobs.now/jobs/boothby-therapy-services/school-psychologist-merrimack-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Merrimack, NH | $62-$70/hr | Dec 4 |
-| LifeStance Health | [Clinical Psychologist Testing or Therapy (PsyD or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-psyd-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH | $145,000 - $155,000/year | Dec 3 |
 | Boothby Therapy Services | [School Psychologist - Rochester, NH](https://carejobs.now/jobs/boothby-therapy-services/school-psychologist-rochester-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, NH | $62-$70/hr | Dec 3 |
-| LifeStance Health | [Clinical Psychologist-Testing or Therapy (PhD or PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-phd-or-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Salem and Dover, NH | $145,000 - $155,000/year | Dec 1 |
-| LifeStance Health | [Clinical Psychologist Testing or Therapy (Psy D or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-psy-d-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter, NH | $145,000 - $155,000/year | Dec 1 |
 | CHE Behavioral | [Licensed Clinical Psychologist (Ph.D. or Psy.D.)- Keene, NH](https://carejobs.now/jobs/che-behavioral/licensed-clinical-psychologist-ph-d-or-psy-d-keene-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH | $70000-$140000/yr | Nov 19 |
 | SolutionHealth | [Pediatric Psychologist – EMG](https://carejobs.now/jobs/solutionhealth/pediatric-psychologist-emg?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Nov 13 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | New Hampshire |  | Nov 4 |
 | CHE Behavioral | [Hiring Licensed Mental Health Professional – In-Person SNF Services (Psychologist, or LCMHC)](https://carejobs.now/jobs/che-behavioral/hiring-licensed-mental-health-professional-in-person-snf-services-psychologist-or-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, NH | $93000-$149000/yr | Oct 29 |
 | CHE Behavioral | [Licensed Clinical Psychologist (Ph.D. or Psy.D.)](https://carejobs.now/jobs/che-behavioral/licensed-clinical-psychologist-ph-d-or-psy-d?utm_source=github&utm_medium=mental-health-jobs-list) | Conway, Bedford and 3 more, NH | $70,000-$170,000/yr | Oct 29 |
 | SolutionHealth | [Foundation Counseling & Wellness - Weight Management - Psychologist / LICSW / LCMHC](https://carejobs.now/jobs/solutionhealth/foundation-counseling-wellness-weight-management-psychologist-licsw-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH |  | Oct 20 |

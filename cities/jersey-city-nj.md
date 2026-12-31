@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Jersey City, NJ (2027)"
-description: "8 open social work and mental health jobs in Jersey City, New Jersey, with the pay each posting states. Updated every day."
+description: "7 open social work and mental health jobs in Jersey City, New Jersey, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Jersey City, NJ (2027)
 
-**8 open social work and mental health jobs in Jersey City, NJ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Jersey: [social workers](https://carejobs.now/occupations/social-worker/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open social work and mental health jobs in Jersey City, NJ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in New Jersey: [social workers](https://carejobs.now/occupations/social-worker/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-jersey?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in New Jersey](../states/new-jersey.md) · [All social work and mental health jobs](../README.md)
 
@@ -19,5 +19,4 @@ description: "8 open social work and mental health jobs in Jersey City, New Jers
 | Applied ABC | [Board Certified Behavior Analyst - New Jersey Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-jersey-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | $100000-$110000/yr | Dec 1 |
 | LifeStance Health | [Clinical Psychologist Testing or Therapy (PhD/PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 30 |
 | Apple ABA | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/apple-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 14 |
-| Catholic Charities of the Archdiocese of Newark | [FT Residential Counselor - Jersey City](https://carejobs.now/jobs/catholic-charities-of-the-archdiocese-of-newark/ft-residential-counselor-jersey-city?utm_source=github&utm_medium=mental-health-jobs-list) | $17/hr | Oct 29 |
 | SERV Behavioral Health System | [Residential Counselor - Mental Health](https://carejobs.now/jobs/serv-behavioral-health-system/residential-counselor-mental-health?utm_source=github&utm_medium=mental-health-jobs-list) | $19.09-$23.19/hr | Oct 29 |

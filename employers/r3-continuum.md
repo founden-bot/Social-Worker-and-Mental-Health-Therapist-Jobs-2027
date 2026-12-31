@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at R3 Continuum, with the 
 
 # R3 Continuum: social work and mental health jobs (2027)
 
-**48 open social work and mental health jobs at R3 Continuum on this list. Updated Dec 30, 2026.** [R3 Continuum on CareJobs.Now](https://carejobs.now/employers/r3-continuum?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**47 open social work and mental health jobs at R3 Continuum on this list. Updated Dec 31, 2026.** [R3 Continuum on CareJobs.Now](https://carejobs.now/employers/r3-continuum?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -47,7 +47,6 @@ description: "Open social work and mental health jobs at R3 Continuum, with the 
 | [Independent Contractor Neuropsychologist - TN - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-neuropsychologist-tn-200?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Aug 21 |
 | [Independent Contractor Neuropsychologist - OR - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-neuropsychologist-or-200?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Aug 14 |
 | [Independent Contractor Neuropsychologist - WA - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-neuropsychologist-wa-200?utm_source=github&utm_medium=mental-health-jobs-list) | Washington |  | Jul 29 |
-| [Independent Contractor Neuropsychologist - TX - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-neuropsychologist-tx-200?utm_source=github&utm_medium=mental-health-jobs-list) | Texas |  | Jul 13 |
 | [Independent Contractor Neuropsychologist - NC - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-neuropsychologist-nc-200?utm_source=github&utm_medium=mental-health-jobs-list) | North Carolina |  | Jul 10 |
 | [Clinical Psychologist - NV - 200](https://carejobs.now/jobs/r3-continuum/clinical-psychologist-nv-200?utm_source=github&utm_medium=mental-health-jobs-list) | Nevada |  | Jul 2 |
 | [Independent Clinical Psychologist - OK - 200](https://carejobs.now/jobs/r3-continuum/independent-clinical-psychologist-ok-200?utm_source=github&utm_medium=mental-health-jobs-list) | Oregon |  | Jun 30 |

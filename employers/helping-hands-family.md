@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Helping Hands Family, w
 
 # Helping Hands Family: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Helping Hands Family on this list. Updated Dec 30, 2026.** [Helping Hands Family on CareJobs.Now](https://carejobs.now/employers/helping-hands-family?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Helping Hands Family on this list. Updated Dec 31, 2026.** [Helping Hands Family on CareJobs.Now](https://carejobs.now/employers/helping-hands-family?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 

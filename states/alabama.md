@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Alabama (2027)"
-description: "146 open social work and mental health jobs in Alabama, at Huntsville Hospital Health System, Children's of Alabama, Early Autism Services and others, with the pay each posting states. Updated every day."
+description: "147 open social work and mental health jobs in Alabama, at Huntsville Hospital Health System, Children's of Alabama, Early Autism Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (23), [Mobile](../cities/mobile-al.md) (10), [Montgomery](../cities/montgomery-al.md) (9), [Huntsville](../cities/huntsville-al.md) (6), [Tuscaloosa](../cities/tuscaloosa-al.md) (6), [Decatur](../cities/decatur-al.md) (5), [Dothan](../cities/dothan-al.md) (5), [Vestavia Hills](../cities/vestavia-hills-al.md) (5)
+By city: [Birmingham](../cities/birmingham-al.md) (23), [Mobile](../cities/mobile-al.md) (10), [Montgomery](../cities/montgomery-al.md) (10), [Huntsville](../cities/huntsville-al.md) (6), [Tuscaloosa](../cities/tuscaloosa-al.md) (6), [Decatur](../cities/decatur-al.md) (5), [Dothan](../cities/dothan-al.md) (5), [Vestavia Hills](../cities/vestavia-hills-al.md) (5)
 
-Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#mental-health-therapists) (53), [Behavior analysts](#behavior-analysts) (8), [Registered behavior technicians](#registered-behavior-technicians) (10), [Behavioral health technicians](#behavioral-health-technicians) (25), [Psychologists](#psychologists) (9)
+Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#mental-health-therapists) (53), [Behavior analysts](#behavior-analysts) (8), [Registered behavior technicians](#registered-behavior-technicians) (10), [Behavioral health technicians](#behavioral-health-technicians) (26), [Psychologists](#psychologists) (9)
 
 ## Social workers
 
-**41 open in Alabama. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.75 and $54.21, with $35.92 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.75 and $54.21, with $35.92 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -58,10 +58,11 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**53 open in Alabama. Updated Dec 30, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**53 open in Alabama. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama | $60-$85/hour | Dec 29 |
 | Perimeter Healthcare | [Licensed Therapist - PRN](https://carejobs.now/jobs/perimeter-healthcare/licensed-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Luverne, AL |  | Dec 29 |
@@ -76,7 +77,6 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 | Sevita | [Mental Health Therapist](https://carejobs.now/jobs/sevita/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Athens and 2 more, AL |  | Nov 18 |
 | DNA Comprehensive Therapy Services | [Licensed Mental Health Therapist](https://carejobs.now/jobs/dna-comprehensive-therapy-services/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Troy, Montgomery and 1 more, AL |  | Nov 13 |
 | Bradford Health Services | [Therapist](https://carejobs.now/jobs/bradford-health-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Mobile, AL |  | Nov 11 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Nov 4 |
 | Veterans Recovery Resources | [Licensed Mental Health Clinician](https://carejobs.now/jobs/veterans-recovery-resources/licensed-mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Mobile, AL |  | Oct 21 |
 | ALLY Psychiatry | [Licensed Clinical Therapist (LPC or LCSW) – CBT-Focused / Outpatient / Full-Time](https://carejobs.now/jobs/ally-psychiatry/licensed-clinical-therapist-lpc-or-lcsw-cbt-focused-outpatient-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Oct 20 |
 | Huntsville Hospital Health System | [Psychiatric Therapist, Full-Time, Days](https://carejobs.now/jobs/hh-health-system/psychiatric-therapist-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, AL |  | Oct 19 |
@@ -96,7 +96,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**8 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**8 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -111,7 +111,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**10 open in Alabama. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.15 and $20.50, with $19.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.15 and $20.50, with $19.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,13 +126,14 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**25 open in Alabama. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in Alabama. Updated Dec 31, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Southeast Health | [Mental Health Technician](https://carejobs.now/jobs/southeast-health/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Dec 29 |
 | CHS (Community Health Systems) | [Mental Health Worker I Nights](https://carejobs.now/jobs/chs-community-health-systems/mental-health-worker-i-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Gadsden, AL |  | Dec 28 |
 | Bradford Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/bradford-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tuscaloosa and Warrior, AL |  | Dec 21 |
+| GLC Group (GLC On-The-Go) | [Mental Health Tech (MHT) - Psychiatric - Montgomery, AL](https://carejobs.now/jobs/glc-on-the-go/mental-health-tech-mht-psychiatric-montgomery-al?utm_source=github&utm_medium=mental-health-jobs-list) | Montgomery, AL |  | Dec 15 |
 | Universal Health Services | [Mental Health Tech (MHT)- FT](https://carejobs.now/jobs/universal-health-services/mental-health-tech-mht-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Dec 14 |
 | Northeast Alabama Regional Medical Center | [Psychiatric Technician](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Anniston, AL |  | Dec 11 |
 | Universal Health Services | [Mental Health Tech Nights 8P-8A](https://carejobs.now/jobs/universal-health-services/mental-health-tech-nights-8p-8a?utm_source=github&utm_medium=mental-health-jobs-list) | Dothan, AL |  | Dec 9 |
@@ -149,14 +150,14 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Psychologists
 
-**9 open in Alabama. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Dec 30 |
 | Children's of Alabama | [Psychologist Behavioral Health Outpatient Ireland Center](https://carejobs.now/jobs/childrens-of-alabama/psychologist-behavioral-health-outpatient-ireland-center?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Dec 15 |
 | USA Health | [Neuropsychologist - PE Pediatrics-Adolescent - USA Health Physicians Group](https://carejobs.now/jobs/usa-health/neuropsychologist-pe-pediatrics-adolescent-usa-health-physicians-group?utm_source=github&utm_medium=mental-health-jobs-list) | Mobile, AL |  | Nov 17 |
 | NaphCare | [Psychologist](https://carejobs.now/jobs/naphcare/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Union Springs, AL |  | Nov 7 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Nov 4 |
 | Hopebridge | [Telehealth Licensed Psychologist - Birmingham, AL](https://carejobs.now/jobs/hopebridge/telehealth-licensed-psychologist-birmingham-al?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Nov 2 |
 | Warrior Vets Medical Services | [Psychologist - WarriorVets Medical Services, PLLC - Dothan, AL](https://carejobs.now/jobs/warrior-vets-medical-services/psychologist-warriorvets-medical-services-pllc-dothan-al?utm_source=github&utm_medium=mental-health-jobs-list) | Dothan, AL | up to $150 per hour | Oct 20 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Huntsville, Montgomery and 2 more, AL |  | Oct 19 |

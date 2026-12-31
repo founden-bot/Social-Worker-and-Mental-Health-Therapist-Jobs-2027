@@ -5,16 +5,14 @@ description: "Open social work and mental health jobs at The IMA Group, with the
 
 # The IMA Group: social work and mental health jobs (2027)
 
-**20 open social work and mental health jobs at The IMA Group on this list. Updated Dec 30, 2026.** [The IMA Group on CareJobs.Now](https://carejobs.now/employers/the-ima-group?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**18 open social work and mental health jobs at The IMA Group on this list. Updated Dec 31, 2026.** [The IMA Group on CareJobs.Now](https://carejobs.now/employers/the-ima-group?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Credentialed Alcoholism & Substance Abuse Counselor - CASAC in Holbrook, NY Government Services](https://carejobs.now/jobs/the-ima-group/credentialed-alcoholism-substance-abuse-counselor-casac-in-holbrook-ny-government-services?utm_source=github&utm_medium=mental-health-jobs-list) | Holbrook, NY | $28-$30 per hour | Dec 18 |
-| [Credentialed Alcoholism & Substance Abuse Counselor - CASAC in Jamestown, NY Government Services](https://carejobs.now/jobs/the-ima-group/credentialed-alcoholism-substance-abuse-counselor-casac-in-jamestown-ny-government?utm_source=github&utm_medium=mental-health-jobs-list) | Jamestown, NY | $28-$30/hour | Dec 18 |
 | [Licensed Psychologist - Endicott, NY Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-endicott-ny-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) | Endicott, NY | $125,000 - $130,000/year | Dec 17 |
 | [Licensed Psychologist - Poughkeepsie, NY Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-poughkeepsie-ny-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) | Poughkeepsie, NY |  | Dec 17 |
 | [Licensed Psychologist – Veteran Assessments - Southfield, MI (Up to 3 days per week) Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-veteran-assessments-southfield-mi-up-to-3-days-per-week?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI |  | Dec 4 |

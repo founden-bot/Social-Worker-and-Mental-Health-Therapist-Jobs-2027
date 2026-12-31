@@ -1,18 +1,20 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Lansing, MI (2027)"
-description: "21 open social work and mental health jobs in Lansing, Michigan, with the pay each posting states. Updated every day."
+description: "20 open social work and mental health jobs in Lansing, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Lansing, MI (2027)
 
-**21 open social work and mental health jobs in Lansing, MI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open social work and mental health jobs in Lansing, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Michigan](../states/michigan.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Behavioral Health Works | [Hybrid BCBA / Part-time](https://carejobs.now/jobs/behavioral-health-works/hybrid-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $40-46/hr | Dec 30 |
+| McLaren Health Care | [Social Worker Master of Social Work](https://carejobs.now/jobs/mclaren-health-care/social-worker-master-of-social-work?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | University of Michigan Health-Sparrow | [Psych Tech](https://carejobs.now/jobs/university-of-michigan-health-sparrow/psych-tech?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Compassus | [Hospice Social Worker](https://carejobs.now/jobs/compassus/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | University of Michigan Health-Sparrow | [Case Manager MSW](https://carejobs.now/jobs/university-of-michigan-health-sparrow/case-manager-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
@@ -22,7 +24,6 @@ description: "21 open social work and mental health jobs in Lansing, Michigan, w
 | CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-1664 Relief Mental Health Worker AMHS/Crisis Services](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-1664-relief-mental-health-worker-amhs-crisis-services?utm_source=github&utm_medium=mental-health-jobs-list) | $19.85 per hour | Dec 25 |
 | CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-1670 Relief Mobile Mental Health Therapist AMHS/Crisis Services](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-1670-relief-mobile-mental-health-therapist-amhs-crisis-services?utm_source=github&utm_medium=mental-health-jobs-list) | $34.47 - $38.61 per hour | Dec 25 |
 | CMHA-CEI (Clinton, Eaton, Ingham Community Mental Health) | [27-1749 Mental Health Therapist AMHS/Outreach Case Management - $2,000 or $4,000 Sign On Bonus!](https://carejobs.now/jobs/cmha-cei-clinton-eaton-ingham-community-mental-health/27-1749-mental-health-therapist-amhs-outreach-case-management-2-000-or-4-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | $66,393 - $74,360/year | Dec 25 |
-| Behavioral Health Works | [Hybrid BCBA / Part-time](https://carejobs.now/jobs/behavioral-health-works/hybrid-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $40-46/hr | Dec 23 |
 | Ciena Healthcare | [Social Worker](https://carejobs.now/jobs/ciena-healthcare/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | ABA Pathways | [Board Certified Behavior Analyst BCBA](https://carejobs.now/jobs/aba-pathways/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $70000-$90000/yr | Dec 17 |
 | BrightSpring Health Services | [Behavior Technician-Lansing (Part-time 10-15 hours a week)](https://carejobs.now/jobs/brightspring-health-services/behavior-technician-lansing-part-time-10-15-hours-a-week?utm_source=github&utm_medium=mental-health-jobs-list) | $18/hr | Dec 17 |
@@ -30,7 +31,5 @@ description: "21 open social work and mental health jobs in Lansing, Michigan, w
 | University of Michigan Health-Sparrow | [Mental Health Therapist](https://carejobs.now/jobs/university-of-michigan-health-sparrow/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | ABA Insight | [Behavior Technician](https://carejobs.now/jobs/aba-insight/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$22/hr | Dec 15 |
 | Universal Health Services | [Therapist (Licensed)](https://carejobs.now/jobs/universal-health-services/therapist-licensed?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
-| Optimal Care | [Licensed Master Social Worker LMSW - Hospice](https://carejobs.now/jobs/optimal-care/licensed-master-social-worker-lmsw-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | $70,000 - $78,000/year | Dec 8 |
 | University of Michigan Health-Sparrow | [Mental Health Therapist - Per Diem](https://carejobs.now/jobs/university-of-michigan-health-sparrow/mental-health-therapist-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
-| AccentCare | [Grief Counselor Hospice Part Time](https://carejobs.now/jobs/accentcare/grief-counselor-hospice-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $27-$43/hr | Dec 2 |
 | Acorn Health | [Clinical Psychologist - Autism Spectrum Disorders](https://carejobs.now/jobs/acorn-health/clinical-psychologist-autism-spectrum-disorders?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$160/hr | Aug 26 |

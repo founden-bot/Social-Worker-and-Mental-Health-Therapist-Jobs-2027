@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Pennsylvania (2027)"
-description: "874 open social work and mental health jobs in Pennsylvania, at Merakey, LifeStance Health, Clarvida and others, with the pay each posting states. Updated every day."
+description: "884 open social work and mental health jobs in Pennsylvania, at Merakey, LifeStance Health, Clarvida and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Pennsylvania (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (45), [Bethlehem](../cities/bethlehem-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Harrisburg](../cities/harrisburg-pa.md) (8), [Pittsburgh](../cities/pittsburgh-pa.md) (8), [York](../cities/york-pa.md) (6), [Doylestown](../cities/doylestown-pa.md) (5), [Erie](../cities/erie-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (45), [Bethlehem](../cities/bethlehem-pa.md) (11), [Harrisburg](../cities/harrisburg-pa.md) (8), [Allentown](../cities/allentown-pa.md) (7), [Pittsburgh](../cities/pittsburgh-pa.md) (7), [York](../cities/york-pa.md) (7), [Doylestown](../cities/doylestown-pa.md) (6), [Broomall](../cities/broomall-pa.md) (5)
 
-Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#mental-health-therapists) (354), [Behavior analysts](#behavior-analysts) (82), [Registered behavior technicians](#registered-behavior-technicians) (93), [Behavioral health technicians](#behavioral-health-technicians) (161), [Psychologists](#psychologists) (43)
+Jump to: [Social workers](#social-workers) (149), [Mental health therapists](#mental-health-therapists) (356), [Behavior analysts](#behavior-analysts) (79), [Registered behavior technicians](#registered-behavior-technicians) (92), [Behavioral health technicians](#behavioral-health-technicians) (162), [Psychologists](#psychologists) (46)
 
 ## Social workers
 
-**141 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.86 and $50.00, with $37.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**149 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.46 and $50.00, with $40.43 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -38,39 +38,46 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | WellSpan Health | [Licensed Clinical Social Worker - Outpatient](https://carejobs.now/jobs/wellspan-health/licensed-clinical-social-worker-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Chambersburg, PA |  | Sep 24 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Work (LCSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-work-lcsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Monroeville, PA |  | Sep 6 |
 | UPMC | [Social Worker (MSW) / Oncology](https://carejobs.now/jobs/upmc/social-worker-msw-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsport, PA | $30.02-$44.6/hr | Aug 21 |
+| Temple Health | [BHCM Social Worker -24/hrs, Day Flex Shifts (Temple University Hospital- Episcopal Campus)](https://carejobs.now/jobs/temple-health/bhcm-social-worker-24-hrs-day-flex-shifts-temple-university-hospital-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 31 |
+| Fresenius Medical Care | [Master Social Worker - MSW - Camp Hill, PA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-camp-hill-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Camp Hill, PA |  | Dec 31 |
+| Allaire Health Services | [Social Worker](https://carejobs.now/jobs/allaire-health-services/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lock Haven and Carlisle, PA |  | Dec 31 |
+| Allegheny Health Network | [Social Work Case Manager - ED - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/social-work-case-manager-ed-jefferson-hills-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Jefferson Hills, PA |  | Dec 30 |
+| Allegheny Health Network | [Social Work Case Manager - Inpatient - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/social-work-case-manager-inpatient-jefferson-hills-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Jefferson Hills, PA |  | Dec 30 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | King of Prussia, PA |  | Dec 30 |
+| Lifespace Communities | [Qualified Social Worker](https://carejobs.now/jobs/lifespace-communities/qualified-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Upper St. Clair Township, PA | $56,700-$79,900/yr | Dec 30 |
+| St. Francis Center for Rehabilitation & Healthcare | [Social Worker part time](https://carejobs.now/jobs/st-francis-center-for-rehabilitation-and-healthcare/social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Darby, PA |  | Dec 30 |
 | WellSpan Health | [Social Worker-Acute Care](https://carejobs.now/jobs/wellspan-health/social-worker-acute-care?utm_source=github&utm_medium=mental-health-jobs-list) | Ephrata and York, PA |  | Dec 29 |
 | WellSpan Health | [Social Worker-Home Health](https://carejobs.now/jobs/wellspan-health/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Ephrata, PA |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania | $60-$85/hour | Dec 29 |
 | CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $43,888-$111,351/yr | Dec 29 |
 | Geisinger | [Licensed Clinical Social Worker (LCSW) - Addiction/Recovery](https://carejobs.now/jobs/geisinger/licensed-clinical-social-worker-lcsw-addiction-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Waverly Township, PA |  | Dec 29 |
-| Lifespace Communities | [Qualified Social Worker](https://carejobs.now/jobs/lifespace-communities/qualified-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Upper St. Clair Township, PA | $56,700-$79,900/yr | Dec 29 |
 | PrimeCare Medical | [Licensed Social Worker / Licensed Professional Counselor](https://carejobs.now/jobs/primecare-medical/licensed-social-worker-licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, Greensburg and 2 more, PA |  | Dec 28 |
 | Carease Health - PA | [Care companion/ Social worker](https://carejobs.now/jobs/carease-health-pa/care-companion-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, Dallas and 5 more, PA |  | Dec 28 |
 | Jefferson Health | [Hospice Medical Social Worker MSW](https://carejobs.now/jobs/jefferson-health/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | East Stroudsburg, PA |  | Dec 27 |
 | Jefferson Health | [Inpatient Care Manager - MSW](https://carejobs.now/jobs/jefferson-health/inpatient-care-manager-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Allentown and Pottsville, PA |  | Dec 27 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | King of Prussia, PA |  | Dec 23 |
 | Penn State Health | [Social Worker Care Manager - Oncology](https://carejobs.now/jobs/penn-state-health/social-worker-care-manager-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | Reading, PA |  | Dec 23 |
 | UPMC | [Senior Social Worker-MSW/LCSW](https://carejobs.now/jobs/upmc/senior-social-worker-msw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA | $31.2-$49.66/hr | Dec 22 |
-| Allaire Health Services | [Social Worker](https://carejobs.now/jobs/allaire-health-services/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Carlisle, PA |  | Dec 22 |
 | WeCare Centers | [Social Worker -Skilled Nursing Facility](https://carejobs.now/jobs/wecare-centers/social-worker-skilled-nursing-facility?utm_source=github&utm_medium=mental-health-jobs-list) | Montoursville, PA |  | Dec 22 |
 | Allegheny Health Network | [Social Work Case Manager / Part-time / Overnights / Emergency Room - Monroeville, PA](https://carejobs.now/jobs/allegheny-health-network/social-work-case-manager-part-time-overnights-emergency-room-monroeville-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Monroeville, PA |  | Dec 21 |
 | Bradford Hills Nursing & Rehabilitation Center | [Social Worker](https://carejobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Troy, PA |  | Dec 21 |
 | Jefferson Health | [Social Worker MSW (Full-Time/Day) Center City](https://carejobs.now/jobs/jefferson-health/social-worker-msw-full-time-day-center-city?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 21 |
-| St. Francis Center for Rehabilitation & Healthcare | [Social Worker](https://carejobs.now/jobs/st-francis-center-for-rehabilitation-and-healthcare/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Drexel Hill, PA |  | Dec 21 |
-| Main Line Health | [Per Diem Care Coordinator Social Worker - Media, PA](https://carejobs.now/jobs/main-line-health/per-diem-care-coordinator-social-worker-media-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Media, PA |  | Dec 18 |
-| St. Francis Center for Rehabilitation & Healthcare | [Social Worker SW](https://carejobs.now/jobs/st-francis-center-for-rehabilitation-and-healthcare/social-worker-sw?utm_source=github&utm_medium=mental-health-jobs-list) | Darby, PA |  | Dec 18 |
-| Children's Hospital of Philadelphia | [Per Diem Social Worker](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/per-diem-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 17 |
-| Penn State Health | [Inpatient Social Worker I - Social Services](https://carejobs.now/jobs/penn-state-health/inpatient-social-worker-i-social-services?utm_source=github&utm_medium=mental-health-jobs-list) | Hershey, PA |  | Dec 17 |
 
 ## Mental health therapists
 
-**354 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.04 and $35.00, with $28.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**356 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.13 and $35.00, with $28.59 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | WellSpan Health | [Licensed Professional Counselor - Outpatient](https://carejobs.now/jobs/wellspan-health/licensed-professional-counselor-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Chambersburg, PA |  | Aug 31 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Addiction Counselor](https://carejobs.now/jobs/amergis/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 30 |
+| Senior Care Therapy | [Mental Health Therapist (LPC)](https://carejobs.now/jobs/senior-care-therapy/mental-health-therapist-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Clarion, Meadville and 16 more, PA | $56,000-$90,000/yr | Dec 30 |
+| Senior Care Therapy | [Geriatric Behavioral Health Counselor (LPC)](https://carejobs.now/jobs/senior-care-therapy/geriatric-behavioral-health-counselor-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Lower Merion Township, Meadville and 3 more, PA | $56,000-$90,000/yr | Dec 30 |
+| Preventive Measures | [Hybrid Clinical Therapist](https://carejobs.now/jobs/preventive-measures/hybrid-clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, PA | $28-$34/hr | Dec 30 |
 | Merakey | [Fee For Service Outpatient Therapist](https://carejobs.now/jobs/merakey/fee-for-service-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia and Sharon Hill, PA | $35/hr | Dec 30 |
 | Gaudenzia | [Counselor Assistant](https://carejobs.now/jobs/gaudenzia/counselor-assistant?utm_source=github&utm_medium=mental-health-jobs-list) | York, PA |  | Dec 30 |
+| Community Options | [Community Integration Counselor](https://carejobs.now/jobs/community-options/community-integration-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Scotrun, PA | $17.25-$18.81/hr | Dec 30 |
+| Community Options | [Community Integration Counselor (Part-Time)](https://carejobs.now/jobs/community-options/community-integration-counselor-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomsburg, Drums and 1 more, PA | $17.25-$17.75/hr | Dec 30 |
 | Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Meyersdale, PA |  | Dec 29 |
 | WellSpan Health | [Crisis Intervention Counselor](https://carejobs.now/jobs/wellspan-health/crisis-intervention-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lebanon and York, PA |  | Dec 29 |
 | UPMC | [Crisis Clinician I- resolve Crisis Services (Walk-In)](https://carejobs.now/jobs/upmc/crisis-clinician-i-resolve-crisis-services-walk-in?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA | $25.05-$38.52/hr | Dec 29 |
@@ -80,11 +87,11 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Geisinger | [Licensed Professional Counselor (LPC) - Addiction/Recovery](https://carejobs.now/jobs/geisinger/licensed-professional-counselor-lpc-addiction-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Waverly Township, PA |  | Dec 29 |
 | UPMC | [Crisis Clinician I (Safe Harbor Behavioral Health)](https://carejobs.now/jobs/upmc/crisis-clinician-i-safe-harbor-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Erie, PA | $21.91-$35.1/hr | Dec 28 |
 | Clarvida | [Licensed Outpatient Therapist](https://carejobs.now/jobs/clarvida/licensed-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Brentwood, Chambersburg and 4 more, PA |  | Dec 28 |
+| Clarvida | [Outpatient Therapist](https://carejobs.now/jobs/clarvida/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Chambersburg, Monroeville and 1 more, PA |  | Dec 28 |
 | Jefferson Health | [Licensed School Based Outpatient Therapist](https://carejobs.now/jobs/jefferson-health/licensed-school-based-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Allentown, PA |  | Dec 27 |
 | Avenues Recovery | [Licensed Counselor](https://carejobs.now/jobs/avenues-recovery/licensed-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown, PA |  | Dec 25 |
 | Avenues Recovery | [Substance Abuse Counselor](https://carejobs.now/jobs/avenues-recovery/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Ariel, PA |  | Dec 25 |
-| Community Options | [Community Integration Counselor (Part-Time)](https://carejobs.now/jobs/community-options/community-integration-counselor-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Drums, Allentown and 1 more, PA | $17.25-$17.75/hr | Dec 24 |
-| Gateway Rehabilitation Center | [Therapist](https://carejobs.now/jobs/gateway-rehabilitation-center/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Aliquippa, Erie and 2 more, PA |  | Dec 23 |
+| Gateway Rehabilitation Center | [Therapist](https://carejobs.now/jobs/gateway-rehabilitation-center/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Aliquippa, Erie and 1 more, PA |  | Dec 23 |
 | UPMC | [Behavioral Health Therapist Associate - CCP Wexford](https://carejobs.now/jobs/upmc/behavioral-health-therapist-associate-ccp-wexford?utm_source=github&utm_medium=mental-health-jobs-list) | Wexford, PA | $21.07-$33.09/hr | Dec 23 |
 | Temple Health | [SIMULATION THERAPIST (Per Diem) - Temple Health/Fox Chase Cancer Center](https://carejobs.now/jobs/temple-health/simulation-therapist-per-diem-temple-health-fox-chase-cancer-center?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 23 |
 | Gaudenzia | [Addictions Counselor - Sharon Outpatient](https://carejobs.now/jobs/gaudenzia/addictions-counselor-sharon-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Sharon, PA |  | Dec 22 |
@@ -92,7 +99,7 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Gateway Rehabilitation Center | [Outpatient Therapist - Brentwood](https://carejobs.now/jobs/gateway-rehabilitation-center/outpatient-therapist-brentwood?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA |  | Dec 21 |
 | Recovery Centers of America | [Therapist](https://carejobs.now/jobs/recovery-centers-of-america/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Monroeville, PA |  | Dec 21 |
 | Spero Health | [Counselor (Social Worker)](https://carejobs.now/jobs/spero-health/counselor-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Scranton and Altoona, PA |  | Dec 21 |
-| Preventive Measures | [Clinical Therapist](https://carejobs.now/jobs/preventive-measures/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Allentown, East Stroudsburg and 2 more, PA | $28-$50/hr | Dec 21 |
+| Preventive Measures | [Clinical Therapist](https://carejobs.now/jobs/preventive-measures/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Allentown, East Stroudsburg and 2 more, PA | $28-$35/hr | Dec 21 |
 | Preventive Measures | [Hybrid Mental Health Therapist](https://carejobs.now/jobs/preventive-measures/hybrid-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $28-$34/hr | Dec 21 |
 | Lehigh Valley Health Network | [Counselor - Employee Assistance Program](https://carejobs.now/jobs/lehigh-valley-health-network/counselor-employee-assistance-program?utm_source=github&utm_medium=mental-health-jobs-list) | Allentown, PA |  | Dec 21 |
 | Mountain Laurel Healthcare | [Telehealth Therapist](https://carejobs.now/jobs/mountain-laurel-healthcare/telehealth-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Altoona, PA | $80000-$95000/yr | Dec 21 |
@@ -101,17 +108,10 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Merakey | [Counselor - MMT Drug and Alcohol](https://carejobs.now/jobs/merakey/counselor-mmt-drug-and-alcohol?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $24.66 per hour | Dec 19 |
 | Merakey | [Forensic Restoration Counselor - PRN](https://carejobs.now/jobs/merakey/forensic-restoration-counselor-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA | $22.72/hour | Dec 19 |
 | Gaudenzia | [Addictions Counselor - Coal Township](https://carejobs.now/jobs/gaudenzia/addictions-counselor-coal-township?utm_source=github&utm_medium=mental-health-jobs-list) | Coal Township, PA |  | Dec 18 |
-| Vitae Health Systems | [Mental Health Therapist (LCSW, LPC, PsyD, LMFT)](https://carejobs.now/jobs/vitae-health-systems/mental-health-therapist-lcsw-lpc-psyd-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Worthington, Milton and 5 more, PA | $35,000-$90,000/yr | Dec 18 |
-| YWCA of Greater Harrisburg | [Advocate & Counselor](https://carejobs.now/jobs/ywca-of-greater-harrisburg/advocate-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Harrisburg, PA | $24/hr | Dec 18 |
-| Allegheny Health Network | [Behavioral Health Clinician-South Park School District - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/behavioral-health-clinician-south-park-school-district-pittsburgh-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA |  | Dec 17 |
-| Allegheny Health Network | [Behavioral Health Clinician-Baldwin Whitehall School District - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/behavioral-health-clinician-baldwin-whitehall-school-district-pittsburgh-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA |  | Dec 17 |
-| Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Pottstown, New Castle and 7 more, PA |  | Dec 17 |
-| Clarvida | [Parenting Counselor](https://carejobs.now/jobs/clarvida/parenting-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Pottsville, PA | $18.00 per hour | Dec 17 |
-| Clarvida | [Pre Licensed Outpatient Therapist](https://carejobs.now/jobs/clarvida/pre-licensed-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Johnstown, PA | $32.00/hour | Dec 17 |
 
 ## Behavior analysts
 
-**82 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $52.50 and $90.00, with $87.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**79 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.50 and $90.00, with $87.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -125,7 +125,6 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Clarvida | [Behavior Analyst](https://carejobs.now/jobs/clarvida/behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Somerset, Johnstown and 6 more, PA |  | Dec 21 |
 | Clarvida | [Behavior Analyst BCBA](https://carejobs.now/jobs/clarvida/behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, PA | $55.00/ per client hour | Dec 15 |
 | Matrix Behavior Solutions | [Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/matrix-behavior-solutions/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Stroudsburg, Dingmans Ferry and 4 more, PA | $60/hr | Dec 10 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $85,000-$120,000/yr | Dec 8 |
 | Helping Hands Family | [BCBA - Board Certified Behavior Analyst - Drexel Hill, PA](https://carejobs.now/jobs/helping-hands-family/bcba-board-certified-behavior-analyst-drexel-hill-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Drexel Hill, PA | $85,000 - $100,000/year | Nov 27 |
 | Helping Hands Family | [Board Certified Behavior Analyst (BCBA) - Hummelstown PA](https://carejobs.now/jobs/helping-hands-family/board-certified-behavior-analyst-bcba-hummelstown-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Hummelstown, PA | $80,000 - $95,000/year | Nov 27 |
 | Helping Hands Family | [BCBA - Board Certified Behavior Analyst - Mechanicsburg (Rossmoyne)](https://carejobs.now/jobs/helping-hands-family/bcba-board-certified-behavior-analyst-mechanicsburg-rossmoyne?utm_source=github&utm_medium=mental-health-jobs-list) | Mechanicsburg, PA | $77,000 - $90,000/year | Nov 27 |
@@ -150,25 +149,26 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | AngelCare ABA Therapy | [Board Certified Assistant Behavior Analyst (BCaBA) - Lebanon](https://carejobs.now/jobs/angelcare-aba-therapy/board-certified-assistant-behavior-analyst-bcaba-lebanon?utm_source=github&utm_medium=mental-health-jobs-list) | Lebanon, PA | $25-$37/hr | Oct 29 |
 | Achieving True Self | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/achieving-true-self/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana, Harrisburg and 4 more, PA |  | Oct 29 |
 | Elwyn | [ABA Clinician BCBA & LBS](https://carejobs.now/jobs/elwyn/aba-clinician-bcba-lbs?utm_source=github&utm_medium=mental-health-jobs-list) | Media, PA |  | Oct 29 |
-| Care Options for Kids | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/care-options-for-kids/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Upper Darby Township, PA |  | Oct 27 |
 | Elwyn | [ABA Clinical Training and Supervision Specialist, BCBA](https://carejobs.now/jobs/elwyn/aba-clinical-training-and-supervision-specialist-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Elwyn, PA |  | Oct 26 |
 | GAMUT Behavioral Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/gamut-behavioral-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $65000-$100000/yr | Oct 23 |
 | ABA Support Services | [BCBA](https://carejobs.now/jobs/aba-support-services/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, PA | $80000-$100000/yr | Oct 20 |
 | ABA Support Services | [BCBA - Board Certified Behavior Analyst](https://carejobs.now/jobs/aba-support-services/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Harrisburg, PA | $80000/yr | Oct 20 |
+| ABA Support Services | [BCBA- Lehigh Valley, PA](https://carejobs.now/jobs/aba-support-services/bcba-lehigh-valley-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, PA | $80000-$100000/yr | Oct 20 |
+| KidsPeace Childrens Hospital | [BCBA](https://carejobs.now/jobs/kidspeace-childrens-hospital/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, PA |  | Oct 19 |
 
 ## Registered behavior technicians
 
-**93 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.00 and $25.63, with $25.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**92 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.00 and $25.13, with $25.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Merakey | [Behavior Technician](https://carejobs.now/jobs/merakey/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bentleyville, Greensburg and 7 more, PA |  | Dec 29 |
+| Merakey | [Behavior Technician](https://carejobs.now/jobs/merakey/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bentleyville, Greensburg and 7 more, PA |  | Dec 31 |
+| Amergis Healthcare Staffing | [Physician Behavior Technician](https://carejobs.now/jobs/amergis/physician-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown, PA | $22-$28/hr | Dec 30 |
 | Care Options for Kids | [Registered Behavior Technician](https://carejobs.now/jobs/care-options-for-kids/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Glen Mills, PA |  | Dec 22 |
 | Merakey | [Behavior Technician - Fee for service](https://carejobs.now/jobs/merakey/behavior-technician-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Pleasant and Enola, PA |  | Dec 18 |
 | GAMUT Behavioral Services | [Classroom Behavior Therapist (RBT / Paraprofessional) - Chester County](https://carejobs.now/jobs/gamut-behavioral-services/classroom-behavior-therapist-rbt-paraprofessional-chester-county?utm_source=github&utm_medium=mental-health-jobs-list) | Paoli, PA | $23-$30/hr | Dec 17 |
 | First Children Services | [2744-Behavior Technician](https://carejobs.now/jobs/first-children-services/2744-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Pottstown, PA |  | Dec 16 |
 | Helping Hands Family | [Behavior Technician (RBT) - Abington, PA](https://carejobs.now/jobs/helping-hands-family/behavior-technician-rbt-abington-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Jenkintown, PA |  | Dec 14 |
-| Care Options for Kids | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/care-options-for-kids/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Folcroft, Darby Township and 3 more, PA | $25-$33/hr | Dec 11 |
 | Helping Hands Family | [Part time Behavior Technician (RBT)-Allentown](https://carejobs.now/jobs/helping-hands-family/part-time-behavior-technician-rbt-allentown?utm_source=github&utm_medium=mental-health-jobs-list) | Allentown, PA |  | Dec 10 |
 | Matrix Behavior Solutions | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/matrix-behavior-solutions/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Scranton, Bethlehem and 7 more, PA | $25/hr | Dec 10 |
 | Maxim Healthcare Services | [RBT - Homecare](https://carejobs.now/jobs/maxim-healthcare-services/rbt-homecare?utm_source=github&utm_medium=mental-health-jobs-list) | Elizabethtown, PA |  | Dec 10 |
@@ -194,7 +194,6 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Sunny Days | [Behavior Technician](https://carejobs.now/jobs/sunny-days/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Levittown, Pottstown and 1 more, PA | $22-26+/ hour | Nov 5 |
 | Aveanna Healthcare | [Behavior Technician - Coatesville, PA](https://carejobs.now/jobs/aveanna-healthcare/behavior-technician-coatesville-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Coatesville, PA | $20-$24/hr | Nov 5 |
 | Kids and Family | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/kids-and-family/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Nov 5 |
-| Care Options for Kids | [School-Based Behavior Technician](https://carejobs.now/jobs/care-options-for-kids/school-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Oct 30 |
 | My Team ABA - PA | [Behavior Technician](https://carejobs.now/jobs/my-team-aba-pa/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $20-$30/hr | Oct 29 |
 | My Team ABA - PA | [Behavior Technicians](https://carejobs.now/jobs/my-team-aba-pa/behavior-technicians?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $20-$30/hr | Oct 29 |
 | Thrive Therapy ABA Harrisburg | [ABA Registered Behavior Technician](https://carejobs.now/jobs/thrive-therapy-aba-harrisburg/aba-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Berks County, PA | $22-$25/hr | Oct 29 |
@@ -202,16 +201,23 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Thrive Therapy ABA Harrisburg | [Part Time ABA Registered Behavior Technician](https://carejobs.now/jobs/thrive-therapy-aba-harrisburg/part-time-aba-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Berks County, PA | $22/hr | Oct 29 |
 | ABA Support Services | [School-Based Registered Behavior Technician (RBT) - HIGH INTENSITY](https://carejobs.now/jobs/aba-support-services/school-based-registered-behavior-technician-rbt-high-intensity?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, PA |  | Oct 29 |
 | AngelCare ABA Therapy | [Registered Behavior Technician (RBT) - Dauphin](https://carejobs.now/jobs/angelcare-aba-therapy/registered-behavior-technician-rbt-dauphin?utm_source=github&utm_medium=mental-health-jobs-list) | West Hanover Township, PA | $20-$32/hr | Oct 29 |
+| AngelCare ABA Therapy | [Registered Behavior Technician (RBT) - Lancaster](https://carejobs.now/jobs/angelcare-aba-therapy/registered-behavior-technician-rbt-lancaster?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster, PA | $20-$32/hr | Oct 29 |
 
 ## Behavioral health technicians
 
-**161 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.32 and $22.06, with $20.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**162 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.55 and $22.50, with $20.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Merakey | [Mental Health Worker - PRN](https://carejobs.now/jobs/merakey/mental-health-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pine Grove and Bensalem Township, PA |  | Dec 23 |
+| Merakey | [Residential Counselor](https://carejobs.now/jobs/merakey/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, Broomall and 4 more, PA |  | Dec 31 |
+| WellSpan Health | [Behavioral Health Technician I](https://carejobs.now/jobs/wellspan-health/behavioral-health-technician-i?utm_source=github&utm_medium=mental-health-jobs-list) | York, PA |  | Dec 30 |
+| Skills of Central Pennsylvania | [Mental Health Worker – Psychiatric Rehabilitation](https://carejobs.now/jobs/skills-of-central-pennsylvania/mental-health-worker-psychiatric-rehabilitation?utm_source=github&utm_medium=mental-health-jobs-list) | Lock Haven and Williamsport, PA | $17-$24.5/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bensalem Township, Broomall and 1 more, PA |  | Dec 30 |
+| Amergis Healthcare Staffing | [Youth Care Worker](https://carejobs.now/jobs/amergis/youth-care-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, Loysville and 1 more, PA | $30-$35/hr | Dec 30 |
 | Merakey | [Psychiatric Technician](https://carejobs.now/jobs/merakey/psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, Carlisle and 1 more, PA | $18.50-$19.76/hr | Dec 30 |
-| Merakey | [Residential Counselor](https://carejobs.now/jobs/merakey/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Broomall, Secane and 4 more, PA |  | Dec 30 |
+| BriteLife Recovery | [Lead Behavioral Health Technician](https://carejobs.now/jobs/britelife-recovery/lead-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hanover, PA |  | Dec 30 |
+| Matrix Behavior Solutions | [Behavioral Health Technician (BHT-ABA)](https://carejobs.now/jobs/matrix-behavior-solutions/behavioral-health-technician-bht-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Swiftwater, Plymouth Meeting and 9 more, PA | $20-$23/hr | Dec 30 |
 | Merakey | [Mental Health Technician](https://carejobs.now/jobs/merakey/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 29 |
 | Avenues Recovery | [Behavioral Health Technicians (BHTs)- Evening Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technicians-bhts-evening-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown, PA |  | Dec 29 |
 | Clarvida | [Behavioral Health Technician](https://carejobs.now/jobs/clarvida/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | York, New Castle and 4 more, PA | $17-$24/hr | Dec 29 |
@@ -223,16 +229,14 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Sevita | [Behavioral Health Technician](https://carejobs.now/jobs/sevita/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bristol, Chalfont and 11 more, PA |  | Dec 21 |
 | Allegheny Health Network | [Mental Health Technician Senior - 3R - Behavior Health - SVH - Full Time Rotational - Erie, PA](https://carejobs.now/jobs/allegheny-health-network/mental-health-technician-senior-3r-behavior-health-svh-full-time-rotational-erie-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Erie, PA |  | Dec 18 |
 | Guthrie | [Psych Tech - BHS - Full Time](https://carejobs.now/jobs/guthrie/psych-tech-bhs-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Sayre, PA |  | Dec 18 |
-| Skills of Central Pennsylvania | [Mental Health Worker – Psychiatric Rehabilitation](https://carejobs.now/jobs/skills-of-central-pennsylvania/mental-health-worker-psychiatric-rehabilitation?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsport, PA | $17-$24.5/hr | Dec 17 |
 | Embark Behavioral Health | [Overnight Behavioral Health Associate](https://carejobs.now/jobs/embark-behavioral-health/overnight-behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Mountain Top, PA | $19-$26/hr | Dec 17 |
 | Temple Health | [MENTAL HEALTH TECHNICIAN Psych 5B, 20HR Night Shift (11pm-7:30am) Episcopal Campus](https://carejobs.now/jobs/temple-health/mental-health-technician-psych-5b-20hr-night-shift-11pm-7-30am-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 17 |
 | Sevita | [Behavioral Technician](https://carejobs.now/jobs/sevita/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Northampton, PA |  | Dec 17 |
 | Summit BHC | [Behavioral Health Associate - PRN](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Port Matilda, PA |  | Dec 17 |
 | Temple Health | [MENTAL HEALTH TECHNICIAN, Float Dept 40HR Night Shift (11pm-7:30am) Episcopal Campus](https://carejobs.now/jobs/temple-health/mental-health-technician-float-dept-40hr-night-shift-11pm-7-30am-episcopal-campus?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 16 |
 | Devereux Advanced Behavioral Health | [Mental Health Technician- 3rd](https://carejobs.now/jobs/devereux-advanced-behavioral-health/mental-health-technician-3rd?utm_source=github&utm_medium=mental-health-jobs-list) | Malvern, PA | $20-$22.8/hr | Dec 16 |
-| Clarvida | [Behavioral Health Technician ABA](https://carejobs.now/jobs/clarvida/behavioral-health-technician-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Mechanicsburg, Greensburg and 16 more, PA |  | Dec 15 |
+| Clarvida | [Behavioral Health Technician ABA](https://carejobs.now/jobs/clarvida/behavioral-health-technician-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Mechanicsburg, Greensburg and 15 more, PA |  | Dec 15 |
 | Ivy Rehab | [Behavioral Technician - Gibsonia, PA](https://carejobs.now/jobs/ivy-rehab/behavioral-technician-gibsonia-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Gibsonia, PA |  | Dec 14 |
-| Wyoming Valley Behavioral Health | [MHT (Mental Health Tech) First Shift](https://carejobs.now/jobs/wyoming-valley-behavioral-health/mht-mental-health-tech-first-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Kingston, PA | $18-$20/hr | Dec 14 |
 | Devereux Advanced Behavioral Health | [Registered Behavioral Technician (RBT) - Brandywine School](https://carejobs.now/jobs/devereux-advanced-behavioral-health/registered-behavioral-technician-rbt-brandywine-school?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester, PA | $24-$27.36/hr | Dec 12 |
 | Devereux Advanced Behavioral Health | [Registered Behavioral Technician (RBT) - CARES School](https://carejobs.now/jobs/devereux-advanced-behavioral-health/registered-behavioral-technician-rbt-cares-school?utm_source=github&utm_medium=mental-health-jobs-list) | Downingtown, PA | $24-$27.36/hr | Dec 12 |
 | Acadia Healthcare | [Behavioral Health Associate](https://carejobs.now/jobs/acadia-healthcare/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Torrance, PA |  | Dec 12 |
@@ -241,22 +245,20 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Universal Health Services | [Mental Health Technician (MHT)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-mht?utm_source=github&utm_medium=mental-health-jobs-list) | Doylestown, PA |  | Dec 11 |
 | KidsPeace Childrens Hospital | [Mental Health Worker](https://carejobs.now/jobs/kidspeace-childrens-hospital/mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Temple, PA |  | Dec 11 |
 | Elwyn | [Behavioral Health Technician](https://carejobs.now/jobs/elwyn/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Elwyn, PA | $21-$23/hour | Dec 10 |
-| Matrix Behavior Solutions | [Behavioral Health Technician (BHT-ABA)](https://carejobs.now/jobs/matrix-behavior-solutions/behavioral-health-technician-bht-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Plymouth Meeting, Lehighton and 8 more, PA | $20-$23/hr | Dec 10 |
 | Matrix Behavior Solutions | [Behavioral Health Technician (BHT), Entry Level](https://carejobs.now/jobs/matrix-behavior-solutions/behavioral-health-technician-bht-entry-level?utm_source=github&utm_medium=mental-health-jobs-list) | Matamoras, Scranton and 4 more, PA | $20-$25/hr | Dec 10 |
 | UPMC | [Behavioral Health Worker I](https://carejobs.now/jobs/upmc/behavioral-health-worker-i?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA | $20.8-$31.94/hr | Dec 9 |
 | Adams Clinical | [Mental Health Technician](https://carejobs.now/jobs/adams-clinical/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $20.00 - $24.00 per hour | Dec 8 |
-| Achieving True Self | [ABA Behavioral Health Technician (BHT)](https://carejobs.now/jobs/achieving-true-self/aba-behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Shippensburg, Lebanon and 3 more, PA |  | Dec 8 |
-| Lehigh Valley Health Network | [Mental Health Technician - Weekend](https://carejobs.now/jobs/lehigh-valley-health-network/mental-health-technician-weekend?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, PA |  | Dec 4 |
-| Barber National Institute | [Mental Health Worker - Erie, PA](https://carejobs.now/jobs/barber-national-institute/mental-health-worker-erie-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Erie, PA |  | Dec 2 |
-| Wyoming Valley Behavioral Health | [Mental Health Technicians Per Diem](https://carejobs.now/jobs/wyoming-valley-behavioral-health/mental-health-technicians-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Kingston, PA | $18-$20/hr | Nov 24 |
+| Achieving True Self | [ABA Behavioral Health Technician (BHT)](https://carejobs.now/jobs/achieving-true-self/aba-behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Shippensburg, Harrisburg and 3 more, PA |  | Dec 8 |
 
 ## Psychologists
 
-**43 open in Pennsylvania. Updated Dec 30, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
+**46 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $58.75 and $63.50, with $61.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Dec 30 |
 | Merakey | [Court Psychologist](https://carejobs.now/jobs/merakey/court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 19 |
+| Onward Search Education | [School Psychologist - Leesport, PA](https://carejobs.now/jobs/onward-search-education/school-psychologist-leesport-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Leesport, PA | $60-$70/hr | Dec 16 |
 | Universal Health Services | [Psychologist](https://carejobs.now/jobs/universal-health-services/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 7 |
 | Elwyn | [School Psychologist](https://carejobs.now/jobs/elwyn/school-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $70,000 - $86,000/year | Nov 23 |
 | R3 Continuum | [Independent Contract Clinical Psychologist - PA - 200](https://carejobs.now/jobs/r3-continuum/independent-contract-clinical-psychologist-pa-200?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Nov 23 |
@@ -267,12 +269,12 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | LifeStance Health | [Clinical Psychologist in Bensalem, PA](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-in-bensalem-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Bensalem Township, PA |  | Nov 15 |
 | Merakey | [Court Evaluation Clinic Court Psychologist](https://carejobs.now/jobs/merakey/court-evaluation-clinic-court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $60-$66 per hour | Nov 5 |
 | Aspire Educational Services | [Bilingual School Psychologist (Evaluations Only)](https://carejobs.now/jobs/aspire-educational-services/bilingual-school-psychologist-evaluations-only?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Nov 5 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Nov 4 |
 | Children's Hospital of Philadelphia | [ADHD Psychologist](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/adhd-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Nov 4 |
 | Children's Hospital of Philadelphia | [Psychologist - BHIP](https://carejobs.now/jobs/childrens-hospital-of-philadelphia/psychologist-bhip?utm_source=github&utm_medium=mental-health-jobs-list) | King of Prussia, PA |  | Nov 4 |
+| Onward Search Education | [School Psychologist - New Oxford, PA](https://carejobs.now/jobs/onward-search-education/school-psychologist-new-oxford-pa?utm_source=github&utm_medium=mental-health-jobs-list) | New Oxford, PA | $50-$60/hr | Nov 3 |
 | CHE Behavioral | [Licensed Clinical Psychologist (Ph.D. or Psy.D.)](https://carejobs.now/jobs/che-behavioral/licensed-clinical-psychologist-ph-d-or-psy-d?utm_source=github&utm_medium=mental-health-jobs-list) | Harrisburg, Camp Hill and 1 more, PA | $70,000-$170,000/yr | Oct 29 |
 | Lyra Health | [Neuropsychologist - Contract (1099) - Pennsylvania](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Oct 19 |
-| Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Bethlehem, Reading and 5 more, PA |  | Oct 19 |
+| Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Media, Bethlehem and 5 more, PA |  | Oct 19 |
 | Universal Health Services | [Clinical Psychologist](https://carejobs.now/jobs/universal-health-services/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Washington, PA |  | Oct 16 |
 | Lyra Health | [Testing Psychologist - Contract (1099) - Pennsylvania](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-pennsylvania?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania |  | Oct 13 |
 | Geisinger | [Neuropsychologist](https://carejobs.now/jobs/geisinger/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, PA |  | Oct 9 |
@@ -293,4 +295,5 @@ Jump to: [Social workers](#social-workers) (141), [Mental health therapists](#me
 | Penn State Health | [Feeding Clinic Psychologist](https://carejobs.now/jobs/penn-state-health/feeding-clinic-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Hershey, PA |  | Dec 16, 2025 |
 | Penn State Health | [PHD/PsyD - Neuropsychologist](https://carejobs.now/jobs/penn-state-health/phd-psyd-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Hershey, PA |  | Aug 21, 2025 |
 | MindCare Solutions | [Psychologist](https://carejobs.now/jobs/mindcare-solutions/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Greensburg, PA | up to $78.00/hour | May 23, 2025 |
+| AB Staffing Solutions | [Psychologist - Pittsburgh, PA](https://carejobs.now/jobs/ab-staffing-solutions/psychologist-pittsburgh-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA |  | May 3, 2023 |
 

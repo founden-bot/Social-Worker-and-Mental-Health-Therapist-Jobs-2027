@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at UnitedHealth Group, wit
 
 # UnitedHealth Group: social work and mental health jobs (2027)
 
-**62 open social work and mental health jobs at UnitedHealth Group on this list. Updated Dec 30, 2026.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**64 open social work and mental health jobs at UnitedHealth Group on this list. Updated Dec 31, 2026.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Licensed Medical Social Worker Home Health](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, SC |  | Dec 28 |
 | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Montgomery, AL |  | Dec 23 |
 | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/unitedhealth-group/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsford, Liverpool and 1 more, NY |  | Dec 10 |
 | [Medical Social Work, Hospice](https://carejobs.now/jobs/unitedhealth-group/medical-social-work-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville and Conway, SC | $59,760-$94,620/yr | Dec 10 |
@@ -27,8 +28,10 @@ description: "Open social work and mental health jobs at UnitedHealth Group, wit
 | [Medical Social Worker PRN LMSW](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-prn-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Selma, AL | $28.75 to $43.10 per hour | Oct 28 |
 | [Medical Social Worker LMSW or LCSW PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-lmsw-or-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $31.90 to $47.90 per hour | Oct 27 |
 | [Licensed Social Worker - Home Health](https://carejobs.now/jobs/unitedhealth-group/licensed-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Wellsville, NY | $28.75 to $43.10 per hour | Aug 24 |
+| [Hospice Social Worker](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Smith, AR | $59,772 - $71,500/year | Dec 30 |
+| [Hospice Social Worker - Fayetteville, NC - Full Time](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-fayetteville-nc-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, NC | $63,080 - $94,620/year | Dec 30 |
+| [PRN Medical Social Worker - Hospice (Lawrenceville, GA)](https://carejobs.now/jobs/unitedhealth-group/prn-medical-social-worker-hospice-lawrenceville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA | $66,400 - $99,600/year | Dec 30 |
 | [Social Worker Per Diem](https://carejobs.now/jobs/unitedhealth-group/social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Bridgeport, CT | $28.75-$50.30/hr | Dec 29 |
-| [Licensed Medical Social Worker Home Health](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, SC |  | Dec 28 |
 | [Licensed Behavioral Health Clinician/Therapist - Inland Empire](https://carejobs.now/jobs/unitedhealth-group/licensed-behavioral-health-clinician-therapist-inland-empire?utm_source=github&utm_medium=mental-health-jobs-list) | San Bernardino, CA | $60,200 - $107,400/year | Dec 24 |
 | [Licensed Behavioral Health Clinician/Therapist - Irvine](https://carejobs.now/jobs/unitedhealth-group/licensed-behavioral-health-clinician-therapist-irvine?utm_source=github&utm_medium=mental-health-jobs-list) | Irvine, CA | $60,200 - $107,400/year | Dec 24 |
 | [Licensed Behavioral Health Clinician/Therapist - Pasadena, CA](https://carejobs.now/jobs/unitedhealth-group/licensed-behavioral-health-clinician-therapist-pasadena-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Pasadena, CA | $60,200 - $107,400/year | Dec 24 |
@@ -39,7 +42,6 @@ description: "Open social work and mental health jobs at UnitedHealth Group, wit
 | [MSW Social Worker - Las Vegas, NV](https://carejobs.now/jobs/unitedhealth-group/msw-social-worker-las-vegas-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV | $60,200 - $107,400/year | Dec 23 |
 | [Social Worker - LMSW](https://carejobs.now/jobs/unitedhealth-group/social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Mobile, AL | $63,080 - $94,620/year | Dec 22 |
 | [Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Russell Springs and Frankfort, KY | $28.75-$45.50/hr | Dec 22 |
-| [Social Worker, MSW PRN](https://carejobs.now/jobs/unitedhealth-group/social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL | $30.35 to $45.50 per hour | Dec 22 |
 | [Onsite EAP Counselor - Per Diem - Tualatin, OR](https://carejobs.now/jobs/unitedhealth-group/onsite-eap-counselor-per-diem-tualatin-or?utm_source=github&utm_medium=mental-health-jobs-list) | Tualatin, OR | $29.00 to $52.00 per hour | Dec 21 |
 | [Part-Time LMSW Winchester, TN](https://carejobs.now/jobs/unitedhealth-group/part-time-lmsw-winchester-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, TN | $28.75 to $43.10 per hour | Dec 21 |
 | [MSW Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/msw-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Covington, GA | $31.90 to $47.90 per hour | Dec 18 |
@@ -64,6 +66,7 @@ description: "Open social work and mental health jobs at UnitedHealth Group, wit
 | [Licensed Master Social Worker](https://carejobs.now/jobs/unitedhealth-group/licensed-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hernando, MS | $30.35 to $45.50 per hour | Nov 11 |
 | [Medical Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $30.35 to $45.50 per hour | Nov 6 |
 | [MSW Medical Social Worker Hospice](https://carejobs.now/jobs/unitedhealth-group/msw-medical-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, NH | $69,720 - $104,580/year | Nov 2 |
+| [Medical Social Worker - Hospice (Savannah, MO)](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-hospice-savannah-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Savannah, MO | $70,965 - $86,735/year | Nov 2 |
 | [Palliative Social Worker](https://carejobs.now/jobs/unitedhealth-group/palliative-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Biloxi, MS | $59,760 - $89,640/year | Oct 29 |
 | [Mental Health Therapist - LMFT, LCSW, LCMHC - Per Diem](https://carejobs.now/jobs/unitedhealth-group/mental-health-therapist-lmft-lcsw-lcmhc-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Provo, UT | $69,100 - $103,800/year | Oct 14 |
 | [Travel Psychologist / VA C&P Disability Exams](https://carejobs.now/jobs/unitedhealth-group/travel-psychologist-va-c-p-disability-exams?utm_source=github&utm_medium=mental-health-jobs-list) | Eden Prairie, MN | $91,700 - $163,700/year | Oct 14 |
@@ -73,5 +76,4 @@ description: "Open social work and mental health jobs at UnitedHealth Group, wit
 | [LMSW Hospice PRN](https://carejobs.now/jobs/unitedhealth-group/lmsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Mountain Home, AR | $27.15 to $40.70 per hour | Sep 28 |
 | [Outpatient Therapist - LICSW, LCMHC, LMFT](https://carejobs.now/jobs/unitedhealth-group/outpatient-therapist-licsw-lcmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter and Bedford, NH | $69,100 - $103,800/year | Sep 24 |
 | [Pre-Licensed Social Worker (MSW)](https://carejobs.now/jobs/unitedhealth-group/pre-licensed-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter, NH | $52,000 - $78,100/year | Sep 24 |
-| [Senior Behavioral Health Clinician](https://carejobs.now/jobs/unitedhealth-group/senior-behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH | $52,000 - $78,100/year | Mar 18 |
 | [Psychologist - PhD or PsyD](https://carejobs.now/jobs/unitedhealth-group/psychologist-phd-or-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield Township, PA | $97,300 - $146,100/year | Jan 23, 2026 |

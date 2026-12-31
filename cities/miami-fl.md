@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Miami, FL (2027)"
-description: "11 open social work and mental health jobs in Miami, Florida, with the pay each posting states. Updated every day."
+description: "10 open social work and mental health jobs in Miami, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Miami, FL (2027)
 
-**11 open social work and mental health jobs in Miami, FL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Florida: [social workers](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open social work and mental health jobs in Miami, FL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Florida: [social workers](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Florida](../states/florida.md) · [All social work and mental health jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "11 open social work and mental health jobs in Miami, Florida, with
 |---|---|---|---|
 | Continuum Care of Miami | [Hospice Medical Social Worker PRN](https://carejobs.now/jobs/continuum-care-of-miami/hospice-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
 | Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $26-35 per hour | Dec 28 |
-| Chrysalis Health (Fort Lauderdale, FL) | [Licensed Social Worker, Mental Health Therapist or Marriage and Family Therapist (LCSW, LMHC, or LMFT) - Afternoons, Evenings & Weekends](https://carejobs.now/jobs/chrysalis-health-fort-lauderdale-fl/licensed-social-worker-mental-health-therapist-or-marriage-and-family-therapist-lcsw-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | up to $56.00 Per Hour | Dec 15 |
 | University of Miami | [Psychologist - School Health Initiative](https://carejobs.now/jobs/university-of-miami/psychologist-school-health-initiative?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
 | Televero Health | [Licensed Psychologist – Autism Assessment](https://carejobs.now/jobs/televero-health/licensed-psychologist-autism-assessment?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$90/hr | Nov 3 |
 | Baptist Health South Florida | [Neuropsychologist, MNI NeuroPsych - Office, FT, 8:00am - 4:30pm](https://carejobs.now/jobs/baptist-health-south-florida/neuropsychologist-mni-neuropsych-office-ft-8-00am-4-30pm?utm_source=github&utm_medium=mental-health-jobs-list) | $105647.55 - $137341.82 / year | Aug 17 |

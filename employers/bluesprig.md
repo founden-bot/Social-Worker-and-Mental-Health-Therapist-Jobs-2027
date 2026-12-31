@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at BlueSprig, with the pay
 
 # BlueSprig: social work and mental health jobs (2027)
 
-**18 open social work and mental health jobs at BlueSprig on this list. Updated Dec 30, 2026.** [BlueSprig on CareJobs.Now](https://carejobs.now/employers/bluesprig?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**16 open social work and mental health jobs at BlueSprig on this list. Updated Dec 31, 2026.** [BlueSprig on CareJobs.Now](https://carejobs.now/employers/bluesprig?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -26,8 +26,6 @@ description: "Open social work and mental health jobs at BlueSprig, with the pay
 | [Board Certified Behavior Analyst (BCBA) - Fayetteville, AR (Hybrid)](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-fayetteville-ar-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, AR | $85,000 - $90,000/year | Dec 1 |
 | [Board Certified Behavior Analyst (BCBA) - McAllen, TX (Hybrid)](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-mcallen-tx-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Edinburg, TX | $85,000 - $90,000/year | Dec 1 |
 | [Board Certified Behavior Analyst (BCBA), Senior - The Woodlands, TX (Hybrid)](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-senior-the-woodlands-tx-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | The Woodlands, TX | $92,000 - $95,000/year | Dec 1 |
-| [Board Certified Behavior Analyst (BCBA) - Oakland, CA](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-oakland-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Hayward, CA | $88,000 - $95,000/year | Nov 12 |
 | [Registered Behavior Technician (RBT) Entry Level](https://carejobs.now/jobs/bluesprig/registered-behavior-technician-rbt-entry-level?utm_source=github&utm_medium=mental-health-jobs-list) | Winter Park and Orlando, FL | $20.00-$22.00/hour | Nov 12 |
 | [Board Certified Behavior Analyst (BCBA) - Orange Park, FL](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-orange-park-fl?utm_source=github&utm_medium=mental-health-jobs-list) | Orange Park, FL | $75,000-$82,000/year | Nov 4 |
-| [Behavior Technician (BT) / Registered Behavior Technician](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Independence, MO | $21.00-$23.00/hour | Oct 19 |
 | [Board Certified Behavior Analyst (BCBA) - Columbus, OH (Hybrid)](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-columbus-oh-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Blacklick, OH | $80,000-$90,000/year | Oct 19 |

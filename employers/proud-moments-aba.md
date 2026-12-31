@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Proud Moments ABA, with
 
 # Proud Moments ABA: social work and mental health jobs (2027)
 
-**27 open social work and mental health jobs at Proud Moments ABA on this list. Updated Dec 30, 2026.** [Proud Moments ABA on CareJobs.Now](https://carejobs.now/employers/proud-moments-aba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**26 open social work and mental health jobs at Proud Moments ABA on this list. Updated Dec 31, 2026.** [Proud Moments ABA on CareJobs.Now](https://carejobs.now/employers/proud-moments-aba?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -29,7 +29,6 @@ description: "Open social work and mental health jobs at Proud Moments ABA, with
 | [$1,000 Sign on Bonus - Registered Behavior Technician - Center Based - Carson City](https://carejobs.now/jobs/proud-moments-aba/1-000-sign-on-bonus-registered-behavior-technician-center-based-carson-city?utm_source=github&utm_medium=mental-health-jobs-list) | Carson City, NV |  | Dec 8 |
 | [$1,000 Sign on Bonus - Registered Behavior Technician - Center Based - Prairie](https://carejobs.now/jobs/proud-moments-aba/1-000-sign-on-bonus-registered-behavior-technician-center-based-prairie?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV |  | Dec 8 |
 | [Center-Based BCaBA](https://carejobs.now/jobs/proud-moments-aba/center-based-bcaba?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA |  | Dec 8 |
-| [BCBA - Hybrid $10,000 Bonus](https://carejobs.now/jobs/proud-moments-aba/bcba-hybrid-10-000-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Burlington and Durham, NC |  | Dec 6 |
 | [BCBA - Full Time](https://carejobs.now/jobs/proud-moments-aba/bcba-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | North Las Vegas and Las Vegas, NV |  | Dec 5 |
 | [BCBA - Full Time $10,000 Bonus](https://carejobs.now/jobs/proud-moments-aba/bcba-full-time-10-000-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Carson City and Reno, NV |  | Dec 5 |
 | [BCBA - In Center](https://carejobs.now/jobs/proud-moments-aba/bcba-in-center?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, West Craig and 1 more, NV |  | Dec 5 |

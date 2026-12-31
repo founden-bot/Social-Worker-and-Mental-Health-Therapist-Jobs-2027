@@ -1,18 +1,19 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Asheville, NC (2027)"
-description: "6 open social work and mental health jobs in Asheville, North Carolina, with the pay each posting states. Updated every day."
+description: "7 open social work and mental health jobs in Asheville, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Asheville, NC (2027)
 
-**6 open social work and mental health jobs in Asheville, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in North Carolina: [social workers](https://carejobs.now/occupations/social-worker/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open social work and mental health jobs in Asheville, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Carolina: [social workers](https://carejobs.now/occupations/social-worker/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in North Carolina](../states/north-carolina.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Concentric Healthcare Solutions | [Position - Travel - Social Worker - (LCSW) - (779) 7:00am - 7:00pm](https://carejobs.now/jobs/concentric-healthcare-solutions/position-travel-social-worker-lcsw-779-7-00am-7-00pm?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | RHA Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/rha-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Bradford Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/bradford-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Silver Linings | [Licensed Mental Health Therapist – Hybrid Asheville, NC Part-time or full-time](https://carejobs.now/jobs/silver-linings/licensed-mental-health-therapist-hybrid-asheville-nc-part-time-or-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | $45-$85/hr | Dec 17 |

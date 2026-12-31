@@ -1,23 +1,24 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Reno, NV (2027)"
-description: "19 open social work and mental health jobs in Reno, Nevada, with the pay each posting states. Updated every day."
+description: "20 open social work and mental health jobs in Reno, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Reno, NV (2027)
 
-**19 open social work and mental health jobs in Reno, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nevada: [social workers](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open social work and mental health jobs in Reno, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nevada: [social workers](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nevada](../states/nevada.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Renown Health | [Social Worker-Outpatient Oncology](https://carejobs.now/jobs/renown-health/social-worker-outpatient-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | $64875-$88208/yr | Oct 8 |
+| Kaiser Permanente | [Social Work Care Manager II](https://carejobs.now/jobs/kaiser-permanente/social-work-care-manager-ii?utm_source=github&utm_medium=mental-health-jobs-list) | $37.98-$49.12/hr | Dec 30 |
+| Maxim Healthcare Services | [Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$28/hr | Dec 30 |
 | Renown Health | [Social Work Care Coordinator 1](https://carejobs.now/jobs/renown-health/social-work-care-coordinator-1?utm_source=github&utm_medium=mental-health-jobs-list) | $28.29-$38.48/hr | Dec 23 |
 | BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Prime Healthcare | [Social Worker II](https://carejobs.now/jobs/prime-healthcare/social-worker-ii?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
-| Maxim Healthcare Services | [Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$30/hr | Dec 15 |
 | Renown Health | [Social Work Care Coordinator - Emergency Department](https://carejobs.now/jobs/renown-health/social-work-care-coordinator-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | $28.29-$38.48/hr | Dec 15 |
 | Universal Health Services | [Therapist (Licensed)](https://carejobs.now/jobs/universal-health-services/therapist-licensed?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Proud Moments ABA | [BCBA - Full Time $10,000 Bonus](https://carejobs.now/jobs/proud-moments-aba/bcba-full-time-10-000-bonus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |

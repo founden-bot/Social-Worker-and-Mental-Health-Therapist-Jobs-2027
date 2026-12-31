@@ -1,39 +1,43 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Wisconsin (2027)"
-description: "266 open social work and mental health jobs in Wisconsin, at Rogers Behavioral Health, UW Health, Ascension and others, with the pay each posting states. Updated every day."
+description: "274 open social work and mental health jobs in Wisconsin, at Rogers Behavioral Health, UW Health, Ascension and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Wisconsin (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Madison](../cities/madison-wi.md) (16), [Milwaukee](../cities/milwaukee-wi.md) (16), [Brookfield](../cities/brookfield-wi.md) (9), [Green Bay](../cities/green-bay-wi.md) (8), [Oconomowoc](../cities/oconomowoc-wi.md) (7), [Janesville](../cities/janesville-wi.md) (6), [Middleton](../cities/middleton-wi.md) (6), [Eau Claire](../cities/eau-claire-wi.md) (5)
+By city: [Madison](../cities/madison-wi.md) (16), [Milwaukee](../cities/milwaukee-wi.md) (15), [Green Bay](../cities/green-bay-wi.md) (10), [Brookfield](../cities/brookfield-wi.md) (9), [Oconomowoc](../cities/oconomowoc-wi.md) (7), [Janesville](../cities/janesville-wi.md) (6), [Middleton](../cities/middleton-wi.md) (6), [Eau Claire](../cities/eau-claire-wi.md) (5)
 
-Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#mental-health-therapists) (141), [Behavior analysts](#behavior-analysts) (6), [Behavioral health technicians](#behavioral-health-technicians) (24), [Psychologists](#psychologists) (32)
+Jump to: [Social workers](#social-workers) (67), [Mental health therapists](#mental-health-therapists) (140), [Behavior analysts](#behavior-analysts) (6), [Behavioral health technicians](#behavioral-health-technicians) (26), [Psychologists](#psychologists) (35)
 
 ## Social workers
 
-**63 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.13 and $37.92, with $34.96 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
+**67 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.31 and $38.29, with $34.96 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Dec 30 |
 | Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hudson and Madison, WI | $26-35 per hour | Dec 28 |
 | Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Rice Lake, WI | $26-35 per hour | Dec 28 |
-| Advocate Health | [Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cudahy, Milwaukee and 1 more, WI | $30.7-$46.05/hr | Dec 17 |
+| Advocate Health | [Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cudahy and Green Bay, WI | $30.7-$46.05/hr | Dec 17 |
 | UnitedHealth Group | [Hospice Medical Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI | $30.35 to $45.50 per hour | Dec 4 |
 | UW Health | [Social Worker - Adult Inpatient - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-adult-inpatient-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $66,310-$101,600/yr | Aug 18 |
-| UW Health | [Social Worker – Pediatric Inpatient - American Family Children's Hospital](https://carejobs.now/jobs/uw-health/social-worker-pediatric-inpatient-american-family-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $66310-$99466/yr | Aug 5 |
+| UW Health | [Social Worker – Pediatric Inpatient - American Family Children's Hospital](https://carejobs.now/jobs/uw-health/social-worker-pediatric-inpatient-american-family-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $67800-$101600/yr | Aug 5 |
+| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Kenosha, WI |  | Dec 30 |
+| Amare Medical Network | [Travel Mental Health - Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wausau, WI | $58.48-$66.67/hr | Dec 30 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale and Janesville, WI |  | Dec 30 |
 | Ascension | [Social Worker Case Management NE](https://carejobs.now/jobs/ascension/social-worker-case-management-ne?utm_source=github&utm_medium=mental-health-jobs-list) | Brookfield, WI | $29.01-$42.43/hr | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin | $60-$85/hour | Dec 29 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Milwaukee, WI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-milwaukee-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Dec 24 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale and Janesville, WI |  | Dec 23 |
+| Advocate Health | [Home Health Social Worker](https://carejobs.now/jobs/advocate-health/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Sheboygan, WI | $30.7-$46.05/hr | Dec 23 |
 | Ascension | [Social Worker Case Management Services](https://carejobs.now/jobs/ascension/social-worker-case-management-services?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee and Brookfield, WI | $57,329-$88,256/yr | Dec 21 |
 | UW Health | [Social Worker - Emergency Department - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-emergency-department-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $67800-$101600/yr | Dec 21 |
+| GHR Healthcare | [Travel Social Worker LMSW - Waukesha, WI](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lmsw-waukesha-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Waukesha, WI | $2,260 - $2,430/week | Dec 18 |
 | Gentiva | [Social Worker MSW](https://carejobs.now/jobs/gentiva/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Stevens Point, WI |  | Dec 17 |
 | BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Brookfield and Fond du Lac, WI |  | Dec 17 |
 | Children's Wisconsin | [Social Worker - Every Other Weekend](https://carejobs.now/jobs/childrens-wisconsin/social-worker-every-other-weekend?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Dec 17 |
@@ -57,26 +61,24 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 | ClearSky Health | [PRN Case Manager - Licensed Social Worker](https://carejobs.now/jobs/clearsky-health/prn-case-manager-licensed-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Eau Claire, WI |  | Dec 1 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Appleton, WI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-appleton-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Appleton, WI |  | Nov 30 |
 | Summit BHC | [Social Worker](https://carejobs.now/jobs/summit-bhc/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Nov 25 |
-| Aspirus Health | [Social Worker MSW - Dialysis / Oncology - Care Coordination](https://carejobs.now/jobs/aspirus/social-worker-msw-dialysis-oncology-care-coordination?utm_source=github&utm_medium=mental-health-jobs-list) | Medford, WI |  | Nov 25 |
-| Beloit Health System | [Care Coordinator / Social Worker - Per Diem](https://carejobs.now/jobs/beloit-health-system/care-coordinator-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Beloit, WI | $28.8-$43.2/hr | Nov 24 |
-| St. Croix Valley Shared Services | [Social Worker (BSW) - Full Time](https://carejobs.now/jobs/st-croix-valley-shared-services/social-worker-bsw-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Baldwin, WI | $23.54-$30/hr | Nov 22 |
-| Medical College of Wisconsin | [Social Worker - Trauma Recovery Center, Surgery](https://carejobs.now/jobs/medical-college-of-wisconsin/social-worker-trauma-recovery-center-surgery?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Nov 20 |
 
 ## Mental health therapists
 
-**141 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.93 and $50.00, with $41.33 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
+**140 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.90 and $51.00, with $40.89 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin |  | Dec 30 |
+| Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Fond du Lac, WI |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Mental Health Practitioner (LPC)](https://carejobs.now/jobs/amergis/licensed-mental-health-practitioner-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Dodgeville, WI |  | Dec 30 |
+| Sanford Health | [Behavioral Health Therapist](https://carejobs.now/jobs/sanford-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Plover and Marshfield, WI |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin | $60-$85/hour | Dec 29 |
 | Rogers Behavioral Health | [Therapist 1](https://carejobs.now/jobs/rogers-behavioral-health/therapist-1?utm_source=github&utm_medium=mental-health-jobs-list) | Brown Deer and Oconomowoc, WI |  | Dec 29 |
-| UW Health | [Behavioral Health Therapist – Primary Care (Pediatric/Young Adult)](https://carejobs.now/jobs/uw-health/behavioral-health-therapist-primary-care-pediatric-young-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI |  | Dec 29 |
-| Community Medical Services | [Substance Abuse Counselor](https://carejobs.now/jobs/community-medical-services/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Fond du Lac, WI |  | Dec 28 |
+| UW Health | [Behavioral Health Therapist – Primary Care (Pediatric/Young Adult)](https://carejobs.now/jobs/uw-health/behavioral-health-therapist-primary-care-pediatric-young-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $70595-$98821/yr | Dec 29 |
 | Aspirus Health | [Counselor and Clinical Therapist](https://carejobs.now/jobs/aspirus/counselor-and-clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Medford, WI |  | Dec 28 |
 | Rogers Behavioral Health | [Therapist- IOP/PHP](https://carejobs.now/jobs/rogers-behavioral-health/therapist-iop-php?utm_source=github&utm_medium=mental-health-jobs-list) | West Allis, WI |  | Dec 28 |
 | Rogers Behavioral Health | [Therapist PHP/IOP](https://carejobs.now/jobs/rogers-behavioral-health/therapist-php-iop?utm_source=github&utm_medium=mental-health-jobs-list) | Kenosha, Chippewa Falls and 1 more, WI |  | Dec 28 |
-| Sanford Health | [Behavioral Health Therapist](https://carejobs.now/jobs/sanford-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Plover and Marshfield, WI |  | Dec 28 |
 | UW Health | [Behavioral Health Therapist/Clinical Psychologist](https://carejobs.now/jobs/uw-health/behavioral-health-therapist-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI | $70995-$156832/yr | Dec 28 |
 | Beloit Health System | [Mental Health Therapist / Social Worker II - Counseling Care Center](https://carejobs.now/jobs/beloit-health-system/mental-health-therapist-social-worker-ii-counseling-care-center?utm_source=github&utm_medium=mental-health-jobs-list) | Beloit, WI | $30.66-$45.99/hr | Dec 23 |
 | Compass Health Center | [Adolescent Primary Clinical Therapist](https://carejobs.now/jobs/compass-health-center/adolescent-primary-clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Brookfield, WI | $55,000-$97,800/yr | Dec 22 |
@@ -105,13 +107,11 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 | Ascension | [Licensed Behavioral Health Counselor- Adolescent](https://carejobs.now/jobs/ascension/licensed-behavioral-health-counselor-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI | $60346-$88256.03/yr | Dec 9 |
 | Osceola Medical Center | [Psychotherapist - 1.0FTE](https://carejobs.now/jobs/osceola-medical-center/psychotherapist-1-0fte?utm_source=github&utm_medium=mental-health-jobs-list) | Osceola, WI |  | Dec 8 |
 | Family Services of Northeast Wisconsin | [Bilingual Therapist OR Therapist In-Training – Counseling Clinic](https://carejobs.now/jobs/family-services-of-northeast-wisconsin/bilingual-therapist-or-therapist-in-training-counseling-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Dec 7 |
-| Advocate Health | [Intake Counselor](https://carejobs.now/jobs/advocate-health/intake-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | West Allis, WI | $33.05-$49.6/hr | Dec 6 |
 | Acadia Healthcare | [Mental Health Counselor - Remote](https://carejobs.now/jobs/acadia-healthcare/mental-health-counselor-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Wausau, WI |  | Dec 4 |
-| Advocate Health | [Aurora Behavioral Health Center Sheboygan Coverage Therapist](https://carejobs.now/jobs/advocate-health/aurora-behavioral-health-center-sheboygan-coverage-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Sheboygan, WI | $33.05-$49.6/hr | Dec 3 |
 
 ## Behavior analysts
 
-**6 open in Wisconsin. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Wisconsin. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -124,10 +124,12 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**24 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.19 and $21.63, with $20.63 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.19 and $21.63, with $20.63 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ScionHealth | [Mental Health Tech (FT/Days)](https://carejobs.now/jobs/scionhealth/mental-health-tech-ft-days?utm_source=github&utm_medium=mental-health-jobs-list) | Watertown, WI |  | Dec 30 |
+| ScionHealth | [Mental Health Tech (PT/Days)](https://carejobs.now/jobs/scionhealth/mental-health-tech-pt-days?utm_source=github&utm_medium=mental-health-jobs-list) | Watertown, WI |  | Dec 30 |
 | Rogers Behavioral Health | [Mental Health Technician](https://carejobs.now/jobs/rogers-behavioral-health/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Oconomowoc, WI |  | Dec 29 |
 | Rogers Behavioral Health | [Mental Health Technician - Inpatient - Pool](https://carejobs.now/jobs/rogers-behavioral-health/mental-health-technician-inpatient-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Oconomowoc, WI |  | Dec 28 |
 | Children's Wisconsin | [Behavioral Health Tech - Casual](https://carejobs.now/jobs/childrens-wisconsin/behavioral-health-tech-casual?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Dec 16 |
@@ -138,23 +140,27 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 | Wood Violet Recovery | [2nd Shift Behavioral Health Technician (BHT)](https://carejobs.now/jobs/wood-violet-recovery/2nd-shift-behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Dodgeville, WI | $17-$22.5/hr | Nov 17 |
 | Inner Haven Wellness | [Future Opportunities - Behavioral Health Technician](https://carejobs.now/jobs/inner-haven-wellness/future-opportunities-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Brookfield, WI | $21 - $23 / hour | Oct 29 |
 | Inner Haven Wellness | [Future Opportunity - Behavioral Health Technician](https://carejobs.now/jobs/inner-haven-wellness/future-opportunity-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Neenah and Madison, WI |  | Oct 29 |
+| Elevate | [Mental Health Tech - Crisis](https://carejobs.now/jobs/elevate/mental-health-tech-crisis?utm_source=github&utm_medium=mental-health-jobs-list) | Sheboygan, WI | $20-$23/hr | Oct 29 |
+| Elevate | [Mental Health Tech - Crisis Stabilization - West Bend Calm Harbor](https://carejobs.now/jobs/elevate/mental-health-tech-crisis-stabilization-west-bend-calm-harbor?utm_source=github&utm_medium=mental-health-jobs-list) | West Bend, WI | $16-$17/hr | Oct 29 |
 | Summit BHC | [Mental Health Associate - Days](https://carejobs.now/jobs/summit-bhc/mental-health-associate-days?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Oct 28 |
 | Summit BHC | [Mental Health Associate - Nights](https://carejobs.now/jobs/summit-bhc/mental-health-associate-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Oct 28 |
-| Elevate | [Mental Health Tech - Crisis](https://carejobs.now/jobs/elevate/mental-health-tech-crisis?utm_source=github&utm_medium=mental-health-jobs-list) | Sheboygan, WI | $20-$23/hr | Sep 26 |
 | Elevate | [Mental Health Tech - Crisis Stabilization](https://carejobs.now/jobs/elevate/mental-health-tech-crisis-stabilization?utm_source=github&utm_medium=mental-health-jobs-list) | Beaver Dam, WI | $17-$18/hr | Sep 26 |
 | Rogers Behavioral Health | [Mental Health Technician (Inpatient)](https://carejobs.now/jobs/rogers-behavioral-health/mental-health-technician-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Oconomowoc and West Allis, WI |  | Sep 23 |
-| Elevate | [Mental Health Tech - Crisis Stabilization - West Bend Calm Harbor](https://carejobs.now/jobs/elevate/mental-health-tech-crisis-stabilization-west-bend-calm-harbor?utm_source=github&utm_medium=mental-health-jobs-list) | West Bend, WI | $16-$17/hr | Aug 26 |
 | Mercyhealth | [Mental Health Technician, Child and Adolescent Day Treatment - Pool](https://carejobs.now/jobs/mercyhealth/mental-health-technician-child-and-adolescent-day-treatment-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Janesville, WI | $18.28/hr - $24.74/hr | Apr 29 |
 | Advocate Health | [Behavioral Health Tech (BHT)](https://carejobs.now/jobs/advocate-health/behavioral-health-tech-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Wauwatosa, WI | $21.85-$32.8/hr | Jan 15, 2026 |
 
 ## Psychologists
 
-**32 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $52.50 and $57.50, with $53.55 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
+**35 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.50 and $57.50, with $53.55 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Menomonee Falls, Madison and 2 more, WI |  | Dec 29 |
+| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI | $62-$125/hr | Dec 30 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin |  | Dec 30 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Menomonee Falls, Madison and 2 more, WI |  | Dec 30 |
+| Astrya Global | [Locum Behavioral & Mental Health - Clinical Psychologist](https://carejobs.now/jobs/astrya-global/locum-behavioral-mental-health-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Boscobel and Green Bay, WI |  | Dec 30 |
 | UW Health | [Clinical Health Psychologist - Outpatient Pediatrics](https://carejobs.now/jobs/uw-health/clinical-health-psychologist-outpatient-pediatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI | $112008-$156832/yr | Dec 28 |
+| Cell Staff | [Clinical Psychologist - Boscobel, WI](https://carejobs.now/jobs/cell-staff/clinical-psychologist-boscobel-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Boscobel, WI |  | Dec 24 |
 | LifeStance Health | [Testing Psychologist](https://carejobs.now/jobs/lifestance-health/testing-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Mequon, Madison and 1 more, WI |  | Dec 17 |
 | Therapy Spot | [Full-Time School Psychologist - School-Based - Eau Claire](https://carejobs.now/jobs/therapy-spot/full-time-school-psychologist-school-based-eau-claire?utm_source=github&utm_medium=mental-health-jobs-list) | Eau Claire, WI | $45-$60/hr | Dec 11 |
 | Therapy Spot | [Full-Time School Psychologist - School-Based - Green Bay](https://carejobs.now/jobs/therapy-spot/full-time-school-psychologist-school-based-green-bay?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI | $45-$60/hr | Dec 11 |
@@ -163,7 +169,6 @@ Jump to: [Social workers](#social-workers) (63), [Mental health therapists](#men
 | R3 Continuum | [Independent Contract Clinical Psychologist - WI - 200](https://carejobs.now/jobs/r3-continuum/independent-contract-clinical-psychologist-wi-200?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin |  | Dec 1 |
 | Advocate Health | [Clinical Neuropsychologist](https://carejobs.now/jobs/advocate-health/clinical-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Menomonee Falls, WI | $63.45-$95.2/hr | Nov 23 |
 | Prevea Health | [Clinical Psychologist- Behavioral Care- East Depere](https://carejobs.now/jobs/prevea-health/clinical-psychologist-behavioral-care-east-depere?utm_source=github&utm_medium=mental-health-jobs-list) | De Pere, WI |  | Nov 5 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Wisconsin |  | Nov 4 |
 | Sanford Health | [Clinical Neuropsychologist](https://carejobs.now/jobs/sanford-health/clinical-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Marshfield, WI |  | Oct 20 |
 | Rogers Behavioral Health | [Psychologist - Residential](https://carejobs.now/jobs/rogers-behavioral-health/psychologist-residential?utm_source=github&utm_medium=mental-health-jobs-list) | Oconomowoc, WI |  | Oct 12 |
 | CI Pediatric Therapy Centers | [Psychologist](https://carejobs.now/jobs/ci-pediatric-therapy-centers/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI |  | Oct 8 |

@@ -1,35 +1,34 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Minnesota (2027)"
-description: "272 open social work and mental health jobs in Minnesota, at Action Behavior Centers, CentraCare, Fairview Health Services and others, with the pay each posting states. Updated every day."
+description: "275 open social work and mental health jobs in Minnesota, at Action Behavior Centers, CentraCare, Fairview Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Minnesota (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (17), [St. Paul](../cities/st-paul-mn.md) (13), [St. Cloud](../cities/st-cloud-mn.md) (12), [Bloomington](../cities/bloomington-mn.md) (10), [Duluth](../cities/duluth-mn.md) (6), [Plymouth](../cities/plymouth-mn.md) (6), [St. Louis Park](../cities/st-louis-park-mn.md) (6)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (19), [St. Paul](../cities/st-paul-mn.md) (15), [St. Cloud](../cities/st-cloud-mn.md) (11), [Bloomington](../cities/bloomington-mn.md) (9), [Duluth](../cities/duluth-mn.md) (6), [Plymouth](../cities/plymouth-mn.md) (6), [St. Louis Park](../cities/st-louis-park-mn.md) (6)
 
-Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#mental-health-therapists) (107), [Behavior analysts](#behavior-analysts) (12), [Registered behavior technicians](#registered-behavior-technicians) (37), [Behavioral health technicians](#behavioral-health-technicians) (40), [Psychologists](#psychologists) (20)
+Jump to: [Social workers](#social-workers) (55), [Mental health therapists](#mental-health-therapists) (106), [Behavior analysts](#behavior-analysts) (12), [Registered behavior technicians](#registered-behavior-technicians) (38), [Behavioral health technicians](#behavioral-health-technicians) (41), [Psychologists](#psychologists) (23)
 
 ## Social workers
 
-**56 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.25 and $40.99, with $39.42 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**55 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.00 and $41.15, with $39.42 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Duluth and Grand Rapids, MN | $26-35 per hour | Dec 28 |
 | Hennepin Healthcare | [Social Worker II - Inpatient & ED](https://carejobs.now/jobs/hennepin-healthcare/social-worker-ii-inpatient-ed?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $37.61-$48.87/hr | Nov 5 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dilworth and Cass Lake, MN |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota | $60-$85/hour | Dec 29 |
 | Bluestone Physician Services (Minneapolis, MN) | [Care Coordinator, LSW (MSHO)](https://carejobs.now/jobs/bluestone-physician-services-minneapolis-mn/care-coordinator-lsw-msho?utm_source=github&utm_medium=mental-health-jobs-list) | Robbinsdale, New Hope and 5 more, MN | $65,000 - $75,000/year | Dec 28 |
-| Moments Hospice | [Hospice Social Worker - PT](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-pt?utm_source=github&utm_medium=mental-health-jobs-list) | Detroit Lakes, MN | $26-35 per hour | Dec 28 |
 | Orion Associates | [Case Manager - Master's of Social Work](https://carejobs.now/jobs/orion-associates/case-manager-master-s-of-social-work?utm_source=github&utm_medium=mental-health-jobs-list) | Golden Valley, MN | $55,600/year | Dec 23 |
 | Orion Associates | [Case Manager/Social Worker](https://carejobs.now/jobs/orion-associates/case-manager-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Golden Valley, MN | $51,000/year | Dec 23 |
 | Allina Health | [Social Worker](https://carejobs.now/jobs/allina-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, Buffalo and 1 more, MN | $31.07 to $49.76 per hour | Dec 23 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dilworth and Cass Lake, MN |  | Dec 23 |
 | Catholic Charities of St. Paul and Minneapolis | [Social Worker I](https://carejobs.now/jobs/catholic-charities-of-st-paul-and-minneapolis/social-worker-i?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $56000-$63000/yr | Dec 22 |
 | Cassia | [Licensed Social Worker LSW](https://carejobs.now/jobs/cassia/licensed-social-worker-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Apple Valley, MN | $26-$34/hr | Dec 22 |
 | CentraCare | [Social Worker / Oncology](https://carejobs.now/jobs/centracare/social-worker-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud and Willmar, MN | $33.81-$50.72/hr | Dec 17 |
@@ -37,7 +36,6 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 | BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis and Forest Lake, MN |  | Dec 17 |
 | Allina Health | [Float Social Worker](https://carejobs.now/jobs/allina-health/float-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $31.07 to $49.76 per hour | Dec 17 |
 | Essentia Health | [Social Worker - Long Term Care - Virginia, MN](https://carejobs.now/jobs/essentia-health/social-worker-long-term-care-virginia-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia, MN |  | Dec 14 |
-| HealthPartners | [Social Worker](https://carejobs.now/jobs/healthpartners/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis Park and Olivia, MN | $28.70-$47.06/hr | Dec 11 |
 | Avera Health | [Social Worker (BSW) / Long Term Care](https://carejobs.now/jobs/avera-health/social-worker-bsw-long-term-care?utm_source=github&utm_medium=mental-health-jobs-list) | Marshall, MN | $25.75 - $38.75/hour | Dec 9 |
 | Mayo Clinic | [Social Worker-MSW](https://carejobs.now/jobs/mayo-clinic/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Albert Lea, MN | $67454.4-$113921.6/yr | Dec 8 |
 | CentraCare | [Complex Care Manager / Social Worker](https://carejobs.now/jobs/centracare/complex-care-manager-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $67641.6-$101483.2/yr | Dec 8 |
@@ -58,30 +56,33 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 | HealthPartners | [LICSW - Inpatient Hospice](https://carejobs.now/jobs/healthpartners/licsw-inpatient-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis Park, MN | $35.3-$52.94/hr | Nov 18 |
 | Fairview Health Services | [Social Worker - BSW](https://carejobs.now/jobs/fairview-health-services/social-worker-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $30.74-$43.4/hr | Nov 16 |
 | Children's Minnesota | [Social Worker (LGSW/LICSW)-Casual](https://carejobs.now/jobs/childrens-minnesota/social-worker-lgsw-licsw-casual?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $32.93-$47.64/hr | Nov 12 |
+| HealthPartners | [Social Worker, Advanced Care Primary Care](https://carejobs.now/jobs/healthpartners/social-worker-advanced-care-primary-care?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis Park, MN | $35.3-$52.94/hr | Nov 9 |
 | Minnesota Masonic Home | [Social Worker - Long Term Care](https://carejobs.now/jobs/minnesota-masonic-home/social-worker-long-term-care?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN | $24-$29/hr | Nov 6 |
 | Sholom | [Licensed Social Worker- $5,000 Sign on Bonus](https://carejobs.now/jobs/sholom/licensed-social-worker-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis Park, MN | $57000-$67000/yr | Nov 5 |
 | Fairview Health Services | [Acute Social Worker-LICSW](https://carejobs.now/jobs/fairview-health-services/acute-social-worker-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $77729.6-$109740.8/yr | Nov 2 |
+| Mayo Clinic | [Social Worker - MSW, LGSW, LICSW](https://carejobs.now/jobs/mayo-clinic/social-worker-msw-lgsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $67454.4-$101212.8/yr | Oct 29 |
 
 ## Mental health therapists
 
-**107 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.00 and $57.03, with $42.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**106 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.00 and $58.79, with $42.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPCC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota |  | Dec 30 |
+| Amare Medical Network | [Travel Mental Health - Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Appleton, MN | $70.15-$73.05/hr | Dec 30 |
+| Sanford Health | [Behavioral Health Therapist](https://carejobs.now/jobs/sanford-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Wheaton and Bemidji, MN |  | Dec 30 |
 | Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Warren, MN |  | Dec 29 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota | $60-$85/hour | Dec 29 |
 | Children's Minnesota | [Behavioral Health Clinician](https://carejobs.now/jobs/childrens-minnesota/behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $75800-$100000/yr | Dec 29 |
 | HealthPartners | [Surgery Counselor](https://carejobs.now/jobs/healthpartners/surgery-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis Park, MN | $21.36-$32.04/hr | Dec 28 |
 | The Lorenz Clinic | [Psychotherapist (Licensed Mental Health Therapist)](https://carejobs.now/jobs/the-lorenz-clinic/psychotherapist-licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Prior Lake, Chaska and 3 more, MN | $78000-$125000/yr | Dec 28 |
-| Sanford Health | [Behavioral Health Therapist](https://carejobs.now/jobs/sanford-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Wheaton and Bemidji, MN |  | Dec 28 |
 | Allina Health | [Outpatient Therapist (LICSW) / Champlin, MN](https://carejobs.now/jobs/allina-health/outpatient-therapist-licsw-champlin-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Champlin, MN | $105,000 to $120,000 per year | Dec 23 |
 | Allina Health | [Outpatient Therapist (LICSW) / Hastings, MN](https://carejobs.now/jobs/allina-health/outpatient-therapist-licsw-hastings-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Hastings, MN | $105,000 to $120,000 per year | Dec 23 |
 | The Emily Program | [Therapist I or II](https://carejobs.now/jobs/the-emily-program/therapist-i-or-ii?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $55,000-$70,000/yr | Dec 21 |
 | Allina Health | [Outpatient Therapist Pre-Independently Licensed - LGSW (Bloomington, MN)](https://carejobs.now/jobs/allina-health/outpatient-therapist-pre-independently-licensed-lgsw-bloomington-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN | $32.92 to $45.12 per hour | Dec 21 |
 | BlueSky Telepsych | [Psychotherapist](https://carejobs.now/jobs/bluesky-telepsych/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $60-$70/hr | Dec 19 |
 | Lyra Health | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Minnesota](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-minnesota?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota |  | Dec 17 |
-| HealthPartners | [ED Crisis Clinician](https://carejobs.now/jobs/healthpartners/ed-crisis-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis Park, MN | $39.73-$59.59/hr | Dec 17 |
 | Progress Valley | [Mental Health Professional (LPC, LPCC, LICSW, LMFT) or Licensing Candidate](https://carejobs.now/jobs/progress-valley/mental-health-professional-lpc-lpcc-licsw-lmft-or-licensing-candidate?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN |  | Dec 14 |
 | Psychiatric Medical Care | [Mental Health Therapist](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Elbow Lake, MN |  | Dec 14 |
 | Center For Alcohol & Drug Treatment | [Licensed Alcohol & Drug Counselor (LADC)](https://carejobs.now/jobs/center-for-alcohol-and-drug-treatment/licensed-alcohol-drug-counselor-ladc?utm_source=github&utm_medium=mental-health-jobs-list) | Duluth, MN |  | Dec 14 |
@@ -102,16 +103,15 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 | HealthPartners | [Trauma Psychotherapist](https://carejobs.now/jobs/healthpartners/trauma-psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $38.58-$57.88/hr | Nov 18 |
 | CentraCare | [Psychotherapist / Integrated Behavioral Health / Gastroenterology & Rheumatology](https://carejobs.now/jobs/centracare/psychotherapist-integrated-behavioral-health-gastroenterology-rheumatology?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $79123.2-$118664/yr | Nov 17 |
 | Nexus Family Healing | [Therapist](https://carejobs.now/jobs/nexus-family-healing/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, MN | $70,000-$75,000/yr | Nov 17 |
+| HealthPartners | [ED Crisis Clinician](https://carejobs.now/jobs/healthpartners/ed-crisis-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul and St. Louis Park, MN | $39.73-$61.08/hr | Nov 17 |
 | Apple Tree Dental | [Dental Therapist/Advanced Dental Therapist](https://carejobs.now/jobs/apple-tree-dental/dental-therapist-advanced-dental-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $55-80 per hour | Nov 12 |
 | Fairview Health Services | [Outpatient Clinic Therapist - PhD](https://carejobs.now/jobs/fairview-health-services/outpatient-clinic-therapist-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Fridley, MN | $45.44-$64.15/hr | Nov 11 |
 | Hazelden Betty Ford Foundation | [Substance Use Disorder Counselor](https://carejobs.now/jobs/hazelden-betty-ford-foundation/substance-use-disorder-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Plymouth, Center City and 1 more, MN |  | Nov 11 |
-| Progress Valley | [Float Counselor (ADC-t or LADC)](https://carejobs.now/jobs/progress-valley/float-counselor-adc-t-or-ladc?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN | $64000-$75000/yr | Nov 10 |
 | Mayo Clinic | [Licensed Alcohol and Drug Counselor I](https://carejobs.now/jobs/mayo-clinic/licensed-alcohol-and-drug-counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | Fairmont, MN | $27.99-$41.98/hr | Nov 9 |
-| CentraCare | [Psychotherapist / Integrated Behavioral Health / OB & Women's Health Clinic](https://carejobs.now/jobs/centracare/psychotherapist-integrated-behavioral-health-ob-women-s-health-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $79123.2-$118664/yr | Nov 6 |
 
 ## Behavior analysts
 
-**12 open in Minnesota. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in Minnesota. Updated Dec 31, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -129,10 +129,11 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**37 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.00 and $25.00, with $25.00 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**38 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.00 and $25.00, with $25.00 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Physician Behavior Technician](https://carejobs.now/jobs/amergis/physician-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $22-$28/hr | Dec 30 |
 | Alight Behavioral Therapy | [RBT Position](https://carejobs.now/jobs/alight-behavioral-therapy/rbt-position?utm_source=github&utm_medium=mental-health-jobs-list) | Silver Lake, Bloomington and 6 more, MN |  | Dec 29 |
 | Alight Behavioral Therapy | [Registered Behavior Technician ABA Therapist](https://carejobs.now/jobs/alight-behavioral-therapy/registered-behavior-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Blaine, White Bear Lake and 19 more, MN |  | Dec 28 |
 | MN Care Services | [Behavior Technician - Owatonna East](https://carejobs.now/jobs/mn-care-services/behavior-technician-owatonna-east?utm_source=github&utm_medium=mental-health-jobs-list) | Owatonna, MN | $27.00 per hour | Dec 24 |
@@ -151,10 +152,12 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**40 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $25.00, with $21.63 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.00 and $25.00, with $21.75 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northstar Behavioral Health Network | [Behavioral Health Technician Overnights](https://carejobs.now/jobs/northstar-behavioral-health-network/behavioral-health-technician-overnights?utm_source=github&utm_medium=mental-health-jobs-list) | Oakdale and Wyoming, MN | $17-$19/hr | Dec 30 |
+| The Villas at Bryn Mawr | [Mental Health Technician](https://carejobs.now/jobs/the-villas-at-bryn-mawr/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN | $20.59-$23.46/hr | Dec 30 |
 | Essentia Health | [Acute Care Behavioral Health Tech; Float Pool 0.9 FTE - Virginia, MN](https://carejobs.now/jobs/essentia-health/acute-care-behavioral-health-tech-float-pool-0-9-fte-virginia-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia, MN |  | Dec 24 |
 | Northstar Behavioral Health Network | [Lead Behavioral Health Technician](https://carejobs.now/jobs/northstar-behavioral-health-network/lead-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fergus Falls, MN | $20-$22/hr | Dec 24 |
 | Sanford Health | [Behavioral Health Technician](https://carejobs.now/jobs/sanford-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Thief River Falls, MN | $16.50-$26.50/hr | Dec 23 |
@@ -166,14 +169,13 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 | Northstar Behavioral Health Network | [Behavioral Health Technician PM's](https://carejobs.now/jobs/northstar-behavioral-health-network/behavioral-health-technician-pm-s?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming, MN | $17-$19/hr | Dec 4 |
 | Mt Olivet Rolling Acres | [Youth Counselor -Crisis Program-Float](https://carejobs.now/jobs/mt-olivet-rolling-acres/youth-counselor-crisis-program-float?utm_source=github&utm_medium=mental-health-jobs-list) | Richfield, MN | $25/hr | Dec 4 |
 | CentraCare | [Behavioral Health Technician / Mental Health Units](https://carejobs.now/jobs/centracare/behavioral-health-technician-mental-health-units?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $21.12-$31.68/hr | Dec 3 |
-| Northstar Behavioral Health Network | [Behavioral Health Technician Overnights](https://carejobs.now/jobs/northstar-behavioral-health-network/behavioral-health-technician-overnights?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming, MN | $17-$19/hr | Nov 24 |
 | Hazelden Betty Ford Foundation | [Overnight Behavioral Health Technician](https://carejobs.now/jobs/hazelden-betty-ford-foundation/overnight-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Plymouth, MN | $20.00 - $28.36 /Hr | Nov 18 |
 | North Homes Children & Family Services | [Youth Counselors in Bemidji, MN + $5,000 Sign-On Bonus](https://carejobs.now/jobs/north-homes-children-and-family-services/youth-counselors-in-bemidji-mn-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Bemidji, MN | $18.27-$20.19/hr | Nov 16 |
 | Mt Olivet Rolling Acres | [Youth Counselor -Crisis Program-Bloomington](https://carejobs.now/jobs/mt-olivet-rolling-acres/youth-counselor-crisis-program-bloomington?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN | $25/hr | Nov 9 |
 | North Homes Children & Family Services | [Youth Counselor (Mental Health Technician / Behavioral Health Worker) / 0.8 FTE / $5,000 Sign-On Bonus / Paid Training](https://carejobs.now/jobs/north-homes-children-and-family-services/youth-counselor-mental-health-technician-behavioral-health-worker-0-8-fte-5-000-sign-on?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MN | $19.23-$22.12/hr | Nov 5 |
 | North Homes Children & Family Services | [Youth Counselor – Transitional Living Program - 0.8 FTE / $5,000 Sign-On Bonus / Paid Training](https://carejobs.now/jobs/north-homes-children-and-family-services/youth-counselor-transitional-living-program-0-8-fte-5-000-sign-on-bonus-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Rapids, MN | $19.23-$22.12/hr | Nov 5 |
 | Transformation House | [Substance Use D/O Recovery Tech (Men's Residential)](https://carejobs.now/jobs/transformation-house/substance-use-d-o-recovery-tech-men-s-residential?utm_source=github&utm_medium=mental-health-jobs-list) | Fridley, MN | $18-$20/hr | Nov 5 |
-| Mt Olivet Rolling Acres | [Youth Counselor -Crisis Program-Richfield](https://carejobs.now/jobs/mt-olivet-rolling-acres/youth-counselor-crisis-program-richfield?utm_source=github&utm_medium=mental-health-jobs-list) | Richfield, MN | $25.00 per hour | Oct 29 |
+| Mt Olivet Rolling Acres | [Youth Counselor -Crisis Program-Andover](https://carejobs.now/jobs/mt-olivet-rolling-acres/youth-counselor-crisis-program-andover?utm_source=github&utm_medium=mental-health-jobs-list) | Andover, MN | $25.00 per hour | Oct 29 |
 | Ain Dah Yung Our Home Center | [Shelter Youth Care Worker (Evening)](https://carejobs.now/jobs/ain-dah-yung-our-home-center/shelter-youth-care-worker-evening?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $20-$21/hr | Oct 23 |
 | Ain Dah Yung Our Home Center | [Overnight Youth Care Worker](https://carejobs.now/jobs/ain-dah-yung-our-home-center/overnight-youth-care-worker?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN |  | Oct 19 |
 | Ain Dah Yung Our Home Center | [Youth Care Worker Rotating Weekend](https://carejobs.now/jobs/ain-dah-yung-our-home-center/youth-care-worker-rotating-weekend?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, MN | $21.5-$22/hr | Oct 19 |
@@ -182,10 +184,13 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 
 ## Psychologists
 
-**20 open in Minnesota. Updated Dec 30, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**23 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $64.54 and $79.29, with $65.08 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Appleton, MN | $62-$125/hr | Dec 30 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota |  | Dec 30 |
+| M Physicians | [Child Psychologist: Birth to Three Program at MIBD](https://carejobs.now/jobs/m-physicians/child-psychologist-birth-to-three-program-at-mibd?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN |  | Dec 30 |
 | The Lorenz Clinic | [Licensed Psychologist](https://carejobs.now/jobs/the-lorenz-clinic/licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Apple Valley, Minneapolis and 2 more, MN | $116000-$160000/yr | Dec 28 |
 | GuideStar Eldercare | [Clinical Psychologist](https://carejobs.now/jobs/guidestar-eldercare/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN |  | Dec 27 |
 | Progress Valley | [Licensed Psychologist LP](https://carejobs.now/jobs/progress-valley/licensed-psychologist-lp?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN |  | Dec 15 |
@@ -193,8 +198,8 @@ Jump to: [Social workers](#social-workers) (56), [Mental health therapists](#men
 | LifeStance Health | [Psychologist PhD, PsyD](https://carejobs.now/jobs/lifestance-health/psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn Park, Eden Prairie and 1 more, MN | $91000-145000 per year | Nov 30 |
 | LifeStance Health | [Licensed Psychologist Testing](https://carejobs.now/jobs/lifestance-health/licensed-psychologist-testing?utm_source=github&utm_medium=mental-health-jobs-list) | St. Paul, Plymouth and 2 more, MN | $83,000-$140,000/yr | Nov 30 |
 | CentraCare | [Integrated Behavioral Health – Psychologist – Gastroenterology & Rheumatology](https://carejobs.now/jobs/centracare/integrated-behavioral-health-psychologist-gastroenterology-rheumatology?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $108305.6-$162448/yr | Nov 17 |
+| Onward Search Education | [School Psychologist - Onamia, MN](https://carejobs.now/jobs/onward-search-education/school-psychologist-onamia-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Onamia, MN | $60-$68/hr | Nov 12 |
 | Mayo Clinic | [Psychologist - Master's Level](https://carejobs.now/jobs/mayo-clinic/psychologist-master-s-level?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $78270.4-$117312/yr | Nov 11 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Minnesota |  | Nov 4 |
 | UnitedHealth Group | [Travel Psychologist / VA C&P Disability Exams](https://carejobs.now/jobs/unitedhealth-group/travel-psychologist-va-c-p-disability-exams?utm_source=github&utm_medium=mental-health-jobs-list) | Eden Prairie, MN | $91,700 - $163,700/year | Oct 14 |
 | CentraCare | [Integrated Behavioral Health – Psychologist – Sauk Centre](https://carejobs.now/jobs/centracare/integrated-behavioral-health-psychologist-sauk-centre?utm_source=github&utm_medium=mental-health-jobs-list) | Sauk Centre, MN | $108305.6-$162448/yr | Oct 1 |
 | Minnesota Women's Care | [Psychologist with a Women's Health focus](https://carejobs.now/jobs/minnesota-womens-care/psychologist-with-a-women-s-health-focus?utm_source=github&utm_medium=mental-health-jobs-list) | Woodbury, MN |  | Sep 21 |

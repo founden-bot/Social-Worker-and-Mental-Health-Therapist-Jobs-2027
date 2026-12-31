@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Champions ABA - MA, wit
 
 # Champions ABA - MA: social work and mental health jobs (2027)
 
-**6 open social work and mental health jobs at Champions ABA - MA on this list. Updated Dec 30, 2026.** [Champions ABA - MA on CareJobs.Now](https://carejobs.now/employers/champions-aba-ma?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**6 open social work and mental health jobs at Champions ABA - MA on this list. Updated Dec 31, 2026.** [Champions ABA - MA on CareJobs.Now](https://carejobs.now/employers/champions-aba-ma?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 

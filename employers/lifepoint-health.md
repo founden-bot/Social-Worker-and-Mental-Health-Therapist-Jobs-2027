@@ -5,15 +5,17 @@ description: "Open social work and mental health jobs at LifePoint Health, with 
 
 # LifePoint Health: social work and mental health jobs (2027)
 
-**28 open social work and mental health jobs at LifePoint Health on this list. Updated Dec 30, 2026.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**26 open social work and mental health jobs at LifePoint Health on this list. Updated Dec 31, 2026.** [LifePoint Health on CareJobs.Now](https://carejobs.now/employers/lifepoint-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 29 |
+| [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Avondale, Gilbert and 1 more, AZ |  | Dec 30 |
+| [Inpatient Therapist PRN, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/inpatient-therapist-prn-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, McKinney and 1 more, TX |  | Dec 30 |
+| [Inpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/inpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus and West Chester Township, OH |  | Dec 30 |
 | [Outpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester Township, OH |  | Dec 29 |
 | [Therapist](https://carejobs.now/jobs/lifepoint-health/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Youngstown, OH |  | Dec 29 |
 | [Activity Therapist (AT)- PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-at-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 28 |
@@ -22,13 +24,11 @@ description: "Open social work and mental health jobs at LifePoint Health, with 
 | [Therapist, Outpatient](https://carejobs.now/jobs/lifepoint-health/therapist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Parker, CO |  | Dec 21 |
 | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | [Activity Therapist, PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Gilbert, AZ |  | Dec 17 |
+| [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 17 |
 | [Social Worker, PRN](https://carejobs.now/jobs/lifepoint-health/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Louisburg and Sanford, NC |  | Dec 17 |
-| [Therapist, PRN, Behavioral Health Inpatient](https://carejobs.now/jobs/lifepoint-health/therapist-prn-behavioral-health-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $30.00 - $40.00 per hour | Dec 17 |
 | [Social Worker (LMSW) PRN Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/social-worker-lmsw-prn-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=mental-health-jobs-list) | Bend, OR |  | Dec 15 |
 | [Activity Therapist Lead](https://carejobs.now/jobs/lifepoint-health/activity-therapist-lead?utm_source=github&utm_medium=mental-health-jobs-list) | Avondale, AZ |  | Dec 11 |
 | [Case Manager, Social Worker (LSW)](https://carejobs.now/jobs/lifepoint-health/case-manager-social-worker-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 11 |
-| [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Avondale and Gilbert, AZ |  | Dec 5 |
-| [Behavioral Health Technician (BHT) PRN](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 5 |
 | [Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 2 |
 | [Behavioral Health Technician - PRN](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Nov 19 |
 | [Behavioral Health Aide](https://carejobs.now/jobs/lifepoint-health/behavioral-health-aide?utm_source=github&utm_medium=mental-health-jobs-list) | Pasco, WA |  | Nov 16 |
@@ -37,7 +37,5 @@ description: "Open social work and mental health jobs at LifePoint Health, with 
 | [Social Worker](https://carejobs.now/jobs/lifepoint-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Sierra Vista, AZ |  | Nov 12 |
 | [Phone Counselor Assessor (Remote), Behavioral Health](https://carejobs.now/jobs/lifepoint-health/phone-counselor-assessor-remote-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Nov 4 |
 | [Assessment Therapist](https://carejobs.now/jobs/lifepoint-health/assessment-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Nov 3 |
-| [Social Worker (LCSW) Lifepoint Rehabilitation at UK King's Daughters Medical Center](https://carejobs.now/jobs/lifepoint-health/social-worker-lcsw-lifepoint-rehabilitation-at-uk-king-s-daughters-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Ashland, KY |  | Sep 21 |
 | [Psychologist, Court Evaluation](https://carejobs.now/jobs/lifepoint-health/psychologist-court-evaluation?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $117,000 - $144,000/year | Sep 15 |
 | [Social Worker (LMSW), PRN](https://carejobs.now/jobs/lifepoint-health/social-worker-lmsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Muscle Shoals and Florence, AL |  | Sep 8 |
-| [Social Worker (LMSW )Lifepoint Rehabilitation at St. Charles Health System](https://carejobs.now/jobs/lifepoint-health/social-worker-lmsw-lifepoint-rehabilitation-at-st-charles-health-system?utm_source=github&utm_medium=mental-health-jobs-list) | Bend, OR |  | May 31 |

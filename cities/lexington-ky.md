@@ -1,20 +1,19 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Lexington, KY (2027)"
-description: "17 open social work and mental health jobs in Lexington, Kentucky, with the pay each posting states. Updated every day."
+description: "16 open social work and mental health jobs in Lexington, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Lexington, KY (2027)
 
-**17 open social work and mental health jobs in Lexington, KY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kentucky: [social workers](https://carejobs.now/occupations/social-worker/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open social work and mental health jobs in Lexington, KY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kentucky: [social workers](https://carejobs.now/occupations/social-worker/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Kentucky](../states/kentucky.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Backpack Healthcare | [Licensed Clinical Social Worker](https://carejobs.now/jobs/backpack-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
-| Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 27 |
 | Enhabit Home Health & Hospice | [Licensed Master Social Work (LMSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-master-social-work-lmsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | LifeStance Health | [Clinical Psychologist (outpatient)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | $104,000 - $135,000/year | Dec 15 |
 | LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |

@@ -1,19 +1,20 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Salt Lake City, UT (2027)"
-description: "42 open social work and mental health jobs in Salt Lake City, Utah, with the pay each posting states. Updated every day."
+description: "45 open social work and mental health jobs in Salt Lake City, Utah, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Salt Lake City, UT (2027)
 
-**42 open social work and mental health jobs in Salt Lake City, UT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Utah: [social workers](https://carejobs.now/occupations/social-worker/utah?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/utah?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**45 open social work and mental health jobs in Salt Lake City, UT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Utah: [social workers](https://carejobs.now/occupations/social-worker/utah?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/utah?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Utah](../states/utah.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | $75000-106000 per year | Dec 29 |
+| Converdia Health Staffing | [Travel Social Worker](https://carejobs.now/jobs/converdia-health-staffing/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $1,619-$2,690/wk | Dec 30 |
 | Intermountain Health | [House Calls Social Worker](https://carejobs.now/jobs/intermountain-health/house-calls-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $39.16 - $60.42/hour | Dec 28 |
 | Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 27 |
 | Able Minds ABA | [Board Certified Behavior Analyst – Growing ABA Team / $90–$105/hr](https://carejobs.now/jobs/able-minds-aba/board-certified-behavior-analyst-growing-aba-team-90-105-hr?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$105/hr | Dec 23 |
@@ -28,7 +29,6 @@ description: "42 open social work and mental health jobs in Salt Lake City, Utah
 | Valley Behavioral Health | [Board Certified Behavior Analyst (BCBA) / IDD/ADD Services](https://carejobs.now/jobs/valley-behavioral-health/board-certified-behavior-analyst-bcba-idd-add-services?utm_source=github&utm_medium=mental-health-jobs-list) | $38.5-$48.13/hr | Dec 12 |
 | Valley Behavioral Health | [Client Care Technician/Psych Tech PRN / Adult Residential Services](https://carejobs.now/jobs/valley-behavioral-health/client-care-technician-psych-tech-prn-adult-residential-services?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$21.25/hr | Dec 12 |
 | University of Utah Health | [Psychiatric Technician- Part Time HMHI](https://carejobs.now/jobs/university-of-utah-health/psychiatric-technician-part-time-hmhi?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 9 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $85,000-$120,000/yr | Dec 8 |
 | OOS Management (LBAPS) | [Behavior Technician](https://carejobs.now/jobs/oos-management-lbaps/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $22-$25/hr | Dec 7 |
 | University of Utah Health | [Social Worker- HCH](https://carejobs.now/jobs/university-of-utah-health/social-worker-hch?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 5 |
 | Aviation ABA Therapy | [Clinic Based Registered Behavior Technician (RBT) Afternoons](https://carejobs.now/jobs/aviation-aba-therapy/clinic-based-registered-behavior-technician-rbt-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | $22-$29/hr | Dec 3 |
@@ -37,8 +37,10 @@ description: "42 open social work and mental health jobs in Salt Lake City, Utah
 | Intermountain Health | [Psychologist](https://carejobs.now/jobs/intermountain-health/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $52.12 - $80.42/hour | Nov 24 |
 | OOS Management (LBAPS) | [ABA Behavior Technician in Draper, UT: W2 Pay and Paid Training](https://carejobs.now/jobs/oos-management-lbaps/aba-behavior-technician-in-draper-ut-w2-pay-and-paid-training?utm_source=github&utm_medium=mental-health-jobs-list) | $22.00 to $25.00 per hour | Nov 24 |
 | OOS Management (LBAPS) | [ABA Behavior Technician in Eagle Mountain, UT: We Train You](https://carejobs.now/jobs/oos-management-lbaps/aba-behavior-technician-in-eagle-mountain-ut-we-train-you?utm_source=github&utm_medium=mental-health-jobs-list) | $22.00 to $25.00 per hour | Nov 24 |
+| Volunteers Of America, Utah | [Behavioral Health Aide - Men's Residential Program](https://carejobs.now/jobs/volunteers-of-america-utah/behavioral-health-aide-men-s-residential-program?utm_source=github&utm_medium=mental-health-jobs-list) | $17/hr | Nov 24 |
 | Talkiatry | [Remote Therapist - Utah](https://carejobs.now/jobs/talkiatry/remote-therapist-utah?utm_source=github&utm_medium=mental-health-jobs-list) | $70K - $90K | Nov 18 |
 | University of Utah Health | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/university-of-utah-health/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 17 |
+| All Med Search | [Board Certified Behavior Analyst (BCBA) - Salt Lake City, UT](https://carejobs.now/jobs/all-med-search/board-certified-behavior-analyst-bcba-salt-lake-city-ut?utm_source=github&utm_medium=mental-health-jobs-list) | $80000-$90000/yr | Nov 12 |
 | Beyond Core Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/beyond-core-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $97000-$105000/yr | Nov 12 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - Salt Lake City, UT](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-salt-lake-city-ut?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 6 |
 | University of Utah Health | [Psychologist, PRN](https://carejobs.now/jobs/university-of-utah-health/psychologist-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 5 |
@@ -54,4 +56,5 @@ description: "42 open social work and mental health jobs in Salt Lake City, Utah
 | Odyssey House | [Behavioral Health Technician Part-Time and Full-Time](https://carejobs.now/jobs/odyssey-house/behavioral-health-technician-part-time-and-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$18/hr | Oct 13 |
 | Aviation ABA Therapy | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/aviation-aba-therapy/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $70-$90/hr | Sep 29 |
 | Cyti Clinics | [LMFT / LCSW / LPCC / PsyD / Remote Mental Health Therapist / Utah /](https://carejobs.now/jobs/cyti-clinics/lmft-lcsw-lpcc-psyd-remote-mental-health-therapist-utah?utm_source=github&utm_medium=mental-health-jobs-list) | $70-$95/hr | Sep 28 |
+| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $85,000-$110,000/yr | Aug 25 |
 | Neurobehavioral Center for Growth | [BCBA - Board Certified Behavior Analyst](https://carejobs.now/jobs/neurobehavioral-center-for-growth/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | $48-$60/hr | Aug 7 |

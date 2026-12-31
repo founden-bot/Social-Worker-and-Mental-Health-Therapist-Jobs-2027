@@ -5,21 +5,21 @@ description: "28 open social work and mental health jobs in Richmond, Virginia, 
 
 # Social Worker, Therapist and Behavioral Health Jobs in Richmond, VA (2027)
 
-**28 open social work and mental health jobs in Richmond, VA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**28 open social work and mental health jobs in Richmond, VA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Virginia](../states/virginia.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Clementine ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/clementine-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $22-$29/hr | Dec 29 |
 | Early Autism Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/early-autism-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $75,000-$111,000/yr | Dec 29 |
 | Waverly Rehabilitation and Healthcare Center | [Social Worker](https://carejobs.now/jobs/waverly-rehabilitation-and-healthcare-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $60000/yr | Dec 29 |
 | VCU Health | [Clinical Social Worker - Float - Weekends](https://carejobs.now/jobs/vcu-health/clinical-social-worker-float-weekends?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | VCU Health | [Clinical Social Worker - Inpatient - PRN](https://carejobs.now/jobs/vcu-health/clinical-social-worker-inpatient-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | VCU Health | [Clinical Social Worker - Inpatient Float - Part Time Weekends](https://carejobs.now/jobs/vcu-health/clinical-social-worker-inpatient-float-part-time-weekends?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
-| Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 25 |
 | Avenues Recovery | [Lead Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/lead-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 25 |
 | Addus HomeCare | [Hospice Social Worker-MSW](https://carejobs.now/jobs/addus-homecare/hospice-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 24 |
 | Avenues Recovery | [Substance Abuse Group Counselor](https://carejobs.now/jobs/avenues-recovery/substance-abuse-group-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $52000-$65000/yr | Dec 24 |

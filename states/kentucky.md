@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Kentucky (2027)"
-description: "228 open social work and mental health jobs in Kentucky, at UofL Health, Seven Counties Services, LifeStance Health and others, with the pay each posting states. Updated every day."
+description: "225 open social work and mental health jobs in Kentucky, at UofL Health, Seven Counties Services, LifeStance Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Kentucky (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (49), [Lexington](../cities/lexington-ky.md) (17), [Frankfort](../cities/frankfort-ky.md) (9), [Bowling Green](../cities/bowling-green-ky.md) (8), [Paducah](../cities/paducah-ky.md) (5)
+By city: [Louisville](../cities/louisville-ky.md) (49), [Lexington](../cities/lexington-ky.md) (16), [Frankfort](../cities/frankfort-ky.md) (9), [Bowling Green](../cities/bowling-green-ky.md) (8), [Paducah](../cities/paducah-ky.md) (5)
 
-Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#mental-health-therapists) (74), [Behavior analysts](#behavior-analysts) (20), [Registered behavior technicians](#registered-behavior-technicians) (20), [Behavioral health technicians](#behavioral-health-technicians) (31), [Psychologists](#psychologists) (14)
+Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#mental-health-therapists) (72), [Behavior analysts](#behavior-analysts) (20), [Registered behavior technicians](#registered-behavior-technicians) (20), [Behavioral health technicians](#behavioral-health-technicians) (31), [Psychologists](#psychologists) (14)
 
 ## Social workers
 
-**69 open in Kentucky. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.92 and $38.33, with $36.53 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**68 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.92 and $38.33, with $36.53 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,12 +28,12 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 | Backpack Healthcare | [Licensed Clinical Social Worker](https://carejobs.now/jobs/backpack-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington and Louisville, KY |  | Dec 8 |
 | CommonSpirit Health | [Medical Social Worker Hospice](https://carejobs.now/jobs/commonspirit-health/medical-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Bardstown, KY | $26.70-$46.37/hr | Dec 8 |
 | Med Center Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/med-center-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsville, KY |  | Aug 26 |
+| Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mitchell, KY | $39,000-$105,000/yr | Dec 30 |
+| UofL Health | [Social Worker, Jewish Hospital - Louisville, KY](https://carejobs.now/jobs/uofl-health/social-worker-jewish-hospital-louisville-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky | $60-$85/hour | Dec 29 |
-| Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mitchell, KY | $39,000-$96,300/yr | Dec 29 |
 | UK King's Daughters | [Social Worker I (Full Time)](https://carejobs.now/jobs/uk-kings-daughters/social-worker-i-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Ukkd, KY |  | Dec 29 |
 | UnitedHealth Group | [Social Worker Per Diem](https://carejobs.now/jobs/unitedhealth-group/social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Liberty and Tompkinsville, KY | $28.75-$50.30/hr | Dec 29 |
 | Owensboro Health | [Social Worker - Home Health](https://carejobs.now/jobs/owensboro-health/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Owensboro, KY |  | Dec 28 |
-| Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, KY |  | Dec 27 |
 | LifePoint Health | [Social Worker - Oncology Clinic, Acute](https://carejobs.now/jobs/lifepoint-health/social-worker-oncology-clinic-acute?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, KY |  | Dec 23 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Child & Adolescent (copy)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-child-adolescent-copy?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, KY | $85,000 - $97,000/year | Dec 23 |
 | DaVita | [Social Worker (PART-TIME)](https://carejobs.now/jobs/davita/social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Glasgow, KY |  | Dec 23 |
@@ -57,17 +57,19 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 | Longterm Health Management Services | [We're Hiring: Social Worker (LMSW or LCSW) PACE Program](https://carejobs.now/jobs/longterm-health-management-services/we-re-hiring-social-worker-lmsw-or-lcsw-pace-program?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Oct 29 |
 | Wellpath | [Social Worker Licensed- Days](https://carejobs.now/jobs/wellpath/social-worker-licensed-days?utm_source=github&utm_medium=mental-health-jobs-list) | Fredonia, KY |  | Oct 21 |
 | Valor Healthcare | [Primary Care Mental Health Integrated (PCMHI) Licensed Clinical Social Worker](https://carejobs.now/jobs/valor-healthcare/primary-care-mental-health-integrated-pcmhi-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green, KY |  | Oct 19 |
+| Owensboro Health | [Social Worker - Discharge Planning](https://carejobs.now/jobs/owensboro-health/social-worker-discharge-planning?utm_source=github&utm_medium=mental-health-jobs-list) | Owensboro, KY |  | Oct 19 |
 | UK St. Claire | [Social Worker (PRN)](https://carejobs.now/jobs/uk-st-claire/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Morehead, KY |  | Oct 6 |
 | Valor Healthcare | [Part Time Licensed Master Social Worker (LMSW) - Veteran Affairs Outpatient Clinic](https://carejobs.now/jobs/valor-healthcare/part-time-licensed-master-social-worker-lmsw-veteran-affairs-outpatient-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green, KY |  | Sep 25 |
 | Valor Healthcare | [Licensed Clinical Social Worker (LCSW) - PC/MH Integration](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker-lcsw-pc-mh-integration?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green, KY |  | Sep 25 |
-| LifePoint Health | [Social Worker (LCSW) Lifepoint Rehabilitation at UK King's Daughters Medical Center](https://carejobs.now/jobs/lifepoint-health/social-worker-lcsw-lifepoint-rehabilitation-at-uk-king-s-daughters-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Ashland, KY |  | Sep 21 |
 
 ## Mental health therapists
 
-**74 open in Kentucky. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**72 open in Kentucky. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPCC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky |  | Dec 30 |
+| Spero Health | [Counselor](https://carejobs.now/jobs/spero-health/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, Hazard and 3 more, KY |  | Dec 30 |
 | Spero Health | [Counselor (Hybrid - Remote/On-site)](https://carejobs.now/jobs/spero-health/counselor-hybrid-remote-on-site?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green, Hopkinsville and 1 more, KY |  | Dec 29 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky | $60-$85/hour | Dec 29 |
@@ -76,7 +78,6 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 | Seven Counties Services | [Therapist/ Social Worker - Family Connections Child and Family](https://carejobs.now/jobs/seven-counties-services/therapist-social-worker-family-connections-child-and-family?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 28 |
 | LifeStance Health | [Licensed Professional Clinical Counselor (LPCC) - Child & Adolescent](https://carejobs.now/jobs/lifestance-health/licensed-professional-clinical-counselor-lpcc-child-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, KY | $85,000 - $97,000/year | Dec 23 |
 | LifeStance Health | [Licensed Marriage Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Frankfort, Louisville and 1 more, KY |  | Dec 22 |
-| Spero Health | [Counselor](https://carejobs.now/jobs/spero-health/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Hazard, Louisville and 2 more, KY |  | Dec 22 |
 | Crossroads Treatment Centers | [Substance Abuse Counselor -Somerset, KY (OTP)](https://carejobs.now/jobs/crossroads-treatment-centers/substance-abuse-counselor-somerset-ky-otp?utm_source=github&utm_medium=mental-health-jobs-list) | Somerset, KY |  | Dec 21 |
 | LifeStance Health | [Licensed Professional Clinical Counselor (LPCC)](https://carejobs.now/jobs/lifestance-health/licensed-professional-clinical-counselor-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Frankfort, Louisville and 1 more, KY | $85,000-$135,000/yr | Dec 18 |
 | Humana | [Field Care Manager, Behavioral Health (LCSW, LPCC, LMFT)](https://carejobs.now/jobs/humana/field-care-manager-behavioral-health-lcsw-lpcc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY | $65,000 - $88,600 per year | Dec 18 |
@@ -103,7 +104,6 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 | Baptist Health (Kentucky) | [Licensed Therapist LPCC/LCSW](https://carejobs.now/jobs/baptist-health-kentucky/licensed-therapist-lpcc-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Frankfort and Lawrenceburg, KY |  | Nov 11 |
 | BrightView Health | [Counselor II](https://carejobs.now/jobs/brightview-health/counselor-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Hazard and Erlanger, KY |  | Nov 5 |
 | Universal Health Services | [Outpatient Therapist (LCSW, CSW, LPCC, LPCA)](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-lcsw-csw-lpcc-lpca?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, KY |  | Nov 5 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPCC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky |  | Nov 4 |
 | Universal Health Services | [Outpatient Therapist CSW, LCSW, LPCC, LMFT, Licensed Psychologist PRN](https://carejobs.now/jobs/universal-health-services/outpatient-therapist-csw-lcsw-lpcc-lmft-licensed-psychologist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Radcliff, KY |  | Nov 4 |
 | LifePoint Health | [Phone Counselor Assessor (Remote), Behavioral Health](https://carejobs.now/jobs/lifepoint-health/phone-counselor-assessor-remote-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Nov 4 |
 | Ramey-Estep / Re-group | [Out-of-Home Care Therapist](https://carejobs.now/jobs/ramey-estep-re-group/out-of-home-care-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Rush, KY | $62,000/year | Nov 3 |
@@ -111,7 +111,7 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**20 open in Kentucky. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $56.13 and $69.88, with $59.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $56.13 and $69.88, with $59.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -137,15 +137,15 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**20 open in Kentucky. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.85 and $23.50, with $21.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.85 and $23.50, with $21.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Associates in Pediatric Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/associates-in-pediatric-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Shelbyville and Louisville, KY |  | Dec 30 |
 | Sunrise ABA | [Behavior Technician (RBT)](https://carejobs.now/jobs/sunrise-aba/behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Brandenburg, Bardstown and 2 more, KY | $19.50-$31/hr | Dec 28 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Middletown KY](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-middletown-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Douglass Hills, KY | $18-$24/hr | Dec 24 |
 | Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 21 |
 | BrightSpring Health Services | [Registered Behavior Technician](https://carejobs.now/jobs/brightspring-health-services/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Elizabethtown, KY |  | Dec 16 |
-| Associates in Pediatric Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/associates-in-pediatric-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Shelbyville and Louisville, KY |  | Dec 12 |
 | Sunrise ABA | [Registered Behavior Technician](https://carejobs.now/jobs/sunrise-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Leitchfield, KY | $18-$20/hr | Dec 7 |
 | Applied ABC | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Russellville, KY | $20-$30/hr | Nov 30 |
 | Easterseals West Kentucy | [Registered Behavior Technician](https://carejobs.now/jobs/easterseals-west-kentucy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Paducah, KY | $17.5-$20.19/hr | Nov 20 |
@@ -153,7 +153,7 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 | Applied ABC | [Registered Behavior Technician - Florence, KY](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-florence-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, KY | $20-$27/hr | Nov 11 |
 | Applied ABC | [Registered Behavior Technician - Goshen, KY](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-goshen-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Goshen, KY |  | Nov 11 |
 | Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Tech (RBT)](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-tech-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, KY | $19-$23/hr | Nov 11 |
-| Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green and Louisville, KY | $16-$25/hr | Nov 11 |
+| Adapt for Life: Center for ABA Therapy and Autism | [Registered Behavior Technician](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville and Bowling Green, KY | $16-$25/hr | Nov 11 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Georgetown KY](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-georgetown-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, KY | $18-$24/hr | Oct 29 |
 | Hopebridge | [Behavior Technician - Help Kids with Autism! - Louisville, KY](https://carejobs.now/jobs/hopebridge/behavior-technician-help-kids-with-autism-louisville-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY | $16.8-$20/hr | Mar 16, 2024 |
 | Hopebridge | [Behavior Technician - Help Kids with Autism! - Bowling Green, KY](https://carejobs.now/jobs/hopebridge/behavior-technician-help-kids-with-autism-bowling-green-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green, KY | $16.8-$20/hr | Feb 2, 2024 |
@@ -162,7 +162,7 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**31 open in Kentucky. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**31 open in Kentucky. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -183,10 +183,11 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 
 ## Psychologists
 
-**14 open in Kentucky. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
+**14 open in Kentucky. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/kentucky?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky |  | Dec 30 |
 | GuideStar Eldercare | [Clinical Psychologist](https://carejobs.now/jobs/guidestar-eldercare/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 27 |
 | UofL Health | [Psychologist (Rehab or Health Psychologist), Frazier Rehab Institute - Louisville, KY](https://carejobs.now/jobs/uofl-health/psychologist-rehab-or-health-psychologist-frazier-rehab-institute-louisville-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 16 |
 | LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington and Louisville, KY |  | Dec 15 |
@@ -194,7 +195,6 @@ Jump to: [Social workers](#social-workers) (69), [Mental health therapists](#men
 | LifeStance Health | [Clinical Psychologist (outpatient)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington and Frankfort, KY | $104,000 - $135,000/year | Dec 15 |
 | The IMA Group | [Licensed Psychologist – Louisville, KY (1 Day Per Week) Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-louisville-ky-1-day-per-week-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 1 |
 | Wellpath | [Psychologist- Days](https://carejobs.now/jobs/wellpath/psychologist-days?utm_source=github&utm_medium=mental-health-jobs-list) | Fredonia and Lexington, KY |  | Nov 14 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Kentucky |  | Nov 4 |
 | Wellpath | [Psychologist- Doctorate](https://carejobs.now/jobs/wellpath/psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Pewee Valley, KY |  | Oct 21 |
 | Norton Healthcare | [Clinical Psychologist-NMG](https://carejobs.now/jobs/norton-healthcare/clinical-psychologist-nmg?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Jun 3 |
 | Norton Healthcare | [Child Psychologist specializing in Eating Disorders - Norton Children's - Louisville, KY](https://carejobs.now/jobs/norton-healthcare/child-psychologist-specializing-in-eating-disorders-norton-children-s-louisville-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Apr 24 |

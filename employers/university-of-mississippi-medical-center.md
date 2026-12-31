@@ -5,15 +5,14 @@ description: "Open social work and mental health jobs at University of Mississip
 
 # University of Mississippi Medical Center: social work and mental health jobs (2027)
 
-**7 open social work and mental health jobs at University of Mississippi Medical Center on this list. Updated Dec 30, 2026.** [University of Mississippi Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**6 open social work and mental health jobs at University of Mississippi Medical Center on this list. Updated Dec 31, 2026.** [University of Mississippi Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Provisionally Licensed Professional Counselor - Psychiatry Psychology Research - Full time](https://carejobs.now/jobs/university-of-mississippi-medical-center/provisionally-licensed-professional-counselor-psychiatry-psychology-research-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Dec 24 |
 | [Social Worker - Inpatient - Coordinated Care - Part time](https://carejobs.now/jobs/university-of-mississippi-medical-center/social-worker-inpatient-coordinated-care-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Dec 23 |
 | [Social Worker II - Inpatient](https://carejobs.now/jobs/university-of-mississippi-medical-center/social-worker-ii-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Nov 12 |
 | [Social Worker - Ambulatory\_ MIND Center](https://carejobs.now/jobs/university-of-mississippi-medical-center/social-worker-ambulatory-mind-center?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MS |  | Nov 11 |

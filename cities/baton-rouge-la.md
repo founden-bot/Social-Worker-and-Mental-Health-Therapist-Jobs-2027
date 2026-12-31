@@ -1,18 +1,20 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Baton Rouge, LA (2027)"
-description: "24 open social work and mental health jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
+description: "25 open social work and mental health jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Baton Rouge, LA (2027)
 
-**24 open social work and mental health jobs in Baton Rouge, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [social workers](https://carejobs.now/occupations/social-worker/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open social work and mental health jobs in Baton Rouge, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [social workers](https://carejobs.now/occupations/social-worker/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/louisiana?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/louisiana?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Apollo Behavioral Health Hospital | [FULL TIME MENTAL HEALTH TECHNICIAN NEEDED FOR NIGHTS 7P-7A WThF/ThFSa rotation - Baton Rouge, LA](https://carejobs.now/jobs/apollo-behavioral-health-hospital/full-time-mental-health-technician-needed-for-nights-7p-7a-wthf-thfsa-rotation-baton?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Seaside Health System | [Lead Mental Health Technician](https://carejobs.now/jobs/seaside-health-system/lead-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Avenues Recovery | [Behavioral Health Technician- BHT](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 25 |
 | Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Apollo Behavioral Health Hospital | [Mental Health Technician/Driver M-F 7-4 - Baton Rouge, LA](https://carejobs.now/jobs/apollo-behavioral-health-hospital/mental-health-technician-driver-m-f-7-4-baton-rouge-la?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |
@@ -21,7 +23,6 @@ description: "24 open social work and mental health jobs in Baton Rouge, Louisia
 | Gentiva | [Social Worker MSW](https://carejobs.now/jobs/gentiva/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Apollo Behavioral Health Hospital | [Part Time Mental Health Technician Needed for Every Other Friday & Saturday From 6A-2P - Baton Rouge, LA](https://carejobs.now/jobs/apollo-behavioral-health-hospital/part-time-mental-health-technician-needed-for-every-other-friday-saturday-from-6a-2p?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Merakey | [Behavior Technician - PRN](https://carejobs.now/jobs/merakey/behavior-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$21/hr | Dec 15 |
-| Apollo Behavioral Health Hospital | [Full Time Mental Health Technician Needed for Wed/Thur/Fri and Thur/Fri/Sat Rotation 7A-7P - Baton Rouge, LA](https://carejobs.now/jobs/apollo-behavioral-health-hospital/full-time-mental-health-technician-needed-for-wed-thur-fri-and-thur-fri-sat-rotation-7a?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 14 |
 | Beacon Behavioral Partners | [Mental Health Tech - FT Days](https://carejobs.now/jobs/beacon-behavioral-partners/mental-health-tech-ft-days?utm_source=github&utm_medium=mental-health-jobs-list) | $16/hr | Dec 4 |
 | Merakey | [Board Certified Behavior Analyst - Center Based - BCBA](https://carejobs.now/jobs/merakey/board-certified-behavior-analyst-center-based-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 25 |
 | Ochsner Health | [Social Worker- LCSW-Adult- Psychiatry- Baton Rouge](https://carejobs.now/jobs/ochsner-health/social-worker-lcsw-adult-psychiatry-baton-rouge?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 24 |

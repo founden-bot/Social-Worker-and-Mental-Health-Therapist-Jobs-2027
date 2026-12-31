@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Ascension Recovery Serv
 
 # Ascension Recovery Services: social work and mental health jobs (2027)
 
-**10 open social work and mental health jobs at Ascension Recovery Services on this list. Updated Dec 30, 2026.** [Ascension Recovery Services on CareJobs.Now](https://carejobs.now/employers/ascension-recovery-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Ascension Recovery Services on this list. Updated Dec 31, 2026.** [Ascension Recovery Services on CareJobs.Now](https://carejobs.now/employers/ascension-recovery-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -21,5 +21,4 @@ description: "Open social work and mental health jobs at Ascension Recovery Serv
 | [Behavioral Health Technician - $500 Sign-On Bonus](https://carejobs.now/jobs/ascension-recovery-services/behavioral-health-technician-500-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Williamson, WV |  | Nov 5 |
 | [Behavioral Health Technician BHT](https://carejobs.now/jobs/ascension-recovery-services/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Morgantown, WV |  | Oct 3 |
 | [Behavioral Health Tech](https://carejobs.now/jobs/ascension-recovery-services/behavioral-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus and Mishawaka, IN |  | Mar 23 |
-| [Behavioral Technician](https://carejobs.now/jobs/ascension-recovery-services/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Iowa City, IA |  | Mar 16 |
 | [Counselor/Therapist](https://carejobs.now/jobs/ascension-recovery-services/counselor-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Morgantown, WV |  | Apr 14, 2025 |

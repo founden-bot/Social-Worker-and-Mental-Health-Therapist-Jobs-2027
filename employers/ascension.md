@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Ascension, with the pay
 
 # Ascension: social work and mental health jobs (2027)
 
-**17 open social work and mental health jobs at Ascension on this list. Updated Dec 30, 2026.** [Ascension on CareJobs.Now](https://carejobs.now/employers/ascension?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**17 open social work and mental health jobs at Ascension on this list. Updated Dec 31, 2026.** [Ascension on CareJobs.Now](https://carejobs.now/employers/ascension?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -23,7 +23,7 @@ description: "Open social work and mental health jobs at Ascension, with the pay
 | [Social Worker Case Management Services](https://carejobs.now/jobs/ascension/social-worker-case-management-services?utm_source=github&utm_medium=mental-health-jobs-list) | Manhattan, KS | $57,329-$88,256/yr | Dec 21 |
 | [Social Worker Renal Transplant](https://carejobs.now/jobs/ascension/social-worker-renal-transplant?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $57328.7-$83843.23/yr | Dec 15 |
 | [Substance Abuse Counselor](https://carejobs.now/jobs/ascension/substance-abuse-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $25.06-$36.64/hr | Dec 15 |
-| [Behavioral Health Technician](https://carejobs.now/jobs/ascension/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hoffman Estates and Chicago, IL | $17.39-$24.60/hr | Dec 10 |
+| [Behavioral Health Technician](https://carejobs.now/jobs/ascension/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hoffman Estates, IL | $17.39-$24.60/hr | Dec 10 |
 | [Social Worker Long Term Care](https://carejobs.now/jobs/ascension/social-worker-long-term-care?utm_source=github&utm_medium=mental-health-jobs-list) | Signal Mountain, TN | $44,437-$85,292/yr | Dec 10 |
 | [Licensed Behavioral Health Counselor- Adolescent](https://carejobs.now/jobs/ascension/licensed-behavioral-health-counselor-adolescent?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI | $60346-$88256.03/yr | Dec 9 |
 | [Licensed Behavioral Health Counselor- Adult](https://carejobs.now/jobs/ascension/licensed-behavioral-health-counselor-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI | $60346-$88256.03/yr | Dec 9 |

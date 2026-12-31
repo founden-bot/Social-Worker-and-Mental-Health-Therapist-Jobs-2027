@@ -5,15 +5,15 @@ description: "8 open social work and mental health jobs in New Castle, Delaware,
 
 # Social Worker, Therapist and Behavioral Health Jobs in New Castle, DE (2027)
 
-**8 open social work and mental health jobs in New Castle, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Delaware: [social workers](https://carejobs.now/occupations/social-worker/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
+**8 open social work and mental health jobs in New Castle, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [social workers](https://carejobs.now/occupations/social-worker/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/delaware?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/delaware?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Delaware](../states/delaware.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | LifeStance Health | [Licensed Therapist (LMSW / LAMFT)](https://carejobs.now/jobs/lifestance-health/licensed-therapist-lmsw-lamft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Applied ABC | [Register Behavior Technician - New Castle, DE](https://carejobs.now/jobs/applied-abc/register-behavior-technician-new-castle-de?utm_source=github&utm_medium=mental-health-jobs-list) | $24-$30/hr | Dec 8 |
 | Children and Families First Delaware | [School-based Counselor](https://carejobs.now/jobs/children-and-families-first-delaware/school-based-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 30 |

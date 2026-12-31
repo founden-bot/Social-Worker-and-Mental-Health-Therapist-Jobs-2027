@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Summit BHC, with the pa
 
 # Summit BHC: social work and mental health jobs (2027)
 
-**34 open social work and mental health jobs at Summit BHC on this list. Updated Dec 30, 2026.** [Summit BHC on CareJobs.Now](https://carejobs.now/employers/summit-bhc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**34 open social work and mental health jobs at Summit BHC on this list. Updated Dec 31, 2026.** [Summit BHC on CareJobs.Now](https://carejobs.now/employers/summit-bhc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavioral Health Associate I - Recovery](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-i-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Sevierville, TN |  | Dec 30 |
 | [Counselor II - Recovery](https://carejobs.now/jobs/summit-bhc/counselor-ii-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA |  | Dec 29 |
 | [Behavioral Health Associate (BHA) - Overnight](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-bha-overnight?utm_source=github&utm_medium=mental-health-jobs-list) | Chester, VA |  | Dec 23 |
 | [Behavioral Health Associate](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO |  | Dec 18 |
@@ -33,7 +34,6 @@ description: "Open social work and mental health jobs at Summit BHC, with the pa
 | [Counselor II - Master's Level Clinician](https://carejobs.now/jobs/summit-bhc/counselor-ii-master-s-level-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Bayard, IA |  | Dec 8 |
 | [Outpatient Therapist](https://carejobs.now/jobs/summit-bhc/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bettendorf, IA |  | Dec 7 |
 | [IOP Counselor](https://carejobs.now/jobs/summit-bhc/iop-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Bayard, IA |  | Dec 4 |
-| [Behavioral Health Associate I - Recovery](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-i-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Sevierville, TN |  | Nov 30 |
 | [Social Worker](https://carejobs.now/jobs/summit-bhc/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Green Bay, WI |  | Nov 25 |
 | [Behavioral Health Associate - PRN NIGHTS](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-prn-nights?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX |  | Nov 24 |
 | [Part-Time Counselor - Charleston IOP](https://carejobs.now/jobs/summit-bhc/part-time-counselor-charleston-iop?utm_source=github&utm_medium=mental-health-jobs-list) | Cameron, SC |  | Nov 23 |

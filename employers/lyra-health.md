@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Lyra Health, with the p
 
 # Lyra Health: social work and mental health jobs (2027)
 
-**66 open social work and mental health jobs at Lyra Health on this list. Updated Dec 30, 2026.** [Lyra Health on CareJobs.Now](https://carejobs.now/employers/lyra-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**65 open social work and mental health jobs at Lyra Health on this list. Updated Dec 31, 2026.** [Lyra Health on CareJobs.Now](https://carejobs.now/employers/lyra-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -34,7 +34,6 @@ description: "Open social work and mental health jobs at Lyra Health, with the p
 | [Mental Health Therapist - 1099 Contractor - Chocowinity, NC](https://carejobs.now/jobs/lyra-health/mental-health-therapist-1099-contractor-chocowinity-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Chocowinity, NC |  | Dec 8 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Delaware](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-delaware?utm_source=github&utm_medium=mental-health-jobs-list) | Delaware |  | Nov 24 |
 | [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Utah](https://carejobs.now/jobs/lyra-health/mental-health-therapist-pediatric-experience-1099-contractor-utah?utm_source=github&utm_medium=mental-health-jobs-list) | Utah |  | Nov 24 |
-| [Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LMHC - Indiana)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-full-time-telehealth-unrestricted-license-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana | $70000-78000 per year | Nov 24 |
 | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LCSW, LMFT, LPC - Connecticut)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-telehealth-unrestricted-license-lcsw-lmft-lpc-connecticut?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $78000-92000 per year | Nov 24 |
 | [Mental Health Therapist - W2 - Telehealth (Unrestricted License LISW-CP, LMFT, LPC- South Carolina)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-w2-telehealth-unrestricted-license-lisw-cp-lmft-lpc-south-carolina?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina | $70000-78000 per year | Nov 24 |
 | [Neuropsychologist - Contract (1099) - Brownsville, TX](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-brownsville-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Brownsville, TX |  | Nov 19 |

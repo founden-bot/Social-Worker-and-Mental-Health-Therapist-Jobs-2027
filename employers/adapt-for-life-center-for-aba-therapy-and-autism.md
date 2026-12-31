@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Adapt for Life: Center 
 
 # Adapt for Life: Center for ABA Therapy and Autism: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Adapt for Life: Center for ABA Therapy and Autism on this list. Updated Dec 30, 2026.** [Adapt for Life: Center for ABA Therapy and Autism on CareJobs.Now](https://carejobs.now/employers/adapt-for-life-center-for-aba-therapy-and-autism?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Adapt for Life: Center for ABA Therapy and Autism on this list. Updated Dec 31, 2026.** [Adapt for Life: Center for ABA Therapy and Autism on CareJobs.Now](https://carejobs.now/employers/adapt-for-life-center-for-aba-therapy-and-autism?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -19,6 +19,6 @@ description: "Open social work and mental health jobs at Adapt for Life: Center 
 | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, IN | $65,000-$99,000/yr | Nov 11 |
 | [Board Certified Behavior Analyst (BCBA) – Orland Park, IL](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/board-certified-behavior-analyst-bcba-orland-park-il?utm_source=github&utm_medium=mental-health-jobs-list) | Orland Park, IL | $70000-$89000/yr | Nov 11 |
 | [Registered Behavior Tech (RBT)](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-tech-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, KY | $19-$23/hr | Nov 11 |
-| [Registered Behavior Technician](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwood, Muncie and 5 more, IN | $16-$25/hr | Nov 11 |
+| [Registered Behavior Technician](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Wayne, Greenwood and 5 more, IN | $16-$25/hr | Nov 11 |
 | [Registered Behavior Technician - Weekly Pay](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician-weekly-pay?utm_source=github&utm_medium=mental-health-jobs-list) | Evansville and Fishers, IN | $16-$25/hr | Nov 11 |
 | [Registered Behavior Technician- Part Time](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/registered-behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $20-$25/hr | Nov 11 |

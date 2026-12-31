@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at MultiCare Health System
 
 # MultiCare Health System: social work and mental health jobs (2027)
 
-**10 open social work and mental health jobs at MultiCare Health System on this list. Updated Dec 30, 2026.** [MultiCare Health System on CareJobs.Now](https://carejobs.now/employers/multicare-health-system?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at MultiCare Health System on this list. Updated Dec 31, 2026.** [MultiCare Health System on CareJobs.Now](https://carejobs.now/employers/multicare-health-system?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -21,5 +21,4 @@ description: "Open social work and mental health jobs at MultiCare Health System
 | [Mental Health Technician](https://carejobs.now/jobs/multicare-health-system/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Auburn and Tacoma, WA | $25.66-$44.12/hr | Dec 17 |
 | [Child, Youth and Family Therapist](https://carejobs.now/jobs/multicare-health-system/child-youth-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood, WA | $34.80-$53.59/hr | Dec 15 |
 | [Collaborative Care Integrated Mental Health Therapist: Women's Health OBGYN](https://carejobs.now/jobs/multicare-health-system/collaborative-care-integrated-mental-health-therapist-women-s-health-obgyn?utm_source=github&utm_medium=mental-health-jobs-list) | Yakima, WA | $41.06 - $59.10/hour | Dec 15 |
-| [Social Worker MSW - Adolescent Psych](https://carejobs.now/jobs/multicare-health-system/social-worker-msw-adolescent-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Tacoma, WA | $38.85 - $61.62/hour | Dec 8 |
 | [Psychologist](https://carejobs.now/jobs/multicare-health-system/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Yakima, WA | $137,000.00 - $137,000.00/year | Nov 6 |

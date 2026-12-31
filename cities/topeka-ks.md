@@ -1,18 +1,19 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Topeka, KS (2027)"
-description: "12 open social work and mental health jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
+description: "13 open social work and mental health jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Topeka, KS (2027)
 
-**12 open social work and mental health jobs in Topeka, KS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kansas: [social workers](https://carejobs.now/occupations/social-worker/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
+**13 open social work and mental health jobs in Topeka, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kansas: [social workers](https://carejobs.now/occupations/social-worker/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/kansas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/kansas?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Kansas](../states/kansas.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| VitalCore Health Strategies | [Activity Therapist](https://carejobs.now/jobs/vitalcore-health-strategies/activity-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$30/hr | Dec 30 |
 | VitalCore Health Strategies | [Mental Health Professional-LMHC, LMFT, LCSW, Psychologist](https://carejobs.now/jobs/vitalcore-health-strategies/mental-health-professional-lmhc-lmft-lcsw-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $38/hr | Dec 28 |
 | Stormont Vail Health | [Acute Care Social Worker - Behavioral Health Adult - FT - Day](https://carejobs.now/jobs/stormont-vail-health/acute-care-social-worker-behavioral-health-adult-ft-day?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Mainstream Nonprofit Solutions | [Youth Care Worker I](https://carejobs.now/jobs/mainstream-nonprofit-solutions/youth-care-worker-i?utm_source=github&utm_medium=mental-health-jobs-list) | $18/hr | Dec 21 |

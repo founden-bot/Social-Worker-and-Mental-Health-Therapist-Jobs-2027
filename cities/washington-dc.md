@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Washington, DC (2027)"
-description: "74 open social work and mental health jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "75 open social work and mental health jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Washington, DC (2027)
 
-**74 open social work and mental health jobs in Washington, DC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [social workers](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**75 open social work and mental health jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [social workers](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [All social work and mental health jobs](../README.md)
 
@@ -15,9 +15,13 @@ description: "74 open social work and mental health jobs in Washington, District
 |---|---|---|---|
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
+| Amergis Healthcare Staffing | [Licensed Addiction Counselor](https://carejobs.now/jobs/amergis/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Anders Group | [Travel Social Worker](https://carejobs.now/jobs/anders-group/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - District of Columbia Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-district-of-columbia-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$95/hr | Dec 29 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
-| SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Kolmac Integrated Behavioral Health | [Licensed Mental Health Therapist IOP](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/licensed-mental-health-therapist-iop?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
 | Kolmac Integrated Behavioral Health | [Outpatient Mental Health Therapist (Adult)](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/outpatient-mental-health-therapist-adult?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
 | National Therapy Center | [BCBA-Part Time, Remote/Telehealth MD/VA LBA Required](https://carejobs.now/jobs/national-therapy-center/bcba-part-time-remote-telehealth-md-va-lba-required?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$90/hr | Dec 23 |
@@ -46,8 +50,6 @@ description: "74 open social work and mental health jobs in Washington, District
 | Hillcrest Children Center | [Certified Addiction Counselor II (CAC II)](https://carejobs.now/jobs/hillcrest-children-center/certified-addiction-counselor-ii-cac-ii?utm_source=github&utm_medium=mental-health-jobs-list) | $65k - $75k/year | Nov 6 |
 | LifeStance Health | [Licensed Clinical Professional Counselor (LCPC)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-professional-counselor-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | $66,000-$120,000/yr | Nov 6 |
 | Children's National Hospital | [Nutrition Counselor](https://carejobs.now/jobs/childrens-national-hospital/nutrition-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $20.83 - $34.71/hour | Nov 4 |
-| Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 4 |
 | Able Minds ABA | [Board Certified Behavioral Analyst (BCBA)- No Caseload- Washington D.C.](https://carejobs.now/jobs/able-minds-aba/board-certified-behavioral-analyst-bcba-no-caseload-washington-d-c?utm_source=github&utm_medium=mental-health-jobs-list) | $105-$120/hr | Oct 29 |
 | Affinity Hospice Management | [Hospice Social Worker MSW](https://carejobs.now/jobs/affinity-hospice-management/hospice-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
 | Community Wellness Ventures | [Licensed Therapist/Behavioral Health Clinicians](https://carejobs.now/jobs/community-wellness-ventures/licensed-therapist-behavioral-health-clinicians?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 29 |
@@ -77,7 +79,7 @@ description: "74 open social work and mental health jobs in Washington, District
 | Children's National Hospital | [Advanced Clinical Psych Social Worker- 2pm to 12:30am Shift](https://carejobs.now/jobs/childrens-national-hospital/advanced-clinical-psych-social-worker-2pm-to-12-30am-shift?utm_source=github&utm_medium=mental-health-jobs-list) | $77,584.00 - $129,292.80/year | Sep 15 |
 | Whitman-Walker Health | [SUD PSYCHOTHERAPIST](https://carejobs.now/jobs/whitman-walker-health/sud-psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | $65067-$81334/yr | Aug 26 |
 | MedStar Health | [Neuropsychologist I](https://carejobs.now/jobs/medstar-health/neuropsychologist-i?utm_source=github&utm_medium=mental-health-jobs-list) | $102,606.00 - $196,996.00 /Yr | Jun 25 |
-| Cole Health | [BCBA Session-Based - Contract – 1099 BCBA](https://carejobs.now/jobs/cole-health/bcba-session-based-contract-1099-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $95-$125/hr | Jun 17 |
+| Cole Health | [BCBA Session-Based - Contract – 1099 BCBA](https://carejobs.now/jobs/cole-health/bcba-session-based-contract-1099-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $85-$100/hr | Jun 17 |
 | Better Morning | [School-Based Therapist](https://carejobs.now/jobs/better-morning/school-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $70000 - $73000/year | Jun 12 |
 | Newliving Healthcare | [Entry-Level Therapist](https://carejobs.now/jobs/newliving-healthcare/entry-level-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $60-$70/hr | Jun 3 |
 | Better Morning | [Certified Addiction Counselor](https://carejobs.now/jobs/better-morning/certified-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $30.00 - $35.00 per hour | May 5 |
@@ -86,4 +88,3 @@ description: "74 open social work and mental health jobs in Washington, District
 | Capital Caring Health | [Grief Counselor - Washington, DC](https://carejobs.now/jobs/capital-caring-health/grief-counselor-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | $56,414.18 - $81,236.56/year | Feb 10, 2026 |
 | Better Morning | [Therapist](https://carejobs.now/jobs/better-morning/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $65,000.00 - $75,000.00 per year | Nov 14, 2025 |
 | Spring Leaf Solutions | [ACT - Certified Addiction Counselor](https://carejobs.now/jobs/spring-leaf-solutions/act-certified-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jun 13, 2025 |
-| Newliving Healthcare | [Therapist](https://carejobs.now/jobs/newliving-healthcare/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $60-$80/hr | Apr 15, 2025 |

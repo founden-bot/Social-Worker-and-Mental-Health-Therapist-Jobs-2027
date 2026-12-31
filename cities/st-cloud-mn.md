@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in St. Cloud, MN (2027)"
-description: "12 open social work and mental health jobs in St. Cloud, Minnesota, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in St. Cloud, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in St. Cloud, MN (2027)
 
-**12 open social work and mental health jobs in St. Cloud, MN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Minnesota: [social workers](https://carejobs.now/occupations/social-worker/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in St. Cloud, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Minnesota: [social workers](https://carejobs.now/occupations/social-worker/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/minnesota?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/minnesota?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Minnesota](../states/minnesota.md) · [All social work and mental health jobs](../README.md)
 
@@ -22,6 +22,5 @@ description: "12 open social work and mental health jobs in St. Cloud, Minnesota
 | CentraCare | [Behavioral Health Technician / Mental Health Units](https://carejobs.now/jobs/centracare/behavioral-health-technician-mental-health-units?utm_source=github&utm_medium=mental-health-jobs-list) | $21.12-$31.68/hr | Dec 3 |
 | CentraCare | [Integrated Behavioral Health – Psychologist – Gastroenterology & Rheumatology](https://carejobs.now/jobs/centracare/integrated-behavioral-health-psychologist-gastroenterology-rheumatology?utm_source=github&utm_medium=mental-health-jobs-list) | $108305.6-$162448/yr | Nov 17 |
 | CentraCare | [Psychotherapist / Integrated Behavioral Health / Gastroenterology & Rheumatology](https://carejobs.now/jobs/centracare/psychotherapist-integrated-behavioral-health-gastroenterology-rheumatology?utm_source=github&utm_medium=mental-health-jobs-list) | $79123.2-$118664/yr | Nov 17 |
-| CentraCare | [Psychotherapist / Integrated Behavioral Health / OB & Women's Health Clinic](https://carejobs.now/jobs/centracare/psychotherapist-integrated-behavioral-health-ob-women-s-health-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | $79123.2-$118664/yr | Nov 6 |
 | Alight Behavioral Therapy MN | [Registered Behavior Technician ABA Therapist](https://carejobs.now/jobs/alight-behavioral-therapy-mn/registered-behavior-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$27/hr | Oct 29 |
 | CentraCare | [Psychologist / Behavioral Health Observation Unit](https://carejobs.now/jobs/centracare/psychologist-behavioral-health-observation-unit?utm_source=github&utm_medium=mental-health-jobs-list) | $52.07-$78.1/hr | Jun 24 |

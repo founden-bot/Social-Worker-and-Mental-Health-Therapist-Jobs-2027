@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Kolmac Integrated Behav
 
 # Kolmac Integrated Behavioral Health: social work and mental health jobs (2027)
 
-**6 open social work and mental health jobs at Kolmac Integrated Behavioral Health on this list. Updated Dec 30, 2026.** [Kolmac Integrated Behavioral Health on CareJobs.Now](https://carejobs.now/employers/kolmac-integrated-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**5 open social work and mental health jobs at Kolmac Integrated Behavioral Health on this list. Updated Dec 31, 2026.** [Kolmac Integrated Behavioral Health on CareJobs.Now](https://carejobs.now/employers/kolmac-integrated-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -17,5 +17,4 @@ description: "Open social work and mental health jobs at Kolmac Integrated Behav
 | [Outpatient Mental Health Therapist (Adult)](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/outpatient-mental-health-therapist-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | up to $100,000/year | Dec 28 |
 | [Addiction Counselor / ADT, CSC-AD, or CAC-AD](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/addiction-counselor-adt-csc-ad-or-cac-ad?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE | $25-$33/hr | Dec 15 |
 | [OP Mental Health Therapist](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/op-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $34 to $44 per hour | Dec 15 |
-| [Remote Mental Health Therapist](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/remote-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Maryland | $34 to $44 per hour | Dec 10 |
 | [Mental Health Therapist](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE |  | Oct 23 |

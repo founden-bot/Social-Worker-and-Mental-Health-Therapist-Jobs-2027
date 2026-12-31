@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at CentraCare, with the pa
 
 # CentraCare: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at CentraCare on this list. Updated Dec 30, 2026.** [CentraCare on CareJobs.Now](https://carejobs.now/employers/centracare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at CentraCare on this list. Updated Dec 31, 2026.** [CentraCare on CareJobs.Now](https://carejobs.now/employers/centracare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All social work and mental health jobs](../README.md)
 
@@ -19,6 +19,5 @@ description: "Open social work and mental health jobs at CentraCare, with the pa
 | [Social Worker / Home Health & Hospice](https://carejobs.now/jobs/centracare/social-worker-home-health-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Waite Park, MN | $31.26-$50.72/hr | Nov 24 |
 | [Integrated Behavioral Health – Psychologist – Gastroenterology & Rheumatology](https://carejobs.now/jobs/centracare/integrated-behavioral-health-psychologist-gastroenterology-rheumatology?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $108305.6-$162448/yr | Nov 17 |
 | [Psychotherapist / Integrated Behavioral Health / Gastroenterology & Rheumatology](https://carejobs.now/jobs/centracare/psychotherapist-integrated-behavioral-health-gastroenterology-rheumatology?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $79123.2-$118664/yr | Nov 17 |
-| [Psychotherapist / Integrated Behavioral Health / OB & Women's Health Clinic](https://carejobs.now/jobs/centracare/psychotherapist-integrated-behavioral-health-ob-women-s-health-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $79123.2-$118664/yr | Nov 6 |
 | [Integrated Behavioral Health – Psychologist – Sauk Centre](https://carejobs.now/jobs/centracare/integrated-behavioral-health-psychologist-sauk-centre?utm_source=github&utm_medium=mental-health-jobs-list) | Sauk Centre, MN | $108305.6-$162448/yr | Oct 1 |
 | [Psychologist / Behavioral Health Observation Unit](https://carejobs.now/jobs/centracare/psychologist-behavioral-health-observation-unit?utm_source=github&utm_medium=mental-health-jobs-list) | St. Cloud, MN | $52.07-$78.1/hr | Jun 24 |

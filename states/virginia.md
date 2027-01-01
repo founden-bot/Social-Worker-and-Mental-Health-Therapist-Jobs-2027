@@ -276,5 +276,5 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Valor Healthcare | [Operational Psychologist - Ramstein, Germany](https://carejobs.now/jobs/valor-healthcare/operational-psychologist-ramstein-germany?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria, VA |  | Jun 25 |
 | R3 Continuum | [Independent Psychologist/Neuropsychologist - VA - 300](https://carejobs.now/jobs/r3-continuum/independent-psychologist-neuropsychologist-va-300?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia |  | May 15 |
 | Ally Behavior Centers | [Psychologist for Children with Autism](https://carejobs.now/jobs/ally-behavior-centers/psychologist-for-children-with-autism?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Springfield and 1 more, VA |  | Apr 21 |
-| Light Counseling | [Licensed Clinical Psychologist](https://carejobs.now/jobs/light-counseling/licensed-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Colonial Heights, VA |  | Mar 6 |
+| Light Counseling | [Licensed Clinical Psychologist](https://carejobs.now/jobs/light-counseling/licensed-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Colonial Heights, VA |  | Mar 6, 2026 |
 

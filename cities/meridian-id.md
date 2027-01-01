@@ -5,15 +5,15 @@ description: "8 open social work and mental health jobs in Meridian, Idaho, with
 
 # Social Worker, Therapist and Behavioral Health Jobs in Meridian, ID (2027)
 
-**8 open social work and mental health jobs in Meridian, ID, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Idaho: [social workers](https://carejobs.now/occupations/social-worker/idaho?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/idaho?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
+**8 open social work and mental health jobs in Meridian, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Idaho: [social workers](https://carejobs.now/occupations/social-worker/idaho?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/idaho?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Idaho](../states/idaho.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Northpoint Recovery | [Inpatient Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/inpatient-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $27-$45/hr | Dec 29 |
+| Northpoint Recovery | [Inpatient Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/inpatient-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $27-$45/hr | Dec 31 |
 | Early Autism Services | [Behavior Technician](https://carejobs.now/jobs/early-autism-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Nov 9 |
 | Early Autism Services | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/early-autism-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Nov 9 |
 | Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |

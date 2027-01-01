@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Acadia Healthcare, with
 
 # Acadia Healthcare: social work and mental health jobs (2027)
 
-**38 open social work and mental health jobs at Acadia Healthcare on this list. Updated Dec 31, 2026.** [Acadia Healthcare on CareJobs.Now](https://carejobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**36 open social work and mental health jobs at Acadia Healthcare on this list. Updated Jan 1, 2027.** [Acadia Healthcare on CareJobs.Now](https://carejobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -39,9 +39,7 @@ description: "Open social work and mental health jobs at Acadia Healthcare, with
 | [Outpatient Therapist (Days)](https://carejobs.now/jobs/acadia-healthcare/outpatient-therapist-days?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga, TN | $30.43-$40.33/hr | Dec 5 |
 | [Behavioral Health Associate (Multiple Shifts Available!!)](https://carejobs.now/jobs/acadia-healthcare/behavioral-health-associate-multiple-shifts-available?utm_source=github&utm_medium=mental-health-jobs-list) | Murfreesboro and Chattanooga, TN |  | Dec 4 |
 | [Licensed Therapist](https://carejobs.now/jobs/acadia-healthcare/licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Westminster, CO | $58,240 - $81,723/year | Dec 4 |
-| [Mental Health Counselor - Remote](https://carejobs.now/jobs/acadia-healthcare/mental-health-counselor-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Wausau, WI |  | Dec 4 |
 | [Substance Use Counselor - CADC](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor-cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Council Bluffs and Cedar Rapids, IA |  | Dec 4 |
-| [Behavioral Health Clinician](https://carejobs.now/jobs/acadia-healthcare/behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 2 |
 | [IOP Therapist](https://carejobs.now/jobs/acadia-healthcare/iop-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Conway, AR |  | Dec 2 |
 | [Board Certified Behavior Analyst - FT](https://carejobs.now/jobs/acadia-healthcare/board-certified-behavior-analyst-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Murfreesboro, TN |  | Nov 18 |
 | [Registered Behavioral Technician (RBT)- (Multiple Shifts Available!)](https://carejobs.now/jobs/acadia-healthcare/registered-behavioral-technician-rbt-multiple-shifts-available?utm_source=github&utm_medium=mental-health-jobs-list) | Murfreesboro, TN | $22 per hour | Nov 17 |

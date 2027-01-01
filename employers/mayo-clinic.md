@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Mayo Clinic, with the p
 
 # Mayo Clinic: social work and mental health jobs (2027)
 
-**11 open social work and mental health jobs at Mayo Clinic on this list. Updated Dec 31, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Mayo Clinic on this list. Updated Jan 1, 2027.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -20,7 +20,6 @@ description: "Open social work and mental health jobs at Mayo Clinic, with the p
 | [Social Worker - LMSW, CC/POE/GEN, Supplemental](https://carejobs.now/jobs/mayo-clinic/social-worker-lmsw-cc-poe-gen-supplemental?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $35.45-$53.15/hr | Nov 19 |
 | [Psychologist - Master's Level](https://carejobs.now/jobs/mayo-clinic/psychologist-master-s-level?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $78270.4-$117312/yr | Nov 11 |
 | [Licensed Alcohol and Drug Counselor I](https://carejobs.now/jobs/mayo-clinic/licensed-alcohol-and-drug-counselor-i?utm_source=github&utm_medium=mental-health-jobs-list) | Fairmont, MN | $27.99-$41.98/hr | Nov 9 |
-| [Social Worker - MSW, LGSW, LICSW](https://carejobs.now/jobs/mayo-clinic/social-worker-msw-lgsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $67454.4-$101212.8/yr | Oct 29 |
 | [Psychologist/Licensed Clinical Social Worker](https://carejobs.now/jobs/mayo-clinic/psychologist-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsdale, AZ | $82908.8-$124467.2/yr | Oct 7 |
 | [Health Psychologist](https://carejobs.now/jobs/mayo-clinic/health-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL |  | Aug 13 |
 | [Pediatric Neuropsychologist](https://carejobs.now/jobs/mayo-clinic/pediatric-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MN | $136643-$280250/yr | Jun 11 |

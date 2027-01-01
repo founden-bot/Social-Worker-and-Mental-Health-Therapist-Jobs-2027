@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Youth Villages, with th
 
 # Youth Villages: social work and mental health jobs (2027)
 
-**11 open social work and mental health jobs at Youth Villages on this list. Updated Dec 31, 2026.** [Youth Villages on CareJobs.Now](https://carejobs.now/employers/youth-villages?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**12 open social work and mental health jobs at Youth Villages on this list. Updated Jan 1, 2027.** [Youth Villages on CareJobs.Now](https://carejobs.now/employers/youth-villages?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Crisis Response Counselor - Master's Preferred](https://carejobs.now/jobs/youth-villages/crisis-response-counselor-master-s-preferred?utm_source=github&utm_medium=mental-health-jobs-list) | Cookeville, TN | $52,000 - $60,000 per year | Dec 31 |
 | [Community Based Family Counselor - Cincinnati, OH](https://carejobs.now/jobs/youth-villages/community-based-family-counselor-cincinnati-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH | $56,000 - $64,000/year | Dec 30 |
 | [Crisis Response Counselor](https://carejobs.now/jobs/youth-villages/crisis-response-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Franklin, Nashville and 6 more, TN | $52,000-$60,000/yr | Dec 30 |
 | [In-Home Counselor/Social Worker (Serving Garland, Perry, and Saline)](https://carejobs.now/jobs/youth-villages/in-home-counselor-social-worker-serving-garland-perry-and-saline?utm_source=github&utm_medium=mental-health-jobs-list) | Hot Springs, AR | $51,000 - $59,000 per year | Dec 30 |

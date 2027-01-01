@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at GHR Healthcare, with th
 
 # GHR Healthcare: social work and mental health jobs (2027)
 
-**11 open social work and mental health jobs at GHR Healthcare on this list. Updated Dec 31, 2026.** [GHR Healthcare on CareJobs.Now](https://carejobs.now/employers/ghr-healthcare-llc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**11 open social work and mental health jobs at GHR Healthcare on this list. Updated Jan 1, 2027.** [GHR Healthcare on CareJobs.Now](https://carejobs.now/employers/ghr-healthcare-llc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Travel Social Worker LMSW - Randallstown, MD](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lmsw-randallstown-md?utm_source=github&utm_medium=mental-health-jobs-list) | Randallstown, MD | $1,779 - $1,977/week | Dec 30 |
 | [Travel Social Worker LICSW - Rutland, VT](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-licsw-rutland-vt?utm_source=github&utm_medium=mental-health-jobs-list) | Rutland, VT | $1,832 - $2,035/week | Dec 28 |
 | [Travel Social Worker LCSW - Lawrenceville, GA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lcsw-lawrenceville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA | $1,372 - $1,525/week | Dec 27 |
 | [Travel Social Worker LCSW - Taylorville, IL](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lcsw-taylorville-il?utm_source=github&utm_medium=mental-health-jobs-list) | Taylorville, IL | $1,852 - $2,058/week | Dec 23 |
@@ -22,5 +23,4 @@ description: "Open social work and mental health jobs at GHR Healthcare, with th
 | [Travel Social Worker LMSW - Omaha, NE](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lmsw-omaha-ne?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE | $1,810 - $1,940/week | Dec 20 |
 | [Travel Social Worker Case Management - Auburn, WA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-case-management-auburn-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Auburn, WA | $1,973 - $2,192/week | Dec 18 |
 | [Travel Social Worker LMSW - Baltimore, MD](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lmsw-baltimore-md?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $1,700-$1,820 per week | Dec 18 |
-| [Travel Social Worker LMSW - Randallstown, MD](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lmsw-randallstown-md?utm_source=github&utm_medium=mental-health-jobs-list) | Randallstown, MD | $1,779 - $1,977/week | Dec 18 |
 | [Travel Social Worker LMSW - Waukesha, WI](https://carejobs.now/jobs/ghr-healthcare-llc/travel-social-worker-lmsw-waukesha-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Waukesha, WI | $2,260 - $2,430/week | Dec 18 |

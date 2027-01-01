@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Oklahoma (2027)"
-description: "154 open social work and mental health jobs in Oklahoma, at Saint Francis Health System, OU Health, Red Rock Behavioral Health Services and others, with the pay each posting states. Updated every day."
+description: "152 open social work and mental health jobs in Oklahoma, at Saint Francis Health System, Red Rock Behavioral Health Services, BetterHelp and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Oklahoma (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (38), [Tulsa](../cities/tulsa-ok.md) (15), [Norman](../cities/norman-ok.md) (9), [Lawton](../cities/lawton-ok.md) (8), [Broken Arrow](../cities/broken-arrow-ok.md) (7), [Edmond](../cities/edmond-ok.md) (7), [Yukon](../cities/yukon-ok.md) (6)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/tulsa-ok.md) (13), [Norman](../cities/norman-ok.md) (9), [Lawton](../cities/lawton-ok.md) (8), [Broken Arrow](../cities/broken-arrow-ok.md) (7), [Edmond](../cities/edmond-ok.md) (7), [Yukon](../cities/yukon-ok.md) (6)
 
-Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#mental-health-therapists) (41), [Behavior analysts](#behavior-analysts) (22), [Registered behavior technicians](#registered-behavior-technicians) (20), [Behavioral health technicians](#behavioral-health-technicians) (25), [Psychologists](#psychologists) (18)
+Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#mental-health-therapists) (41), [Behavior analysts](#behavior-analysts) (21), [Registered behavior technicians](#registered-behavior-technicians) (19), [Behavioral health technicians](#behavioral-health-technicians) (25), [Psychologists](#psychologists) (18)
 
 ## Social workers
 
-**28 open in Oklahoma. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**28 open in Oklahoma. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,8 +27,8 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | VitalCaring | [Home Health Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/home-health-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Clinton, OK |  | Nov 19 |
 | Affinity Hospice Management | [Hospice Licensed Medical Social Worker LMSW prn](https://carejobs.now/jobs/affinity-hospice-management/hospice-licensed-medical-social-worker-lmsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Oct 29 |
 | VitalCaring | [Home Health Social Worker, MSW - PRN](https://carejobs.now/jobs/vitalcaring/home-health-social-worker-msw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Lawton, OK |  | Oct 13 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Okmulgee, OK |  | Dec 31 |
 | VitalCaring | [Hospice Medical Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Pryor, OK |  | Dec 30 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Okmulgee, OK |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma | $60-$85/hour | Dec 29 |
 | OU Health | [Care Management Social Worker - Full Time (Float)](https://carejobs.now/jobs/ou-health/care-management-social-worker-full-time-float?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | Ascension | [Social Worker](https://carejobs.now/jobs/ascension/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $46,905-$83,843/yr | Dec 22 |
@@ -52,10 +52,11 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**41 open in Oklahoma. Updated Dec 31, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Oklahoma. Updated Jan 1, 2027.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Talkiatry | [Remote Therapist - Oklahoma](https://carejobs.now/jobs/talkiatry/remote-therapist-oklahoma?utm_source=github&utm_medium=mental-health-jobs-list) | Norman, OK |  | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma |  | Dec 30 |
 | Amare Medical Network | [Travel Mental Health - Licensed Professional Clinical Counselor (LPCC)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-professional-clinical-counselor-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | Cushing, OK | $58.47-$70.17/hr | Dec 30 |
 | LifePoint Health | [Therapist](https://carejobs.now/jobs/lifepoint-health/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 29 |
@@ -74,7 +75,6 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Integrity Care Group | [Remote LPC](https://carejobs.now/jobs/integrity-care-group/remote-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma |  | Dec 4 |
 | SSM Health | [Behavioral Health Intake Therapist](https://carejobs.now/jobs/ssm-health/behavioral-health-intake-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 1 |
 | Ascension Recovery Services | [Therapist](https://carejobs.now/jobs/ascension-recovery-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Pawnee, OK |  | Nov 24 |
-| Talkiatry | [Remote Therapist - Oklahoma](https://carejobs.now/jobs/talkiatry/remote-therapist-oklahoma?utm_source=github&utm_medium=mental-health-jobs-list) | Norman, OK | $70K - $90K | Nov 18 |
 | INTEGRIS Health | [Behavioral Health Therapist Licensed](https://carejobs.now/jobs/integris-health/behavioral-health-therapist-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Nov 13 |
 | Brightli | [School Based Licensed Therapist- Dayspring Community Services](https://carejobs.now/jobs/brightli/school-based-licensed-therapist-dayspring-community-services?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK |  | Nov 7 |
 | Brightli | [Licensed Mental Health Therapist - Dayspring Community Services](https://carejobs.now/jobs/brightli/licensed-mental-health-therapist-dayspring-community-services?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK |  | Nov 6 |
@@ -93,7 +93,7 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**22 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $82.50 and $87.50, with $87.50 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**21 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $82.50 and $87.50, with $87.50 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -115,13 +115,12 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Therapitas | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapitas/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK | $75000-$85000/yr | Oct 30 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Yukon, OK](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-yukon-ok?utm_source=github&utm_medium=mental-health-jobs-list) | Yukon, OK | $77000-$119000/yr | Oct 21 |
 | Inner Circle Autism Network | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/inner-circle-autism-network/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Yukon, Norman and 2 more, OK | $80,000-$90,000/yr | Oct 21 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) Hybrid Position](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid-position?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $95000-100000 per year | Apr 14 |
 | Peak Behavioral Health | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/peak-behavioral-health/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lawton, OK | $85000-$95000/yr | Jun 17, 2025 |
 | Pediatrics Plus | [Board Certified Behavior Analyst - Oklahoma](https://carejobs.now/jobs/pediatrics-plus/board-certified-behavior-analyst-oklahoma?utm_source=github&utm_medium=mental-health-jobs-list) | Broken Arrow and Tahlequah, OK |  | Apr 28, 2025 |
 
 ## Registered behavior technicians
 
-**20 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.50 and $21.00, with $19.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.75, with $19.00 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -131,7 +130,6 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Therapitas | [Full-Time Registered Behavior Technician (RBT)](https://carejobs.now/jobs/therapitas/full-time-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK | $22-$28/hr | Dec 15 |
 | Therapitas | [Part-Time Registered Behavior Technician (RBT)](https://carejobs.now/jobs/therapitas/part-time-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK | $22-$28/hr | Dec 15 |
 | Golden Steps ABA | [Clinic Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/clinic-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, Broken Arrow and 2 more, OK |  | Dec 12 |
-| Above and Beyond Therapy | [Behavior Technician - Paid RBT Training](https://carejobs.now/jobs/above-and-beyond-therapy/behavior-technician-paid-rbt-training?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $18-$26/hr | Nov 25 |
 | Therapy & Beyond | [Registered Behavior Technician (RBT) / Behavior Technician](https://carejobs.now/jobs/therapy-and-beyond/registered-behavior-technician-rbt-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK | $18.00-$21.00 / hour | Nov 23 |
 | Inner Circle Autism Network | [Registered Behavior Technician Full-Time](https://carejobs.now/jobs/inner-circle-autism-network/registered-behavior-technician-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, Yukon and 3 more, OK | $12-$28/hr | Nov 17 |
 | Sunny Days | [Registered Behavior Technician / RBT](https://carejobs.now/jobs/sunny-days/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lawton, OK | $19-$23 hr | Nov 5 |
@@ -147,10 +145,11 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**25 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.00 and $17.30, with $15.75 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.00 and $17.30, with $15.75 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Saint Francis Health System | [Psychiatric Technician I - Nursing Services Float Pool](https://carejobs.now/jobs/saint-francis-health-system/psychiatric-technician-i-nursing-services-float-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma |  | Dec 31 |
 | Oklahoma Department of Mental Health and Substance Abuse Services | [Mental Health Technician - Griffin Memorial Hospital](https://carejobs.now/jobs/oklahoma-department-of-mental-health-and-substance-abuse/mental-health-technician-griffin-memorial-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Norman, OK | $29328-$31799/yr | Dec 30 |
 | Oklahoma Department of Mental Health and Substance Abuse Services | [Mental Health Technician - Lighthouse](https://carejobs.now/jobs/oklahoma-department-of-mental-health-and-substance-abuse/mental-health-technician-lighthouse?utm_source=github&utm_medium=mental-health-jobs-list) | Woodward, OK | $14.10 hour | Dec 30 |
 | SSM Health | [Behavioral Health Technician](https://carejobs.now/jobs/ssm-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Midwest City and Oklahoma City, OK |  | Dec 29 |
@@ -159,7 +158,6 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Saint Francis Health System | [Psychiatric Technician I - Adult Behavioral](https://carejobs.now/jobs/saint-francis-health-system/psychiatric-technician-i-adult-behavioral?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma |  | Dec 18 |
 | INTEGRIS Health | [Mental Health Tech](https://carejobs.now/jobs/integris-health/mental-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Enid and Spencer, OK |  | Dec 15 |
 | Red Rock Behavioral Health Services | [Behavioral Health Aide (Job Posting)](https://carejobs.now/jobs/red-rock-behavioral-health-services/behavioral-health-aide-job-posting?utm_source=github&utm_medium=mental-health-jobs-list) | El Reno, OK |  | Dec 14 |
-| OU Health | [BHT - Behavioral Health Technician - Children's Hospital - Days](https://carejobs.now/jobs/ou-health/bht-behavioral-health-technician-children-s-hospital-days?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 3 |
 | Mercy | [Behavioral Health Technician](https://carejobs.now/jobs/mercy/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Ardmore, OK |  | Nov 20 |
 | Saint Francis Health System | [Psychiatric Technician I - Eating Disorders](https://carejobs.now/jobs/saint-francis-health-system/psychiatric-technician-i-eating-disorders?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma |  | Nov 17 |
 | Behavioral Innovations | [Behavioral Technician](https://carejobs.now/jobs/behavioral-innovations/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Yukon, Broken Arrow and 7 more, OK | $15-$18/hr | Nov 13 |
@@ -167,13 +165,12 @@ Jump to: [Social workers](#social-workers) (28), [Mental health therapists](#men
 | Red Rock Behavioral Health Services | [Behavioral Health Aide](https://carejobs.now/jobs/red-rock-behavioral-health-services/behavioral-health-aide?utm_source=github&utm_medium=mental-health-jobs-list) | Weatherford, OK |  | Oct 28 |
 | Universal Health Services | [Mental Health Technician - Day/Evening/Night Shifts Available](https://carejobs.now/jobs/universal-health-services/mental-health-technician-day-evening-night-shifts-available?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Oct 22 |
 | Brookhaven Hospital | [Mental Health Technician](https://carejobs.now/jobs/brookhaven-hospital/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $15.00 per hour | Oct 19 |
-| Saint Francis Health System | [Psychiatric Technician I - Senior Behavioral](https://carejobs.now/jobs/saint-francis-health-system/psychiatric-technician-i-senior-behavioral?utm_source=github&utm_medium=mental-health-jobs-list) | Muskogee, OK |  | Oct 7 |
 | Wagoner Community Hospital | [Mental Health Technician](https://carejobs.now/jobs/wagoner-community-hospital/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Wagoner, OK |  | Sep 1 |
 | Brookhaven Hospital | [Community Group Home Behavioral Technician](https://carejobs.now/jobs/brookhaven-hospital/community-group-home-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tulsa, OK | $15.00 per hour | Jul 15 |
 
 ## Psychologists
 
-**18 open in Oklahoma. Updated Dec 31, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open in Oklahoma. Updated Jan 1, 2027.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

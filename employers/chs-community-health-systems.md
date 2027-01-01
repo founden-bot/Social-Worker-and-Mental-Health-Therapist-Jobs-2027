@@ -5,15 +5,14 @@ description: "Open social work and mental health jobs at CHS (Community Health S
 
 # CHS (Community Health Systems): social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at CHS (Community Health Systems) on this list. Updated Dec 31, 2026.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**7 open social work and mental health jobs at CHS (Community Health Systems) on this list. Updated Jan 1, 2027.** [CHS (Community Health Systems) on CareJobs.Now](https://carejobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Mental Health Worker I Nights](https://carejobs.now/jobs/chs-community-health-systems/mental-health-worker-i-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Gadsden, AL |  | Dec 28 |
 | [Mental Health Worker-PRN-Nights](https://carejobs.now/jobs/chs-community-health-systems/mental-health-worker-prn-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Poplar Bluff, MO |  | Dec 27 |
 | [Licensed Social Worker LMSW-PRN](https://carejobs.now/jobs/chs-community-health-systems/licensed-social-worker-lmsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Dec 18 |
 | [Social Worker LMSW](https://carejobs.now/jobs/chs-community-health-systems/social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Moberly, MO |  | Dec 18 |
@@ -21,4 +20,3 @@ description: "Open social work and mental health jobs at CHS (Community Health S
 | [Mental Health Worker- Full Time Days](https://carejobs.now/jobs/chs-community-health-systems/mental-health-worker-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Poplar Bluff, MO |  | Dec 7 |
 | [Mental Health Worker I-PRN Nights](https://carejobs.now/jobs/chs-community-health-systems/mental-health-worker-i-prn-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Gadsden, AL |  | Nov 18 |
 | [Behavioral Health Tech-PRN Nights](https://carejobs.now/jobs/chs-community-health-systems/behavioral-health-tech-prn-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Moberly, MO |  | Nov 8 |
-| [Social Worker - Workwell - Hattiesburg (PT)](https://carejobs.now/jobs/chs-community-health-systems/social-worker-workwell-hattiesburg-pt?utm_source=github&utm_medium=mental-health-jobs-list) | Hattiesburg, MS |  | Aug 20 |

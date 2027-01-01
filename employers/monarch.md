@@ -5,17 +5,17 @@ description: "Open social work and mental health jobs at Monarch, with the pay e
 
 # Monarch: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at Monarch on this list. Updated Dec 31, 2026.** [Monarch on CareJobs.Now](https://carejobs.now/employers/monarch?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at Monarch on this list. Updated Jan 1, 2027.** [Monarch on CareJobs.Now](https://carejobs.now/employers/monarch?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavioral Health Therapist, Child Crisis Services I](https://carejobs.now/jobs/monarch/behavioral-health-therapist-child-crisis-services-i?utm_source=github&utm_medium=mental-health-jobs-list) | Concord and Charlotte, NC |  | Dec 31 |
+| [Intensive In-Home Team Leader, LCSWA / LCMHCA / LMFTA / LCSW / LCMHC / LMFT](https://carejobs.now/jobs/monarch/intensive-in-home-team-leader-lcswa-lcmhca-lmfta-lcsw-lcmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington, NC |  | Dec 31 |
 | [Behavioral Health Therapist, Facility Based Crisis / You Expertise Matters Here (Non Exempt)](https://carejobs.now/jobs/monarch/behavioral-health-therapist-facility-based-crisis-you-expertise-matters-here-non-exempt?utm_source=github&utm_medium=mental-health-jobs-list) | Lumberton, NC |  | Dec 30 |
-| [Behavioral Health Therapist Associate - Behavioral Health Urgent Care, Non-Exempt](https://carejobs.now/jobs/monarch/behavioral-health-therapist-associate-behavioral-health-urgent-care-non-exempt?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NC |  | Dec 23 |
-| [Behavioral Health Therapist V](https://carejobs.now/jobs/monarch/behavioral-health-therapist-v?utm_source=github&utm_medium=mental-health-jobs-list) | Albemarle, NC |  | Dec 23 |
 | [Mental Health Worker, RI](https://carejobs.now/jobs/monarch/mental-health-worker-ri?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, RI |  | Dec 18 |
 | [Behavioral Technician, Child Crisis](https://carejobs.now/jobs/monarch/behavioral-technician-child-crisis?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, NC |  | Dec 3 |
 | [Mental Health Worker -- Residential Services](https://carejobs.now/jobs/monarch/mental-health-worker-residential-services?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, RI |  | Nov 25 |

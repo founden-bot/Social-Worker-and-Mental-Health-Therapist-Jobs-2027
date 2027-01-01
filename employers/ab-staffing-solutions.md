@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at AB Staffing Solutions, 
 
 # AB Staffing Solutions: social work and mental health jobs (2027)
 
-**15 open social work and mental health jobs at AB Staffing Solutions on this list. Updated Dec 31, 2026.** [AB Staffing Solutions on CareJobs.Now](https://carejobs.now/employers/ab-staffing-solutions?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**15 open social work and mental health jobs at AB Staffing Solutions on this list. Updated Jan 1, 2027.** [AB Staffing Solutions on CareJobs.Now](https://carejobs.now/employers/ab-staffing-solutions?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -23,7 +23,7 @@ description: "Open social work and mental health jobs at AB Staffing Solutions, 
 | [Mental Health Worker - Forks, WA](https://carejobs.now/jobs/ab-staffing-solutions/mental-health-worker-forks-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Forks, WA |  | Oct 30, 2025 |
 | [Correctional Licensed Clinical Psychologist - Laurinburg, NC](https://carejobs.now/jobs/ab-staffing-solutions/correctional-licensed-clinical-psychologist-laurinburg-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Laurinburg, NC |  | May 19, 2025 |
 | [Correctional Licensed Clinical Psychologist - Marion, NC](https://carejobs.now/jobs/ab-staffing-solutions/correctional-licensed-clinical-psychologist-marion-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Marion, NC |  | May 19, 2025 |
-| [Social Worker - Adair, IA](https://carejobs.now/jobs/ab-staffing-solutions/social-worker-adair-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Adair, IA |  | Feb 23, 2025 |
+| [Social Worker - Adair, IA](https://carejobs.now/jobs/ab-staffing-solutions/social-worker-adair-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Adair, IA |  | Mar 3, 2025 |
 | [Behavioral Health Tech - Chester, VA](https://carejobs.now/jobs/ab-staffing-solutions/behavioral-health-tech-chester-va?utm_source=github&utm_medium=mental-health-jobs-list) | Chester, VA |  | Feb 3, 2025 |
 | [Correctional LCSW - Omaha, NE](https://carejobs.now/jobs/ab-staffing-solutions/correctional-lcsw-omaha-ne?utm_source=github&utm_medium=mental-health-jobs-list) | Omaha, NE |  | Jan 23, 2025 |
 | [Licensed Clinical Social Worker - Butte, MT](https://carejobs.now/jobs/ab-staffing-solutions/licensed-clinical-social-worker-butte-mt?utm_source=github&utm_medium=mental-health-jobs-list) | Butte, MT |  | Sep 26, 2024 |

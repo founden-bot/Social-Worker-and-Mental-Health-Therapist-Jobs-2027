@@ -5,16 +5,17 @@ description: "Open social work and mental health jobs at Merakey, with the pay e
 
 # Merakey: social work and mental health jobs (2027)
 
-**24 open social work and mental health jobs at Merakey on this list. Updated Dec 31, 2026.** [Merakey on CareJobs.Now](https://carejobs.now/employers/merakey?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**24 open social work and mental health jobs at Merakey on this list. Updated Jan 1, 2027.** [Merakey on CareJobs.Now](https://carejobs.now/employers/merakey?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Mental Health Worker - PRN](https://carejobs.now/jobs/merakey/mental-health-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pine Grove and Bensalem Township, PA |  | Dec 23 |
-| [Behavior Technician](https://carejobs.now/jobs/merakey/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bentleyville, Greensburg and 7 more, PA |  | Dec 31 |
+| [Behavior Technician](https://carejobs.now/jobs/merakey/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | State College, Bentleyville and 7 more, PA |  | Jan 1 |
+| [School Based Therapist](https://carejobs.now/jobs/merakey/school-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Huntingdon, PA | $27.15/ hour | Jan 1 |
 | [Residential Counselor](https://carejobs.now/jobs/merakey/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, Broomall and 4 more, PA |  | Dec 31 |
 | [Fee For Service Outpatient Therapist](https://carejobs.now/jobs/merakey/fee-for-service-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia and Sharon Hill, PA | $35/hr | Dec 30 |
 | [Licensed Mental Health Professional - LPC - LCSW](https://carejobs.now/jobs/merakey/licensed-mental-health-professional-lpc-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Shreveport and Lafayette, LA | $32.21-$32.31/hr | Dec 30 |
@@ -26,7 +27,6 @@ description: "Open social work and mental health jobs at Merakey, with the pay e
 | [Full Time BCBA](https://carejobs.now/jobs/merakey/full-time-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Dearborn, MI |  | Dec 23 |
 | [Counselor - MMT Drug and Alcohol](https://carejobs.now/jobs/merakey/counselor-mmt-drug-and-alcohol?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $24.66 per hour | Dec 19 |
 | [Court Psychologist](https://carejobs.now/jobs/merakey/court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 19 |
-| [Forensic Restoration Counselor - PRN](https://carejobs.now/jobs/merakey/forensic-restoration-counselor-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburgh, PA | $22.72/hour | Dec 19 |
 | [Mental Health Professional PLPC - LMSW](https://carejobs.now/jobs/merakey/mental-health-professional-plpc-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Thibodaux, Lafayette and 1 more, LA | $26.44/hour | Dec 19 |
 | [Substance Abuse Specialist CIT - CAC - PLPC - LAC - LMSW](https://carejobs.now/jobs/merakey/substance-abuse-specialist-cit-cac-plpc-lac-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Thibodaux, Hammond and 1 more, LA | $25/hour | Dec 19 |
 | [Behavior Technician - Fee for service](https://carejobs.now/jobs/merakey/behavior-technician-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Pleasant and Enola, PA |  | Dec 18 |

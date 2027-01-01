@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Scottsdale, AZ (2027)"
-description: "12 open social work and mental health jobs in Scottsdale, Arizona, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in Scottsdale, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Scottsdale, AZ (2027)
 
-**12 open social work and mental health jobs in Scottsdale, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [social workers](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in Scottsdale, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [social workers](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arizona](../states/arizona.md) · [All social work and mental health jobs](../README.md)
 
@@ -21,7 +21,6 @@ description: "12 open social work and mental health jobs in Scottsdale, Arizona,
 | LifeStance Health | [Clinical Pediatric Testing Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-pediatric-testing-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 11 |
 | Creative Therapy Solution | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/creative-therapy-solution/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$25/hr | Dec 10 |
 | Monte Nido & Affiliates | [Behavioral Health Technician](https://carejobs.now/jobs/monte-nido-and-affiliates/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
-| HonorHealth | [Social Worker Thompson Peak](https://carejobs.now/jobs/honorhealth/social-worker-thompson-peak?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 27 |
 | Hospice of the Valley | [Social Worker - Hospice Home Care (Scottsdale)](https://carejobs.now/jobs/hospice-of-the-valley/social-worker-hospice-home-care-scottsdale?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 23 |
 | Mayo Clinic | [Psychologist/Licensed Clinical Social Worker](https://carejobs.now/jobs/mayo-clinic/psychologist-licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $82908.8-$124467.2/yr | Oct 7 |
 | Bierman Autism Centers | [Diagnostician / Licensed Psychologist](https://carejobs.now/jobs/bierman-autism-centers/diagnostician-licensed-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $100000-$125000/yr | Feb 9, 2026 |

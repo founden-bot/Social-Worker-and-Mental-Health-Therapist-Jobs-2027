@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Alpha & Omega Kids Deve
 
 # Alpha & Omega Kids Developmental Services: social work and mental health jobs (2027)
 
-**28 open social work and mental health jobs at Alpha & Omega Kids Developmental Services on this list. Updated Dec 31, 2026.** [Alpha & Omega Kids Developmental Services on CareJobs.Now](https://carejobs.now/employers/alpha-and-omega-kids-developmental-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**28 open social work and mental health jobs at Alpha & Omega Kids Developmental Services on this list. Updated Jan 1, 2027.** [Alpha & Omega Kids Developmental Services on CareJobs.Now](https://carejobs.now/employers/alpha-and-omega-kids-developmental-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -27,7 +27,7 @@ description: "Open social work and mental health jobs at Alpha & Omega Kids Deve
 | [Licensed Clinical Psychologist - Honolulu, HI](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/licensed-clinical-psychologist-honolulu-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI | $70-$100/hr | Dec 15 |
 | [Licensed Clinical Psychologist - Oahu, HI](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/licensed-clinical-psychologist-oahu-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Oahu, HI | $70-$100/hr | Dec 15 |
 | [Male Behavior Technician - Bronx, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/male-behavior-technician-bronx-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Bronx, NY | $18-$25/hr | Dec 10 |
-| [Board Certified Behavior Analyst (BCBA) - Prince George County, MD](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-prince-george-county-md?utm_source=github&utm_medium=mental-health-jobs-list) | Prince George County, MD |  | Dec 9 |
+| [Board Certified Behavior Analyst (BCBA) - Prince George County, MD](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-prince-george-county-md?utm_source=github&utm_medium=mental-health-jobs-list) | Prince George County, MD | $85-$110/hr | Dec 9 |
 | [Licensed Clinical Psychologist-1099 - Oahu, HI](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/licensed-clinical-psychologist-1099-oahu-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Oahu, HI |  | Dec 9 |
 | [Board Certified Behavior Analyst (BCBA) HYBRID - Tuscon, AZ](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-hybrid-tuscon-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tuscon, AZ |  | Dec 2 |
 | [Board Certified Behavior Analyst (BCBA) Day time hours - Hinesville, GA](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-day-time-hours-hinesville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Hinesville, GA |  | Nov 19 |

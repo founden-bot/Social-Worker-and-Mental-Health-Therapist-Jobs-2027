@@ -5,14 +5,16 @@ description: "Open social work and mental health jobs at Summit BHC, with the pa
 
 # Summit BHC: social work and mental health jobs (2027)
 
-**34 open social work and mental health jobs at Summit BHC on this list. Updated Dec 31, 2026.** [Summit BHC on CareJobs.Now](https://carejobs.now/employers/summit-bhc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**35 open social work and mental health jobs at Summit BHC on this list. Updated Jan 1, 2027.** [Summit BHC on CareJobs.Now](https://carejobs.now/employers/summit-bhc?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavioral Health Associate- PRN Days](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-prn-days?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA | $18- $20 per hour | Dec 31 |
+| [Outpatient Counselor - Addiction Recovery](https://carejobs.now/jobs/summit-bhc/outpatient-counselor-addiction-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Henryville, IN |  | Dec 31 |
 | [Behavioral Health Associate I - Recovery](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-i-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Sevierville, TN |  | Dec 30 |
 | [Counselor II - Recovery](https://carejobs.now/jobs/summit-bhc/counselor-ii-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA |  | Dec 29 |
 | [Behavioral Health Associate (BHA) - Overnight](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-bha-overnight?utm_source=github&utm_medium=mental-health-jobs-list) | Chester, VA |  | Dec 23 |
@@ -28,7 +30,6 @@ description: "Open social work and mental health jobs at Summit BHC, with the pa
 | [Behavioral Health Associate All Shifts PRN](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-all-shifts-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI |  | Dec 16 |
 | [Intake Clinician Full time - Licensed Master Social Worker](https://carejobs.now/jobs/summit-bhc/intake-clinician-full-time-licensed-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI |  | Dec 14 |
 | [Intake Clinician Full time - Licensed Professional Counselor](https://carejobs.now/jobs/summit-bhc/intake-clinician-full-time-licensed-professional-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Middleton, WI |  | Dec 14 |
-| [Behavioral Health Associate - Days](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-days?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA |  | Dec 13 |
 | [Behavioral Health Associate- Nights](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Adair, IA |  | Dec 13 |
 | [Behavioral Health Associate - Recovery](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-recovery?utm_source=github&utm_medium=mental-health-jobs-list) | Bayard, IA | $20-$24 PER HOUR | Dec 9 |
 | [Counselor II - Master's Level Clinician](https://carejobs.now/jobs/summit-bhc/counselor-ii-master-s-level-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Bayard, IA |  | Dec 8 |

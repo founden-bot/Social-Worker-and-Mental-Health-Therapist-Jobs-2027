@@ -5,14 +5,17 @@ description: "Open social work and mental health jobs at Northwestern Medicine, 
 
 # Northwestern Medicine: social work and mental health jobs (2027)
 
-**7 open social work and mental health jobs at Northwestern Medicine on this list. Updated Dec 31, 2026.** [Northwestern Medicine on CareJobs.Now](https://carejobs.now/employers/northwestern-medicine?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Northwestern Medicine on this list. Updated Jan 1, 2027.** [Northwestern Medicine on CareJobs.Now](https://carejobs.now/employers/northwestern-medicine?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Social Worker LSW-Inpatient Part-time Days](https://carejobs.now/jobs/northwestern-medicine/social-worker-lsw-inpatient-part-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | McHenry, IL | $34.53-$44.89/hr | Nov 11 |
+| [Adolescent Case Therapist-Full Time](https://carejobs.now/jobs/northwestern-medicine/adolescent-case-therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Wheaton, IL |  | Dec 31 |
+| [Case Therapist IHR-As Needed](https://carejobs.now/jobs/northwestern-medicine/case-therapist-ihr-as-needed?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, IL |  | Dec 30 |
 | [Social Worker Care Coordination Full Time Days](https://carejobs.now/jobs/northwestern-medicine/social-worker-care-coordination-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Winfield, IL |  | Dec 26 |
 | [Case Manager LCSW-Full Time Days](https://carejobs.now/jobs/northwestern-medicine/case-manager-lcsw-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Forest, IL |  | Dec 23 |
 | [Youth Case Therapist-Full Time](https://carejobs.now/jobs/northwestern-medicine/youth-case-therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | DeKalb, IL |  | Dec 18 |

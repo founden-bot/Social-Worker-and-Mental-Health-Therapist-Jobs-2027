@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at CompHealth, with the pa
 
 # CompHealth: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at CompHealth on this list. Updated Dec 31, 2026.** [CompHealth on CareJobs.Now](https://carejobs.now/employers/comphealth?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**11 open social work and mental health jobs at CompHealth on this list. Updated Jan 1, 2027.** [CompHealth on CareJobs.Now](https://carejobs.now/employers/comphealth?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -20,5 +20,7 @@ description: "Open social work and mental health jobs at CompHealth, with the pa
 | [Psychologist Needed in Phoenix, AZ - Phoenix, AZ](https://carejobs.now/jobs/comphealth/psychologist-needed-in-phoenix-az-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Oct 20 |
 | [Clinical Psychologist Needed in Hawaii for Outpatient Position - Hilo, HI](https://carejobs.now/jobs/comphealth/clinical-psychologist-needed-in-hawaii-for-outpatient-position-hilo-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Hilo, HI | $90000-$110000/yr | May 27 |
 | [Hybrid Clinical Psychologist Needed in South West Georgia - Albany, GA](https://carejobs.now/jobs/comphealth/hybrid-clinical-psychologist-needed-in-south-west-georgia-albany-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Albany, GA |  | Apr 16 |
+| [Outpatient Psychologist Needed in Colebrook, New Hampshire - Colebrook, NH](https://carejobs.now/jobs/comphealth/outpatient-psychologist-needed-in-colebrook-new-hampshire-colebrook-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Colebrook, NH |  | Dec 3, 2025 |
+| [Psychologist Needed in Conway, New Hampshire for Hybrid Outpatient Position - Berlin, NH](https://carejobs.now/jobs/comphealth/psychologist-needed-in-conway-new-hampshire-for-hybrid-outpatient-position-berlin-nh?utm_source=github&utm_medium=mental-health-jobs-list) | Berlin, NH |  | Dec 2, 2025 |
 | [Case Manager (LCSW) Opening in Las Cruces, New Mexico - Las Cruces, NM](https://carejobs.now/jobs/comphealth/case-manager-lcsw-opening-in-las-cruces-new-mexico-las-cruces-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Sep 5, 2025 |
 | [Neuropsychologist Needed in West Virginia - Morgantown, WV](https://carejobs.now/jobs/comphealth/neuropsychologist-needed-in-west-virginia-morgantown-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Morgantown, WV |  | Dec 3, 2024 |

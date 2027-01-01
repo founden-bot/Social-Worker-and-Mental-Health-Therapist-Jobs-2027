@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Action Behavior Centers
 
 # Action Behavior Centers: social work and mental health jobs (2027)
 
-**59 open social work and mental health jobs at Action Behavior Centers on this list. Updated Dec 31, 2026.** [Action Behavior Centers on CareJobs.Now](https://carejobs.now/employers/action-behavior-centers?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**59 open social work and mental health jobs at Action Behavior Centers on this list. Updated Jan 1, 2027.** [Action Behavior Centers on CareJobs.Now](https://carejobs.now/employers/action-behavior-centers?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -31,6 +31,8 @@ description: "Open social work and mental health jobs at Action Behavior Centers
 | [Academy Social Skills BCBA - Thornton, CO](https://carejobs.now/jobs/action-behavior-centers/academy-social-skills-bcba-thornton-co?utm_source=github&utm_medium=mental-health-jobs-list) | Thornton, CO |  | Dec 7 |
 | [BCBA (Remote with Travel) - Phoenix, AZ](https://carejobs.now/jobs/action-behavior-centers/bcba-remote-with-travel-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 7 |
 | [Board Certified Behavior Analyst (BCBA) - Ahwatukee, AZ](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-ahwatukee-az?utm_source=github&utm_medium=mental-health-jobs-list) | Ahwatukee, AZ |  | Dec 4 |
+| [Board Certified Behavior Analyst (BCBA) - Arrowood, NC](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-arrowood-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Arrowood, NC |  | Dec 4 |
+| [Board Certified Behavior Analyst (BCBA) - Ballantyne, NC](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-ballantyne-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Ballantyne, NC |  | Dec 4 |
 | [Board Certified Behavior Analyst (BCBA) - Gilbert, AZ](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-gilbert-az?utm_source=github&utm_medium=mental-health-jobs-list) | Gilbert, AZ |  | Dec 4 |
 | [Board Certified Behavior Analyst (BCBA) - Oakdale, MN](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-oakdale-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Oakdale, MN |  | Dec 3 |
 | [Board Certified Behavior Analyst (BCBA) - Arlington Heights, IL](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-arlington-heights-il?utm_source=github&utm_medium=mental-health-jobs-list) | Arlington Heights, IL |  | Dec 2 |
@@ -42,8 +44,6 @@ description: "Open social work and mental health jobs at Action Behavior Centers
 | [Board Certified Behavior Analyst (BCBA) - Plymouth, MN](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-plymouth-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Plymouth, MN |  | Dec 2 |
 | [Board Certified Behavior Analyst (BCBA) - Westerville, OH](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-westerville-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Dec 2 |
 | [Child Autism Therapist (Bachelor's Degree Required) - Anoka Coon Rapids, MN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-bachelor-s-degree-required-anoka-coon-rapids-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Anoka Coon Rapids, MN |  | Dec 2 |
-| [Child Autism Therapist (Bachelor's Degree Required) - Merrillville, IN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-bachelor-s-degree-required-merrillville-in?utm_source=github&utm_medium=mental-health-jobs-list) | Merrillville, IN |  | Dec 1 |
-| [Child Autism Therapist (Bachelor's Degree Required) - Saint John, IN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-bachelor-s-degree-required-saint-john-in?utm_source=github&utm_medium=mental-health-jobs-list) | St. John, IN |  | Dec 1 |
 | [Child Autism Therapist (Entry-Level) - Brooklyn Park, MN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-entry-level-brooklyn-park-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Brooklyn Park, MN |  | Dec 1 |
 | [Child Autism Therapist (Entry-Level) - Fort Mill, SC](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-entry-level-fort-mill-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC |  | Dec 1 |
 | [Child Autism Therapist (Entry-Level) - Oakdale, MN](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-entry-level-oakdale-mn?utm_source=github&utm_medium=mental-health-jobs-list) | Oakdale, MN |  | Dec 1 |

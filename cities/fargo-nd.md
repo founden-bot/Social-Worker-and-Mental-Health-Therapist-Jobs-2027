@@ -5,9 +5,9 @@ description: "18 open social work and mental health jobs in Fargo, North Dakota,
 
 # Social Worker, Therapist and Behavioral Health Jobs in Fargo, ND (2027)
 
-**18 open social work and mental health jobs in Fargo, ND, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Dakota: [social workers](https://carejobs.now/occupations/social-worker/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open social work and mental health jobs in Fargo, ND, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Dakota: [social workers](https://carejobs.now/occupations/social-worker/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in North Dakota](../states/north-dakota.md) · [All social work and mental health jobs](../README.md)
 
@@ -24,8 +24,8 @@ description: "18 open social work and mental health jobs in Fargo, North Dakota,
 | Sanford Health | [Integrated Health Therapist](https://carejobs.now/jobs/sanford-health/integrated-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $31-$46.50/hr | Dec 1 |
 | Essentia Health | [Patient Financial Services Counselor - Fargo, ND](https://carejobs.now/jobs/essentia-health/patient-financial-services-counselor-fargo-nd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 24 |
 | Talkiatry | [Remote Therapist - North Dakota](https://carejobs.now/jobs/talkiatry/remote-therapist-north-dakota?utm_source=github&utm_medium=mental-health-jobs-list) | $70K - $90K | Nov 18 |
-| Community Medical Services | [Licensed Addiction Counselor or LAC](https://carejobs.now/jobs/community-medical-services/licensed-addiction-counselor-or-lac?utm_source=github&utm_medium=mental-health-jobs-list) | $29-$40/hr | Nov 9 |
 | Sanford Health | [Clinical Neuropsychologist](https://carejobs.now/jobs/sanford-health/clinical-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 20 |
+| Community Medical Services | [Licensed Addiction Counselor or LAC](https://carejobs.now/jobs/community-medical-services/licensed-addiction-counselor-or-lac?utm_source=github&utm_medium=mental-health-jobs-list) | $29-$40/hr | Oct 19 |
 | Essentia Health | [Psychotherapist - Fargo, ND](https://carejobs.now/jobs/essentia-health/psychotherapist-fargo-nd?utm_source=github&utm_medium=mental-health-jobs-list) | $29.81-$45.21/hr | Oct 11 |
 | Essentia Health | [Social Worker - Fargo, ND](https://carejobs.now/jobs/essentia-health/social-worker-fargo-nd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 7 |
 | Sanford Health | [Behavioral Health Technician / Feeding Disorders](https://carejobs.now/jobs/sanford-health/behavioral-health-technician-feeding-disorders?utm_source=github&utm_medium=mental-health-jobs-list) | $16.50 - $26.50/hour | Sep 30 |

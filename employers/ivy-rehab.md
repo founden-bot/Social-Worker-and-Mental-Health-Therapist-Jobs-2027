@@ -5,21 +5,20 @@ description: "Open social work and mental health jobs at Ivy Rehab, with the pay
 
 # Ivy Rehab: social work and mental health jobs (2027)
 
-**19 open social work and mental health jobs at Ivy Rehab on this list. Updated Dec 31, 2026.** [Ivy Rehab on CareJobs.Now](https://carejobs.now/employers/ivy-rehab?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**18 open social work and mental health jobs at Ivy Rehab on this list. Updated Jan 1, 2027.** [Ivy Rehab on CareJobs.Now](https://carejobs.now/employers/ivy-rehab?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavior Technician - Hartland, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-hartland-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Hartland Township, MI |  | Jan 1 |
 | [Board Certified Behavior Analyst - Clarkston, MI](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-clarkston-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Clarkston, MI |  | Dec 30 |
 | [Behavior Technician - Chicago, IL](https://carejobs.now/jobs/ivy-rehab/behavior-technician-chicago-il?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL |  | Dec 29 |
 | [Behavior Technician (Howell) - Howell, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-howell-howell-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Howell, MI |  | Dec 26 |
-| [Behavior Technician - Midlothian, VA](https://carejobs.now/jobs/ivy-rehab/behavior-technician-midlothian-va?utm_source=github&utm_medium=mental-health-jobs-list) | Midlothian, VA |  | Dec 25 |
 | [Behavior Technician - Adrian, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-adrian-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Adrian, MI |  | Dec 24 |
-| [Behavior Technician - Muskegon, MI](https://carejobs.now/jobs/ivy-rehab/behavior-technician-muskegon-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Muskegon, MI |  | Dec 24 |
-| [Registered Behavior Technician - Lynchburg, VA](https://carejobs.now/jobs/ivy-rehab/registered-behavior-technician-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA |  | Dec 24 |
+| [Registered Behavior Technician - Lynchburg, VA](https://carejobs.now/jobs/ivy-rehab/registered-behavior-technician-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA | $19-$27.95/hr | Dec 20 |
 | [Behavioral Tech - Clarkston, MI](https://carejobs.now/jobs/ivy-rehab/behavioral-tech-clarkston-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Clarkston, MI |  | Dec 19 |
 | [Board Certified Behavior Analyst - Hartland, MI](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-hartland-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Hartland Township, MI |  | Dec 16 |
 | [Behavioral Technician - Gibsonia, PA](https://carejobs.now/jobs/ivy-rehab/behavioral-technician-gibsonia-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Gibsonia, PA |  | Dec 14 |

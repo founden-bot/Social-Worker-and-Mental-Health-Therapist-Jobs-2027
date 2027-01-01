@@ -7,7 +7,7 @@ description: "54 open social work and mental health jobs in North Dakota, at San
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Social workers](#social-workers) (13), [Mental health therapists](#men
 
 ## Social workers
 
-**13 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.88 and $32.61, with $31.75 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**13 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.88 and $32.61, with $31.75 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -33,11 +33,11 @@ Jump to: [Social workers](#social-workers) (13), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**24 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.97 and $56.50, with $38.75 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**24 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.97 and $56.50, with $38.75 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPCC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | North Dakota |  | Dec 30 |
+| Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPCC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpcc?utm_source=github&utm_medium=mental-health-jobs-list) | North Dakota |  | Dec 31 |
 | Sanford Health | [Behavioral Health Therapist](https://carejobs.now/jobs/sanford-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Hankinson and Lidgerwood, ND |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | North Dakota | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | North Dakota | $60-$85/hour | Dec 29 |
@@ -48,8 +48,8 @@ Jump to: [Social workers](#social-workers) (13), [Mental health therapists](#men
 | Essentia Health | [Patient Financial Services Counselor - Fargo, ND](https://carejobs.now/jobs/essentia-health/patient-financial-services-counselor-fargo-nd?utm_source=github&utm_medium=mental-health-jobs-list) | Fargo, ND |  | Nov 24 |
 | Talkiatry | [Remote Therapist - North Dakota](https://carejobs.now/jobs/talkiatry/remote-therapist-north-dakota?utm_source=github&utm_medium=mental-health-jobs-list) | Fargo, ND | $70K - $90K | Nov 18 |
 | Heartview Foundation | [Licensed Addiction Counselor](https://carejobs.now/jobs/heartview-foundation/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Dickinson and Cando, ND | $28-$37/hr | Nov 10 |
-| Community Medical Services | [Licensed Addiction Counselor or LAC](https://carejobs.now/jobs/community-medical-services/licensed-addiction-counselor-or-lac?utm_source=github&utm_medium=mental-health-jobs-list) | Minot and Fargo, ND | $29-$40/hr | Nov 9 |
 | Equip | [Fully Licensed Therapist- Remote (North Dakota)](https://carejobs.now/jobs/equip/fully-licensed-therapist-remote-north-dakota?utm_source=github&utm_medium=mental-health-jobs-list) | North Dakota | $71K - $92K • Offers Bonus | Oct 21 |
+| Community Medical Services | [Licensed Addiction Counselor or LAC](https://carejobs.now/jobs/community-medical-services/licensed-addiction-counselor-or-lac?utm_source=github&utm_medium=mental-health-jobs-list) | Fargo and Minot, ND | $29-$40/hr | Oct 19 |
 | Community Health Care | [Licensed Mental Health Clinician](https://carejobs.now/jobs/community-health-care/licensed-mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Grafton, ND |  | Oct 19 |
 | CommonSpirit Health | [Behavioral Health Therapist](https://carejobs.now/jobs/commonspirit-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bismarck, ND | $30.1-$44.77/hr | Oct 19 |
 | Essentia Health | [Psychotherapist - Fargo, ND](https://carejobs.now/jobs/essentia-health/psychotherapist-fargo-nd?utm_source=github&utm_medium=mental-health-jobs-list) | Fargo, ND | $29.81-$45.21/hr | Oct 11 |
@@ -59,7 +59,7 @@ Jump to: [Social workers](#social-workers) (13), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**12 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.48 and $21.50, with $21.34 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.48 and $21.50, with $21.34 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ Jump to: [Social workers](#social-workers) (13), [Mental health therapists](#men
 
 ## Psychologists
 
-**5 open in North Dakota. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in North Dakota. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/north-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

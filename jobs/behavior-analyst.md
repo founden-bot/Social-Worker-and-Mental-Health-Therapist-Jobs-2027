@@ -1,15 +1,15 @@
 ---
 title: "Behavior Analyst (BCBA) Jobs by State (2027)"
-description: "2,641 open jobs for behavior analysts, by state, with the pay each posting states. Updated every day."
+description: "2,614 open jobs for behavior analysts, by state, with the pay each posting states. Updated every day."
 ---
 
 # Behavior Analyst (BCBA) Jobs by State (2027)
 
-**2,641 open in 45 states and Washington, DC. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $70.00 and $100.00, with $81.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list).
+**2,614 open in 45 states and Washington, DC. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $70.00 and $100.00, with $80.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) · [All social work and mental health jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -21,50 +21,50 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|
 | [Alabama](../states/alabama.md) | 8 |  |
 | [Alaska](../states/alaska.md) | 18 |  |
-| [Arizona](../states/arizona.md) | 91 | $85.63 to $95.00 |
+| [Arizona](../states/arizona.md) | 91 | $87.50 to $95.00 |
 | [Arkansas](../states/arkansas.md) | 9 |  |
-| [California](../states/california.md) | 118 | $50.42 to $81.50 |
-| [Colorado](../states/colorado.md) | 132 | $70.50 to $95.00 |
+| [California](../states/california.md) | 116 | $50.42 to $81.50 |
+| [Colorado](../states/colorado.md) | 129 | $70.50 to $95.00 |
 | [Connecticut](../states/connecticut.md) | 69 | $75.00 to $103.13 |
 | [Delaware](../states/delaware.md) | 20 |  |
 | [District of Columbia](../states/district-of-columbia.md) | 11 | $86.25 to $97.50 |
-| [Florida](../states/florida.md) | 79 | $70.00 to $80.00 |
-| [Georgia](../states/georgia.md) | 223 | $70.00 to $87.50 |
+| [Florida](../states/florida.md) | 78 | $70.00 to $79.80 |
+| [Georgia](../states/georgia.md) | 219 | $70.00 to $87.50 |
 | [Hawaii](../states/hawaii.md) | 28 | $70.88 to $96.00 |
 | [Illinois](../states/illinois.md) | 58 | $57.00 to $71.25 |
 | [Indiana](../states/indiana.md) | 54 |  |
 | [Iowa](../states/iowa.md) | 13 | $50.00 to $71.25 |
-| [Kansas](../states/kansas.md) | 22 | $66.50 to $82.50 |
+| [Kansas](../states/kansas.md) | 21 | $69.25 to $83.75 |
 | [Kentucky](../states/kentucky.md) | 20 | $56.13 to $69.88 |
 | [Louisiana](../states/louisiana.md) | 7 |  |
-| [Maryland](../states/maryland.md) | 267 | $104.38 to $110.00 |
-| [Massachusetts](../states/massachusetts.md) | 67 | $68.25 to $82.50 |
-| [Michigan](../states/michigan.md) | 46 | $42.55 to $57.75 |
+| [Maryland](../states/maryland.md) | 258 | $105.00 to $110.00 |
+| [Massachusetts](../states/massachusetts.md) | 67 | $68.63 to $84.00 |
+| [Michigan](../states/michigan.md) | 45 | $42.55 to $57.75 |
 | [Minnesota](../states/minnesota.md) | 12 |  |
 | [Mississippi](../states/mississippi.md) | 7 |  |
 | [Missouri](../states/missouri.md) | 36 | $80.00 to $85.00 |
 | [Montana](../states/montana.md) | 6 |  |
-| [Nebraska](../states/nebraska.md) | 13 |  |
+| [Nebraska](../states/nebraska.md) | 12 |  |
 | [Nevada](../states/nevada.md) | 12 |  |
-| [New Hampshire](../states/new-hampshire.md) | 48 | $68.22 to $71.68 |
-| [New Jersey](../states/new-jersey.md) | 123 | $85.00 to $92.50 |
+| [New Hampshire](../states/new-hampshire.md) | 47 | $68.22 to $71.68 |
+| [New Jersey](../states/new-jersey.md) | 122 | $84.25 to $90.63 |
 | [New Mexico](../states/new-mexico.md) | 40 | $67.00 to $70.00 |
-| [New York](../states/new-york.md) | 103 | $74.52 to $85.00 |
-| [North Carolina](../states/north-carolina.md) | 229 | $92.50 to $102.50 |
+| [New York](../states/new-york.md) | 106 | $74.52 to $85.00 |
+| [North Carolina](../states/north-carolina.md) | 221 | $100.00 to $102.50 |
 | [Ohio](../states/ohio.md) | 25 | $59.38 to $70.63 |
-| [Oklahoma](../states/oklahoma.md) | 22 | $82.50 to $87.50 |
+| [Oklahoma](../states/oklahoma.md) | 21 | $82.50 to $87.50 |
 | [Oregon](../states/oregon.md) | 26 |  |
-| [Pennsylvania](../states/pennsylvania.md) | 79 | $52.50 to $90.00 |
+| [Pennsylvania](../states/pennsylvania.md) | 78 | $52.50 to $90.00 |
 | [Rhode Island](../states/rhode-island.md) | 5 |  |
-| [South Carolina](../states/south-carolina.md) | 16 |  |
+| [South Carolina](../states/south-carolina.md) | 15 |  |
 | [South Dakota](../states/south-dakota.md) | 5 |  |
-| [Tennessee](../states/tennessee.md) | 45 | $65.00 to $80.00 |
+| [Tennessee](../states/tennessee.md) | 41 | $62.50 to $75.00 |
 | [Texas](../states/texas.md) | 333 | $73.77 to $87.50 |
-| [Utah](../states/utah.md) | 73 | $67.00 to $92.50 |
-| [Virginia](../states/virginia.md) | 228 | $70.00 to $100.00 |
+| [Utah](../states/utah.md) | 71 | $67.00 to $92.50 |
+| [Virginia](../states/virginia.md) | 224 | $70.00 to $100.00 |
 | [Washington](../states/washington.md) | 83 | $59.86 |
 | [West Virginia](../states/west-virginia.md) | 11 |  |
-| [Wisconsin](../states/wisconsin.md) | 6 |  |
+| [Wisconsin](../states/wisconsin.md) | 7 |  |
 
 ## Jobs
 
@@ -72,9 +72,21 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Accurate ABA | [Board Certified Behavior Analyst (BCBA) Hybrid](https://carejobs.now/jobs/accurate-aba/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Nottingham, Baltimore and 3 more, MD | $95-$120/hr | Dec 31 |
+| Adapt for Life: Center for ABA Therapy and Autism | [Board Certified Behavior Analyst (BCBA) - Wkly Pay!](https://carejobs.now/jobs/adapt-for-life-center-for-aba-therapy-and-autism/board-certified-behavior-analyst-bcba-wkly-pay?utm_source=github&utm_medium=mental-health-jobs-list) | Greenwood and Indianapolis, IN | $70000-$89000/yr | Dec 31 |
+| Beyond Core Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/beyond-core-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MO |  | Dec 31 |
+| Children's Specialized ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale and Mesa, AZ |  | Dec 31 |
+| Easter Seals TN | [Board Certified Behavior Analyst](https://carejobs.now/jobs/easter-seals-tn/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Lebanon, Lexington and 1 more, TN |  | Dec 31 |
+| Ro Health | [School Based Board Certified Behavior Analyst - SAN DIEGO, CA](https://carejobs.now/jobs/ro-health/school-based-board-certified-behavior-analyst-san-diego-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Diego, CA | $45.00 - $50.00 per hour | Dec 31 |
+| Sevita | [BCBA](https://carejobs.now/jobs/sevita/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rincon, GA |  | Dec 31 |
 | Step Forward ABA | [Board Certified Behavior Analyst (BCBA) - Chesapeake](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-chesapeake?utm_source=github&utm_medium=mental-health-jobs-list) | Chesapeake, VA | $80,000 - $125,000/year | Dec 31 |
+| Step Forward ABA | [Board Certified Behavior Analyst (BCBA) - Colorado Springs](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-colorado-springs?utm_source=github&utm_medium=mental-health-jobs-list) | Colorado Springs, CO | $80,000 - $125,000/year | Dec 31 |
+| Step Forward ABA | [Board Certified Behavior Analyst (BCBA) - Longmont](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-longmont?utm_source=github&utm_medium=mental-health-jobs-list) | Longmont, CO | $80,000 - $125,000/year | Dec 31 |
 | Step Forward ABA | [Board Certified Behavior Analyst (BCBA) / Aberdeen](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-aberdeen?utm_source=github&utm_medium=mental-health-jobs-list) | Aberdeen, NC | $80,000 - $120,000/year | Dec 31 |
 | Step Forward ABA | [Board Certified Behavior Analyst (BCBA) / Charlotte](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-charlotte?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC | $80,000 - $120,000/year | Dec 31 |
+| Step Forward ABA | [Board Certified Behavior Analyst (BCBA) – Pembroke Pines](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-pembroke-pines?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke Pines, FL | $70,000 - $115,000/year | Dec 31 |
+| Venture Community Services | [Board Certified Behavior Analyst](https://carejobs.now/jobs/venture-community-services/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Sturbridge, MA | $86,000 per year | Dec 31 |
+| Wholesome Care ABA | [BCBA (Board Certified Behavior Analyst) - In home/hybrid](https://carejobs.now/jobs/wholesome-care-aba/bcba-board-certified-behavior-analyst-in-home-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Roseboro, Rich Square and 13 more, NC | $90-$120/hr | Dec 31 |
 | Amergis Healthcare Staffing | [BCBA](https://carejobs.now/jobs/amergis/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Macon, GA |  | Dec 30 |
 | Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, Glendale and 1 more, AZ |  | Dec 30 |
 | Applied ABC | [Board Certified Behavior Analyst - Bronx, New York Center Based](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bronx-new-york-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Bronx, NY | $95000-$100000/yr | Dec 30 |
@@ -85,25 +97,23 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Behavioral Health Works | [Hybrid BCBA](https://carejobs.now/jobs/behavioral-health-works/hybrid-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Chula Vista, CA | $85,000 - $95,000/year | Dec 30 |
 | Behavioral Health Works | [Hybrid BCBA / Part-time](https://carejobs.now/jobs/behavioral-health-works/hybrid-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $40-46/hr | Dec 30 |
 | Best ABA | [BCBA, LABA](https://carejobs.now/jobs/best-aba/bcba-laba?utm_source=github&utm_medium=mental-health-jobs-list) | Haverhill, MA | $85000-$93000/yr | Dec 30 |
-| Blossom ABA Therapy | [School Based Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/blossom-aba-therapy/school-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Clarksville, TN | $70-$90/hr | Dec 30 |
 | Centria Autism | [Hybrid Board Certified Behavior Analyst (BCBA) – Remote / In-Person](https://carejobs.now/jobs/centria-autism/hybrid-board-certified-behavior-analyst-bcba-remote-in-person?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 30 |
 | Gifted Healthcare | [Local Board Certified Behavior Analyst - Issaquah, WA](https://carejobs.now/jobs/gifted-healthcare/local-board-certified-behavior-analyst-issaquah-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Issaquah, WA |  | Dec 30 |
 | Headrise ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/headrise-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | West Wildwood, Voorhees Township and 23 more, NJ |  | Dec 30 |
 | Ivy Rehab | [Board Certified Behavior Analyst - Clarkston, MI](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-clarkston-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Clarkston, MI |  | Dec 30 |
 | Master it Behavior Therapy | [Remote School-Based BCBA / Part-Time Afternoon Hours](https://carejobs.now/jobs/master-it-behavior-therapy/remote-school-based-bcba-part-time-afternoon-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Somerset County, NJ | $90-$110/hr | Dec 30 |
 | Mosaic | [BCBA - Behavior Coordinator](https://carejobs.now/jobs/mosaic/bcba-behavior-coordinator?utm_source=github&utm_medium=mental-health-jobs-list) | Bushnell, Macomb and 1 more, IL |  | Dec 30 |
+| Ro Health | [Board Certified Behavior Analyst (BCBA) - School Based, North County](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-bcba-school-based-north-county?utm_source=github&utm_medium=mental-health-jobs-list) | Oceanside, CA | $50.00 - $55.00 per hour | Dec 30 |
 | Wheeler | [Board Certified Behavior Analyst](https://carejobs.now/jobs/wheeler/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Plainville, CT | $92000/yr | Dec 30 |
-| Wholesome Care ABA | [BCBA (Board Certified Behavior Analyst) - In home/hybrid](https://carejobs.now/jobs/wholesome-care-aba/bcba-board-certified-behavior-analyst-in-home-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Winston-Salem, Greensboro and 12 more, NC | $90-$120/hr | Dec 30 |
 | iDEAL Hire | [Board Certified Behavior Analyst - Sycamore, IL](https://carejobs.now/jobs/ideal-hire/board-certified-behavior-analyst-sycamore-il?utm_source=github&utm_medium=mental-health-jobs-list) | Sycamore, IL | $63/hr | Dec 30 |
 | Acorn Health | [Board Certified Behavior Analyst](https://carejobs.now/jobs/acorn-health/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, Davenport and 2 more, FL |  | Dec 29 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - Remote - Queens, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-remote-queens-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Queens, NY | $80-$90/hr | Dec 29 |
 | Applied ABC | [Board Certified Assistant Behavior Analyst - Tucson, AZ](https://carejobs.now/jobs/applied-abc/board-certified-assistant-behavior-analyst-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ | $55-$65/hr | Dec 29 |
-| Applied ABC | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Stone Mountain, GA | $80-$95/hr | Dec 29 |
+| Applied ABC | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, AZ | $80-$100/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Connecticut Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-connecticut-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $75-$85/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Delaware Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-delaware-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington, DE | $85-$95/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - District of Columbia Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-district-of-columbia-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $85-$95/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Fredericksburg, VA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-fredericksburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Falmouth, VA | $75-$85/hr | Dec 29 |
-| Applied ABC | [Board Certified Behavior Analyst - Glendale, AZ](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale, AZ | $95000-$110000/yr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Honolulu, HI](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-honolulu-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Mililani, HI | $70-$80/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Lake Elsinore, CA](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-lake-elsinore-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Elsinore, CA | $85-$95/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - New Hampshire School Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-new-hampshire-school-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH | $80-$90/hr | Dec 29 |
@@ -140,14 +150,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | SPG Therapy & Education | [Board Certified Behavior Analyst (BCBA) - Merced, CA](https://carejobs.now/jobs/spg-therapy-education/board-certified-behavior-analyst-bcba-merced-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Merced, CA |  | Dec 29 |
 | SPG Therapy & Education | [Board Certified Behavior Analyst (BCBA) - Richmond, CA](https://carejobs.now/jobs/spg-therapy-education/board-certified-behavior-analyst-bcba-richmond-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, CA |  | Dec 29 |
 | SPG Therapy & Education | [Board Certified Behavior Analyst (BCBA) - San Francisco, CA](https://carejobs.now/jobs/spg-therapy-education/board-certified-behavior-analyst-bcba-san-francisco-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Francisco, CA |  | Dec 29 |
-| Accurate ABA | [Board Certified Behavior Analyst (BCBA) Hybrid](https://carejobs.now/jobs/accurate-aba/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, Elkton and 2 more, MD | $95-$120/hr | Dec 28 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - Spanish Speaker - New York, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-spanish-speaker-new-york-ny?utm_source=github&utm_medium=mental-health-jobs-list) | New York, NY | $80-$90/hr | Dec 28 |
 | Applied ABC | [Board Certified Behavior Analyst - Columbus, NC School Based Services](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-columbus-nc-school-based-services?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, NC | $80-$90/hr | Dec 28 |
 | Applied ABC | [Board Certified Behavior Analyst - Utah Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-utah-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | American Fork, UT | $75-$85/hr | Dec 28 |
 | Associates in Pediatric Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/associates-in-pediatric-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville and Bowling Green, KY |  | Dec 28 |
 | Associates in Pediatric Therapy | [Board Certified Behavior Analyst (BCBA) - PRN for Louisville](https://carejobs.now/jobs/associates-in-pediatric-therapy/board-certified-behavior-analyst-bcba-prn-for-louisville?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 28 |
-| Blossom ABA Therapy | [Board Certified Behavior Analyst (BCBA) - Flexible Options!](https://carejobs.now/jobs/blossom-aba-therapy/board-certified-behavior-analyst-bcba-flexible-options?utm_source=github&utm_medium=mental-health-jobs-list) | Hendersonville, TN | $70000-$90000/yr | Dec 28 |
-| Blossom ABA Therapy | [Flexible Board Certified Behavior Analyst (BCBA) Opportunities!](https://carejobs.now/jobs/blossom-aba-therapy/flexible-board-certified-behavior-analyst-bcba-opportunities?utm_source=github&utm_medium=mental-health-jobs-list) | Raleigh, NC | $65-$105/hr | Dec 28 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - Field Based](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-field-based?utm_source=github&utm_medium=mental-health-jobs-list) | Taunton and Fall River, MA | $87,000-$117,000/yr | Dec 28 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - Field Based - 10k Sign On Bonus](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-field-based-10k-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Newport News, VA | $95000-$117000/yr | Dec 28 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - Part Time](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Swansea and Holyoke, MA | $60-$75/hr | Dec 28 |
@@ -157,10 +164,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Kennedy Care | [Board Certified Behavior Analyst, BCBA](https://carejobs.now/jobs/kennedy-care/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Northville, MI | $80000-$90000/yr | Dec 28 |
 | Lighthouse Autism Center | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/lighthouse-autism-center/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, Richmond and 1 more, IN | $72,000-$105,000/yr | Dec 28 |
 | May Institute | [Board Certified Behavior Analyst](https://carejobs.now/jobs/may-institute/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Cruz, CA | $100k/year | Dec 28 |
-| Sevita | [BCBA](https://carejobs.now/jobs/sevita/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rincon, GA |  | Dec 28 |
 | Sevita | [Board Certified Behavior Analyst BCBA](https://carejobs.now/jobs/sevita/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL |  | Dec 28 |
 | The Hope Institute for Children and Families | [Board Certified Behavior Analyst Opening for National Nonprofit!](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/board-certified-behavior-analyst-opening-for-national-nonprofit?utm_source=github&utm_medium=mental-health-jobs-list) | Vernon Hills, IL | $75000-$85000/yr | Dec 28 |
-| Therapy Associates ABA Services | [BCBA Position](https://carejobs.now/jobs/therapy-associates-aba-services/bcba-position?utm_source=github&utm_medium=mental-health-jobs-list) | North Arlington, Old Tappan and 7 more, NJ | $92-$97/hr | Dec 28 |
+| Therapy Associates ABA Services | [BCBA Position](https://carejobs.now/jobs/therapy-associates-aba-services/bcba-position?utm_source=github&utm_medium=mental-health-jobs-list) | North Arlington, Middlesex County and 6 more, NJ | $92-$97/hr | Dec 28 |
 | Admire ABA | [Board Certified Behavior Analyst (BCBA) (MD LBA Required) Growth Opportunity!](https://carejobs.now/jobs/admire-aba/board-certified-behavior-analyst-bcba-md-lba-required-growth-opportunity?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MD |  | Dec 27 |
 | OOS Management (LBAPS) | [BCBA Opening in Nampa, ID: Supportive Clinical Team, Direct Care ABA](https://carejobs.now/jobs/oos-management-lbaps/bcba-opening-in-nampa-id-supportive-clinical-team-direct-care-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Monmouth County, NJ | $95.72 to $100.00 per hour | Dec 27 |
 | OOS Management (LBAPS) | [Board Certified Behavior Analyst (BCBA) in Nampa, ID: Flexible Schedule Options](https://carejobs.now/jobs/oos-management-lbaps/board-certified-behavior-analyst-bcba-in-nampa-id-flexible-schedule-options?utm_source=github&utm_medium=mental-health-jobs-list) | Monmouth County, NJ | $95.72 to $100.00 per hour | Dec 27 |
@@ -179,7 +185,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Galaxy ABA Therapy | [Board Certified Behavior Analyst (BCBA) DMV-MD](https://carejobs.now/jobs/galaxy-aba-therapy/board-certified-behavior-analyst-bcba-dmv-md?utm_source=github&utm_medium=mental-health-jobs-list) | Bowie, MD | $90-$110/hr | Dec 24 |
 | Limitlessli | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/limitlessli/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Prairie, WI |  | Dec 24 |
 | Ro Health | [Board Certified Behavior Analyst - Apple Valley](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-apple-valley?utm_source=github&utm_medium=mental-health-jobs-list) | Apple Valley, CA |  | Dec 24 |
-| Ro Health | [Board Certified Behavior Analyst - Barstow](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-barstow?utm_source=github&utm_medium=mental-health-jobs-list) | Barstow, CA |  | Dec 24 |
 | Ro Health | [Board Certified Behavior Analyst - Brockton](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-brockton?utm_source=github&utm_medium=mental-health-jobs-list) | Brockton, MA |  | Dec 24 |
 | Ro Health | [Board Certified Behavior Analyst - Greenville](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-greenville?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, NC |  | Dec 24 |
 | Ro Health | [Board Certified Behavior Analyst - Jacksonville](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-jacksonville?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, NC |  | Dec 24 |
@@ -190,7 +195,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Able Minds ABA | [Board Certified Behavior Analyst (BCBA) – $90–$105/hour](https://carejobs.now/jobs/able-minds-aba/board-certified-behavior-analyst-bcba-90-105-hour?utm_source=github&utm_medium=mental-health-jobs-list) | Layton, UT | $85-$105/hr | Dec 23 |
 | Able Minds ABA | [Board Certified Behavior Analyst – Growing ABA Team / $90–$105/hr](https://carejobs.now/jobs/able-minds-aba/board-certified-behavior-analyst-growing-aba-team-90-105-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Utah County and Salt Lake City, UT | $85-$105/hr | Dec 23 |
 | Alight Behavioral Therapy | [Hybrid Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/alight-behavioral-therapy/hybrid-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Kernersville, Jacksonville and 5 more, NC |  | Dec 23 |
-| Center for Social Dynamics | [Hybrid BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, Rancho Cordova and 8 more, CA | $85,000-$104,000/yr | Dec 23 |
 | Center for Social Dynamics | [Partly Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/partly-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix and Glendale, AZ | $85,000 - $100,000/year | Dec 23 |
 | Center for Social Dynamics | [Spanish-Speaking BCBA Needed](https://carejobs.now/jobs/center-for-social-dynamics/spanish-speaking-bcba-needed?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $85,000 - $100,000/year | Dec 23 |
 | EzCare ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/ezcare-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Stafford, Alexandria and 6 more, VA | $90000-$120000/yr | Dec 23 |
@@ -207,7 +211,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | State of OK JD McCarty Center | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/state-of-ok-jd-mccarty-center/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Norman, OK | $70000/yr | Dec 23 |
 | State of OK JD McCarty Center | [BCaBA (Board Certified Assistant Behavior Analyst)](https://carejobs.now/jobs/state-of-ok-jd-mccarty-center/bcaba-board-certified-assistant-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Norman, OK |  | Dec 23 |
 | UnitedHealth Group | [Clinical Services Behaviour Analyst - Remote in Western & Middle TN](https://carejobs.now/jobs/unitedhealth-group/clinical-services-behaviour-analyst-remote-in-western-middle-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Brentwood, TN | $72,800 - $130,000/year | Dec 23 |
-| Venture Community Services | [Board Certified Behavior Analyst](https://carejobs.now/jobs/venture-community-services/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Sturbridge, MA | $86,000 per year | Dec 23 |
 | Achieve ABA Therapy Group | [Bilingual Board Certified Behavior Analyst in Spanish and English](https://carejobs.now/jobs/achieve-aba-therapy-group/bilingual-board-certified-behavior-analyst-in-spanish-and-english?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, CO | $80-$90/hr | Dec 22 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - 10K Sign On Bonus + 10k Field Based Differential](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-10k-sign-on-bonus-10k-field-based-differential?utm_source=github&utm_medium=mental-health-jobs-list) | Raleigh, NC |  | Dec 22 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA) - Center Based](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Marrero and Mandeville, LA | $80000-$102000/yr | Dec 22 |
@@ -226,15 +229,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Therapy & Beyond | [Senior Board Certified Behavior Analyst (Sr. BCBA) + 5k Sign on Bonus](https://carejobs.now/jobs/therapy-and-beyond/senior-board-certified-behavior-analyst-sr-bcba-5k-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Broken Arrow, OK |  | Dec 22 |
 | Therapy & Beyond | [Sr. Board Certified Behavior Analyst (Sr. BCBA) + 5K Sign On Bonus](https://carejobs.now/jobs/therapy-and-beyond/sr-board-certified-behavior-analyst-sr-bcba-5k-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Jenks, OK |  | Dec 22 |
 | Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Little Rock, AR | $43-$95/hr | Dec 22 |
-| Blossom ABA Therapy | [Board Certified Behavior Analyst (BCBA) - Flexible Hybrid Position!](https://carejobs.now/jobs/blossom-aba-therapy/board-certified-behavior-analyst-bcba-flexible-hybrid-position?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $80-$95/hr | Dec 21 |
-| Blossom ABA Therapy | [Board Certified Behavior Analyst (BCBA) - Flexible Hybrid Positions](https://carejobs.now/jobs/blossom-aba-therapy/board-certified-behavior-analyst-bcba-flexible-hybrid-positions?utm_source=github&utm_medium=mental-health-jobs-list) | Gainesville, GA | $85-$105/hr | Dec 21 |
-| Blossom ABA Therapy | [Board Certified Behavior Analyst (BCBA) Opportunities!](https://carejobs.now/jobs/blossom-aba-therapy/board-certified-behavior-analyst-bcba-opportunities?utm_source=github&utm_medium=mental-health-jobs-list) | Cumming, GA | $85-$105/hr | Dec 21 |
-| Blossom ABA Therapy | [Flexible Hybrid Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/blossom-aba-therapy/flexible-hybrid-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Salisbury, MD | $85-$110/hr | Dec 21 |
-| Blossom ABA Therapy | [Hybrid Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/blossom-aba-therapy/hybrid-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD | $90-$110/hr | Dec 21 |
-| Blossom ABA Therapy | [Hybrid Board Certified Behavior Analyst (BCBA) Opportunity](https://carejobs.now/jobs/blossom-aba-therapy/hybrid-board-certified-behavior-analyst-bcba-opportunity?utm_source=github&utm_medium=mental-health-jobs-list) | Towson, MD | $85-$110/hr | Dec 21 |
-| Blossom ABA Therapy | [Hybrid Board Certified Behavior Analyst (BCBA) Positions!](https://carejobs.now/jobs/blossom-aba-therapy/hybrid-board-certified-behavior-analyst-bcba-positions?utm_source=github&utm_medium=mental-health-jobs-list) | Sandy Springs, GA | $85000-$105000/yr | Dec 21 |
 | Burnett Therapeutic Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/burnett-therapeutic-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Vallejo, Fairfield and 4 more, CA | $75,000-$95,000/yr | Dec 21 |
-| Children's Specialized ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Glendale and Mesa, AZ |  | Dec 21 |
 | Children's Specialized ABA | [Board Certified Behavior Analyst (BCBA) Afterschool Raleigh](https://carejobs.now/jobs/childrens-specialized-aba/board-certified-behavior-analyst-bcba-afterschool-raleigh?utm_source=github&utm_medium=mental-health-jobs-list) | Raleigh, NC | $100-$115/hr | Dec 21 |
 | Children's Specialized ABA | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | North Brunswick Township, Jackson Township and 3 more, NJ |  | Dec 21 |
 | Children's Specialized ABA | [Lead Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/lead-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson Township, North Brunswick Township and 1 more, NJ | $95,000-$112,000/yr | Dec 21 |
@@ -258,7 +253,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | AdvisaCare | [Board Certified Behavior Analyst (BCBA) - Remote 10-99](https://carejobs.now/jobs/advisacare/board-certified-behavior-analyst-bcba-remote-10-99?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV |  | Dec 18 |
 | Alpaca Health | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/alpaca-health/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Brighton, Strasburg and 22 more, CO |  | Dec 18 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA)- Must have Medicaid ID - Bronx, NY](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-must-have-medicaid-id-bronx-ny?utm_source=github&utm_medium=mental-health-jobs-list) | Bronx, NY | $80-$85/hr | Dec 18 |
-| Easter Seals TN | [Board Certified Behavior Analyst](https://carejobs.now/jobs/easter-seals-tn/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, Lexington and 1 more, TN |  | Dec 18 |
 | Hopebridge | [BCBA (Board Certified Behavior Analyst) - Tallahassee, FL](https://carejobs.now/jobs/hopebridge/bcba-board-certified-behavior-analyst-tallahassee-fl?utm_source=github&utm_medium=mental-health-jobs-list) | Tallahassee, FL |  | Dec 18 |
 | Maxim Healthcare Services | [BCBA - Board Certified Behavior Analyst](https://carejobs.now/jobs/maxim-healthcare-services/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Fontana, CA | $95,000-$110,000/yr | Dec 18 |
 | Step Forward ABA | [Board Certified Behavior Analyst (BCBA) - Richland](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-richland?utm_source=github&utm_medium=mental-health-jobs-list) | Richland, WA | $70,000 - $115,000/year | Dec 18 |
@@ -272,3 +266,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Lamplight Behavior Analysis | [Board Certified Behavior Analyst](https://carejobs.now/jobs/lamplight-behavior-analysis/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Holly Springs and Buford, GA |  | Dec 17 |
 | Proud Moments ABA | [BCBA](https://carejobs.now/jobs/proud-moments-aba/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Orange City, FL |  | Dec 17 |
 | Proud Moments ABA | [Part-time BCBA - Afternoons](https://carejobs.now/jobs/proud-moments-aba/part-time-bcba-afternoons?utm_source=github&utm_medium=mental-health-jobs-list) | Bayonne, NJ |  | Dec 17 |
+| Puzzle Box Academy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/puzzle-box-academy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rockledge, FL | $60-$65/hr | Dec 17 |
+| RCG Behavioral Health Network | [Board Certified Assistant Behavior Analyst (BCaBA)](https://carejobs.now/jobs/rcg-behavioral-health-network/board-certified-assistant-behavior-analyst-bcaba?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $62000-$72000/yr | Dec 17 |
+| RCG Behavioral Health Network | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/rcg-behavioral-health-network/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $90000-$102000/yr | Dec 17 |
+| The Hope Institute for Children and Families | [School-Based BCBA / Part-Time in Glen Carbon, IL!](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/school-based-bcba-part-time-in-glen-carbon-il?utm_source=github&utm_medium=mental-health-jobs-list) | Edwardsville, IL | $40000-$70000/yr | Dec 17 |
+| Avion ABA | [In person or remote Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/avion-aba/in-person-or-remote-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, AK | $70-$100/hr | Dec 16 |
+| Center for Social Dynamics | [100% Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/100-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | California City, CA | $80,000 - $95,000/year | Dec 16 |

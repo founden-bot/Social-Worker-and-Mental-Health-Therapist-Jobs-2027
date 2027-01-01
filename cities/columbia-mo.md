@@ -1,19 +1,18 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Columbia, MO (2027)"
-description: "16 open social work and mental health jobs in Columbia, Missouri, with the pay each posting states. Updated every day."
+description: "15 open social work and mental health jobs in Columbia, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Columbia, MO (2027)
 
-**16 open social work and mental health jobs in Columbia, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open social work and mental health jobs in Columbia, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Brightli | [Behavioral Health Technician](https://carejobs.now/jobs/brightli/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | KVC Health Systems | [Evening Mental/Behavioral Health Technician (BHT)](https://carejobs.now/jobs/kvc-health-systems/evening-mental-behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$21.65/hr | Dec 28 |
 | KVC Health Systems | [Mental/Behavioral Health Technician (BHT) - Days](https://carejobs.now/jobs/kvc-health-systems/mental-behavioral-health-technician-bht-days?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | KVC Health Systems | [Overnight Mental/Behavioral Health Technician (BHT)](https://carejobs.now/jobs/kvc-health-systems/overnight-mental-behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$21.65/hr | Dec 28 |

@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Oklahoma City, OK (2027)"
-description: "38 open social work and mental health jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "37 open social work and mental health jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Oklahoma City, OK (2027)
 
-**38 open social work and mental health jobs in Oklahoma City, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**37 open social work and mental health jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All social work and mental health jobs](../README.md)
 
@@ -31,7 +31,6 @@ description: "38 open social work and mental health jobs in Oklahoma City, Oklah
 | SSM Health | [Behavioral Health Therapist](https://carejobs.now/jobs/ssm-health/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
 | Universal Health Services | [Therapist](https://carejobs.now/jobs/universal-health-services/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
 | Universal Health Services | [Therapist (PRN)](https://carejobs.now/jobs/universal-health-services/therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 7 |
-| OU Health | [BHT - Behavioral Health Technician - Children's Hospital - Days](https://carejobs.now/jobs/ou-health/bht-behavioral-health-technician-children-s-hospital-days?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 3 |
 | SSM Health | [Behavioral Health Intake Therapist](https://carejobs.now/jobs/ssm-health/behavioral-health-intake-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 1 |
 | Behavioral Innovations | [BCBA Float](https://carejobs.now/jobs/behavioral-innovations/bcba-float?utm_source=github&utm_medium=mental-health-jobs-list) | $85.00/billable hour | Nov 30 |
 | Behavioral Innovations | [BCBA Part-Time](https://carejobs.now/jobs/behavioral-innovations/bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | $75.00 - $90.00 per hour | Nov 30 |

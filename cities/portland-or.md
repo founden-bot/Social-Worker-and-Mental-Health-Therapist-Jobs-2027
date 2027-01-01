@@ -1,18 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Portland, OR (2027)"
-description: "43 open social work and mental health jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "44 open social work and mental health jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Portland, OR (2027)
 
-**43 open social work and mental health jobs in Portland, OR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oregon: [social workers](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
+**44 open social work and mental health jobs in Portland, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oregon: [social workers](https://carejobs.now/occupations/social-worker/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oregon?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oregon?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oregon](../states/oregon.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
+| Headlight Health | [Mental Health Therapist - Portland](https://carejobs.now/jobs/headlight-health/mental-health-therapist-portland?utm_source=github&utm_medium=mental-health-jobs-list) | $90000-122880 per year | Dec 31 |
+| LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | Step Forward ABA | [Behavior Technician (ABA) - Portland](https://carejobs.now/jobs/step-forward-aba/behavior-technician-aba-portland?utm_source=github&utm_medium=mental-health-jobs-list) | $23.00-$27.00 per hour | Dec 31 |
 | Cascadia Health | [Mental Health Aide I or II (Secure - Faulkner Place)](https://carejobs.now/jobs/cascadia-health/mental-health-aide-i-or-ii-secure-faulkner-place?utm_source=github&utm_medium=mental-health-jobs-list) | $21.90/hr | Dec 29 |
 | Early Autism Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/early-autism-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $75,000-$111,000/yr | Dec 29 |
@@ -31,7 +34,6 @@ description: "43 open social work and mental health jobs in Portland, Oregon, wi
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Legacy Health | [Behavioral Health Clinician - Women's Health](https://carejobs.now/jobs/legacy-health/behavioral-health-clinician-women-s-health?utm_source=github&utm_medium=mental-health-jobs-list) | $43.11-$64.22/hr | Dec 17 |
 | Morrison Child and Family Services | [Milieu Counselor (Overnight Shift) SAGE](https://carejobs.now/jobs/morrison-child-and-family-services/milieu-counselor-overnight-shift-sage?utm_source=github&utm_medium=mental-health-jobs-list) | $24.04 - $26.50 /hr | Dec 16 |
-| LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Chapters Health System | [Per Diem Hospice Social Worker](https://carejobs.now/jobs/chapters-health-system/per-diem-hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
 | Legacy Health | [Clinical Social Worker (CSWA) - Day Treatment](https://carejobs.now/jobs/legacy-health/clinical-social-worker-cswa-day-treatment?utm_source=github&utm_medium=mental-health-jobs-list) | $40.06-$57.28/hr | Dec 10 |
 | Providence | [Social Worker MSW and Social Worker LCSW](https://carejobs.now/jobs/providence/social-worker-msw-and-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | $36.99-$64.63/hr | Dec 10 |
@@ -54,5 +56,4 @@ description: "43 open social work and mental health jobs in Portland, Oregon, wi
 | OOS Management (LBAPS) | [BCBA Across Oregon, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-oregon-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $55.00 to $84.00 per hour | Oct 29 |
 | Sunrise ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/sunrise-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $50-$71/hr | Oct 29 |
 | OHSU | [Bicultural Qualified Mental Health Associate (QMHA) / Mental Health Specialist - Somali-Speaking Clinician](https://carejobs.now/jobs/ohsu/bicultural-qualified-mental-health-associate-qmha-mental-health-specialist-somali?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 14 |
-| Centria Autism | [Licensed Psychologist - Diagnostic Team (Hybrid)](https://carejobs.now/jobs/centria-autism/licensed-psychologist-diagnostic-team-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) |  | Sep 24 |
 | Kyo | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kyo/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$115,000/yr | Apr 28 |

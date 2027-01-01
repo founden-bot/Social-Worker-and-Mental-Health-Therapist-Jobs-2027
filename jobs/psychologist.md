@@ -1,15 +1,15 @@
 ---
 title: "Psychologist Jobs by State (2027)"
-description: "1,064 open jobs for psychologists, by state, with the pay each posting states. Updated every day."
+description: "1,073 open jobs for psychologists, by state, with the pay each posting states. Updated every day."
 ---
 
 # Psychologist Jobs by State (2027)
 
-**1,064 open in 44 states and Washington, DC. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $55.00 and $75.13, with $65.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/psychologist?utm_source=github&utm_medium=mental-health-jobs-list).
+**1,073 open in 44 states and Washington, DC. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $55.00 and $75.13, with $65.00 in the middle. [All of them, with filters](https://carejobs.now/occupations/psychologist?utm_source=github&utm_medium=mental-health-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) · [All social work and mental health jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -21,8 +21,8 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|
 | [Alabama](../states/alabama.md) | 9 |  |
 | [Arizona](../states/arizona.md) | 19 | $58.00 to $67.05 |
-| [Arkansas](../states/arkansas.md) | 6 |  |
-| [California](../states/california.md) | 98 | $72.60 to $75.13 |
+| [Arkansas](../states/arkansas.md) | 7 |  |
+| [California](../states/california.md) | 100 | $72.60 to $75.13 |
 | [Colorado](../states/colorado.md) | 26 | $57.50 to $71.50 |
 | [Connecticut](../states/connecticut.md) | 13 |  |
 | [Delaware](../states/delaware.md) | 9 |  |
@@ -33,7 +33,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Illinois](../states/illinois.md) | 53 | $55.00 to $62.50 |
 | [Indiana](../states/indiana.md) | 30 |  |
 | [Iowa](../states/iowa.md) | 14 |  |
-| [Kansas](../states/kansas.md) | 16 |  |
+| [Kansas](../states/kansas.md) | 18 |  |
 | [Kentucky](../states/kentucky.md) | 14 |  |
 | [Louisiana](../states/louisiana.md) | 11 |  |
 | [Maine](../states/maine.md) | 10 |  |
@@ -45,7 +45,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Missouri](../states/missouri.md) | 37 |  |
 | [Nebraska](../states/nebraska.md) | 11 |  |
 | [Nevada](../states/nevada.md) | 13 |  |
-| [New Hampshire](../states/new-hampshire.md) | 16 |  |
+| [New Hampshire](../states/new-hampshire.md) | 18 |  |
 | [New Jersey](../states/new-jersey.md) | 23 | $61.50 to $68.85 |
 | [New Mexico](../states/new-mexico.md) | 11 |  |
 | [New York](../states/new-york.md) | 71 | $57.80 to $89.38 |
@@ -53,15 +53,15 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [North Dakota](../states/north-dakota.md) | 5 |  |
 | [Ohio](../states/ohio.md) | 53 | $57.50 |
 | [Oklahoma](../states/oklahoma.md) | 18 |  |
-| [Oregon](../states/oregon.md) | 17 |  |
+| [Oregon](../states/oregon.md) | 16 |  |
 | [Pennsylvania](../states/pennsylvania.md) | 46 | $58.75 to $63.50 |
 | [Rhode Island](../states/rhode-island.md) | 6 |  |
 | [South Carolina](../states/south-carolina.md) | 26 |  |
-| [Tennessee](../states/tennessee.md) | 18 | $76.75 to $106.75 |
+| [Tennessee](../states/tennessee.md) | 19 | $85.13 to $120.50 |
 | [Texas](../states/texas.md) | 58 | $52.50 to $55.00 |
 | [Utah](../states/utah.md) | 6 |  |
 | [Virginia](../states/virginia.md) | 25 |  |
-| [Washington](../states/washington.md) | 19 |  |
+| [Washington](../states/washington.md) | 20 | $73.43 to $90.25 |
 | [West Virginia](../states/west-virginia.md) | 8 |  |
 | [Wisconsin](../states/wisconsin.md) | 35 | $52.50 to $57.50 |
 
@@ -71,7 +71,17 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, GA | $62-$125/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, GA | $62-$125/hr | Jan 1 |
+| Gifted Healthcare | [Local School Psychologist - Monroe, MI](https://carejobs.now/jobs/gifted-healthcare/local-school-psychologist-monroe-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Monroe, MI |  | Jan 1 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Grand Junction and 2 more, CO |  | Dec 31 |
+| LifeStance Health | [Clinical Psychologist (Child or Adult)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-child-or-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Medfield, Danvers and 11 more, MA |  | Dec 31 |
+| LifeStance Health | [Clinical Psychologist (outpatient)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Frankfort and Lexington, KY | $104,000 - $135,000/year | Dec 31 |
+| LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Wilmington and Dover, DE |  | Dec 31 |
+| LifeStance Health | [Neuropsychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/neuropsychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Dec 31 |
+| Pioneer Healthcare Services | [Travel Psychologist - Leawood, KS](https://carejobs.now/jobs/pioneer-healthcare-services/travel-psychologist-leawood-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Leawood, KS | $2460.85-$2536.96/wk | Dec 31 |
+| Pioneer Healthcare Services | [Travel Psychologist - Overland Park, KS](https://carejobs.now/jobs/pioneer-healthcare-services/travel-psychologist-overland-park-ks?utm_source=github&utm_medium=mental-health-jobs-list) | Overland Park, KS | $2451.99-$2527.82/wk | Dec 31 |
+| Pioneer Healthcare Services | [Travel Psychologist - San Lorenzo, CA](https://carejobs.now/jobs/pioneer-healthcare-services/travel-psychologist-san-lorenzo-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Lorenzo, CA | $3129.35-$3226.13/wk | Dec 31 |
+| Sevita | [Pediatric Psychologist PRN](https://carejobs.now/jobs/sevita/pediatric-psychologist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Benton, AR |  | Dec 31 |
 | Astrya Global | [Behavioral & Mental Health - Clinical Psychologist](https://carejobs.now/jobs/astrya-global/behavioral-mental-health-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Loma Linda, CA |  | Dec 30 |
 | Astrya Global | [Behavioral & Mental Health - Neuropsychologist](https://carejobs.now/jobs/astrya-global/behavioral-mental-health-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Loma Linda, CA |  | Dec 30 |
 | Astrya Global | [Locum Behavioral & Mental Health - Clinical Psychologist](https://carejobs.now/jobs/astrya-global/locum-behavioral-mental-health-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Represa, Crescent City and 13 more, CA |  | Dec 30 |
@@ -80,8 +90,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Gifted Healthcare | [Local School Psychologist - Tiffin, OH](https://carejobs.now/jobs/gifted-healthcare/local-school-psychologist-tiffin-oh?utm_source=github&utm_medium=mental-health-jobs-list) | Tiffin, OH | $55-$60 per hour | Dec 30 |
 | Gifted Healthcare | [Teletherapy School Psychologist - Hatch, NM](https://carejobs.now/jobs/gifted-healthcare/teletherapy-school-psychologist-hatch-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Hatch, NM |  | Dec 30 |
 | Jane Pauley Community Health Center | [Psychologist](https://carejobs.now/jobs/jane-pauley-community-health-center/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, IN |  | Dec 30 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Denver, Grand Junction and 2 more, CO |  | Dec 30 |
-| LifeStance Health | [Clinical Psychologist (Child or Adult)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-child-or-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Easton, Danvers and 11 more, MA |  | Dec 30 |
 | LifeStance Health | [Clinical Psychologist Testing or Therapy (Psy D or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-psy-d-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Exeter, NH | $145,000 - $155,000/year | Dec 30 |
 | LifeStance Health | [Clinical Psychologist Testing or Therapy (PsyD or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-testing-or-therapy-psyd-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, NH | $145,000 - $155,000/year | Dec 30 |
 | LifeStance Health | [Clinical Psychologist Therapy or Testing (PsyD or PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-therapy-or-testing-psyd-or-phd?utm_source=github&utm_medium=mental-health-jobs-list) | South Portland and Portland, ME | $145,000 - $155,000/year | Dec 30 |
@@ -90,6 +98,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | LifeStance Health | [Clinical Testing PNT Psychologist (PhD, PsyD) Sign on $7,500](https://carejobs.now/jobs/lifestance-health/clinical-testing-pnt-psychologist-phd-psyd-sign-on-7-500?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS |  | Dec 30 |
 | M Physicians | [Child Psychologist: Birth to Three Program at MIBD](https://carejobs.now/jobs/m-physicians/child-psychologist-birth-to-three-program-at-mibd?utm_source=github&utm_medium=mental-health-jobs-list) | Minneapolis, MN |  | Dec 30 |
 | Massachusetts General Physicians Organization | [Staff Psychologist](https://carejobs.now/jobs/massachusetts-general-physicians-organization/staff-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Arlington, MA |  | Dec 30 |
+| SPG Therapy & Education | [School Psychologist - Manteca, CA](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-manteca-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Manteca, CA |  | Dec 30 |
 | Sailor Health | [Remote Bilingual Clinical Psychologist (Spanish) – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-bilingual-clinical-psychologist-spanish-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | California |  | Dec 30 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Dec 30 |
 | Serve the People | [Psychologist](https://carejobs.now/jobs/serve-the-people/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Ana, CA | $60-$65/hr | Dec 30 |
@@ -130,7 +139,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | SPG Therapy & Education | [School Psychologist - Albuquerque, NM](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-albuquerque-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Dec 23 |
 | SPG Therapy & Education | [School Psychologist - El Cajon, CA](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-el-cajon-ca?utm_source=github&utm_medium=mental-health-jobs-list) | El Cajon, CA |  | Dec 23 |
 | SPG Therapy & Education | [School Psychologist - Fairfield, CA](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-fairfield-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Fairfield, CA |  | Dec 23 |
-| SPG Therapy & Education | [School Psychologist - Ojai, CA](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-ojai-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Ojai, CA |  | Dec 23 |
 | SPG Therapy & Education | [School Psychologist - Phoenix, AZ](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 23 |
 | ARC Health Partners | [Licensed Psychologist (LP or LLP) - Therapy](https://carejobs.now/jobs/arc-health-partners/licensed-psychologist-lp-or-llp-therapy?utm_source=github&utm_medium=mental-health-jobs-list) | Wilimington, NC | $63-$94/hr | Dec 22 |
 | All About Kids | [Licensed Psychologist, CPSE Evaluator](https://carejobs.now/jobs/all-about-kids/licensed-psychologist-cpse-evaluator?utm_source=github&utm_medium=mental-health-jobs-list) | New York, NY |  | Dec 22 |
@@ -148,7 +156,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | San Ysidro Health | [Licensed Clinical Psychologist](https://carejobs.now/jobs/san-ysidro-health/licensed-clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Alpine and San Diego, CA | $123094.4-$163446.4/yr | Dec 21 |
 | Tampa General Hospital | [Pediatric Neuropsychologist – Early Childhood Neurodevelopment and Pediatric Medical Specialties](https://carejobs.now/jobs/tampa-general-hospital/pediatric-neuropsychologist-early-childhood-neurodevelopment-and-pediatric-medical?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 21 |
 | The Hope Institute for Children and Families | [Licensed Clinical Psychologist / Hope Diagnostics](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/licensed-clinical-psychologist-hope-diagnostics?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield and Vernon Hills, IL | $110000-$120000/yr | Dec 21 |
-| Cleveland Clinic | [Adult Neuropsychologist](https://carejobs.now/jobs/cleveland-clinic/adult-neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland and Akron, OH | $135,000 - $175,000/year | Dec 20 |
 | Optigy Group | [Clinical Psychologist - Child and Adolescent - Louisville, TN](https://carejobs.now/jobs/optigy-group/clinical-psychologist-child-and-adolescent-louisville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, TN |  | Dec 20 |
 | Merakey | [Court Psychologist](https://carejobs.now/jobs/merakey/court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 19 |
 | LifeStance Health | [Clinical Counseling Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-counseling-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Pleasant, Charleston and 1 more, SC | $111,000 - $129,000/year | Dec 18 |
@@ -181,9 +188,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Alpha & Omega Kids Developmental Services | [Licensed Clinical Psychologist - Oahu, HI](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/licensed-clinical-psychologist-oahu-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Oahu, HI | $70-$100/hr | Dec 15 |
 | Boothby Therapy Services | [School Psychologist - Bar Harbor, ME](https://carejobs.now/jobs/boothby-therapy-services/school-psychologist-bar-harbor-me?utm_source=github&utm_medium=mental-health-jobs-list) | Bar Harbor, ME | $62-$70/hr | Dec 15 |
 | Children's of Alabama | [Psychologist Behavioral Health Outpatient Ireland Center](https://carejobs.now/jobs/childrens-of-alabama/psychologist-behavioral-health-outpatient-ireland-center?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Dec 15 |
-| LifeStance Health | [Clinical Psychologist (outpatient)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington and Frankfort, KY | $104,000 - $135,000/year | Dec 15 |
-| LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Dec 15 |
-| LifeStance Health | [Neuropsychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/neuropsychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Dover and Wilmington, DE |  | Dec 15 |
 | Progress Valley | [Licensed Psychologist LP](https://carejobs.now/jobs/progress-valley/licensed-psychologist-lp?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomington, MN |  | Dec 15 |
 | BJC HealthCare | [Clinical Psychologist – Psycho-Oncology, Siteman Cancer Center](https://carejobs.now/jobs/bjc-healthcare/clinical-psychologist-psycho-oncology-siteman-cancer-center?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $92248-$150238.4/yr | Dec 11 |
 | Isaac Health | [Neuropsychologist](https://carejobs.now/jobs/isaac-health/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Georgia | $115000-$135000/yr | Dec 11 |
@@ -267,7 +271,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | University of Arkansas for Medical Sciences | [Psychologist](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Fayetteville, AR |  | Nov 25 |
 | CompHealth | [Part-Time Clinical Psychologist Opportunity in Michigan - Southfield, MI](https://carejobs.now/jobs/comphealth/part-time-clinical-psychologist-opportunity-in-michigan-southfield-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Southfield, MI |  | Nov 24 |
 | Intermountain Health | [Psychologist](https://carejobs.now/jobs/intermountain-health/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | St George and Salt Lake City, UT | $52.12 - $80.42/hour | Nov 24 |
-| LifeStance Health | [Psychologist (PhD, PsyD) - Clinical](https://carejobs.now/jobs/lifestance-health/psychologist-phd-psyd-clinical?utm_source=github&utm_medium=mental-health-jobs-list) | Queens, Salt Point and 6 more, NY |  | Nov 24 |
-| Neurobehavioral Center for Growth | [Clinical Psychologist or Neuropsychologist (PhD, PsyD, or Post-Doc)](https://carejobs.now/jobs/neurobehavioral-center-for-growth/clinical-psychologist-or-neuropsychologist-phd-psyd-or-post-doc?utm_source=github&utm_medium=mental-health-jobs-list) | Logan, Layton and 4 more, UT |  | Nov 24 |
-| R3 Continuum | [Independent Contractor Neuropsychologist - MO - 200](https://carejobs.now/jobs/r3-continuum/independent-contractor-neuropsychologist-mo-200?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri |  | Nov 24 |
-| Tampa General Hospital | [Clinical Health Psychologist - GI Specialty](https://carejobs.now/jobs/tampa-general-hospital/clinical-health-psychologist-gi-specialty?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Nov 24 |

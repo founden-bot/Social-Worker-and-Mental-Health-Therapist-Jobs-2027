@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Sterling Heights, MI (2027)"
-description: "12 open social work and mental health jobs in Sterling Heights, Michigan, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in Sterling Heights, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Sterling Heights, MI (2027)
 
-**12 open social work and mental health jobs in Sterling Heights, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in Sterling Heights, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Michigan](../states/michigan.md) · [All social work and mental health jobs](../README.md)
 
@@ -23,5 +23,4 @@ description: "12 open social work and mental health jobs in Sterling Heights, Mi
 | BrightSpring Health Services | [Fully Remote Board Certified Behavior Analyst](https://carejobs.now/jobs/brightspring-health-services/fully-remote-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000.00 - $95,000.00 /Yr | Nov 24 |
 | Early Autism Services | [BCBA](https://carejobs.now/jobs/early-autism-services/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $82,000-$106,000/yr | Nov 9 |
 | Early Autism Services | [Behavior Technician](https://carejobs.now/jobs/early-autism-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Nov 9 |
-| Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 19 |
 | Total Spectrum | [Behavior Technician](https://carejobs.now/jobs/total-spectrum/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Feb 18, 2025 |

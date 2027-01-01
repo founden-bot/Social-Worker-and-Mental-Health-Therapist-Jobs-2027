@@ -5,16 +5,16 @@ description: "Open social work and mental health jobs at Clarvida, with the pay 
 
 # Clarvida: social work and mental health jobs (2027)
 
-**33 open social work and mental health jobs at Clarvida on this list. Updated Dec 31, 2026.** [Clarvida on CareJobs.Now](https://carejobs.now/employers/clarvida?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**32 open social work and mental health jobs at Clarvida on this list. Updated Jan 1, 2027.** [Clarvida on CareJobs.Now](https://carejobs.now/employers/clarvida?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Pre-licensed therapist](https://carejobs.now/jobs/clarvida/pre-licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ | $28-$40/hr | Dec 31 |
 | [Behavioral Health Technician](https://carejobs.now/jobs/clarvida/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | York, New Castle and 4 more, PA | $17-$24/hr | Dec 29 |
-| [Pre-Licensed Therapist](https://carejobs.now/jobs/clarvida/pre-licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | San Diego, Mojave and 1 more, CA | $28-$39/hr | Dec 29 |
 | [Licensed Outpatient Therapist](https://carejobs.now/jobs/clarvida/licensed-outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Brentwood, Chambersburg and 4 more, PA |  | Dec 28 |
 | [Outpatient Therapist](https://carejobs.now/jobs/clarvida/outpatient-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Chambersburg, Monroeville and 1 more, PA |  | Dec 28 |
 | [Licensed Therapist](https://carejobs.now/jobs/clarvida/licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Yuma, AZ | $33-$50/hr | Dec 23 |
@@ -31,17 +31,16 @@ description: "Open social work and mental health jobs at Clarvida, with the pay 
 | [School Based Therapist](https://carejobs.now/jobs/clarvida/school-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Morristown and Kingsport, TN |  | Dec 15 |
 | [Behavioral Technician](https://carejobs.now/jobs/clarvida/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, VA | $17-$19/hour | Dec 11 |
 | [1099/Contract Board Certified Behavior Analyst](https://carejobs.now/jobs/clarvida/1099-contract-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, VA | $90.34/ per billable client hour | Dec 10 |
-| [Mental Health Clinician](https://carejobs.now/jobs/clarvida/mental-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, Wenatchee and 2 more, WA | $29-$39/hr | Dec 9 |
-| [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/clarvida/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson and Phoenix, AZ | $43.76 - $50 per hour | Dec 8 |
+| [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/clarvida/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson and Phoenix, AZ | $43.76-$50/hr | Dec 8 |
 | [Behavior Therapist](https://carejobs.now/jobs/clarvida/behavior-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Indiana and Washington, PA | $18.00 - $20.00/hour | Dec 7 |
 | [Licensed Mental Health Professional (PLPC, LPC, PLMFT, LMFT, LMSW, LCSW)](https://carejobs.now/jobs/clarvida/licensed-mental-health-professional-plpc-lpc-plmft-lmft-lmsw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Orleans, LA | $54,000-67,273/year | Dec 7 |
 | [Therapist - Masters and Licensed](https://carejobs.now/jobs/clarvida/therapist-masters-and-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis and Fort Wayne, IN |  | Dec 7 |
-| [Behavior Interventionist](https://carejobs.now/jobs/clarvida/behavior-interventionist?utm_source=github&utm_medium=mental-health-jobs-list) | Dover, DE | $ 30/hour | Dec 6 |
 | [Crisis Center Counselor FT](https://carejobs.now/jobs/clarvida/crisis-center-counselor-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Boise, ID | $27-$28/hour | Dec 4 |
 | [Mental Health Clinician - Intensive Outpatient (LCSW, LCPC)](https://carejobs.now/jobs/clarvida/mental-health-clinician-intensive-outpatient-lcsw-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Boise, ID | $32 - $34 per hr | Dec 4 |
 | [On Call Qualified Mental Health Associate](https://carejobs.now/jobs/clarvida/on-call-qualified-mental-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $27/hour | Dec 3 |
 | [Qualified Mental Health Associate](https://carejobs.now/jobs/clarvida/qualified-mental-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, OR | $27/hour | Dec 3 |
 | [Behavior Technician ABA](https://carejobs.now/jobs/clarvida/behavior-technician-aba?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson and Oracle, AZ | $21 - $22/hour | Nov 30 |
+| [Behavior Analyst (BCBA) - Work vehicle and flexible scheduling!](https://carejobs.now/jobs/clarvida/behavior-analyst-bcba-work-vehicle-and-flexible-scheduling?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, VA | $65/per client hour | Nov 19 |
 | [Board Certified Behavior Analyst (BCBA)- Independent Contractor (1099)](https://carejobs.now/jobs/clarvida/board-certified-behavior-analyst-bcba-independent-contractor-1099?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA |  | Nov 11 |
 | [Board Certified Behavior Analyst (BCBA) - Clinical & Program Development](https://carejobs.now/jobs/clarvida/board-certified-behavior-analyst-bcba-clinical-program-development?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA |  | Nov 5 |
 | [Clinician / Counselor (LMSW-cc, LCSW, LCPC-c, LCPC, LMFT)](https://carejobs.now/jobs/clarvida/clinician-counselor-lmsw-cc-lcsw-lcpc-c-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Rockland and Augusta, ME | $68,000 - $101,500/year | Nov 2 |

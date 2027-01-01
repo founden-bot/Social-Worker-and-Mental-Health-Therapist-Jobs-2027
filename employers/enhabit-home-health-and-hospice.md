@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Enhabit Home Health & H
 
 # Enhabit Home Health & Hospice: social work and mental health jobs (2027)
 
-**14 open social work and mental health jobs at Enhabit Home Health & Hospice on this list. Updated Dec 31, 2026.** [Enhabit Home Health & Hospice on CareJobs.Now](https://carejobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**14 open social work and mental health jobs at Enhabit Home Health & Hospice on this list. Updated Jan 1, 2027.** [Enhabit Home Health & Hospice on CareJobs.Now](https://carejobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 

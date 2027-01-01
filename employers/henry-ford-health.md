@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Henry Ford Health, with
 
 # Henry Ford Health: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at Henry Ford Health on this list. Updated Dec 31, 2026.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Henry Ford Health on this list. Updated Jan 1, 2027.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Licensed Clinical Social Worker](https://carejobs.now/jobs/henry-ford-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MI |  | Dec 31 |
 | [Behavioral Health Technician](https://carejobs.now/jobs/henry-ford-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Detroit, MI |  | Dec 30 |
 | [Mental Health Tech / Behavioral Health](https://carejobs.now/jobs/henry-ford-health/mental-health-tech-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Rochester, MI |  | Dec 30 |
 | [Behavioral Psychotherapist](https://carejobs.now/jobs/henry-ford-health/behavioral-psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Detroit, MI |  | Dec 22 |

@@ -5,15 +5,14 @@ description: "Open social work and mental health jobs at Baptist Memorial Health
 
 # Baptist Memorial Health Care: social work and mental health jobs (2027)
 
-**7 open social work and mental health jobs at Baptist Memorial Health Care on this list. Updated Dec 31, 2026.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**6 open social work and mental health jobs at Baptist Memorial Health Care on this list. Updated Jan 1, 2027.** [Baptist Memorial Health Care on CareJobs.Now](https://carejobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Technician-Psychiatric- Baptist Rankin Nights](https://carejobs.now/jobs/baptist-memorial-health-care/technician-psychiatric-baptist-rankin-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Brandon, MS |  | Dec 23 |
 | [Social Worker LBSW](https://carejobs.now/jobs/baptist-memorial-health-care/social-worker-lbsw?utm_source=github&utm_medium=mental-health-jobs-list) | Starkville, MS |  | Dec 17 |
 | [Technician-Behavioral Health](https://carejobs.now/jobs/baptist-memorial-health-care/technician-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Memphis, TN |  | Dec 10 |
 | [Technician-Psychiatric](https://carejobs.now/jobs/baptist-memorial-health-care/technician-psychiatric?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, MS |  | Nov 5 |

@@ -1,21 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Norfolk, VA (2027)"
-description: "17 open social work and mental health jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
+description: "18 open social work and mental health jobs in Norfolk, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Norfolk, VA (2027)
 
-**17 open social work and mental health jobs in Norfolk, VA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open social work and mental health jobs in Norfolk, VA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Virginia: [social workers](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Virginia](../states/virginia.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Maxim Healthcare Services | [Registered Behavior Technician - Pediatric ABA Services](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-pediatric-aba-services?utm_source=github&utm_medium=mental-health-jobs-list) | $25 - $26 / per hour | Dec 17 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
 | Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 30 |
 | Avenues Recovery | [Behavioral Health Technician-Second Shift](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician-second-shift?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$20/hr | Dec 25 |
 | Avenues Recovery | [Group Counselor- CSAC](https://carejobs.now/jobs/avenues-recovery/group-counselor-csac?utm_source=github&utm_medium=mental-health-jobs-list) | $24-$26/hr | Dec 25 |
 | Children's Hospital of The King's Daughters | [Mental Health Therapist (Master's Level) NON-EXE](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/mental-health-therapist-master-s-level-non-exe?utm_source=github&utm_medium=mental-health-jobs-list) | $29.09-$43.63/hr | Dec 24 |
@@ -27,6 +29,5 @@ description: "17 open social work and mental health jobs in Norfolk, Virginia, w
 | Atlantic Vision Partners | [Surgical Counselor](https://carejobs.now/jobs/atlantic-vision-partners/surgical-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 10 |
 | Sentara Health | [Mental Health Associate](https://carejobs.now/jobs/sentara-health/mental-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | $20.5-$30.59/hr | Dec 9 |
 | Proud Moments ABA | [Center-Based BCaBA](https://carejobs.now/jobs/proud-moments-aba/center-based-bcaba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |
-| Children's Hospital of The King's Daughters | [Medical Social Worker NON-EXE](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/medical-social-worker-non-exe?utm_source=github&utm_medium=mental-health-jobs-list) | $29.09-$43.63/hr | Dec 4 |
 | Universal Health Services | [Mental Health Technician - MH/BH (2:45PM- 11:15PM)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-mh-bh-2-45pm-11-15pm?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$21.25/hr | Dec 4 |
 | The IMA Group | [Licensed Psychologist – 2 Days/Month / Own Office Required / Norfolk, VA Psychologists](https://carejobs.now/jobs/the-ima-group/licensed-psychologist-2-days-month-own-office-required-norfolk-va-psychologists?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 5 |

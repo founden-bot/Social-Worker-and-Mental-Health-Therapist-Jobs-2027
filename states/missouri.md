@@ -1,30 +1,31 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Missouri (2027)"
-description: "486 open social work and mental health jobs in Missouri, at Freeman Health System, Brightli, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "485 open social work and mental health jobs in Missouri, at Freeman Health System, Brightli, Universal Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Missouri (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (55), [Kansas City](../cities/kansas-city-mo.md) (23), [Springfield](../cities/springfield-mo.md) (20), [Columbia](../cities/columbia-mo.md) (16), [Jefferson City](../cities/jefferson-city-mo.md) (7), [OC Autism](../cities/oc-autism-mo.md) (6), [St. Peters](../cities/st-peters-mo.md) (6), [N/a](../cities/n-a-mo.md) (5), [North Kansas City](../cities/north-kansas-city-mo.md) (5), [St. Joseph](../cities/st-joseph-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (54), [Kansas City](../cities/kansas-city-mo.md) (22), [Springfield](../cities/springfield-mo.md) (21), [Columbia](../cities/columbia-mo.md) (15), [St. Peters](../cities/st-peters-mo.md) (8), [Jefferson City](../cities/jefferson-city-mo.md) (7), [N/a](../cities/n-a-mo.md) (6), [OC Autism](../cities/oc-autism-mo.md) (6), [Independence](../cities/independence-mo.md) (5), [North Kansas City](../cities/north-kansas-city-mo.md) (5)
 
-Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#mental-health-therapists) (159), [Behavior analysts](#behavior-analysts) (36), [Registered behavior technicians](#registered-behavior-technicians) (101), [Behavioral health technicians](#behavioral-health-technicians) (85), [Psychologists](#psychologists) (37)
+Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#mental-health-therapists) (158), [Behavior analysts](#behavior-analysts) (36), [Registered behavior technicians](#registered-behavior-technicians) (101), [Behavioral health technicians](#behavioral-health-technicians) (85), [Psychologists](#psychologists) (37)
 
 ## Social workers
 
-**68 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.14 and $37.77, with $36.06 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**68 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.14 and $37.77, with $36.06 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $26-35 per hour | Dec 28 |
+| Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $26-35 per hour | Dec 31 |
 | UnitedHealth Group | [Hospice Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bowling Green, MO | $28.75-$43.10/hr | Nov 16 |
 | Friendship Village | [Licensed Medical Social Worker PRN Home Health](https://carejobs.now/jobs/friendship-village/licensed-medical-social-worker-prn-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Nov 11 |
 | UnitedHealth Group | [Medical Social Worker LMSW or LCSW PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-lmsw-or-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $31.90 to $47.90 per hour | Oct 27 |
+| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Dec 31 |
 | Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri | $60-$85/hour | Dec 29 |
 | Mercy | [Social Work Care Manager II-IPCM-Weekend (Exempt)](https://carejobs.now/jobs/mercy/social-work-care-manager-ii-ipcm-weekend-exempt?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Dec 29 |
@@ -39,7 +40,6 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 | CHS (Community Health Systems) | [Social Worker LMSW](https://carejobs.now/jobs/chs-community-health-systems/social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Moberly, MO |  | Dec 18 |
 | MU Health Care | [Behavior Health Social Worker PRN](https://carejobs.now/jobs/mu-health-care/behavior-health-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $37.85 per hour | Dec 18 |
 | Mosaic Life Care | [Social Worker (MSW) - Long Term Acute Care](https://carejobs.now/jobs/mosaic-life-care/social-worker-msw-long-term-acute-care?utm_source=github&utm_medium=mental-health-jobs-list) | St. Joseph, MO |  | Dec 16 |
-| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Dec 16 |
 | Prime Healthcare | [Social Worker/Case Manager](https://carejobs.now/jobs/prime-healthcare/social-worker-case-manager?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO |  | Dec 16 |
 | SSM Health | [Social Worker](https://carejobs.now/jobs/ssm-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Jefferson City, St. Louis and 1 more, MO |  | Dec 16 |
 | SSM Health | [Social Worker Trauma Level 1 Emergency Department](https://carejobs.now/jobs/ssm-health/social-worker-trauma-level-1-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO |  | Dec 16 |
@@ -64,20 +64,20 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**159 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $31.64 and $58.25, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**158 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.64 and $58.25, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Brightli | [Counselor](https://carejobs.now/jobs/brightli/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Poplar Bluff and Salem, MO |  | Dec 31 |
+| Brightli | [Licensed Therapist](https://carejobs.now/jobs/brightli/licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, MO |  | Dec 31 |
+| Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Poplar Bluff, Springfield and 3 more, MO |  | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri |  | Dec 30 |
 | Amergis Healthcare Staffing | [Licensed Mental Health Practitioner (LPC)](https://carejobs.now/jobs/amergis/licensed-mental-health-practitioner-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Jefferson City, MO |  | Dec 30 |
 | LifeStance Health | [Licensed Clinical Therapist (LCSW, LPC, LMFT) Sign-on Bonus $5,000](https://carejobs.now/jobs/lifestance-health/licensed-clinical-therapist-lcsw-lpc-lmft-sign-on-bonus-5-000?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO | $85,640 - $116,826/year | Dec 30 |
-| Brightli | [School‑Based Therapist (Kirksville, MO)](https://carejobs.now/jobs/brightli/school-based-therapist-kirksville-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Kirksville, MO | $53,000 - $72,000/year | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri | $60-$85/hour | Dec 29 |
 | University Health (Kansas City) | [Resource Counselor- Population Health](https://carejobs.now/jobs/university-health-kansas-city/resource-counselor-population-health?utm_source=github&utm_medium=mental-health-jobs-list) | Northpoint, MO |  | Dec 29 |
 | University Health (Kansas City) | [Licensed Crisis Clinician (LMSW, LCSW, LPC) - Emergency Dept - Behavioral Health - PRN](https://carejobs.now/jobs/university-health-kansas-city/licensed-crisis-clinician-lmsw-lcsw-lpc-emergency-dept-behavioral-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO |  | Dec 29 |
-| Brightli | [Counselor](https://carejobs.now/jobs/brightli/counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Poplar Bluff and Salem, MO |  | Dec 23 |
-| Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, St. Louis and 3 more, MO |  | Dec 23 |
 | Saint Luke's Health System | [Intensive In-Home Therapist](https://carejobs.now/jobs/saint-lukes-health-system/intensive-in-home-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO |  | Dec 23 |
 | Freeman Health System | [Therapist - Hope Spring](https://carejobs.now/jobs/freeman-health-system/therapist-hope-spring?utm_source=github&utm_medium=mental-health-jobs-list) | OC Hope Spring, MO |  | Dec 22 |
 | Lyra Health | [Mental Health Therapist - Telehealth (Unrestricted LCSW, LMFT, LPC - Missouri)](https://carejobs.now/jobs/lyra-health/mental-health-therapist-telehealth-unrestricted-lcsw-lmft-lpc-missouri?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri | $70000 per year | Dec 21 |
@@ -111,10 +111,11 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**36 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $80.00 and $85.00, with $82.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**36 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $80.00 and $85.00, with $82.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Beyond Core Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/beyond-core-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MO |  | Dec 31 |
 | Avion ABA | [Remote Board Certified Behavior Analyst](https://carejobs.now/jobs/avion-aba/remote-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MO | $70-$100/hr | Dec 25 |
 | Freeman Health System | [BCaBA](https://carejobs.now/jobs/freeman-health-system/bcaba?utm_source=github&utm_medium=mental-health-jobs-list) | OC Autism, MO |  | Dec 16 |
 | Freeman Health System | [Board Certified Behavior Analyst](https://carejobs.now/jobs/freeman-health-system/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | OC Autism, MO |  | Dec 16 |
@@ -132,12 +133,12 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 | BrightSpring Health Services | [Virtual BCBA - Board Certified Behavior Analyst (Missouri Licensed)](https://carejobs.now/jobs/brightspring-health-services/virtual-bcba-board-certified-behavior-analyst-missouri-licensed?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $55-$60/hr | Nov 20 |
 | Behavioral Health Allies | [Academy Board Certified Behavior Analyst](https://carejobs.now/jobs/behavioral-health-allies/academy-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO | $67,688.03/year | Nov 19 |
 | Behavioral Health Allies | [Community Living Board Certified Behavior Analyst](https://carejobs.now/jobs/behavioral-health-allies/community-living-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO |  | Nov 19 |
+| All The Way ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/all-the-way-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MO | $90-$100/hr | Nov 17 |
 | Sunnyhill | [Board Certified Behavior Analyst](https://carejobs.now/jobs/sunnyhill/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Fenton, MO | $80000-$90000/yr | Nov 11 |
 | Avion ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/avion-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, Kansas City and 2 more, MO | $70-$100/hr | Nov 10 |
 | Kinfolk ABA | [Remote Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kinfolk-aba/remote-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | St. Peters, MO | $75-$90/hr | Nov 6 |
 | Archways ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/archways-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City and St. Peters, MO | $65-$95/hr | Oct 29 |
 | Archways ABA | [Board Certified Behavior Analyst - Springfield, MO](https://carejobs.now/jobs/archways-aba/board-certified-behavior-analyst-springfield-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, MO | $65-$95/hr | Oct 29 |
-| All The Way ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/all-the-way-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MO | $90-$100/hr | Oct 29 |
 | Acclimate ABA | [Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/acclimate-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis and N/a, MO |  | Oct 29 |
 | Acclimate ABA | [Board-Certified Behavior Analyst (BCBA) Assessment Specialist](https://carejobs.now/jobs/acclimate-aba/board-certified-behavior-analyst-bcba-assessment-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, MO | $60-$100/hr | Oct 29 |
 | Kids Club ABA - BCBA - Missouri | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kids-club-aba-bcba-missouri/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, St. Louis and 1 more, MO | $80000-$105000/yr | Oct 29 |
@@ -149,22 +150,21 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 | Sherwood Center for the Exceptional Child | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/sherwood-center-for-the-exceptional-child/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO | $65000-$75000/yr | Oct 20 |
 | Judevine | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/judevine/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Kirksville, MO | $72000-$80000/yr | Oct 20 |
 | Judevine | [Board Certified Behavior Analyst (BCBA) - Autism Services](https://carejobs.now/jobs/judevine/board-certified-behavior-analyst-bcba-autism-services?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $75000-$85000/yr | Oct 20 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri | $85,000-$110,000/yr | Aug 25 |
 | Genesis HealthCare | [Board Certified Behavior Analyst](https://carejobs.now/jobs/genesis-healthcare/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, Springfield and 1 more, MO |  | Aug 6 |
 
 ## Registered behavior technicians
 
-**101 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.50 and $25.00, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**101 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $25.00, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Care Options for Kids | [Registered Behavior Technician](https://carejobs.now/jobs/care-options-for-kids/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Grandview, MO |  | Dec 22 |
+| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT) / ABA Therapist](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Raymore, St. Peters and 6 more, MO | $21-$30/hr | Dec 31 |
+| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT) Afternoon/Evening Part Time](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt-afternoon-evening-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | St. Peters, Platte City and 7 more, MO | $21-$30/hr | Dec 31 |
+| Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Fulton MO](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-fulton-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Fulton, MO | $18-$25/hr | Dec 31 |
 | Beyond Core Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/beyond-core-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, Sunrise Beach and 6 more, MO | $23-$30/hr | Dec 30 |
 | Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Affton, St. Louis and 1 more, MO | $21-$30/hr | Dec 30 |
-| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT) / ABA Therapist](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | St. Peters, Grandview and 6 more, MO | $21-$30/hr | Dec 30 |
-| Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT) Afternoon/Evening Part Time](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt-afternoon-evening-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Arnold, Fenton and 7 more, MO | $21-$30/hr | Dec 30 |
-| Supportive Care ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | St. Joseph and Grain Valley, MO | $18-$28/hr | Dec 30 |
 | Beyond Core Therapy | [Bilingual Registered Behavior Technician (RBT)](https://carejobs.now/jobs/beyond-core-therapy/bilingual-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Independence, MO | $24-$29/hr | Dec 24 |
-| Care Options for Kids | [Registered Behavior Technician](https://carejobs.now/jobs/care-options-for-kids/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Grandview, MO |  | Dec 22 |
 | The Hope Institute for Children and Families | [BT/RBT - Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/bt-rbt-behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $16-$22/hr | Dec 21 |
 | Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Mount Vernon MO](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-mount-vernon-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Vernon, MO | $18-$25/hr | Dec 19 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis and Columbia, MO |  | Dec 17 |
@@ -173,7 +173,6 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 | Freeman Health System | [Behavior Therapist I - PRN](https://carejobs.now/jobs/freeman-health-system/behavior-therapist-i-prn?utm_source=github&utm_medium=mental-health-jobs-list) | OC Autism, MO |  | Dec 16 |
 | Freeman Health System | [Behavior Therapist ll](https://carejobs.now/jobs/freeman-health-system/behavior-therapist-ll?utm_source=github&utm_medium=mental-health-jobs-list) | OC Autism, MO |  | Dec 16 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | St. Charles, Farmington and 8 more, MO |  | Dec 15 |
-| Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Festus MO](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-festus-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Crystal City, MO | $18-$25/hr | Dec 15 |
 | Ro Health | [School Behavior Technician/Paraeducator](https://carejobs.now/jobs/ro-health/school-behavior-technician-paraeducator?utm_source=github&utm_medium=mental-health-jobs-list) | St. Louis, MO | $19-$23/hr | Dec 14 |
 | Golden Steps ABA | [Clinic Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/clinic-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Florissant, St. Louis and 1 more, MO |  | Dec 12 |
 | BrightSpring Health Services | [Registered Behavior Technician / RBT (Full Time Youth Clinic)](https://carejobs.now/jobs/brightspring-health-services/registered-behavior-technician-rbt-full-time-youth-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO | $15-$20/hr | Dec 9 |
@@ -189,26 +188,27 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 | Archways ABA | [Behavior Technician](https://carejobs.now/jobs/archways-aba/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Slater, Independence and 2 more, MO | $20-$30/hr | Oct 29 |
 | Archways ABA | [Behavior Technician Afternoon hours](https://carejobs.now/jobs/archways-aba/behavior-technician-afternoon-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Sedalia, St. Peters and 3 more, MO |  | Oct 29 |
 | Archways ABA | [Behavior Technician Full Day](https://carejobs.now/jobs/archways-aba/behavior-technician-full-day?utm_source=github&utm_medium=mental-health-jobs-list) | Plato, Columbia and 3 more, MO | $20-$40/hr | Oct 29 |
-| Aluma Care KS | [RBT Registered Behavior Technician - Kansas City, MO)](https://carejobs.now/jobs/aluma-care-ks/rbt-registered-behavior-technician-kansas-city-mo?utm_source=github&utm_medium=mental-health-jobs-list) | Kansas City, MO | $18-$25/hr | Oct 29 |
 | Acclimate ABA | [RBT](https://carejobs.now/jobs/acclimate-aba/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Bonne Terre, MO |  | Oct 29 |
 | Acclimate ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/acclimate-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Dexter, Branson and 23 more, MO | $20-$32/hr | Oct 29 |
 | Avion ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/avion-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Rombauer, Kearney and 9 more, MO | $18-$32/hr | Oct 29 |
+| Supportive Care ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Grain Valley, MO | $18-$28/hr | Oct 29 |
 | Shining Steps ABA | [Behavior Technician (BT/RBT) / After-School Hours / No RBT Required - (63367)](https://carejobs.now/jobs/shining-steps-aba/behavior-technician-bt-rbt-after-school-hours-no-rbt-required-63367?utm_source=github&utm_medium=mental-health-jobs-list) | Florissant, MO | $17-$24/hr | Oct 29 |
 | Shining Steps ABA | [Behavior Technician (BT/RBT) / Part-Time After-School Hours / St. Louis MO 63138](https://carejobs.now/jobs/shining-steps-aba/behavior-technician-bt-rbt-part-time-after-school-hours-st-louis-mo-63138?utm_source=github&utm_medium=mental-health-jobs-list) | Owensville, MO | $20-$22/hr | Oct 29 |
 | Shining Steps ABA | [Registered Behavior Technician (RBT) Blue Springs MO](https://carejobs.now/jobs/shining-steps-aba/registered-behavior-technician-rbt-blue-springs-mo?utm_source=github&utm_medium=mental-health-jobs-list) | St. Charles, MO | $20-$24/hr | Oct 29 |
 | Astro ABA | [Registered Behavior Technician](https://carejobs.now/jobs/astro-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Belton, MO | $20-$26/hr | Oct 22 |
 | Woodhaven Learning Center | [Registered Behavior Technician](https://carejobs.now/jobs/woodhaven-learning-center/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MO |  | Oct 20 |
+| BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Independence, MO | $21.00-$23.00/hour | Oct 19 |
 
 ## Behavioral health technicians
 
-**85 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.88 and $20.58, with $19.83 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**85 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.34 and $20.88, with $19.83 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Brightli | [Behavioral Health Technician - Part-Time](https://carejobs.now/jobs/brightli/behavioral-health-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | St. Peters, MO |  | Dec 31 |
 | Brightli | [Behavioral Health Technician - Adult](https://carejobs.now/jobs/brightli/behavioral-health-technician-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Kirksville, MO |  | Dec 30 |
 | Brightli | [Behavioral Health Technician- Youth](https://carejobs.now/jobs/brightli/behavioral-health-technician-youth?utm_source=github&utm_medium=mental-health-jobs-list) | Kirksville and Sedalia, MO |  | Dec 30 |
 | CoxHealth | [Psychiatric Technician II Cert (N)](https://carejobs.now/jobs/coxhealth/psychiatric-technician-ii-cert-n?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, MO |  | Dec 30 |
-| Brightli | [Behavioral Health Technician](https://carejobs.now/jobs/brightli/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, Salem and 3 more, MO |  | Dec 29 |
 | SSM Health | [Behavioral Health Technician](https://carejobs.now/jobs/ssm-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jefferson City and Wentzville, MO |  | Dec 29 |
 | University Health (Kansas City) | [Mental Health Technician - Inpatient Behavioral Health - PT Days (2 days per week, 7:00am - 7:00pm) - TMC](https://carejobs.now/jobs/university-health-kansas-city/mental-health-technician-inpatient-behavioral-health-pt-days-2-days-per-week-7-00am-7?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri |  | Dec 29 |
 | University Health (Kansas City) | [Therapeutic Support Specialist - Mental Health Tech / Weekend Overnight / Full Benefits + Shift Differential](https://carejobs.now/jobs/university-health-kansas-city/therapeutic-support-specialist-mental-health-tech-weekend-overnight-full-benefits-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Missouri |  | Dec 29 |
@@ -248,7 +248,7 @@ Jump to: [Social workers](#social-workers) (68), [Mental health therapists](#men
 
 ## Psychologists
 
-**37 open in Missouri. Updated Dec 31, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**37 open in Missouri. Updated Jan 1, 2027.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,15 +5,18 @@ description: "Open social work and mental health jobs at GLC Group (GLC On-The-G
 
 # GLC Group (GLC On-The-Go): social work and mental health jobs (2027)
 
-**14 open social work and mental health jobs at GLC Group (GLC On-The-Go) on this list. Updated Dec 31, 2026.** [GLC Group (GLC On-The-Go) on CareJobs.Now](https://carejobs.now/employers/glc-on-the-go?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**17 open social work and mental health jobs at GLC Group (GLC On-The-Go) on this list. Updated Jan 1, 2027.** [GLC Group (GLC On-The-Go) on CareJobs.Now](https://carejobs.now/employers/glc-on-the-go?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [LMSW (Licensed Masters of Social Worker) - Case Management - Washington, DC](https://carejobs.now/jobs/glc-on-the-go/lmsw-licensed-masters-of-social-worker-case-management-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 22 |
 | [LMSW - Emergency Department - Baltimore, MD](https://carejobs.now/jobs/glc-on-the-go/lmsw-emergency-department-baltimore-md?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Dec 18 |
+| [LMSW (Licensed Masters of Social Worker) - Emergency Department (ER) - Everett, WA](https://carejobs.now/jobs/glc-on-the-go/lmsw-licensed-masters-of-social-worker-emergency-department-er-everett-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, WA |  | Dec 16 |
+| [Social Worker - Acute Care - Lawrenceville, GA](https://carejobs.now/jobs/glc-on-the-go/social-worker-acute-care-lawrenceville-ga?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA |  | Dec 16 |
 | [Mental Health Tech (MHT) - Psychiatric - Montgomery, AL](https://carejobs.now/jobs/glc-on-the-go/mental-health-tech-mht-psychiatric-montgomery-al?utm_source=github&utm_medium=mental-health-jobs-list) | Montgomery, AL |  | Dec 15 |
 | [Behavioral Health Tech - Drug-Alcohol-Detox - Indianapolis, IN](https://carejobs.now/jobs/glc-on-the-go/behavioral-health-tech-drug-alcohol-detox-indianapolis-in?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN | $1,207 - $1,270/week | Dec 11 |
 | [LCSW - Clinic - Anchorage, AK](https://carejobs.now/jobs/glc-on-the-go/lcsw-clinic-anchorage-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $2,181 - $2,296/week | Dec 11 |

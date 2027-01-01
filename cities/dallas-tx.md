@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Dallas, TX (2027)"
-description: "24 open social work and mental health jobs in Dallas, Texas, with the pay each posting states. Updated every day."
+description: "22 open social work and mental health jobs in Dallas, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Dallas, TX (2027)
 
-**24 open social work and mental health jobs in Dallas, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Texas: [social workers](https://carejobs.now/occupations/social-worker/texas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/texas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open social work and mental health jobs in Dallas, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [social workers](https://carejobs.now/occupations/social-worker/texas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/texas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | Children's Health Dallas | [Clinical Social Worker MSW](https://carejobs.now/jobs/childrens-health-dallas/clinical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | UT Southwestern Medical Center | [PRN LMSW Social Worker - Home Health](https://carejobs.now/jobs/ut-southwestern-medical-center/prn-lmsw-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
-| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
-| Malone Healthcare | [Social Worker - Therapist - Dallas, TX](https://carejobs.now/jobs/malone-healthcare/social-worker-therapist-dallas-tx?utm_source=github&utm_medium=mental-health-jobs-list) | $1,751.69/week | Dec 30 |
+| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jan 1 |
+| LifeStance Health | [Licensed Marriage & Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | Anders Group | [Travel Social Worker](https://carejobs.now/jobs/anders-group/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Developmental Pathways | [Behavior Technician – ABA / Autism](https://carejobs.now/jobs/developmental-pathways/behavior-technician-aba-autism?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$28/hr | Dec 29 |
 | Candor Consulting & Diagnostics | [School Psychologist (Bilingual)](https://carejobs.now/jobs/candor-consulting-and-diagnostics/school-psychologist-bilingual?utm_source=github&utm_medium=mental-health-jobs-list) | $55.00 per hour | Dec 28 |
@@ -25,9 +25,7 @@ description: "24 open social work and mental health jobs in Dallas, Texas, with 
 | Developmental Pathways | [BCBA - Board Certified Behavior Analyst - Dallas](https://carejobs.now/jobs/developmental-pathways/bcba-board-certified-behavior-analyst-dallas?utm_source=github&utm_medium=mental-health-jobs-list) | $50/hr | Dec 24 |
 | Parkland Health | [Psychiatric Technician - Psychiatric Emergency Department](https://carejobs.now/jobs/parkland-health/psychiatric-technician-psychiatric-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | UT Southwestern Medical Center | [PRN LMSW Social Worker - Transplant](https://carejobs.now/jobs/ut-southwestern-medical-center/prn-lmsw-social-worker-transplant?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
-| LifeStance Health | [Licensed Marriage Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | LifeStance Health | [Licensed Professional Counselor (LPC)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | $75,000-$121,306/yr | Dec 22 |
-| UT Southwestern Medical Center | [LMSW Complex Case Manager](https://carejobs.now/jobs/ut-southwestern-medical-center/lmsw-complex-case-manager?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Bradford Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/bradford-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Behavioral Innovations | [BCBA](https://carejobs.now/jobs/behavioral-innovations/bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Butterfly Effects | [Registered Behavior Technician RBT - Sign on Bonus $500 (Daytime & afternoon)](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-rbt-sign-on-bonus-500-daytime-afternoon?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$25/hr | Dec 15 |

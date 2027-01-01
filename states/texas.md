@@ -1,27 +1,27 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Texas (2027)"
-description: "1,374 open social work and mental health jobs in Texas, at Action Behavior Centers, Reliant Healthcare Group, SPG Therapy & Education and others, with the pay each posting states. Updated every day."
+description: "1,366 open social work and mental health jobs in Texas, at Action Behavior Centers, OOS Management (LBAPS), Reliant Healthcare Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Texas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Houston](../cities/houston-tx.md) (29), [Dallas](../cities/dallas-tx.md) (24), [San Antonio](../cities/san-antonio-tx.md) (22), [Austin](../cities/austin-tx.md) (14), [Fort Worth](../cities/fort-worth-tx.md) (14), [Katy](../cities/katy-tx.md) (8), [McKinney](../cities/mckinney-tx.md) (8), [Conroe](../cities/conroe-tx.md) (6), [Plano](../cities/plano-tx.md) (6), [El Paso](../cities/el-paso-tx.md) (5), [Richmond](../cities/richmond-tx.md) (5), [Spring](../cities/spring-tx.md) (5), [The Woodlands](../cities/the-woodlands-tx.md) (5)
+By city: [Houston](../cities/houston-tx.md) (30), [Dallas](../cities/dallas-tx.md) (22), [San Antonio](../cities/san-antonio-tx.md) (20), [Austin](../cities/austin-tx.md) (15), [Fort Worth](../cities/fort-worth-tx.md) (14), [McKinney](../cities/mckinney-tx.md) (9), [Katy](../cities/katy-tx.md) (8), [Plano](../cities/plano-tx.md) (6), [Conroe](../cities/conroe-tx.md) (5), [El Paso](../cities/el-paso-tx.md) (5), [Richmond](../cities/richmond-tx.md) (5), [Spring](../cities/spring-tx.md) (5)
 
-Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#mental-health-therapists) (358), [Behavior analysts](#behavior-analysts) (333), [Registered behavior technicians](#registered-behavior-technicians) (336), [Behavioral health technicians](#behavioral-health-technicians) (87), [Psychologists](#psychologists) (58)
+Jump to: [Social workers](#social-workers) (199), [Mental health therapists](#mental-health-therapists) (355), [Behavior analysts](#behavior-analysts) (333), [Registered behavior technicians](#registered-behavior-technicians) (335), [Behavioral health technicians](#behavioral-health-technicians) (86), [Psychologists](#psychologists) (58)
 
 ## Social workers
 
-**202 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.50 and $40.20, with $36.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**199 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.50 and $40.20, with $36.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Dallas and 4 more, TX |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Dallas and 3 more, TX |  | Dec 31 |
 | AdventHealth | [Licensed Clinical Social Work Therapist PRN](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-work-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Burleson, TX | $27.18 - $50.55/hour | Dec 23 |
 | Houston Methodist | [Social Worker I - Outpatient Oncology - Cypress, TX](https://carejobs.now/jobs/houston-methodist/social-worker-i-outpatient-oncology-cypress-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Cypress, TX |  | Dec 21 |
 | Children's Health Dallas | [Clinical Social Worker MSW](https://carejobs.now/jobs/childrens-health-dallas/clinical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Dec 17 |
@@ -34,17 +34,21 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | Enhabit Home Health & Hospice | [PRN Social Worker - LMSW](https://carejobs.now/jobs/enhabit-home-health-and-hospice/prn-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Brownwood, TX |  | Oct 8 |
 | AdventHealth | [Clinical Social Worker Behavioral Health](https://carejobs.now/jobs/adventhealth/clinical-social-worker-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Killeen, TX | $27.18 - $50.55/hour | Sep 2 |
 | Aspen Medical | [Licensed Clinical Social Worker](https://carejobs.now/jobs/aspen-medical/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX |  | Aug 12 |
+| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Jan 1 |
+| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, Houston and 2 more, TX |  | Dec 31 |
+| Avir at Bradburn | [Social Worker](https://carejobs.now/jobs/avir-at-bradburn/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Grand Saline, TX |  | Dec 31 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Robstown, Longview and 1 more, TX |  | Dec 31 |
+| Houston Methodist | [Lead Social Worker / Psychiatry - Houston, TX](https://carejobs.now/jobs/houston-methodist/lead-social-worker-psychiatry-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 31 |
+| PACS Group | [Licensed Social Worker](https://carejobs.now/jobs/pacs-group/licensed-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney, TX |  | Dec 31 |
+| University Health System - San Antonio | [Senior Master Social Worker](https://carejobs.now/jobs/university-health-system-san-antonio/senior-master-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX | $28.50-$47/hr | Dec 31 |
 | Beyond Faith Home Care | [Licensed Master Social Worker (LMSW) - Home Health](https://carejobs.now/jobs/beyond-faith-home-care/licensed-master-social-worker-lmsw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita Falls, TX |  | Dec 30 |
 | LifeCare Home Health | [Licensed Master Social Worker (LMSW) - Home Health](https://carejobs.now/jobs/lifecare-home-health/licensed-master-social-worker-lmsw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita Falls, TX |  | Dec 30 |
-| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Dec 30 |
 | Concentric Healthcare Solutions | [LPNT Rehab (Compton) - Travel: Licened Masters Social Worker (LMSW) - Baylor St Luke Houston ARU ...](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-rehab-compton-travel-licened-masters-social-worker-lmsw-baylor-st-luke-houston-aru?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 30 |
-| Malone Healthcare | [Social Worker - Therapist - Dallas, TX](https://carejobs.now/jobs/malone-healthcare/social-worker-therapist-dallas-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX | $1,751.69/week | Dec 30 |
 | Heart to Heart Hospice | [Social Worker](https://carejobs.now/jobs/heart-to-heart-hospice/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos, Decatur and 5 more, TX |  | Dec 30 |
 | VitalCaring | [Hospice Medical Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Leander and Houston, TX |  | Dec 30 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Robstown, Longview and 1 more, TX |  | Dec 30 |
 | Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Big Spring, Colorado City and 2 more, TX | $39,000-$105,000/yr | Dec 30 |
 | Anders Group | [Travel Social Worker](https://carejobs.now/jobs/anders-group/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Dec 29 |
-| Baylor Scott & White Health | [Social Worker MSW I](https://carejobs.now/jobs/baylor-scott-and-white-health/social-worker-msw-i?utm_source=github&utm_medium=mental-health-jobs-list) | Temple, McKinney and 4 more, TX |  | Dec 29 |
+| Baylor Scott & White Health | [Social Worker MSW I](https://carejobs.now/jobs/baylor-scott-and-white-health/social-worker-msw-i?utm_source=github&utm_medium=mental-health-jobs-list) | Temple, McKinney and 3 more, TX |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Texas | $60-$85/hour | Dec 29 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Houston, TX](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 29 |
 | Avir at La Hacienda | [Licensed Social Worker](https://carejobs.now/jobs/avir-at-la-hacienda/licensed-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Eagle Pass, TX |  | Dec 29 |
@@ -57,19 +61,17 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | Memorial Hermann Health System | [Social Worker, Licd Master](https://carejobs.now/jobs/memorial-hermann/social-worker-licd-master?utm_source=github&utm_medium=mental-health-jobs-list) | Houston and Katy, TX |  | Dec 23 |
 | UnitedHealth Group | [Hospice Social Worker - Rockwall, TX - PRN](https://carejobs.now/jobs/unitedhealth-group/hospice-social-worker-rockwall-tx-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Rockwall, TX | $31.90 to $47.90 per hour | Dec 23 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Houston, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX | $1991/wk | Dec 22 |
-| Creative Solutions in Healthcare | [Licensed Social Worker - LMSW or LBSW](https://carejobs.now/jobs/creative-solutions-in-healthcare/licensed-social-worker-lmsw-or-lbsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, Tyler and 7 more, TX |  | Dec 22 |
-| Mesa Vista Inn Health Center | [Licensed Social Worker - LMSW or LBSW](https://carejobs.now/jobs/mesa-vista-inn-health-center/licensed-social-worker-lmsw-or-lbsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX |  | Dec 22 |
-| UT Southwestern Medical Center | [LMSW Complex Case Manager](https://carejobs.now/jobs/ut-southwestern-medical-center/lmsw-complex-case-manager?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Dec 22 |
-| Silverado | [Part-time Social Worker, MSW](https://carejobs.now/jobs/silverado/part-time-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | The Woodlands, TX | $38 - $43/hour | Dec 22 |
 
 ## Mental health therapists
 
-**358 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.50 and $62.50, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**355 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.50 and $62.50, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UTMB Health | [Mental Health Clinician (MHC) - Ney Unit](https://carejobs.now/jobs/utmb-health/mental-health-clinician-mhc-ney-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Hondo, TX |  | Oct 27 |
 | GRO Community | [Licensed FTWO Therapist](https://carejobs.now/jobs/gro-community/licensed-ftwo-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX |  | Dec 15 |
+| LifeStance Health | [Licensed Marriage & Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Dallas and 1 more, TX |  | Dec 31 |
+| Sailor Health | [Remote Bilingual Therapist (Spanish) – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-bilingual-therapist-spanish-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Texas |  | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Texas |  | Dec 30 |
 | LifePoint Health | [Inpatient Therapist PRN, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/inpatient-therapist-prn-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, McKinney and 1 more, TX |  | Dec 30 |
 | LifePoint Health | [Inpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/inpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, Carrollton and 2 more, TX |  | Dec 30 |
@@ -91,27 +93,25 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | Liberty Resources | [Community Based Therapist](https://carejobs.now/jobs/liberty-resources/community-based-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Corpus Christi, TX |  | Dec 23 |
 | Children's Health Dallas | [Milieu Therapist - Eating Disorders](https://carejobs.now/jobs/childrens-health-dallas/milieu-therapist-eating-disorders?utm_source=github&utm_medium=mental-health-jobs-list) | Plano, TX |  | Dec 23 |
 | Youth Opportunity Investments | [Mental Health Therapist](https://carejobs.now/jobs/youth-opportunity-investments/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Rockdale, TX |  | Dec 23 |
-| LifeStance Health | [Licensed Professional Counselor (LPC)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Dallas and 3 more, TX | $75,000-$121,306/yr | Dec 22 |
-| LifeStance Health | [Licensed Marriage Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Dallas and 2 more, TX |  | Dec 22 |
+| LifeStance Health | [Licensed Professional Counselor (LPC)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Dallas and 2 more, TX | $75,000-$121,306/yr | Dec 22 |
 | LifeStance Health | [Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Houston and Plano, TX |  | Dec 22 |
 | Astrocare Home Healthcare | [Aquatic Therapist](https://carejobs.now/jobs/astrocare-home-healthcare/aquatic-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Pasadena, Houston and 5 more, TX | $55-60 hourly | Dec 22 |
 | Connections Wellness Group | [Group Therapist](https://carejobs.now/jobs/connections-wellness-group/group-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney and Fort Worth, TX |  | Dec 22 |
 | UTMB Health | [Mental Health Clinician (MHC) - Skyview Unit](https://carejobs.now/jobs/utmb-health/mental-health-clinician-mhc-skyview-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Rusk, TX |  | Dec 22 |
 | Eating Recovery Center | [Primary Therapist I](https://carejobs.now/jobs/eating-recovery-center/primary-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | Round Rock, TX |  | Dec 21 |
 | BlueSky Telepsych | [Psychotherapist](https://carejobs.now/jobs/bluesky-telepsych/psychotherapist?utm_source=github&utm_medium=mental-health-jobs-list) | Texas City, TX | $60-$70/hr | Dec 19 |
-| LifePoint Health | [Outpatient Therapist PRN](https://carejobs.now/jobs/lifepoint-health/outpatient-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Dec 18 |
 | Summit BHC | [Therapist - 1 Acute](https://carejobs.now/jobs/summit-bhc/therapist-1-acute?utm_source=github&utm_medium=mental-health-jobs-list) | Harlingen, TX |  | Dec 18 |
+| LifePoint Health | [Activity Therapist, PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney, TX |  | Dec 17 |
 | Neuropsychiatric Hospitals | [IOP Therapist](https://carejobs.now/jobs/neuropsychiatric-hospitals/iop-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Clear Lake, TX |  | Dec 17 |
 | Acadia Healthcare | [Outpatient Therapist Full Time](https://carejobs.now/jobs/acadia-healthcare/outpatient-therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita Falls, TX |  | Dec 17 |
 | Acadia Healthcare | [PRN Therapist](https://carejobs.now/jobs/acadia-healthcare/prn-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Belton, TX |  | Dec 17 |
 | UTMB Health | [Mental Health Clinician (MHC) - Coffield Unit](https://carejobs.now/jobs/utmb-health/mental-health-clinician-mhc-coffield-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Tennessee Colony, TX |  | Dec 17 |
 | Discovery Behavioral Health | [MH Therapist](https://carejobs.now/jobs/discovery-behavioral-health/mh-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Irving, TX | $55,000 - $67,000/year | Dec 16 |
 | Acadia Healthcare | [Therapist](https://carejobs.now/jobs/acadia-healthcare/therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Belton, TX |  | Dec 16 |
-| InMindOut Emotional Wellness Center | [Clinician, Therapist, LPC, LMFT, LCSW](https://carejobs.now/jobs/inmindout-emotional-wellness-center/clinician-therapist-lpc-lmft-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Spring Branch, Schertz and 2 more, TX | $63,000-$93,600/yr | Dec 15 |
 
 ## Behavior analysts
 
-**333 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $73.77 and $87.50, with $74.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**333 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $73.77 and $87.50, with $74.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -158,24 +158,24 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 
 ## Registered behavior technicians
 
-**336 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.00 and $23.50, with $22.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**335 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.00 and $23.50, with $22.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Merakey | [Behavior Technician](https://carejobs.now/jobs/merakey/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, TX |  | Dec 31 |
+| Merakey | [Behavior Technician](https://carejobs.now/jobs/merakey/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, TX |  | Jan 1 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Weatherford, The Colony and 23 more, TX | $16-$29/hr | Dec 31 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, Weatherford and 23 more, TX |  | Dec 31 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Katy, Allen and 2 more, TX | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Katy, Allen and 1 more, TX | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Katy, Allen and 1 more, TX | $16-$26/hr | Dec 31 |
+| Hidden Light ABA | [Registered Behavior Technician (RBT) - JP75704](https://carejobs.now/jobs/hidden-light-aba/registered-behavior-technician-rbt-jp75704?utm_source=github&utm_medium=mental-health-jobs-list) | Tyler, TX | $20-$24/hr | Dec 31 |
 | Alpaca Health | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Flower Mound, Bellaire and 23 more, TX | $20-$30/hr | Dec 30 |
 | Therapy & Beyond | [Part-time Registered Behavior Technician (RBT) / Behavior Technician (BT)](https://carejobs.now/jobs/therapy-and-beyond/part-time-registered-behavior-technician-rbt-behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney, TX | $18.00-$21.00 / hour | Dec 30 |
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | McKinney, Katy and 6 more, TX | $16-$29/hr | Dec 30 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Weatherford, The Colony and 23 more, TX | $16-$29/hr | Dec 30 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, Weatherford and 23 more, TX |  | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Katy, Allen and 1 more, TX | $16-$26/hr | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Katy, Allen and 1 more, TX | $16-$26/hr | Dec 30 |
 | Therapy & Beyond | [Registered Behavior Technician (RBT) / Behavior Technician (BT)](https://carejobs.now/jobs/therapy-and-beyond/registered-behavior-technician-rbt-behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, Sugar Land and 3 more, TX |  | Dec 29 |
 | Gracent | [Behavior Technician](https://carejobs.now/jobs/gracent/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Denton, Keller and 2 more, TX | $18-$19/hr | Dec 29 |
 | Developmental Pathways | [Behavior Technician – ABA / Autism](https://carejobs.now/jobs/developmental-pathways/behavior-technician-aba-autism?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, Greenville and 1 more, TX | $19-$28/hr | Dec 29 |
 | Hidden Light ABA | [RBT (Registered Behavior Technician) - NS77081](https://carejobs.now/jobs/hidden-light-aba/rbt-registered-behavior-technician-ns77081?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX | $20-$24/hr | Dec 28 |
 | Hidden Light ABA | [RBT (Registered Behavior Technician) - SM77338](https://carejobs.now/jobs/hidden-light-aba/rbt-registered-behavior-technician-sm77338?utm_source=github&utm_medium=mental-health-jobs-list) | Humble, TX | $20-$24/hr | Dec 28 |
-| Hidden Light ABA | [RBT (Registered Behavior Technician) - TS77072](https://carejobs.now/jobs/hidden-light-aba/rbt-registered-behavior-technician-ts77072?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX | $20-$24/hr | Dec 28 |
 | Hidden Talents ABA | [RBT](https://carejobs.now/jobs/hidden-talents-aba/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Houston and Baytown, TX | $17-$30/hr | Dec 28 |
 | Olive Branch ABA | [Bilingual RBT Spanish English Elgin](https://carejobs.now/jobs/olive-branch-aba/bilingual-rbt-spanish-english-elgin?utm_source=github&utm_medium=mental-health-jobs-list) | Elgin, TX |  | Dec 28 |
 | Olive Branch ABA | [Bilingual RBT Spanish English South Austin](https://carejobs.now/jobs/olive-branch-aba/bilingual-rbt-spanish-english-south-austin?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX |  | Dec 28 |
@@ -183,7 +183,6 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | Cortica | [Full Time ABA Therapist](https://carejobs.now/jobs/cortica/full-time-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Plano, TX | $18.90- $25.35 per hour | Dec 25 |
 | Cortica | [ABA Behavior Technician](https://carejobs.now/jobs/cortica/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | The Woodlands, TX | $18.72 to $25.12 per hour | Dec 25 |
 | The Hope Institute for Children and Families | [BT/RBT - Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/bt-rbt-behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Austin, TX | $16-$22/hr | Dec 21 |
-| Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Kyle, Pearland and 5 more, TX |  | Dec 21 |
 | Merakey | [Registered Behavior Technician](https://carejobs.now/jobs/merakey/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, TX |  | Dec 17 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | The Woodlands, Tyler and 12 more, TX |  | Dec 17 |
 | Merakey | [Registered Behavior Technician Fee for Service](https://carejobs.now/jobs/merakey/registered-behavior-technician-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, TX |  | Dec 16 |
@@ -202,19 +201,21 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | BlueSprig | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX | $20.00-$22.00/hour | Dec 5 |
 | OOS Management (LBAPS) | [Certified RBT in Porter, TX / Current RBT Certification Required / $22-$25/hr](https://carejobs.now/jobs/oos-management-lbaps/certified-rbt-in-porter-tx-current-rbt-certification-required-22-25-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Humble and Porter, TX | $22.00 to $25.00 per hour | Dec 3 |
 | OOS Management (LBAPS) | [Certified RBT in Harker Heights, TX / Current RBT Certification Required / $22-$25/hr](https://carejobs.now/jobs/oos-management-lbaps/certified-rbt-in-harker-heights-tx-current-rbt-certification-required-22-25-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Harker Heights and Humble, TX | $22.00 to $25.00 per hour | Dec 3 |
+| OOS Management (LBAPS) | [Certified RBT in San Marcos, TX / Current RBT Certification Required / $22-$25/hr](https://carejobs.now/jobs/oos-management-lbaps/certified-rbt-in-san-marcos-tx-current-rbt-certification-required-22-25-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Humble and San Marcos, TX | $22.00 to $25.00 per hour | Dec 3 |
 
 ## Behavioral health technicians
 
-**87 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $22.00, with $21.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**86 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $22.00, with $21.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ScionHealth | [Mental Health Technician](https://carejobs.now/jobs/scionhealth/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Palestine, TX |  | Dec 31 |
+| Steady Strides ABA | [Registered Behavioral Technician (RBT),](https://carejobs.now/jobs/steady-strides-aba/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Channelview, Oak Ridge North and 8 more, TX | $21-$29/hr | Dec 31 |
 | LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Worth, Conroe and 3 more, TX |  | Dec 30 |
-| Amergis Healthcare Staffing | [Licensed Psychiatric Technician](https://carejobs.now/jobs/amergis/licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Psychiatric Technician](https://carejobs.now/jobs/amergis/licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX | $20-$42/hr | Dec 30 |
 | Texana Center | [Psych Tech PRN](https://carejobs.now/jobs/texana-center/psych-tech-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Rosenberg, TX | $16.59-$18.43/hr | Dec 30 |
 | DHR Health | [Psych Tech- PRN- Days- BH Flex](https://carejobs.now/jobs/dhr-health/psych-tech-prn-days-bh-flex?utm_source=github&utm_medium=mental-health-jobs-list) | Edinburg, TX |  | Dec 30 |
 | DHR Health | [Psych Tech- PRN- Nights- BH Flex](https://carejobs.now/jobs/dhr-health/psych-tech-prn-nights-bh-flex?utm_source=github&utm_medium=mental-health-jobs-list) | Edinburg, TX |  | Dec 30 |
-| Steady Strides ABA | [Registered Behavioral Technician (RBT).](https://carejobs.now/jobs/steady-strides-aba/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Oak Ridge North, Rosharon and 7 more, TX | $21-$29/hr | Dec 30 |
 | Eating Recovery Center | [Behavioral Health Technician Full-Time Day](https://carejobs.now/jobs/eating-recovery-center/behavioral-health-technician-full-time-day?utm_source=github&utm_medium=mental-health-jobs-list) | Plano Legacy, TX |  | Dec 29 |
 | Shannon Health | [Mental Health Tech](https://carejobs.now/jobs/shannon-health/mental-health-tech?utm_source=github&utm_medium=mental-health-jobs-list) | San Angelo, TX |  | Dec 29 |
 | Texas Health Resources | [Mental Health Technician - Night Shift](https://carejobs.now/jobs/texas-health-resources/mental-health-technician-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, TX |  | Dec 29 |
@@ -248,11 +249,10 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | Texas Children's | [Psychiatric Technician](https://carejobs.now/jobs/texas-childrens/psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Nov 17 |
 | Behavioral Innovations | [Behavioral Technician](https://carejobs.now/jobs/behavioral-innovations/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tomball, Spring and 23 more, TX | $15-$18/hr | Nov 13 |
 | Georgetown Behavioral Health Institute | [Mental Health Tech Day Shift](https://carejobs.now/jobs/georgetown-behavioral-health-institute/mental-health-tech-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, TX |  | Nov 5 |
-| Georgetown Behavioral Health Institute | [Mental Health Tech Night Shift 7p - 7a (1.5k Sign On Bonus)](https://carejobs.now/jobs/georgetown-behavioral-health-institute/mental-health-tech-night-shift-7p-7a-1-5k-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, TX |  | Nov 5 |
 
 ## Psychologists
 
-**58 open in Texas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.50 and $55.00, with $54.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**58 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $52.50 and $55.00, with $54.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -293,7 +293,7 @@ Jump to: [Social workers](#social-workers) (202), [Mental health therapists](#me
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Arlington, Woodlands and 16 more, TX |  | Oct 19 |
 | Nexus Health Systems | [Neuropsychologist](https://carejobs.now/jobs/nexus-health-systems/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe, TX |  | Oct 13 |
 | Bright Pathways | [Autism Diagnostic Evaluator – Psychologist / Psychological Associate](https://carejobs.now/jobs/bright-pathways/autism-diagnostic-evaluator-psychologist-psychological-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Plano, TX | $50-$150/hr | Oct 13 |
+| Baylor Scott & White Health | [Child Development Psychologist, Ph.D. Psy.D.](https://carejobs.now/jobs/baylor-scott-and-white-health/child-development-psychologist-ph-d-psy-d?utm_source=github&utm_medium=mental-health-jobs-list) | Temple, TX |  | Oct 7 |
 | Cook Children's | [Pediatric and Adolescent Psychologist](https://carejobs.now/jobs/cook-childrens/pediatric-and-adolescent-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Denton, TX |  | Oct 2 |
 | R3 Continuum | [Independent Contract Clinical Neuropsychologist - TX -200](https://carejobs.now/jobs/r3-continuum/independent-contract-clinical-neuropsychologist-tx-200?utm_source=github&utm_medium=mental-health-jobs-list) | Texas |  | Oct 1 |
-| Aspen Medical | [Clinical Psychologist](https://carejobs.now/jobs/aspen-medical/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | San Antonio, TX |  | Aug 12 |
 

@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Optimal Care Therapy, w
 
 # Optimal Care Therapy: social work and mental health jobs (2027)
 
-**7 open social work and mental health jobs at Optimal Care Therapy on this list. Updated Dec 31, 2026.** [Optimal Care Therapy on CareJobs.Now](https://carejobs.now/employers/optimal-care-therapy?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at Optimal Care Therapy on this list. Updated Jan 1, 2027.** [Optimal Care Therapy on CareJobs.Now](https://carejobs.now/employers/optimal-care-therapy?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -20,3 +20,4 @@ description: "Open social work and mental health jobs at Optimal Care Therapy, w
 | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/optimal-care-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL | $65-$70/hr | Oct 29 |
 | [Board Certified Behavior Analyst (BCBA) Hybrid](https://carejobs.now/jobs/optimal-care-therapy/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Chicago, IL | $65-$70/hr | Oct 29 |
 | [Board Certified Behavior Analyst (Virtual)](https://carejobs.now/jobs/optimal-care-therapy/board-certified-behavior-analyst-virtual?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN | $65-$70/hr | Oct 29 |
+| [Registered Behavior Technician](https://carejobs.now/jobs/optimal-care-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fairview, TN | $30000-$40000/yr | Oct 29 |

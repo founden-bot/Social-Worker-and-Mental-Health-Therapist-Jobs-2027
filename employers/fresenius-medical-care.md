@@ -5,15 +5,17 @@ description: "Open social work and mental health jobs at Fresenius Medical Care,
 
 # Fresenius Medical Care: social work and mental health jobs (2027)
 
-**24 open social work and mental health jobs at Fresenius Medical Care on this list. Updated Dec 31, 2026.** [Fresenius Medical Care on CareJobs.Now](https://carejobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**24 open social work and mental health jobs at Fresenius Medical Care on this list. Updated Jan 1, 2027.** [Fresenius Medical Care on CareJobs.Now](https://carejobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Master Social Worker - MSW - Camp Hill, PA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-camp-hill-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Camp Hill, PA |  | Dec 31 |
+| [Master Social Worker - MSW - Omak, WA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-omak-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Omak, WA | $24-$41/hr | Dec 31 |
+| [Master Social Worker - MSW - Part time - Charlotte, NC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-part-time-charlotte-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Charlotte, NC |  | Dec 31 |
 | [Master Social Worker - MSW - Houston, TX](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Houston, TX |  | Dec 29 |
 | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
 | [Master Social Worker - MSW - Milwaukee, WI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-milwaukee-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Milwaukee, WI |  | Dec 24 |
@@ -26,7 +28,6 @@ description: "Open social work and mental health jobs at Fresenius Medical Care,
 | [Master Social Worker - MSW - Part time - Mobile, AL](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-part-time-mobile-al?utm_source=github&utm_medium=mental-health-jobs-list) | Mobile, AL |  | Dec 15 |
 | [Master Social Worker - MSW - Skokie, IL](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-skokie-il?utm_source=github&utm_medium=mental-health-jobs-list) | Skokie, IL |  | Dec 15 |
 | [Social Worker - Nashville, TN](https://carejobs.now/jobs/fresenius-medical-care/social-worker-nashville-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 9 |
-| [Master Social Worker - MSW - Baltimore, MD](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-baltimore-md?utm_source=github&utm_medium=mental-health-jobs-list) | Baltimore, MD |  | Dec 8 |
 | [Dialysis Social Worker - Harriman, TN](https://carejobs.now/jobs/fresenius-medical-care/dialysis-social-worker-harriman-tn?utm_source=github&utm_medium=mental-health-jobs-list) | Harriman, TN |  | Dec 4 |
 | [Master Social Worker - MSW - Ashland, WI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-ashland-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Ashland, WI |  | Dec 3 |
 | [Master Social Worker - MSW - Morgantown, WV](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-morgantown-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Morgantown, WV |  | Dec 3 |
@@ -36,4 +37,3 @@ description: "Open social work and mental health jobs at Fresenius Medical Care,
 | [Master Social Worker - MSW - Santa Fe, NM](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-santa-fe-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Fe, NM |  | Nov 5 |
 | [Social Worker - Kailua Kona, HI](https://carejobs.now/jobs/fresenius-medical-care/social-worker-kailua-kona-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Kailua-Kona, HI | $28.51 - $43.41/hour | Oct 28 |
 | [Master Social Worker - MSW - Kailua Kona, HI](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-kailua-kona-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Kailua-Kona, HI |  | Oct 27 |
-| [Master Social Worker - MSW - Sioux City, IA](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-sioux-city-ia?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux City, IA |  | Sep 28 |

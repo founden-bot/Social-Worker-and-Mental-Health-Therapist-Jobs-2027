@@ -1,21 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Washington, DC (2027)"
-description: "75 open social work and mental health jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "76 open social work and mental health jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Washington, DC (2027)
 
-**75 open social work and mental health jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [social workers](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**76 open social work and mental health jobs in Washington, DC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in District of Columbia: [social workers](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
-| Amergis Healthcare Staffing | [Licensed Addiction Counselor](https://carejobs.now/jobs/amergis/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Addiction Counselor](https://carejobs.now/jobs/amergis/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jan 1 |
 | SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
@@ -25,6 +25,7 @@ description: "75 open social work and mental health jobs in Washington, District
 | Kolmac Integrated Behavioral Health | [Licensed Mental Health Therapist IOP](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/licensed-mental-health-therapist-iop?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
 | Kolmac Integrated Behavioral Health | [Outpatient Mental Health Therapist (Adult)](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/outpatient-mental-health-therapist-adult?utm_source=github&utm_medium=mental-health-jobs-list) | up to $100,000/year | Dec 28 |
 | National Therapy Center | [BCBA-Part Time, Remote/Telehealth MD/VA LBA Required](https://carejobs.now/jobs/national-therapy-center/bcba-part-time-remote-telehealth-md-va-lba-required?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$90/hr | Dec 23 |
+| GLC Group (GLC On-The-Go) | [LMSW (Licensed Masters of Social Worker) - Case Management - Washington, DC](https://carejobs.now/jobs/glc-on-the-go/lmsw-licensed-masters-of-social-worker-case-management-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | Capitol Hill Consortium for Counseling & Consultation | [Child Psychotherapists](https://carejobs.now/jobs/capitol-hill-consortium-for-counseling-and-consultation/child-psychotherapists?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Capitol Hill Consortium for Counseling & Consultation | [Psychologists Needed](https://carejobs.now/jobs/capitol-hill-consortium-for-counseling-and-consultation/psychologists-needed?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
 | Capitol Hill Consortium for Counseling & Consultation | [Psychotherapists](https://carejobs.now/jobs/capitol-hill-consortium-for-counseling-and-consultation/psychotherapists?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |

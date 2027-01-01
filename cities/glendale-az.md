@@ -1,26 +1,25 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Glendale, AZ (2027)"
-description: "16 open social work and mental health jobs in Glendale, Arizona, with the pay each posting states. Updated every day."
+description: "15 open social work and mental health jobs in Glendale, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Glendale, AZ (2027)
 
-**16 open social work and mental health jobs in Glendale, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [social workers](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open social work and mental health jobs in Glendale, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [social workers](https://carejobs.now/occupations/social-worker/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/arizona?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/arizona?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arizona](../states/arizona.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Children's Specialized ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Gifted Healthcare | [Local School Psychologist - Glendale, AZ](https://carejobs.now/jobs/gifted-healthcare/local-school-psychologist-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | $51 per hour | Dec 30 |
 | Life Skills Autism Academy | [Spanish Speaking Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/spanish-speaking-center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$25/hr | Dec 30 |
-| Applied ABC | [Board Certified Behavior Analyst - Glendale, AZ](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | $95000-$110000/yr | Dec 29 |
 | Cortica | [Behavior Technician (Play-Based ABA)](https://carejobs.now/jobs/cortica/behavior-technician-play-based-aba?utm_source=github&utm_medium=mental-health-jobs-list) | $21.50-$29.15/hr | Dec 25 |
 | Center for Social Dynamics | [Partly Remote BCBA](https://carejobs.now/jobs/center-for-social-dynamics/partly-remote-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $85,000 - $100,000/year | Dec 23 |
 | Centria Autism | [Center-Based Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/centria-autism/center-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
-| Children's Specialized ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | New Horizon Community Care | [Behavioral Health Technician (BHT) - Youth Day Programming (Glendale) - Glendale, AZ](https://carejobs.now/jobs/new-horizon-community-care/behavioral-health-technician-bht-youth-day-programming-glendale-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$27/hr | Dec 17 |
 | New Horizon Community Care | [Behavioral Health Technician (BHT) - Glendale, AZ](https://carejobs.now/jobs/new-horizon-community-care/behavioral-health-technician-bht-glendale-az?utm_source=github&utm_medium=mental-health-jobs-list) | $23-$27/hr | Dec 11 |
 | Backpack Healthcare | [Licensed Professional Counselor - Arizona](https://carejobs.now/jobs/backpack-healthcare/licensed-professional-counselor-arizona?utm_source=github&utm_medium=mental-health-jobs-list) | $55/Hour | Dec 8 |

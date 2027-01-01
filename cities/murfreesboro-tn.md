@@ -1,19 +1,18 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Murfreesboro, TN (2027)"
-description: "12 open social work and mental health jobs in Murfreesboro, Tennessee, with the pay each posting states. Updated every day."
+description: "11 open social work and mental health jobs in Murfreesboro, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Murfreesboro, TN (2027)
 
-**12 open social work and mental health jobs in Murfreesboro, TN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Tennessee: [social workers](https://carejobs.now/occupations/social-worker/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open social work and mental health jobs in Murfreesboro, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [social workers](https://carejobs.now/occupations/social-worker/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/tennessee?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/tennessee?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Associates in Pediatric Therapy | [Registered Behavior Technician](https://carejobs.now/jobs/associates-in-pediatric-therapy/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Associates in Pediatric Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/associates-in-pediatric-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |
 | CHE Behavioral | [Now Hiring: Licensed Mental Health Clinician (Murfreesboro, TN)](https://carejobs.now/jobs/che-behavioral/now-hiring-licensed-mental-health-clinician-murfreesboro-tn?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Acadia Healthcare | [Social Worker](https://carejobs.now/jobs/acadia-healthcare/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 8 |

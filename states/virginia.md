@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Virginia (2027)"
-description: "939 open social work and mental health jobs in Virginia, at Bon Secours, Avenues Recovery, Riverside Health and others, with the pay each posting states. Updated every day."
+description: "932 open social work and mental health jobs in Virginia, at Bon Secours, Sentara Health, Avenues Recovery and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (28), [Norfolk](../cities/norfolk-va.md) (17), [Portsmouth](../cities/portsmouth-va.md) (15), [Chesapeake](../cities/chesapeake-va.md) (11), [Roanoke](../cities/roanoke-va.md) (11), [Virginia Beach](../cities/virginia-beach-va.md) (11), [Fairfax](../cities/fairfax-va.md) (10), [Lynchburg](../cities/lynchburg-va.md) (10), [Alexandria](../cities/alexandria-va.md) (9), [Hampton](../cities/hampton-va.md) (8), [Fredericksburg](../cities/fredericksburg-va.md) (7), [Danville](../cities/danville-va.md) (6), [Newport News](../cities/newport-news-va.md) (6), [Winchester](../cities/winchester-va.md) (6), [Suffolk](../cities/suffolk-va.md) (5), [Williamsburg](../cities/williamsburg-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (27), [Norfolk](../cities/norfolk-va.md) (18), [Portsmouth](../cities/portsmouth-va.md) (15), [Virginia Beach](../cities/virginia-beach-va.md) (13), [Roanoke](../cities/roanoke-va.md) (12), [Chesapeake](../cities/chesapeake-va.md) (11), [Lynchburg](../cities/lynchburg-va.md) (10), [Alexandria](../cities/alexandria-va.md) (9), [Fairfax](../cities/fairfax-va.md) (9), [Hampton](../cities/hampton-va.md) (8), [Fredericksburg](../cities/fredericksburg-va.md) (7), [Winchester](../cities/winchester-va.md) (7), [Danville](../cities/danville-va.md) (6), [Newport News](../cities/newport-news-va.md) (6), [Springfield](../cities/springfield-va.md) (5), [Suffolk](../cities/suffolk-va.md) (5)
 
-Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#mental-health-therapists) (177), [Behavior analysts](#behavior-analysts) (228), [Registered behavior technicians](#registered-behavior-technicians) (364), [Behavioral health technicians](#behavioral-health-technicians) (50), [Psychologists](#psychologists) (25)
+Jump to: [Social workers](#social-workers) (96), [Mental health therapists](#mental-health-therapists) (177), [Behavior analysts](#behavior-analysts) (224), [Registered behavior technicians](#registered-behavior-technicians) (359), [Behavioral health technicians](#behavioral-health-technicians) (51), [Psychologists](#psychologists) (25)
 
 ## Social workers
 
-**95 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.80 and $42.53, with $39.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**96 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.80 and $42.53, with $39.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -30,9 +30,10 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Third Space Therapy | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/third-space-therapy/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia |  | Aug 26 |
 | Bon Secours | [Social Worker - Adult Psychiatric Unit - Maryview Medical Center](https://carejobs.now/jobs/bon-secours/social-worker-adult-psychiatric-unit-maryview-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $30.99 - $48.04/hour | Jul 21 |
 | Bon Secours | [Social Worker - Adult Psychiatric Unit - Maryview Medical Center - PRN](https://carejobs.now/jobs/bon-secours/social-worker-adult-psychiatric-unit-maryview-medical-center-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $26.82 - $41.57/hour | Jul 20 |
-| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA |  | Dec 30 |
+| Health Advocates Network | [Social Worker](https://carejobs.now/jobs/health-advocates-network/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA |  | Jan 1 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | North Chesterfield, VA |  | Dec 31 |
+| Sentara Health | [Inpatient Case Manager - MSW (PHP/IOP Program)](https://carejobs.now/jobs/sentara-health/inpatient-case-manager-msw-php-iop-program?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, VA | $72737.6-$110323.2/yr | Dec 31 |
 | Blue Ridge Care | [Social Worker](https://carejobs.now/jobs/blue-ridge-care/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Frederick County, Shenandoah County and 1 more, VA | $25-$39.50/hr | Dec 30 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | North Chesterfield, VA |  | Dec 30 |
 | Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA | $39,000-$105,000/yr | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia | $60-$85/hour | Dec 29 |
 | Waverly Rehabilitation and Healthcare Center | [Social Worker](https://carejobs.now/jobs/waverly-rehabilitation-and-healthcare-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond and Waverly, VA | $60000/yr | Dec 29 |
@@ -46,7 +47,7 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Bon Secours | [Advanced Social Worker - Palliative Care - Maryview Medical Center](https://carejobs.now/jobs/bon-secours/advanced-social-worker-palliative-care-maryview-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $30.99 - $48.04/hour | Dec 18 |
 | Gentiva | [Social Worker MSW](https://carejobs.now/jobs/gentiva/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | N. Chesterfield, Fredericksburg and 1 more, VA |  | Dec 17 |
 | BrightSpring Health Services | [MSW / Social Worker - Hospice](https://carejobs.now/jobs/brightspring-health-services/msw-social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA |  | Dec 17 |
-| Cross Country Healthcare | [Travel Social Services - Social Worker - Lynchburg, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA | $1413/wk | Dec 16 |
+| Cross Country Healthcare | [Travel Social Services - Social Worker - Lynchburg, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA | $1,413-$1,476/wk | Dec 16 |
 | BrightSpring Health Services | [Licensed Clinical Social Worker / LCSW](https://carejobs.now/jobs/brightspring-health-services/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Front Royal, VA |  | Dec 16 |
 | Suncrest Health Services | [Social Worker](https://carejobs.now/jobs/suncrest-health-services/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $60,000-$75,000/yr | Dec 16 |
 | Sentara Health | [Inpatient Case Management - MSW](https://carejobs.now/jobs/sentara-health/inpatient-case-management-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Charlottesville, VA | $72737.6-$110323.2/yr | Dec 16 |
@@ -60,14 +61,14 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | UVA Health | [Case Manager BSW](https://carejobs.now/jobs/uva-health/case-manager-bsw?utm_source=github&utm_medium=mental-health-jobs-list) | Culpeper, VA | $25.54 - $37.17 hourly | Dec 7 |
 | Inova | [Social Worker Case Manager - PRN](https://carejobs.now/jobs/inova/social-worker-case-manager-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Falls Church, VA | $49.16/hr | Dec 5 |
 | BrightSpring Health Services | [Social Worker - Home Health](https://carejobs.now/jobs/brightspring-health-services/social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Abingdon and Wise, VA |  | Dec 4 |
-| Children's Hospital of The King's Daughters | [Medical Social Worker NON-EXE](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/medical-social-worker-non-exe?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $29.09-$43.63/hr | Dec 4 |
 
 ## Mental health therapists
 
-**177 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.30 and $50.46, with $39.42 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**177 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.60 and $50.49, with $39.42 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| MPAC Healthcare | [Licensed Clinician - (LCSW, LPC, LMFT)- Fishersville, VA](https://carejobs.now/jobs/mpac-healthcare/licensed-clinician-lcsw-lpc-lmft-fishersville-va?utm_source=github&utm_medium=mental-health-jobs-list) | Fishersville, VA | $80000-$85000/yr | Dec 31 |
 | SOL Mental Health | [Associate Therapist](https://carejobs.now/jobs/sol-mental-health/associate-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia |  | Dec 30 |
 | SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia |  | Dec 30 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia |  | Dec 30 |
@@ -91,7 +92,6 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Intercept Health | [Certified Substance Abuse Counselor (CSAC) or CSAC Supervisee - Roanoke, VA](https://carejobs.now/jobs/intercept-health/certified-substance-abuse-counselor-csac-or-csac-supervisee-roanoke-va?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA | $55000-$58000/yr | Dec 18 |
 | Intercept Health | [Licensed or License-Eligible Substance Abuse Counselor - Bedford, VA](https://carejobs.now/jobs/intercept-health/licensed-or-license-eligible-substance-abuse-counselor-bedford-va?utm_source=github&utm_medium=mental-health-jobs-list) | Bedford, VA |  | Dec 18 |
 | Summit BHC | [Counselor II Fully Licensed (LCSW, LPC, LATP) & Trauma Therapist Certified](https://carejobs.now/jobs/summit-bhc/counselor-ii-fully-licensed-lcsw-lpc-latp-trauma-therapist-certified?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA | $70,000 - $90,000/year | Dec 18 |
-| Inova | [Behavioral Health Therapist 4](https://carejobs.now/jobs/inova/behavioral-health-therapist-4?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria, VA | $100443-$163722/yr | Dec 17 |
 | Acadia Healthcare | [Lead Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/lead-substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke and Cedar Bluff, VA | $32-$36.50/hr | Dec 17 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, Roanoke and 1 more, VA |  | Dec 17 |
 | BrightView Health | [Behavioral Health Therapist I](https://carejobs.now/jobs/brightview-health/behavioral-health-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | Fredericksburg, VA | $52000-$65000/yr | Dec 17 |
@@ -111,7 +111,7 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**228 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $70.00 and $100.00, with $84.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**224 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $70.00 and $100.00, with $84.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -127,8 +127,6 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Era ABA Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/era-aba-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Glen Allen, Norfolk and 1 more, VA | $90-$100/hr | Dec 24 |
 | EzCare ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/ezcare-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Stafford, Alexandria and 6 more, VA | $90000-$120000/yr | Dec 23 |
 | RCG Behavioral Health Network | [Board Certified Behavior Analyst](https://carejobs.now/jobs/rcg-behavioral-health-network/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $90000-$110000/yr | Dec 22 |
-| Blossom ABA Therapy | [Board Certified Behavior Analyst (BCBA) - Flexible Hybrid Position!](https://carejobs.now/jobs/blossom-aba-therapy/board-certified-behavior-analyst-bcba-flexible-hybrid-position?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $80-$95/hr | Dec 21 |
-| Blossom ABA Therapy | [Flexible Hybrid Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/blossom-aba-therapy/flexible-hybrid-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Arlington, VA | $85-$110/hr | Dec 21 |
 | EzCare ABA | [Initial Assessor Board Certified Behavior Analyst](https://carejobs.now/jobs/ezcare-aba/initial-assessor-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, Alexandria and 5 more, VA | $80-$90/hr | Dec 21 |
 | Galaxy ABA Therapy | [BCBA Hybrid Roanoke VA](https://carejobs.now/jobs/galaxy-aba-therapy/bcba-hybrid-roanoke-va?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA | $100000-$120000/yr | Dec 21 |
 | Galaxy ABA Therapy | [Hybrid BCBA in Richmond VA](https://carejobs.now/jobs/galaxy-aba-therapy/hybrid-bcba-in-richmond-va?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $100000-$120000/yr | Dec 21 |
@@ -155,46 +153,45 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Ivy Rehab | [Board Certified Behavior Analyst (BCBA) - Suffolk, VA](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-bcba-suffolk-va?utm_source=github&utm_medium=mental-health-jobs-list) | Suffolk, VA |  | Nov 24 |
 | Ivy Rehab | [Board Certified Behavior Analyst - Virginia Beach, VA](https://carejobs.now/jobs/ivy-rehab/board-certified-behavior-analyst-virginia-beach-va?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, VA |  | Nov 24 |
 | Mosaic Pediatric Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/mosaic-pediatric-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Glen Allen, Bon Air and 8 more, VA | $93,000-$115,000/yr | Nov 19 |
+| Clarvida | [Behavior Analyst (BCBA) - Work vehicle and flexible scheduling!](https://carejobs.now/jobs/clarvida/behavior-analyst-bcba-work-vehicle-and-flexible-scheduling?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, VA | $65/per client hour | Nov 19 |
+| Wall Residences | [BCBA/Behavioral Therapeutic Consultant](https://carejobs.now/jobs/wall-residences/bcba-behavioral-therapeutic-consultant?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke and Vinton, VA | $55/hr | Nov 17 |
 
 ## Registered behavior technicians
 
-**364 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.50 and $23.50, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**359 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.50 and $23.50, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [Registered Behavior Technician - Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, VA | $23 - $24 / per hour | Dec 17 |
+| Maxim Healthcare Services | [Registered Behavior Technician - Pediatric ABA Services](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-pediatric-aba-services?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $25 - $26 / per hour | Dec 17 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, Suffolk and 23 more, VA | $16-$29/hr | Dec 31 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, Suffolk and 23 more, VA |  | Dec 31 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth and Norfolk, VA | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth and Norfolk, VA | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth and Norfolk, VA | $16-$26/hr | Dec 31 |
 | Step Forward ABA | [Registered Behavior Technician (RBT) – Chesapeake](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-chesapeake?utm_source=github&utm_medium=mental-health-jobs-list) | Chesapeake, VA | $20-$27 per hour | Dec 31 |
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, King William and 5 more, VA | $16-$29/hr | Dec 30 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, Suffolk and 23 more, VA | $16-$29/hr | Dec 30 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach, Suffolk and 23 more, VA |  | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth and Norfolk, VA | $16-$26/hr | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth and Norfolk, VA | $16-$26/hr | Dec 30 |
+| New Patterns ABA FL | [Registered behavior technician](https://carejobs.now/jobs/new-patterns-aba-fl/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Glen Allen, VA | $20-$28/hr | Dec 31 |
+| New Patterns ABA | [Registered Behavior Technician](https://carejobs.now/jobs/new-patterns-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Laurel and 5 more, VA | $22-$28/hr | Dec 31 |
 | Butterfly Effects | [ABA Child Interventionist / Behavior Technician / RBT - Part Time](https://carejobs.now/jobs/butterfly-effects/aba-child-interventionist-behavior-technician-rbt-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Virginia Beach and Chesapeake, VA | $19-$27/hr | Dec 30 |
 | Magical Moments ABA - VA | [Registered Behavior Technician-Monday 5-7, Wednesday 5-7, Friday 5-8, Saturday 12-4](https://carejobs.now/jobs/magical-moments-aba-va/registered-behavior-technician-monday-5-7-wednesday-5-7-friday-5-8-saturday-12-4?utm_source=github&utm_medium=mental-health-jobs-list) | Suffolk, VA | $24-$30/hr | Dec 30 |
-| Maxim Healthcare Services | [Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Christiansburg and Blue Ridge, VA | $20-$28/hr | Dec 30 |
-| New Patterns ABA FL | [Registered Behavior Technician](https://carejobs.now/jobs/new-patterns-aba-fl/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Glen Allen, VA | $20-$28/hr | Dec 30 |
 | Storybook ABA | [ABA Therapist (BT) Flexible Hours](https://carejobs.now/jobs/storybook-aba/aba-therapist-bt-flexible-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Crimora, VA | $20-$30/hr | Dec 30 |
 | Supportive Care ABA | [Registered Behavior Technician](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Keysville, Fairfax and 1 more, VA | $19-$26/hr | Dec 30 |
-| Supportive Care ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/supportive-care-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ashburn and Chesapeake, VA | $18-$28/hr | Dec 30 |
 | Applied ABC | [Behavior Technician - Ashburn, VA](https://carejobs.now/jobs/applied-abc/behavior-technician-ashburn-va?utm_source=github&utm_medium=mental-health-jobs-list) | Ashburn, VA | $20-$28/hr | Dec 29 |
 | Clementine ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/clementine-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Lynchburg and 11 more, VA | $22-$29/hr | Dec 29 |
-| Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoon/Evening](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoon-evening?utm_source=github&utm_medium=mental-health-jobs-list) | Bumpass, Stafford and 6 more, VA | $25-$32/hr | Dec 28 |
+| Above and Beyond Therapy | [Registered Behavior Technician (RBT) - Afternoon/Evening](https://carejobs.now/jobs/above-and-beyond-therapy/registered-behavior-technician-rbt-afternoon-evening?utm_source=github&utm_medium=mental-health-jobs-list) | Stafford, Ashburn and 2 more, VA | $25-$32/hr | Dec 28 |
 | Alight Behavioral Therapy | [Registered Behavior Technician ABA Therapist](https://carejobs.now/jobs/alight-behavioral-therapy/registered-behavior-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, VA |  | Dec 28 |
 | Storybook ABA | [ABA Therapist (BT) After School Hours](https://carejobs.now/jobs/storybook-aba/aba-therapist-bt-after-school-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Herndon and Waynesboro, VA | $20-$30/hr | Dec 28 |
 | Storybook ABA | [ABA Therapist (BT) Afternoon Hours](https://carejobs.now/jobs/storybook-aba/aba-therapist-bt-afternoon-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Hampton, Leesburg and 2 more, VA | $20-$30/hr | Dec 28 |
-| Ivy Rehab | [Behavior Technician - Midlothian, VA](https://carejobs.now/jobs/ivy-rehab/behavior-technician-midlothian-va?utm_source=github&utm_medium=mental-health-jobs-list) | Midlothian, VA |  | Dec 25 |
 | Era ABA Therapy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/era-aba-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Fredericksburg, Fairfax and 10 more, VA | $24-$30/hr | Dec 24 |
-| Ivy Rehab | [Registered Behavior Technician - Lynchburg, VA](https://carejobs.now/jobs/ivy-rehab/registered-behavior-technician-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA |  | Dec 24 |
 | Dream Builders ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/dream-builders-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Exmore, Lynchburg and 16 more, VA |  | Dec 23 |
-| Galaxy ABA Therapy | [Registered Behavior Technician RBT](https://carejobs.now/jobs/galaxy-aba-therapy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, Williamsburg and 1 more, VA | $20-$32/hr | Dec 23 |
 | Galaxy ABA Therapy | [Registered Behavior Technician (RBT) Norfolk](https://carejobs.now/jobs/galaxy-aba-therapy/registered-behavior-technician-rbt-norfolk?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $28-$32/hr | Dec 23 |
 | Golden Care Therapy VA | [ABA Therapist](https://carejobs.now/jobs/golden-care-therapy-va/aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Spotsylvania Courthouse, VA | $17-$27/hr | Dec 23 |
 | Golden Care Therapy VA | [ABA Therapist Fairfax](https://carejobs.now/jobs/golden-care-therapy-va/aba-therapist-fairfax?utm_source=github&utm_medium=mental-health-jobs-list) | Fairfax, VA | $17-$27/hr | Dec 23 |
 | Golden Care Therapy VA | [ABA Therapist Fredericksburg](https://carejobs.now/jobs/golden-care-therapy-va/aba-therapist-fredericksburg?utm_source=github&utm_medium=mental-health-jobs-list) | Fredericksburg, VA | $17-$27/hr | Dec 23 |
-| New Patterns ABA | [Registered Behavior Technician](https://carejobs.now/jobs/new-patterns-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Laurel, Chesterfield County and 5 more, VA | $22-$28/hr | Dec 23 |
 | Helping Hands Family | [Behavior Technician (RBT) - Lake Ridge (Part-time)](https://carejobs.now/jobs/helping-hands-family/behavior-technician-rbt-lake-ridge-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Woodbridge, VA |  | Dec 22 |
 | EzCare ABA | [Bilingual Registered Behavior Technician](https://carejobs.now/jobs/ezcare-aba/bilingual-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $25-$34/hr | Dec 22 |
 | EzCare ABA | [Registered Behavior Technician](https://carejobs.now/jobs/ezcare-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Stafford, Gainesville and 12 more, VA | $25-$34/hr | Dec 22 |
-| Center for Autism and Related Disorders | [Behavior Technician](https://carejobs.now/jobs/center-for-autism-and-related-disorders/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fairfax, VA |  | Dec 21 |
+| Ivy Rehab | [Registered Behavior Technician - Lynchburg, VA](https://carejobs.now/jobs/ivy-rehab/registered-behavior-technician-lynchburg-va?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA | $19-$27.95/hr | Dec 20 |
 | VIA Centers for Neurodevelopment | [Club & Hub Behavior Technician](https://carejobs.now/jobs/via-centers-for-neurodevelopment/club-hub-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA |  | Dec 17 |
 | Proud Moments ABA | [Behavior Technician, Willing to Train](https://carejobs.now/jobs/proud-moments-aba/behavior-technician-willing-to-train?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, Alexandria and 7 more, VA |  | Dec 17 |
 | Proud Moments ABA | [Registered Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, Woodbridge and 5 more, VA |  | Dec 17 |
@@ -202,13 +199,17 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Maxim Healthcare Services | [RBT - Paid Training and Support Provided](https://carejobs.now/jobs/maxim-healthcare-services/rbt-paid-training-and-support-provided?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $23 - $24 / per hour | Dec 17 |
 | RCG Behavioral Health Network | [ABA Therapist / Behavior Technician / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/rcg-behavioral-health-network/aba-therapist-behavior-technician-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Chesterfield, East Richmond and 6 more, VA | $19-$28/hr | Dec 17 |
 | Symphony ABA | [Male Registered Behavior Technician (RBT/BT)](https://carejobs.now/jobs/symphony-aba/male-registered-behavior-technician-rbt-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Fairfax, VA | $23-$30/hr | Dec 17 |
+| Proud Moments ABA | [Registered Behavior Technician - Home Based](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician-home-based?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield and Woodbridge, VA |  | Dec 16 |
+| Kinfolk ABA | [Registered Behavior Technician (RBT) - Alexandria2](https://carejobs.now/jobs/kinfolk-aba/registered-behavior-technician-rbt-alexandria2?utm_source=github&utm_medium=mental-health-jobs-list) | Alexandria, VA | $30-$32/hr | Dec 16 |
+| Magical Moments ABA - VA | [Behavior Technician- Monday-Friday 3:30pm-5:30pm](https://carejobs.now/jobs/magical-moments-aba-va/behavior-technician-monday-friday-3-30pm-5-30pm?utm_source=github&utm_medium=mental-health-jobs-list) | Chesapeake, VA | $24-$29/hr | Dec 16 |
 
 ## Behavioral health technicians
 
-**50 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.13 and $22.28, with $20.99 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**51 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.13 and $22.21, with $20.99 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Summit BHC | [Behavioral Health Associate- PRN Days](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-prn-days?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA | $18- $20 per hour | Dec 31 |
 | LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lynchburg, VA |  | Dec 30 |
 | Avenues Recovery | [Behavioral Health Technician](https://carejobs.now/jobs/avenues-recovery/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk and Richmond, VA |  | Dec 30 |
 | Supportive Care ABA | [Registered behavioral technician](https://carejobs.now/jobs/supportive-care-aba/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tysons, VA | $20-$25/hr | Dec 29 |
@@ -220,7 +221,6 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Riverside Health | [Psych Tech - Labor Pool - Days - Float Pool](https://carejobs.now/jobs/riverside-health/psych-tech-labor-pool-days-float-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Hampton, VA | $18.90 - $24.60/Hourly | Dec 22 |
 | Summit BHC | [Behavioral Health Associate - PRN](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA |  | Dec 17 |
 | Carilion Clinic | [Psychiatric Technician - 7Mtn](https://carejobs.now/jobs/carilion-clinic/psychiatric-technician-7mtn?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA | $17.39 - $24.35/hour | Dec 15 |
-| Summit BHC | [Behavioral Health Associate - Days](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-days?utm_source=github&utm_medium=mental-health-jobs-list) | Williamsburg, VA |  | Dec 13 |
 | Universal Health Services | [Mental Health Technician (DEGREE)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-degree?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $16.33-$24.26/hr | Dec 11 |
 | Universal Health Services | [Mental Health Technician (No Degree)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-no-degree?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA |  | Dec 11 |
 | Clarvida | [Behavioral Technician](https://carejobs.now/jobs/clarvida/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Winchester, VA | $17-$19/hour | Dec 11 |
@@ -233,7 +233,7 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 | Universal Health Services | [Mental Health Technician - MH/BH (2:45PM- 11:15PM)](https://carejobs.now/jobs/universal-health-services/mental-health-technician-mh-bh-2-45pm-11-15pm?utm_source=github&utm_medium=mental-health-jobs-list) | Norfolk, VA | $17-$21.25/hr | Dec 4 |
 | Bon Secours | [Behavioral Health Specialist (BHS) (BHT) - Richmond Community Hospital - PRN](https://carejobs.now/jobs/bon-secours/behavioral-health-specialist-bhs-bht-richmond-community-hospital-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Richmond, VA | $18.11 - $27.17/hour | Dec 2 |
 | Carilion Clinic | [PSYCHIATRIC TECHNICIAN - Adult Inpatient Rehab](https://carejobs.now/jobs/carilion-clinic/psychiatric-technician-adult-inpatient-rehab?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA | $17.39 - $24.35/hour | Nov 24 |
-| Carilion Clinic | [PSYCHIATRIC TECHNICIAN - Child & Adol Inpatient Psych](https://carejobs.now/jobs/carilion-clinic/psychiatric-technician-child-adol-inpatient-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA | $17.39 - $24.35/hour | Nov 18 |
+| Carilion Clinic | [PSYCHIATRIC TECHNICIAN - Child & Adol Inpatient Psych](https://carejobs.now/jobs/carilion-clinic/psychiatric-technician-child-adol-inpatient-psych?utm_source=github&utm_medium=mental-health-jobs-list) | Roanoke, VA | $17.39 - $24.35/hour | Nov 21 |
 | Dominion Hospital | [Mental Health Tech I - Adult Inpatient Unit](https://carejobs.now/jobs/dominion-hospital/mental-health-tech-i-adult-inpatient-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Falls Church, VA | $17.86-$24.12/hr | Nov 17 |
 | LifePoint Health | [Behavioral Health Technician (BHU) P/T](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bhu-p-t?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, VA | $14.41 - $17.79 per hour | Nov 13 |
 | LifePoint Health | [Behavioral Health Technician (BHU)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bhu?utm_source=github&utm_medium=mental-health-jobs-list) | Danville, VA | $14.41 - $17.79 per hour | Nov 13 |
@@ -249,7 +249,7 @@ Jump to: [Social workers](#social-workers) (95), [Mental health therapists](#men
 
 ## Psychologists
 
-**25 open in Virginia. Updated Dec 31, 2026.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open in Virginia. Updated Jan 1, 2027.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/virginia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

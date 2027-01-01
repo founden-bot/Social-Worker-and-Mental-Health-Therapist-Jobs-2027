@@ -7,7 +7,7 @@ description: "72 open social work and mental health jobs in Montana, at BetterHe
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Social workers](#social-workers) (23), [Mental health therapists](#men
 
 ## Social workers
 
-**23 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $28.50 and $49.79, with $49.79 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**23 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.50 and $49.79, with $49.79 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -46,12 +46,13 @@ Jump to: [Social workers](#social-workers) (23), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**38 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.00 and $64.00, with $56.50 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**38 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $64.00, with $56.50 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Talkiatry | [Remote Therapist - Montana](https://carejobs.now/jobs/talkiatry/remote-therapist-montana?utm_source=github&utm_medium=mental-health-jobs-list) | Billings, MT | $70K - $90K | Dec 31 |
+| Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Shelby, MT |  | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LCPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Montana |  | Dec 30 |
-| Psychiatric Medical Care | [Mental Health Therapist or Social Worker](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Shelby, MT |  | Dec 29 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $60-$85/hour | Dec 29 |
 | Aware | [LCPC/LCSW - School-Based Services (Havre, MT)](https://carejobs.now/jobs/aware/lcpc-lcsw-school-based-services-havre-mt?utm_source=github&utm_medium=mental-health-jobs-list) | Havre, MT | $60,000.00 - $70,000.00 per year | Dec 28 |
@@ -67,7 +68,6 @@ Jump to: [Social workers](#social-workers) (23), [Mental health therapists](#men
 | Northern Montana Hospital | [Behavioral Health Clinician - FT](https://carejobs.now/jobs/northern-montana-hospital/behavioral-health-clinician-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Havre, MT |  | Sep 10 |
 | Rimrock Foundation | [Mental Health/Addiction Counselor](https://carejobs.now/jobs/rimrock-foundation/mental-health-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Billings, MT |  | Aug 27 |
 | Youth Homes | [Counselor - Part Time](https://carejobs.now/jobs/youth-homes/counselor-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Missoula, MT | $17.00 hour | Aug 24 |
-| Talkiatry | [Remote Therapist - Montana](https://carejobs.now/jobs/talkiatry/remote-therapist-montana?utm_source=github&utm_medium=mental-health-jobs-list) | Billings, MT |  | Aug 12 |
 | St. Peter's Health | [Mobile Crisis Response Therapist (PRN)](https://carejobs.now/jobs/st-peters-health/mobile-crisis-response-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT |  | Aug 3 |
 | Psychiatric Medical Care | [Mental Health Therapist or Social Worker- LCSW, LCPC or LMFT](https://carejobs.now/jobs/psychiatric-medical-care/mental-health-therapist-or-social-worker-lcsw-lcpc-or-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Big Timber, MT | up to $75,000/year | Jul 20 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Montana | $43 to $70 per hour | Jul 2 |
@@ -80,11 +80,11 @@ Jump to: [Social workers](#social-workers) (23), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**6 open in Montana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Montana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The Arc Western Montana | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/the-arc-western-montana/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Missoula, MT | $75000-$115000/yr | Dec 3 |
+| The Arc Western Montana | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/the-arc-western-montana/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Missoula, MT | $95000-$115000/yr | Dec 3 |
 | Advanced Therapy Clinic | [Board Certified Behavior Analyst](https://carejobs.now/jobs/advanced-therapy-clinic/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Billings, MT | $85,000-$100,000/yr | Oct 29 |
 | Advanced Therapy Clinic | [Board Certified Behavior Analyst In Great Falls](https://carejobs.now/jobs/advanced-therapy-clinic/board-certified-behavior-analyst-in-great-falls?utm_source=github&utm_medium=mental-health-jobs-list) | Great Falls, MT | $85,000- $100,000/year | Oct 29 |
 | Advanced Therapy Clinic | [Board Certified Behavior Analyst In Missoula](https://carejobs.now/jobs/advanced-therapy-clinic/board-certified-behavior-analyst-in-missoula?utm_source=github&utm_medium=mental-health-jobs-list) | Missoula, MT | $85,000- $100,000/year | Oct 29 |
@@ -93,11 +93,11 @@ Jump to: [Social workers](#social-workers) (23), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**5 open in Montana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/montana?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in Montana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/montana?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Warm Springs, MT |  | Dec 30 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Warm Springs, MT |  | Jan 1 |
 | Youth Homes | [Youth Counselor](https://carejobs.now/jobs/youth-homes/youth-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Missoula, MT | $18/hr | Nov 13 |
 | Shodair | [Mental Health Technician ($25/hr)](https://carejobs.now/jobs/shodair/mental-health-technician-25-hr?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT | $25/hr | Oct 20 |
 | Shodair | [Mental Health Technician (2pm-11pm)](https://carejobs.now/jobs/shodair/mental-health-technician-2pm-11pm?utm_source=github&utm_medium=mental-health-jobs-list) | Helena, MT | $25/hr | Oct 20 |

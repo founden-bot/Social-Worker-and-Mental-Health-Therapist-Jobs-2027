@@ -7,21 +7,21 @@ description: "132 open social work and mental health jobs in Nevada, at Renown H
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Vegas](../cities/las-vegas-nv.md) (36), [Reno](../cities/reno-nv.md) (20), [Henderson](../cities/henderson-nv.md) (15), [Carson City](../cities/carson-city-nv.md) (9), [North Las Vegas](../cities/north-las-vegas-nv.md) (9)
+By city: [Las Vegas](../cities/las-vegas-nv.md) (35), [Reno](../cities/reno-nv.md) (20), [Henderson](../cities/henderson-nv.md) (15), [Carson City](../cities/carson-city-nv.md) (9), [North Las Vegas](../cities/north-las-vegas-nv.md) (9)
 
 Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#mental-health-therapists) (33), [Behavior analysts](#behavior-analysts) (12), [Registered behavior technicians](#registered-behavior-technicians) (38), [Behavioral health technicians](#behavioral-health-technicians) (5), [Psychologists](#psychologists) (13)
 
 ## Social workers
 
-**31 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.41 and $42.82, with $37.33 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**31 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.41 and $42.82, with $37.33 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Henderson and Las Vegas, NV |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Henderson and Las Vegas, NV |  | Dec 31 |
 | Renown Health | [Social Worker-Outpatient Oncology](https://carejobs.now/jobs/renown-health/social-worker-outpatient-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | Reno, NV | $64875-$88208/yr | Oct 8 |
 | Concentric Healthcare Solutions | [LPNT West Travel Social Worker (7am-3pm) NNRH, NV](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-west-travel-social-worker-7am-3pm-nnrh-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Elko, NV |  | Dec 30 |
 | Kaiser Permanente | [Social Work Care Manager II](https://carejobs.now/jobs/kaiser-permanente/social-work-care-manager-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Reno, NV | $37.98-$49.12/hr | Dec 30 |
@@ -53,7 +53,7 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**33 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $58.25 and $78.75, with $67.50 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**33 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $58.25 and $78.75, with $67.50 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**12 open in Nevada. Updated Dec 31, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in Nevada. Updated Jan 1, 2027.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -102,13 +102,13 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**38 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $25.00, with $22.50 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**38 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.50 and $25.00, with $22.50 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Alpaca Health | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV | $20-$30/hr | Dec 30 |
 | Maxim Healthcare Services | [Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Reno, NV | $20-$28/hr | Dec 30 |
-| Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Las Vegas NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-las-vegas-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV | $18-$25/hr | Dec 29 |
+| Magnet ABA Therapy | [Behavior Technician BT or Registered Behavior Technician RBT Pahrump NV](https://carejobs.now/jobs/magnet-aba-therapy/behavior-technician-bt-or-registered-behavior-technician-rbt-pahrump-nv?utm_source=github&utm_medium=mental-health-jobs-list) | Pahrump, NV | $18-$25/hr | Dec 29 |
 | GOALS for Autism | [Behavior Technician - Henderson](https://carejobs.now/jobs/goals-for-autism/behavior-technician-henderson?utm_source=github&utm_medium=mental-health-jobs-list) | Henderson, NV | $20-$25/hr | Dec 15 |
 | GOALS for Autism | [Behavior Technician - Las Vegas](https://carejobs.now/jobs/goals-for-autism/behavior-technician-las-vegas?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV | $20-$25/hr | Dec 15 |
 | GOALS for Autism | [Behavior Technician - North Las Vegas](https://carejobs.now/jobs/goals-for-autism/behavior-technician-north-las-vegas?utm_source=github&utm_medium=mental-health-jobs-list) | North Las Vegas, NV | $20-$25/hr | Dec 15 |
@@ -127,7 +127,7 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**5 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**5 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -139,13 +139,13 @@ Jump to: [Social workers](#social-workers) (31), [Mental health therapists](#men
 
 ## Psychologists
 
-**13 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
+**13 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/nevada?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Pahrump, NV | $62-$125/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Clinical Psychologist Doctorate](https://carejobs.now/jobs/amergis/clinical-psychologist-doctorate?utm_source=github&utm_medium=mental-health-jobs-list) | Pahrump, NV | $62-$125/hr | Jan 1 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Henderson and Las Vegas, NV |  | Dec 31 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Nevada |  | Dec 30 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Henderson and Las Vegas, NV |  | Dec 30 |
 | LifeStance Health | [Clinical Testing Psychologist - Pediatric](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-pediatric?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV |  | Dec 21 |
 | Warrior Vets Medical Services | [Psychologist - WarriorVets Medical Services, PLLC - Veteran Incarcerated Evaluations - 100% Travel](https://carejobs.now/jobs/warrior-vets-medical-services/psychologist-warriorvets-medical-services-pllc-veteran-incarcerated-evaluations-100-travel?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV |  | Dec 3 |
 | Cleveland Clinic | [Neuropsychologist](https://carejobs.now/jobs/cleveland-clinic/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NV | $135,000 - $175,000/year | Nov 21 |

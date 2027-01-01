@@ -1,23 +1,24 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Albuquerque, NM (2027)"
-description: "43 open social work and mental health jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
+description: "44 open social work and mental health jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Albuquerque, NM (2027)
 
-**43 open social work and mental health jobs in Albuquerque, NM, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in New Mexico: [social workers](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**44 open social work and mental health jobs in Albuquerque, NM, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Mexico: [social workers](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in New Mexico](../states/new-mexico.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jan 1 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jan 1 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
 | Amergis Healthcare Staffing | [Licensed Mental Health Practitioner (LPC)](https://carejobs.now/jobs/amergis/licensed-mental-health-practitioner-lpc?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
-| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 30 |
 | UNM Health | [Counselor Social Worker](https://carejobs.now/jobs/unm-health/counselor-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | SPG Therapy & Education | [School Psychologist - Albuquerque, NM](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-albuquerque-nm?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Thriveworks | [Master's Level Clinician (Seeking LPCC) - Fee For Service](https://carejobs.now/jobs/thriveworks/master-s-level-clinician-seeking-lpcc-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
@@ -50,7 +51,7 @@ description: "43 open social work and mental health jobs in Albuquerque, New Mex
 | OOS Management (LBAPS) | [BCBA Across New Mexico, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-new-mexico-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $50.00 to $84.00 per hour | Oct 2 |
 | OOS Management (LBAPS) | [BCBA Opening Across New Mexico, Supportive Clinical Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-opening-across-new-mexico-supportive-clinical-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $50.00 to $84.00 per hour | Oct 2 |
 | OOS Management (LBAPS) | [Board Certified Behavior Analyst (BCBA) Across New Mexico / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/board-certified-behavior-analyst-bcba-across-new-mexico-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | $50.00 to $84.00 per hour | Oct 2 |
-| Centria Autism | [Licensed Psychologist - Diagnostic Team (Hybrid)](https://carejobs.now/jobs/centria-autism/licensed-psychologist-diagnostic-team-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) |  | Sep 24 |
+| Centria Autism | [Licensed Psychologist - Diagnostic Team (Hybrid)](https://carejobs.now/jobs/centria-autism/licensed-psychologist-diagnostic-team-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | $125,000-$145,000 per year | Sep 24 |
 | Jet Health | [Licensed Medical Social Worker - LMSW](https://carejobs.now/jobs/jet-health/licensed-medical-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | $35-$55/hr | Sep 14 |
 | UNM Health | [PSYCHOLOGIST](https://carejobs.now/jobs/unm-health/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Aug 13 |
 | UNM Health | [NEUROPSYCHOLOGIST](https://carejobs.now/jobs/unm-health/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jul 23 |

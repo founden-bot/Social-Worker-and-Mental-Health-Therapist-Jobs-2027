@@ -1,22 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Madison, WI (2027)"
-description: "16 open social work and mental health jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
+description: "15 open social work and mental health jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Madison, WI (2027)
 
-**16 open social work and mental health jobs in Madison, WI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [social workers](https://carejobs.now/occupations/social-worker/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open social work and mental health jobs in Madison, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Wisconsin: [social workers](https://carejobs.now/occupations/social-worker/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/wisconsin?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Wisconsin](../states/wisconsin.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $26-35 per hour | Dec 28 |
 | UW Health | [Social Worker - Adult Inpatient - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-adult-inpatient-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | $66,310-$101,600/yr | Aug 18 |
 | UW Health | [Social Worker – Pediatric Inpatient - American Family Children's Hospital](https://carejobs.now/jobs/uw-health/social-worker-pediatric-inpatient-american-family-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | $67800-$101600/yr | Aug 5 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | UW Health | [Behavioral Health Therapist – Primary Care (Pediatric/Young Adult)](https://carejobs.now/jobs/uw-health/behavioral-health-therapist-primary-care-pediatric-young-adult?utm_source=github&utm_medium=mental-health-jobs-list) | $70595-$98821/yr | Dec 29 |
 | UW Health | [Social Worker - Emergency Department - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-emergency-department-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | $67800-$101600/yr | Dec 21 |
 | LifeStance Health | [Licensed Professional Counselor (LPC, LMFT, LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-professional-counselor-lpc-lmft-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | $82000-109000 per year | Dec 17 |

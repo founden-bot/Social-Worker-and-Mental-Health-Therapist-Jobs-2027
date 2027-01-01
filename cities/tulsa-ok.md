@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Tulsa, OK (2027)"
-description: "15 open social work and mental health jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
+description: "13 open social work and mental health jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Tulsa, OK (2027)
 
-**15 open social work and mental health jobs in Tulsa, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
+**13 open social work and mental health jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [social workers](https://carejobs.now/occupations/social-worker/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/oklahoma?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All social work and mental health jobs](../README.md)
 
@@ -18,7 +18,6 @@ description: "15 open social work and mental health jobs in Tulsa, Oklahoma, wit
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 12 |
 | Golden Steps ABA | [Clinic Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/clinic-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 12 |
 | Behavioral Innovations | [BCBA Float](https://carejobs.now/jobs/behavioral-innovations/bcba-float?utm_source=github&utm_medium=mental-health-jobs-list) | $85.00/billable hour | Nov 30 |
-| Above and Beyond Therapy | [Behavior Technician - Paid RBT Training](https://carejobs.now/jobs/above-and-beyond-therapy/behavior-technician-paid-rbt-training?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$26/hr | Nov 25 |
 | Saint Francis Health System | [Social Worker (MSW)](https://carejobs.now/jobs/saint-francis-health-system/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 20 |
 | Brightli | [School Based Licensed Therapist- Dayspring Community Services](https://carejobs.now/jobs/brightli/school-based-licensed-therapist-dayspring-community-services?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 7 |
 | Brightli | [Licensed Mental Health Therapist - Dayspring Community Services](https://carejobs.now/jobs/brightli/licensed-mental-health-therapist-dayspring-community-services?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 6 |
@@ -27,4 +26,3 @@ description: "15 open social work and mental health jobs in Tulsa, Oklahoma, wit
 | Brookhaven Hospital | [Clinical Psychologist](https://carejobs.now/jobs/brookhaven-hospital/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | $90000-$130000/yr | Sep 21 |
 | Brookhaven Hospital | [Community Group Home Behavioral Technician](https://carejobs.now/jobs/brookhaven-hospital/community-group-home-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $15.00 per hour | Jul 15 |
 | OSU Medical Center | [Social Worker - Case Management](https://carejobs.now/jobs/osu-medical-center/social-worker-case-management?utm_source=github&utm_medium=mental-health-jobs-list) |  | Jun 16 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA) Hybrid Position](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba-hybrid-position?utm_source=github&utm_medium=mental-health-jobs-list) | $95000-100000 per year | Apr 14 |

@@ -5,16 +5,15 @@ description: "Open social work and mental health jobs at Devereux Advanced Behav
 
 # Devereux Advanced Behavioral Health: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Devereux Advanced Behavioral Health on this list. Updated Dec 31, 2026.** [Devereux Advanced Behavioral Health on CareJobs.Now](https://carejobs.now/employers/devereux-advanced-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at Devereux Advanced Behavioral Health on this list. Updated Jan 1, 2027.** [Devereux Advanced Behavioral Health on CareJobs.Now](https://carejobs.now/employers/devereux-advanced-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Mental Health Technician- 3rd](https://carejobs.now/jobs/devereux-advanced-behavioral-health/mental-health-technician-3rd?utm_source=github&utm_medium=mental-health-jobs-list) | Malvern, PA | $20-$22.8/hr | Dec 16 |
-| [Crisis Clinician](https://carejobs.now/jobs/devereux-advanced-behavioral-health/crisis-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | DeLand, FL | $50000-$57000/yr | Dec 15 |
 | [Registered Behavioral Technician (RBT) - Brandywine School](https://carejobs.now/jobs/devereux-advanced-behavioral-health/registered-behavioral-technician-rbt-brandywine-school?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester, PA | $24-$27.36/hr | Dec 12 |
 | [Registered Behavioral Technician (RBT) - CARES School](https://carejobs.now/jobs/devereux-advanced-behavioral-health/registered-behavioral-technician-rbt-cares-school?utm_source=github&utm_medium=mental-health-jobs-list) | Downingtown, PA | $24-$27.36/hr | Dec 12 |
 | [Registered Behavior Technician](https://carejobs.now/jobs/devereux-advanced-behavioral-health/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Homestead and Broomall, PA | $21-$28/hr | Dec 2 |

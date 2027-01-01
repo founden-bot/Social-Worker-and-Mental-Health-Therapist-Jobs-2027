@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Community Options, with
 
 # Community Options: social work and mental health jobs (2027)
 
-**10 open social work and mental health jobs at Community Options on this list. Updated Dec 31, 2026.** [Community Options on CareJobs.Now](https://carejobs.now/employers/community-options?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Community Options on this list. Updated Jan 1, 2027.** [Community Options on CareJobs.Now](https://carejobs.now/employers/community-options?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open social work and mental health jobs at Community Options, with
 | [Community Integration Counselor (Part-Time)](https://carejobs.now/jobs/community-options/community-integration-counselor-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Bloomsburg, Drums and 1 more, PA | $17.25-$17.75/hr | Dec 30 |
 | [Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/community-options/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | East Windsor Township and Hammonton, NJ | $90,000-$95,000/yr | Dec 28 |
 | [Community Integration Counselor (CIC) - Community Day Services (CDS)](https://carejobs.now/jobs/community-options/community-integration-counselor-cic-community-day-services-cds?utm_source=github&utm_medium=mental-health-jobs-list) | Frederick and Columbia, MD | $18.00/per hour | Dec 22 |
-| [Community Integration Counselor (Full-Time)](https://carejobs.now/jobs/community-options/community-integration-counselor-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | New York, NY | $18.00/per hour | Dec 21 |
 | [Registered Behavior Technician (SESH)](https://carejobs.now/jobs/community-options/registered-behavior-technician-sesh?utm_source=github&utm_medium=mental-health-jobs-list) | Cookeville, TN | $20-$23/ per hour | Dec 8 |
 | [Board Certified Analyst (BCBA) - Specialized Enhanced Supportive Housing (SESH)](https://carejobs.now/jobs/community-options/board-certified-analyst-bcba-specialized-enhanced-supportive-housing-sesh?utm_source=github&utm_medium=mental-health-jobs-list) | Smyrna, TN | $80,000- $95,000 per year | Nov 30 |
 | [Registered Behavior Technician](https://carejobs.now/jobs/community-options/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Chattanooga, TN | $20-$23/ per hour | Nov 27 |

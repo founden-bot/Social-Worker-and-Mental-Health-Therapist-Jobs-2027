@@ -1,18 +1,20 @@
 ---
 title: "Marriage and Family Therapist (LMFT) Jobs (2027)"
-description: "30 open jobs whose title says marriage and family therapist (LMFT), with the place and the pay each posting states. Updated every day."
+description: "31 open jobs whose title says marriage and family therapist (LMFT), with the place and the pay each posting states. Updated every day."
 ---
 
 # Marriage and Family Therapist (LMFT) Jobs (2027)
 
-**30 open jobs on this list whose title names this work, in 28 states. Updated Dec 31, 2026.**
+**31 open jobs on this list whose title names this work, in 28 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Marriage and family therapist (LMFT) jobs, all of them with filters](https://carejobs.now/occupations/marriage-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) · [All social work and mental health jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Licensed Marriage & Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Escondido and San Marcos, CA |  | Dec 31 |
+| LifeStance Health | [Licensed Marriage & Family Therapist (LMFT) - Couples & Family Therapy](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft-couples-family-therapy?utm_source=github&utm_medium=mental-health-jobs-list) | New Castle, Millsboro and 4 more, DE |  | Dec 31 |
 | Amare Medical Network | [Travel Mental Health - Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/amare-medical-network/travel-mental-health-licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | California City, CA | $70.15-$73.05/hr | Dec 30 |
 | Amergis Healthcare Staffing | [Marriage and Family Counselor (LMFT)](https://carejobs.now/jobs/amergis/marriage-and-family-counselor-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Orange and Los Angeles, CA | $35-$60/hr | Dec 30 |
 | Astrya Global | [Locum Licensed Marriage and Family Therapist](https://carejobs.now/jobs/astrya-global/locum-licensed-marriage-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Truckee, CA |  | Dec 30 |
@@ -20,7 +22,6 @@ description: "30 open jobs whose title says marriage and family therapist (LMFT)
 | Evidence Based Associates | [Community-Based Family Therapist](https://carejobs.now/jobs/evidence-based-associates/community-based-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC | $48000-$54000/yr | Dec 29 |
 | LifeStance Health | [Licensed Marriage & Family Therapist](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Chandler, AZ |  | Dec 23 |
 | Evidence Based Associates | [Functional Family Therapist](https://carejobs.now/jobs/evidence-based-associates/functional-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Marietta, GA | $51,993-$79,882/yr | Dec 22 |
-| LifeStance Health | [Licensed Marriage Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Rehoboth Beach, DE |  | Dec 22 |
 | LifeStance Health | [Licensed Marriage and Family Therapist (LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Norwalk, CT |  | Dec 22 |
 | LifeStance Health | [Licensed Marriage and Family Therapist](https://carejobs.now/jobs/lifestance-health/licensed-marriage-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Issaquah and Gig Harbor, WA |  | Dec 21 |
 | Memorial Health System (Gulfport) | [Multi Skilled Technician - Cardiac Telemetry - Nights - MFT](https://carejobs.now/jobs/memorial-health-system-gulfport/multi-skilled-technician-cardiac-telemetry-nights-mft?utm_source=github&utm_medium=mental-health-jobs-list) | Gulfport, MS |  | Dec 21 |
@@ -40,6 +41,6 @@ description: "30 open jobs whose title says marriage and family therapist (LMFT)
 | Presbyterian Hospitality House | [Mental Health Clinician - Family Therapist](https://carejobs.now/jobs/presbyterian-hospitality-house/mental-health-clinician-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Kenai and Fairbanks, AK |  | Oct 29 |
 | Family Health Services | [Behavioral Health Child and Family Therapist](https://carejobs.now/jobs/family-health-services/behavioral-health-child-and-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Jerome, ID |  | Oct 20 |
 | Mental Health Resources | [Community-Based Youth and Family Therapist (MST)-Master's degree](https://carejobs.now/jobs/mental-health-resources/community-based-youth-and-family-therapist-mst-master-s-degree?utm_source=github&utm_medium=mental-health-jobs-list) | Clovis, NM |  | Oct 20 |
+| Monadnock Family Services | [First Episode Psychosis Family Therapist](https://carejobs.now/jobs/monadnock-family-services/first-episode-psychosis-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Oct 19 |
 | Beacon Behavioral Partners | [Licensed Family Therapist](https://carejobs.now/jobs/beacon-behavioral-partners/licensed-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Hammond, LA |  | Oct 2 |
-| Monadnock Family Services | [First Episode Psychosis Family Therapist](https://carejobs.now/jobs/monadnock-family-services/first-episode-psychosis-family-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Keene, NH |  | Sep 9 |
 | The Developmental Advantage | [Family Therapist- CSED Waiver](https://carejobs.now/jobs/the-developmental-advantage/family-therapist-csed-waiver?utm_source=github&utm_medium=mental-health-jobs-list) | West Virginia | $70/hr | Jun 7, 2024 |

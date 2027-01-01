@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Helping Hands Family, w
 
 # Helping Hands Family: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Helping Hands Family on this list. Updated Dec 31, 2026.** [Helping Hands Family on CareJobs.Now](https://carejobs.now/employers/helping-hands-family?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Helping Hands Family on this list. Updated Jan 1, 2027.** [Helping Hands Family on CareJobs.Now](https://carejobs.now/employers/helping-hands-family?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -20,5 +20,6 @@ description: "Open social work and mental health jobs at Helping Hands Family, w
 | [BCBA - Board Certified Behavior Analyst - Mechanicsburg (Rossmoyne)](https://carejobs.now/jobs/helping-hands-family/bcba-board-certified-behavior-analyst-mechanicsburg-rossmoyne?utm_source=github&utm_medium=mental-health-jobs-list) | Mechanicsburg, PA | $77,000 - $90,000/year | Nov 27 |
 | [Behavior Technician (RBT) - Chestnut Hill, PA](https://carejobs.now/jobs/helping-hands-family/behavior-technician-rbt-chestnut-hill-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Wyndmoor, PA |  | Nov 27 |
 | [Board Certified Behavior Analyst (BCBA) - Hummelstown PA](https://carejobs.now/jobs/helping-hands-family/board-certified-behavior-analyst-bcba-hummelstown-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Hummelstown, PA | $80,000 - $95,000/year | Nov 27 |
+| [BCBA - Board Certified Behavior Analyst - Columbia, MD](https://carejobs.now/jobs/helping-hands-family/bcba-board-certified-behavior-analyst-columbia-md?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, MD | $85,000 - $100,000/year | Nov 18 |
 | [Board Certified Behavior Analyst-](https://carejobs.now/jobs/helping-hands-family/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Shelton, CT | $85,000 - $95,000/year | Jun 12 |
 | [Behavior Technician (RBT)-Shelton](https://carejobs.now/jobs/helping-hands-family/behavior-technician-rbt-shelton?utm_source=github&utm_medium=mental-health-jobs-list) | Shelton, CT |  | Sep 19, 2025 |

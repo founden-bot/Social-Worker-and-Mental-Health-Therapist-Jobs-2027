@@ -5,15 +5,16 @@ description: "Open social work and mental health jobs at Woven Care, with the pa
 
 # Woven Care: social work and mental health jobs (2027)
 
-**5 open social work and mental health jobs at Woven Care on this list. Updated Dec 31, 2026.** [Woven Care on CareJobs.Now](https://carejobs.now/employers/woven-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**6 open social work and mental health jobs at Woven Care on this list. Updated Jan 1, 2027.** [Woven Care on CareJobs.Now](https://carejobs.now/employers/woven-care?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, Colorado Springs and 1 more, CO | $19-$24/hr | Dec 4 |
+| [Registered Behavior Technician (RBT) - Float](https://carejobs.now/jobs/woven-care/registered-behavior-technician-rbt-float?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO | $26-$27/hour | Nov 4 |
 | [Board Certified Behavior Analyst (BCBA) - Clinic & In-Home](https://carejobs.now/jobs/woven-care/board-certified-behavior-analyst-bcba-clinic-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $78,000 - $103,000/year | Nov 30 |
 | [Board Certified Behavior Analyst (BCBA) - Early Career](https://carejobs.now/jobs/woven-care/board-certified-behavior-analyst-bcba-early-career?utm_source=github&utm_medium=mental-health-jobs-list) | Pueblo, CO | $78,000 - $103,000/year | Nov 30 |
 | [Temporary Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/woven-care/temporary-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, CO | $78,000 - $103,000/year | Nov 30 |

@@ -5,18 +5,18 @@ description: "Open social work and mental health jobs at Lighthouse Autism Cente
 
 # Lighthouse Autism Center: social work and mental health jobs (2027)
 
-**12 open social work and mental health jobs at Lighthouse Autism Center on this list. Updated Dec 31, 2026.** [Lighthouse Autism Center on CareJobs.Now](https://carejobs.now/employers/lighthouse-autism-center?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**12 open social work and mental health jobs at Lighthouse Autism Center on this list. Updated Jan 1, 2027.** [Lighthouse Autism Center on CareJobs.Now](https://carejobs.now/employers/lighthouse-autism-center?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, Champaign and 2 more, IL |  | Dec 30 |
-| [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Portage, Valparaiso and 14 more, IN | $18-$22/hr | Dec 30 |
-| [Part-Time Afternoons Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/part-time-afternoons-direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, IL | $18-$21/hr | Dec 30 |
-| [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, East Moline and 1 more, IL | $18-$23/hr | Dec 30 |
+| [ABA Behavior Technician](https://carejobs.now/jobs/lighthouse-autism-center/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Statesville, Smithfield and 5 more, NC |  | Dec 31 |
+| [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Springfield and 2 more, IL | $18-$22/hr | Dec 31 |
+| [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Springfield and 2 more, IL | $18-$22/hr | Dec 31 |
+| [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Springfield and 1 more, IL | $18-$23/hr | Dec 31 |
 | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/lighthouse-autism-center/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Council Bluffs, Cedar Rapids and 2 more, IA | $80,000-$110,000/yr | Dec 29 |
 | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/lighthouse-autism-center/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Greenfield, Richmond and 1 more, IN | $72,000-$105,000/yr | Dec 28 |
 | [Remote Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/lighthouse-autism-center/remote-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Hobart, IN | $80000-$85000/yr | Dec 21 |

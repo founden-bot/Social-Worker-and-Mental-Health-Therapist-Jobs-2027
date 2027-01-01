@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at First Children Services
 
 # First Children Services: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at First Children Services on this list. Updated Dec 31, 2026.** [First Children Services on CareJobs.Now](https://carejobs.now/employers/first-children-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at First Children Services on this list. Updated Jan 1, 2027.** [First Children Services on CareJobs.Now](https://carejobs.now/employers/first-children-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 

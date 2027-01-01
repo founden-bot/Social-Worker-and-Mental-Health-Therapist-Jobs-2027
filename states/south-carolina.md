@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in South Carolina (2027)"
-description: "231 open social work and mental health jobs in South Carolina, at MUSC Health, Universal Health Services, Prisma Health and others, with the pay each posting states. Updated every day."
+description: "230 open social work and mental health jobs in South Carolina, at MUSC Health, Universal Health Services, Prisma Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in South Carolina (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Greenville](../cities/greenville-sc.md) (20), [Charleston](../cities/charleston-sc.md) (14), [Columbia](../cities/columbia-sc.md) (14), [Fort Mill](../cities/fort-mill-sc.md) (10), [Myrtle Beach](../cities/myrtle-beach-sc.md) (8), [Spartanburg](../cities/spartanburg-sc.md) (7), [Anderson](../cities/anderson-sc.md) (6), [Hilton Head Island](../cities/hilton-head-island-sc.md) (5), [Rock Hill](../cities/rock-hill-sc.md) (5), [Summerville](../cities/summerville-sc.md) (5)
+By city: [Greenville](../cities/greenville-sc.md) (19), [Columbia](../cities/columbia-sc.md) (15), [Charleston](../cities/charleston-sc.md) (13), [Fort Mill](../cities/fort-mill-sc.md) (10), [Myrtle Beach](../cities/myrtle-beach-sc.md) (8), [Spartanburg](../cities/spartanburg-sc.md) (7), [Anderson](../cities/anderson-sc.md) (6), [Hilton Head Island](../cities/hilton-head-island-sc.md) (5), [Rock Hill](../cities/rock-hill-sc.md) (5), [Summerville](../cities/summerville-sc.md) (5)
 
-Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#mental-health-therapists) (79), [Behavior analysts](#behavior-analysts) (16), [Registered behavior technicians](#registered-behavior-technicians) (21), [Behavioral health technicians](#behavioral-health-technicians) (36), [Psychologists](#psychologists) (26)
+Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#mental-health-therapists) (79), [Behavior analysts](#behavior-analysts) (15), [Registered behavior technicians](#registered-behavior-technicians) (21), [Behavioral health technicians](#behavioral-health-technicians) (36), [Psychologists](#psychologists) (26)
 
 ## Social workers
 
-**53 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.00 and $32.00, with $32.00 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**53 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.00 and $32.00, with $32.00 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 | Humana | [Home Health Medical Social Worker](https://carejobs.now/jobs/humana/home-health-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Spartanburg, SC | $64,000 - $87,500 per year | Nov 17 |
 | Supportive Care | [Clinical Social Worker](https://carejobs.now/jobs/supportive-care/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, Greenville and 2 more, SC |  | Oct 29 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC |  | Oct 29 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Myrtle Beach, SC |  | Dec 30 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Myrtle Beach, SC |  | Dec 31 |
 | MUSC Health | [Licensed Master Social Worker, FT (Marion, SC)](https://carejobs.now/jobs/musc-health/licensed-master-social-worker-ft-marion-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Mullins, SC |  | Dec 30 |
 | MUSC Health | [Social Worker LMSW, PRN (Florence, SC)](https://carejobs.now/jobs/musc-health/social-worker-lmsw-prn-florence-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, SC |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina | $60-$85/hour | Dec 29 |
@@ -49,7 +49,7 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 | UnitedHealth Group | [Licensed Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Aiken, SC |  | Nov 11 |
 | Supportive Care | [Social Worker LCSW](https://carejobs.now/jobs/supportive-care/social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Hanahan, SC |  | Oct 29 |
 | Heritage Post Acute | [Licensed Master Social Worker (LMSW) - Florence, SC](https://carejobs.now/jobs/heritage-post-acute/licensed-master-social-worker-lmsw-florence-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, SC |  | Oct 26 |
-| Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, Greenville and 2 more, SC |  | Oct 19 |
+| Thriveworks | [Clinical Social Worker - Fee For Service](https://carejobs.now/jobs/thriveworks/clinical-social-worker-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, Charleston and 2 more, SC |  | Oct 19 |
 | Bon Secours | [Social Worker - Care Manager - St. Francis Downtown](https://carejobs.now/jobs/bon-secours/social-worker-care-manager-st-francis-downtown?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, SC |  | Oct 19 |
 | Prisma Health | [Social Worker Hospital Care Management , Adult, FT](https://carejobs.now/jobs/prisma-health/social-worker-hospital-care-management-adult-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, SC |  | Oct 19 |
 | Tenet Healthcare | [Social Worker II](https://carejobs.now/jobs/tenet-healthcare/social-worker-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill and Rock Hill, SC |  | Oct 13 |
@@ -62,7 +62,7 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**79 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.50 and $58.38, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**79 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.50 and $58.38, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 | Universal Health Services | [Outpatient Counselor PRN](https://carejobs.now/jobs/universal-health-services/outpatient-counselor-prn?utm_source=github&utm_medium=mental-health-jobs-list) | West Columbia, SC |  | Dec 8 |
 | Health Connect America | [School Based Behavioral Health Therapist](https://carejobs.now/jobs/health-connect-america/school-based-behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Spartanburg, SC |  | Dec 5 |
 | Universal Health Services | [Licensed/Licensed Eligible Clinical Therapist - Behavioral Health,2026-368418](https://carejobs.now/jobs/universal-health-services/licensed-licensed-eligible-clinical-therapist-behavioral-health-2026-368418?utm_source=github&utm_medium=mental-health-jobs-list) | Conway, SC |  | Dec 4 |
-| MUSC Health | [UNIV - Independent Licensed Mental Health Therapist - Psychiatry: NCVRTC](https://carejobs.now/jobs/musc-health/univ-independent-licensed-mental-health-therapist-psychiatry-ncvrtc?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, SC |  | Dec 3 |
+| MUSC Health | [Addiction Counselor (LPC or LMSW) - FT MUSC Marion](https://carejobs.now/jobs/musc-health/addiction-counselor-lpc-or-lmsw-ft-musc-marion?utm_source=github&utm_medium=mental-health-jobs-list) | Florence, SC |  | Dec 3 |
 | LifeStance Health | [Licensed Clinical Therapist (LPC/LISW-CP/LMFT) - New office opening in March!](https://carejobs.now/jobs/lifestance-health/licensed-clinical-therapist-lpc-lisw-cp-lmft-new-office-opening-in-march?utm_source=github&utm_medium=mental-health-jobs-list) | Myrtle Beach, SC | $75,000 - $87,000/year | Dec 2 |
 | Action Behavior Centers | [Child Autism Therapist (Entry-Level) - Fort Mill, SC](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-entry-level-fort-mill-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC |  | Dec 1 |
 | Action Behavior Centers | [Child Autism Therapist (Bachelor's Degree Required) - Fort Mill, SC](https://carejobs.now/jobs/action-behavior-centers/child-autism-therapist-bachelor-s-degree-required-fort-mill-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC |  | Nov 30 |
@@ -109,35 +109,36 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**16 open in South Carolina. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**15 open in South Carolina. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [BCBA](https://carejobs.now/jobs/sevita/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia and Greenville, SC |  | Dec 31 |
 | Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC | $80,000-$110,000/yr | Dec 29 |
-| Sevita | [BCBA](https://carejobs.now/jobs/sevita/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, SC |  | Dec 28 |
 | Sevita | [Board Certified Behavior Analyst BCBA](https://carejobs.now/jobs/sevita/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC |  | Dec 28 |
 | BrightSpring Health Services | [Board Certified Behavioral Analyst BCBA](https://carejobs.now/jobs/brightspring-health-services/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Myrtle Beach, SC |  | Dec 8 |
 | United Care Applied Behavioral Analysis | [South Carolina BCBAs Your Commitment Hasnt Changed The Rules Have.](https://carejobs.now/jobs/united-care-applied-behavioral-analysis/south-carolina-bcbas-your-commitment-hasnt-changed-the-rules-have?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, SC | $65-$80/hr | Dec 7 |
 | Blue Gems ABA - BCBA | [Board Certified Behavior Analyst (BCBA) • Flexible Schedule!](https://carejobs.now/jobs/blue-gems-aba-bcba/board-certified-behavior-analyst-bcba-flexible-schedule?utm_source=github&utm_medium=mental-health-jobs-list) | Beech Island and Aiken, SC | $81,000-$112,000/yr | Dec 2 |
 | BrightBridge ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/brightbridge-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Spartanburg, Columbia and 1 more, SC |  | Nov 13 |
-| Sevita | [Board Certified Behavior Analysts (BCBA)](https://carejobs.now/jobs/sevita/board-certified-behavior-analysts-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC |  | Nov 13 |
 | Best Ever ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/best-ever-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, Charleston and 4 more, SC |  | Oct 29 |
 | Succeed ABA - North Carolina | [Board Certified Behavior Anylyst (BCBA)](https://carejobs.now/jobs/succeed-aba-north-carolina/board-certified-behavior-anylyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Gaffney, SC | $75-$110/hr | Oct 29 |
 | United Care Applied Behavioral Analysis | [Board Certified Behavior Analyst BCBA Telehealth Remote](https://carejobs.now/jobs/united-care-applied-behavioral-analysis/board-certified-behavior-analyst-bcba-telehealth-remote?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, SC |  | Oct 29 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - Beaufort, SC](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-beaufort-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Beaufort, SC |  | Oct 14 |
 | Genesis HealthCare | [Board Certified Behavior Analyst](https://carejobs.now/jobs/genesis-healthcare/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Summerville, Greenville and 3 more, SC |  | Aug 6 |
 | Kyo | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kyo/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville Metropolitan Area, SC | $80,000-$115,000/yr | Apr 28 |
+| Sevita | [BCaBA](https://carejobs.now/jobs/sevita/bcaba?utm_source=github&utm_medium=mental-health-jobs-list) | Ridgeland, SC |  | Feb 5, 2026 |
 
 ## Registered behavior technicians
 
-**21 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.50 and $25.00, with $23.50 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**21 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.50 and $25.00, with $23.50 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC | $16-$29/hr | Dec 30 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC | $16-$29/hr | Dec 30 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC |  | Dec 30 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC | $16-$29/hr | Dec 31 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC |  | Dec 31 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC | $16-$29/hr | Dec 31 |
+| Blue Gems ABA (Greensboro, NC) | [Registered Behavior Technician (RBT) Full-Time](https://carejobs.now/jobs/blue-gems-aba-greensboro-nc/registered-behavior-technician-rbt-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC | $22-$29/hr | Dec 31 |
 | Amare Medical Network | [Travel Education - Edu - Registered Behavior Technician (RBT)](https://carejobs.now/jobs/amare-medical-network/travel-education-edu-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Georgetown, SC | $33.86-$37.83/hr | Dec 30 |
 | Butterfly Effects | [ABA Child Interventionist / Behavior Technician / RBT - Part Time](https://carejobs.now/jobs/butterfly-effects/aba-child-interventionist-behavior-technician-rbt-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | North Charleston and Carnes Crossroads, SC | $19-$27/hr | Dec 30 |
 | Butterfly Effects | [Registered Behavior Technician / RBT - Part Time](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-rbt-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC | $20-$27/hr | Dec 30 |
@@ -148,7 +149,6 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, SC |  | Dec 17 |
 | BrightBridge ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/brightbridge-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster, York and 6 more, SC |  | Dec 14 |
 | Advanceable ABA NC | [Registered Behavior Technician (RBT) - Charlotte, NC](https://carejobs.now/jobs/advanceable-aba-nc/registered-behavior-technician-rbt-charlotte-nc?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Hill, SC | $24-$28/hr | Dec 10 |
-| Blue Gems ABA (Greensboro, NC) | [Registered Behavior Technician (RBT) Full-Time](https://carejobs.now/jobs/blue-gems-aba-greensboro-nc/registered-behavior-technician-rbt-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC | $22-$29/hr | Dec 9 |
 | Hidden Talents ABA | [RBT In Home](https://carejobs.now/jobs/hidden-talents-aba/rbt-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, Ehrhardt and 1 more, SC | $17-$30/hr | Dec 7 |
 | BrightBridge ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/brightbridge-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster, Chester and 2 more, SC |  | Dec 4 |
 | Action Behavior Centers | [Registered Behavior Technician (RBT) - Fort Mill, SC](https://carejobs.now/jobs/action-behavior-centers/registered-behavior-technician-rbt-fort-mill-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Mill, SC |  | Dec 1 |
@@ -158,11 +158,10 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**36 open in South Carolina. Updated Dec 31, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**36 open in South Carolina. Updated Jan 1, 2027.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BriteLife Recovery | [Lead Behavioral Health Technician](https://carejobs.now/jobs/britelife-recovery/lead-behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Hilton Head Island, SC |  | Dec 30 |
 | Sevita | [Registered Behavioral Technician](https://carejobs.now/jobs/sevita/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston and Greenville, SC |  | Dec 21 |
 | Summit BHC | [Behavioral Health Associate](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Cameron, SC |  | Dec 18 |
 | Sevita | [Behavioral Technician](https://carejobs.now/jobs/sevita/behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, SC |  | Dec 17 |
@@ -170,11 +169,12 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 | Universal Health Services | [Mental Health Technician - Full Time 11:00pm-7:30am](https://carejobs.now/jobs/universal-health-services/mental-health-technician-full-time-11-00pm-7-30am?utm_source=github&utm_medium=mental-health-jobs-list) | Greer, SC |  | Dec 8 |
 | Universal Health Services | [Mental Health Technician Adolescent Unit](https://carejobs.now/jobs/universal-health-services/mental-health-technician-adolescent-unit?utm_source=github&utm_medium=mental-health-jobs-list) | West Columbia, SC |  | Dec 4 |
 | Neuronetics / Greenbrook Mental Wellness Centers | [Behavioral Health Technician (Greenbrook)](https://carejobs.now/jobs/neuronetics-greenbrook-mental-wellness-centers/behavioral-health-technician-greenbrook?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC |  | Nov 19 |
-| Best Ever ABA | [Registered Behavioral Technician](https://carejobs.now/jobs/best-ever-aba/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Inman, Blacksburg and 8 more, SC | $22-$28/hr | Nov 14 |
 | Neuronetics / Greenbrook Mental Wellness Centers | [PRN Behavioral Health Technician (Greenbrook)](https://carejobs.now/jobs/neuronetics-greenbrook-mental-wellness-centers/prn-behavioral-health-technician-greenbrook?utm_source=github&utm_medium=mental-health-jobs-list) | Columbia, SC |  | Oct 30 |
+| Best Ever ABA | [Registered Behavioral Technician](https://carejobs.now/jobs/best-ever-aba/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Greer, Inman and 7 more, SC | $22-$28/hr | Oct 29 |
 | Best Ever ABA | [Registered Behavioral Technician (RBT)](https://carejobs.now/jobs/best-ever-aba/registered-behavioral-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Clover, Fort Mill and 3 more, SC | $22-$28/hr | Oct 29 |
 | BriteLife Recovery | [Behavioral Health Technician 11A-11P](https://carejobs.now/jobs/britelife-recovery/behavioral-health-technician-11a-11p?utm_source=github&utm_medium=mental-health-jobs-list) | Hilton Head Island, SC |  | Oct 29 |
 | BriteLife Recovery | [Behavioral Health Technician Day Shift](https://carejobs.now/jobs/britelife-recovery/behavioral-health-technician-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Hilton Head Island, SC |  | Oct 29 |
+| BriteLife Recovery | [Behavioral Health Technician Overnight Shift](https://carejobs.now/jobs/britelife-recovery/behavioral-health-technician-overnight-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Hilton Head Island, SC |  | Oct 29 |
 | Tenet Healthcare | [Behavioral Health Tech - ER](https://carejobs.now/jobs/tenet-healthcare/behavioral-health-tech-er?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Hill, SC |  | Oct 23 |
 | Springbrook Behavioral Health Systems | [Mental Health Associate, First Shift - Travelers Rest, SC](https://carejobs.now/jobs/springbrook-behavioral-health-systems/mental-health-associate-first-shift-travelers-rest-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Travelers Rest, SC |  | Sep 25 |
 | Springbrook Behavioral Health Systems | [Mental Health Associate, Second Shift - Travelers Rest, SC](https://carejobs.now/jobs/springbrook-behavioral-health-systems/mental-health-associate-second-shift-travelers-rest-sc?utm_source=github&utm_medium=mental-health-jobs-list) | Travelers Rest, SC |  | Sep 25 |
@@ -182,15 +182,15 @@ Jump to: [Social workers](#social-workers) (53), [Mental health therapists](#men
 
 ## Psychologists
 
-**26 open in South Carolina. Updated Dec 31, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**26 open in South Carolina. Updated Jan 1, 2027.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/south-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, Mount Pleasant and 1 more, SC |  | Dec 31 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina |  | Dec 30 |
 | LifeStance Health | [Clinical Counseling Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-counseling-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Pleasant, Charleston and 1 more, SC | $111,000 - $129,000/year | Dec 18 |
 | Lyra Health | [Testing Psychologist - Contract (1099) - South Carolina](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-south-carolina?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina |  | Dec 16 |
 | Lyra Health | [Neuropsychologist - Contract (1099) - South Carolina](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-south-carolina?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina |  | Dec 16 |
-| LifeStance Health | [Clinical Testing Psychologist (PhD, PsyD)](https://carejobs.now/jobs/lifestance-health/clinical-testing-psychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Greenville, Mount Pleasant and 1 more, SC |  | Dec 15 |
 | MUSC Health | [UNIV - Clinical Psychologist - Psychiatry: Women's Reproductive Behavioral Health](https://carejobs.now/jobs/musc-health/univ-clinical-psychologist-psychiatry-women-s-reproductive-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, SC |  | Dec 10 |
 | LifeStance Health | [Adult Testing Neuropsychologist (PhD/PsyD)](https://carejobs.now/jobs/lifestance-health/adult-testing-neuropsychologist-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Mount Pleasant and Greenville, SC | $119,000 - $136,000/year | Dec 4 |
 | R3 Continuum | [Independent Psychologist and/or Neuropsychologist - 200T - SC](https://carejobs.now/jobs/r3-continuum/independent-psychologist-and-or-neuropsychologist-200t-sc?utm_source=github&utm_medium=mental-health-jobs-list) | South Carolina |  | Nov 25 |

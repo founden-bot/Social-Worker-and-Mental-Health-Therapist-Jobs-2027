@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at SolutionHealth, with th
 
 # SolutionHealth: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at SolutionHealth on this list. Updated Dec 31, 2026.** [SolutionHealth on CareJobs.Now](https://carejobs.now/employers/solutionhealth?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at SolutionHealth on this list. Updated Jan 1, 2027.** [SolutionHealth on CareJobs.Now](https://carejobs.now/employers/solutionhealth?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -18,6 +18,6 @@ description: "Open social work and mental health jobs at SolutionHealth, with th
 | [Mental Health Technician - PEP Unit - Full Time - Days](https://carejobs.now/jobs/solutionhealth/mental-health-technician-pep-unit-full-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Nov 17 |
 | [Pediatric Psychologist – EMG](https://carejobs.now/jobs/solutionhealth/pediatric-psychologist-emg?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Nov 13 |
 | [Foundation Counseling & Wellness - Weight Management - Psychologist / LICSW / LCMHC](https://carejobs.now/jobs/solutionhealth/foundation-counseling-wellness-weight-management-psychologist-licsw-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH |  | Oct 20 |
+| [Mental Health Technician - PEP Unit - Part Time - Days](https://carejobs.now/jobs/solutionhealth/mental-health-technician-pep-unit-part-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Oct 7 |
 | [Behavioral Health Worker - Inpatient Behavioral Health Unit - Per Diem](https://carejobs.now/jobs/solutionhealth/behavioral-health-worker-inpatient-behavioral-health-unit-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH |  | Jul 2 |
-| [Mental Health Technician - PEP Unit - Part Time - Days](https://carejobs.now/jobs/solutionhealth/mental-health-technician-pep-unit-part-time-days?utm_source=github&utm_medium=mental-health-jobs-list) | Manchester, NH |  | Sep 26, 2025 |
 | [Foundation Counseling & Wellness - Psychologist/LICSW/LCMHC](https://carejobs.now/jobs/solutionhealth/foundation-counseling-wellness-psychologist-licsw-lcmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Nashua, NH |  | Jul 10, 2024 |

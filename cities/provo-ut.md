@@ -1,19 +1,18 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Provo, UT (2027)"
-description: "8 open social work and mental health jobs in Provo, Utah, with the pay each posting states. Updated every day."
+description: "7 open social work and mental health jobs in Provo, Utah, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Provo, UT (2027)
 
-**8 open social work and mental health jobs in Provo, UT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Utah: [social workers](https://carejobs.now/occupations/social-worker/utah?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/utah?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open social work and mental health jobs in Provo, UT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Utah: [social workers](https://carejobs.now/occupations/social-worker/utah?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/utah?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/utah?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/utah?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Utah](../states/utah.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Intermountain Health | [Social Worker](https://carejobs.now/jobs/intermountain-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $35.60-$60.42/hr | Dec 28 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - Provo, UT](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-provo-ut?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$100/hr | Dec 15 |
 | Golden Steps ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 15 |
 | Revere Health | [Behavioral Health Therapist-FT-](https://carejobs.now/jobs/revere-health/behavioral-health-therapist-ft?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 30 |

@@ -7,17 +7,17 @@ description: "117 open social work and mental health jobs in Hawaii, at BAYADA H
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Honolulu](../cities/honolulu-hi.md) (22), [Mililani](../cities/mililani-hi.md) (5), [Wailuku](../cities/wailuku-hi.md) (5)
+By city: [Honolulu](../cities/honolulu-hi.md) (22), [Mililani](../cities/mililani-hi.md) (5)
 
 Jump to: [Social workers](#social-workers) (25), [Mental health therapists](#mental-health-therapists) (12), [Behavior analysts](#behavior-analysts) (28), [Registered behavior technicians](#registered-behavior-technicians) (42), [Psychologists](#psychologists) (10)
 
 ## Social workers
 
-**25 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.19 and $46.54, with $44.22 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.19 and $46.54, with $44.22 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Jump to: [Social workers](#social-workers) (25), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**12 open in Hawaii. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
+**12 open in Hawaii. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ Jump to: [Social workers](#social-workers) (25), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**28 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $70.88 and $96.00, with $78.75 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
+**28 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $70.88 and $96.00, with $78.75 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -66,27 +66,27 @@ Jump to: [Social workers](#social-workers) (25), [Mental health therapists](#men
 | BAYADA Home Health Care | [BCaBA, Behavioral Health](https://carejobs.now/jobs/bayada/bcaba-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Wailuku, HI |  | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Honolulu, HI](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-honolulu-hi?utm_source=github&utm_medium=mental-health-jobs-list) | Mililani, HI | $70-$80/hr | Dec 29 |
 | Applied ABC | [Board Certified Behavior Analyst - Pearl City, Hawaii School Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-pearl-city-hawaii-school-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | Pearl City, HI | $70-$80/hr | Dec 29 |
-| Center for Social Dynamics | [Hybrid BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Waipahu, HI | $85,000-$104,000/yr | Dec 23 |
 | Alpaca Health | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/alpaca-health/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lihue, Kihei and 11 more, HI |  | Dec 18 |
 | OOS Management (LBAPS) | [BCBA Across Hawaii, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-hawaii-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI | $55.00 to $84.00 per hour | Dec 2 |
 | OOS Management (LBAPS) | [BCBA, In Home ABA Across Hawaii / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-in-home-aba-across-hawaii-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI | up to $84.00 per hour | Dec 2 |
 | OOS Management (LBAPS) | [BCBA Opening Across Hawaii: Make Your Move / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-opening-across-hawaii-make-your-move-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI | up to $84.00 per hour | Dec 2 |
 | BAYADA Home Health Care | [OBA, Board Certified Behavior Analyst, BCBA](https://carejobs.now/jobs/bayada/oba-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Waipahu, HI | $85,000 - $95,000/year | Nov 11 |
 | Hidden Light ABA | [BCBA (Board Certified Behavior Analyst)](https://carejobs.now/jobs/hidden-light-aba/bcba-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI | $75-$90/hr | Oct 29 |
-| Pediatric Therapies Hawaii | [Board Certified Behavior Analyst](https://carejobs.now/jobs/pediatric-therapies-hawaii/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Makawao, Lahaina and 1 more, HI |  | Oct 20 |
+| Center for Social Dynamics | [Hybrid BCBA](https://carejobs.now/jobs/center-for-social-dynamics/hybrid-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Waipahu, HI | $85,000-$104,000/yr | Oct 21 |
+| Pediatric Therapies Hawaii | [Board Certified Behavior Analyst](https://carejobs.now/jobs/pediatric-therapies-hawaii/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Lahaina, Makawao and 1 more, HI |  | Oct 20 |
 | Alpaca Health | [Start an ABA Practice - Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/alpaca-health/start-an-aba-practice-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lihue, Kihei and 11 more, HI | $160K - $230K | Jul 3 |
 
 ## Registered behavior technicians
 
-**42 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.50 and $29.63, with $23.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
+**42 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.50 and $29.25, with $23.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [Behavior Technician Academy (South Central Oahu), Behavioral Health](https://carejobs.now/jobs/bayada/behavior-technician-academy-south-central-oahu-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Aiea, HI |  | Dec 31 |
+| BAYADA Home Health Care | [School Based RBT: (West Oahu), Behavioral Health](https://carejobs.now/jobs/bayada/school-based-rbt-west-oahu-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Ewa Beach, HI | $30 - $35/hour | Dec 31 |
+| BAYADA Home Health Care | [Registered Behavior Technician Academy, (Leeward School Based), Behavioral Health](https://carejobs.now/jobs/bayada/registered-behavior-technician-academy-leeward-school-based-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Pearl City, HI |  | Dec 31 |
 | Alpaca Health | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ewa Beach, Wahiawa and 2 more, HI | $20-$30/hr | Dec 30 |
-| BAYADA Home Health Care | [Registered Behavior Technician Academy (North Central Oahu), Behavioral Health](https://carejobs.now/jobs/bayada/registered-behavior-technician-academy-north-central-oahu-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Wahiawa, HI | $30/ hr | Dec 30 |
-| BAYADA Home Health Care | [In-Clinic Behavior Technician (RBT)](https://carejobs.now/jobs/bayada/in-clinic-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Wailuku, HI | up to $30/hr | Dec 24 |
 | Center for Social Dynamics | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/center-for-social-dynamics/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Ewa Beach and Honolulu, HI | $20-$27/hr | Dec 17 |
-| BAYADA Home Health Care | [RBT Academy (In-Home), Behavioral Health](https://carejobs.now/jobs/bayada/rbt-academy-in-home-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Kaneohe, HI | $23 - $25/hour | Dec 10 |
 | Applied ABC | [Registered Behavior Technician](https://carejobs.now/jobs/applied-abc/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, Mililani and 4 more, HI | $22-$38/hr | Nov 25 |
 | OOS Management (LBAPS) | [ABA Therapist](https://carejobs.now/jobs/oos-management-lbaps/aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI | $22 to $25 per hour | Nov 19 |
 | Alpaca Health | [Registered Behavior Technician](https://carejobs.now/jobs/alpaca-health/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Waipahu, HI | $28 - $30 per hour | Nov 19 |
@@ -94,7 +94,7 @@ Jump to: [Social workers](#social-workers) (25), [Mental health therapists](#men
 | Catalight | [Registered Behavior Technician](https://carejobs.now/jobs/catalight/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Honolulu, HI |  | Nov 19 |
 | Easterseals Hawaii | [Registered Behavior Technician](https://carejobs.now/jobs/easterseals-hawaii/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Kapolei and Honolulu, HI |  | Nov 19 |
 | Applied ABC | [RBT](https://carejobs.now/jobs/applied-abc/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Mililani, HI | $27-$35/hr | Oct 29 |
-| Pediatric Therapies Hawaii | [Registered Behavior Technician - Wailuku](https://carejobs.now/jobs/pediatric-therapies-hawaii/registered-behavior-technician-wailuku?utm_source=github&utm_medium=mental-health-jobs-list) | Wailuku, HI | $27-$32/hr | Oct 12 |
+| Pediatric Therapies Hawaii | [Registered Behavior Technician - Wailuku](https://carejobs.now/jobs/pediatric-therapies-hawaii/registered-behavior-technician-wailuku?utm_source=github&utm_medium=mental-health-jobs-list) | Wailuku, HI | $27-$32/hr | Oct 20 |
 | Pediatric Therapies Hawaii | [Registered Behavior Technician](https://carejobs.now/jobs/pediatric-therapies-hawaii/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Makawao and Lahaina, HI | $27-$33/hr | Oct 12 |
 | The Stepping Stones Group | [Registered Behavior Technician (RBT) - N/a, HI](https://carejobs.now/jobs/stepping-stones-group/registered-behavior-technician-rbt-n-a-hi?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, HI |  | Sep 18 |
 | The Stepping Stones Group | [Behavior Technician - N/a, HI](https://carejobs.now/jobs/stepping-stones-group/behavior-technician-n-a-hi?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, HI |  | Aug 18 |
@@ -104,7 +104,7 @@ Jump to: [Social workers](#social-workers) (25), [Mental health therapists](#men
 
 ## Psychologists
 
-**10 open in Hawaii. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open in Hawaii. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/hawaii?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Hartford HealthCare, wi
 
 # Hartford HealthCare: social work and mental health jobs (2027)
 
-**12 open social work and mental health jobs at Hartford HealthCare on this list. Updated Dec 31, 2026.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**12 open social work and mental health jobs at Hartford HealthCare on this list. Updated Jan 1, 2027.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -15,10 +15,10 @@ description: "Open social work and mental health jobs at Hartford HealthCare, wi
 |---|---|---|---|
 | [Clinician (LCSW, LPC, LMFT) - Older Adult Inpatient](https://carejobs.now/jobs/hartford-healthcare/clinician-lcsw-lpc-lmft-older-adult-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Dec 29 |
 | [Care Coordinator (LMSW) - Community Health](https://carejobs.now/jobs/hartford-healthcare/care-coordinator-lmsw-community-health?utm_source=github&utm_medium=mental-health-jobs-list) | New Britain, CT |  | Dec 28 |
+| [Clinician - LMSW, LPC-A, LMFT-A, CADC](https://carejobs.now/jobs/hartford-healthcare/clinician-lmsw-lpc-a-lmft-a-cadc?utm_source=github&utm_medium=mental-health-jobs-list) | Westport, CT |  | Dec 28 |
 | [Psychiatric Tech](https://carejobs.now/jobs/hartford-healthcare/psychiatric-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Torrington, CT |  | Dec 28 |
 | [Mental Health Worker Per Diem (Behavioral Health) - Psychiatry Inpatient](https://carejobs.now/jobs/hartford-healthcare/mental-health-worker-per-diem-behavioral-health-psychiatry-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Norwich, CT |  | Dec 24 |
 | [Mental Health Worker - Adolescent residential unit (per diem)](https://carejobs.now/jobs/hartford-healthcare/mental-health-worker-adolescent-residential-unit-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Mansfield Center, CT |  | Dec 23 |
-| [Clinician III (LMSW, LCSW, LPC, LPCA, LMFT, LMFTA) - Behavioral Health](https://carejobs.now/jobs/hartford-healthcare/clinician-iii-lmsw-lcsw-lpc-lpca-lmft-lmfta-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Vernon, CT |  | Dec 18 |
 | [Clinician III (LMSW, LCSW, LPCA, LPC, LMFTA, LMFT) - Inpatient Adult Unit](https://carejobs.now/jobs/hartford-healthcare/clinician-iii-lmsw-lcsw-lpca-lpc-lmfta-lmft-inpatient-adult-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Vernon, CT |  | Dec 18 |
 | [Psychologist (PhD, PsyD) - Tallwood Men’s Health](https://carejobs.now/jobs/hartford-healthcare/psychologist-phd-psyd-tallwood-men-s-health?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Dec 4 |
 | [Lead Clinician (LCSW) - Child/Adolescent PHP](https://carejobs.now/jobs/hartford-healthcare/lead-clinician-lcsw-child-adolescent-php?utm_source=github&utm_medium=mental-health-jobs-list) | Danielson, CT |  | Oct 30 |

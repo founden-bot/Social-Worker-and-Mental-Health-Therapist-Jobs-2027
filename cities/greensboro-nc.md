@@ -1,23 +1,22 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Greensboro, NC (2027)"
-description: "14 open social work and mental health jobs in Greensboro, North Carolina, with the pay each posting states. Updated every day."
+description: "13 open social work and mental health jobs in Greensboro, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Greensboro, NC (2027)
 
-**14 open social work and mental health jobs in Greensboro, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Carolina: [social workers](https://carejobs.now/occupations/social-worker/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
+**13 open social work and mental health jobs in Greensboro, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [social workers](https://carejobs.now/occupations/social-worker/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/north-carolina?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in North Carolina](../states/north-carolina.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Maxim Healthcare Services | [Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20-23/hour | Dec 7 |
 | Cone Health | [Clinical Social Worker II - Outpatient Clinic](https://carejobs.now/jobs/cone-health/clinical-social-worker-ii-outpatient-clinic?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Total Care ABA - North Carolina | [Registered Behavioral Technician ABA Therapist](https://carejobs.now/jobs/total-care-aba-north-carolina/registered-behavioral-technician-aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$28/hr | Dec 30 |
-| Wholesome Care ABA | [BCBA (Board Certified Behavior Analyst) - In home/hybrid](https://carejobs.now/jobs/wholesome-care-aba/bcba-board-certified-behavior-analyst-in-home-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | $90-$120/hr | Dec 30 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$110,000/yr | Dec 29 |
-| UnitedHealth Group | [Social Worker - PRN](https://carejobs.now/jobs/unitedhealth-group/social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $28.75-$45.50/hr | Dec 22 |
 | Children's Specialized ABA | [Lead Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/childrens-specialized-aba/lead-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $95,000-$112,000/yr | Dec 21 |
 | Cone Health | [Clinical Social Worker - Behavioral Health Hospital - $5,000 Sign-on Bonus!](https://carejobs.now/jobs/cone-health/clinical-social-worker-behavioral-health-hospital-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |
 | Thriveworks | [LCSW Associate - Fee For Service](https://carejobs.now/jobs/thriveworks/lcsw-associate-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 18 |

@@ -5,14 +5,15 @@ description: "Open social work and mental health jobs at Avera Health, with the 
 
 # Avera Health: social work and mental health jobs (2027)
 
-**10 open social work and mental health jobs at Avera Health on this list. Updated Dec 31, 2026.** [Avera Health on CareJobs.Now](https://carejobs.now/employers/avera-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**11 open social work and mental health jobs at Avera Health on this list. Updated Jan 1, 2027.** [Avera Health on CareJobs.Now](https://carejobs.now/employers/avera-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Behavioral Health Technician II / Adult C Unit](https://carejobs.now/jobs/avera-health/behavioral-health-technician-ii-adult-c-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $20.75 - $31.50/hour | Aug 6 |
 | [Expressive Therapist / Behavioral Health / PRN](https://carejobs.now/jobs/avera-health/expressive-therapist-behavioral-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $23.25 - $35.00/hour | Dec 16 |
 | [Social Worker (MSW) / Dialysis](https://carejobs.now/jobs/avera-health/social-worker-msw-dialysis?utm_source=github&utm_medium=mental-health-jobs-list) | Aberdeen, SD | $29.50 - $44.50/hour | Dec 16 |
 | [Social Worker (BSW or MSW)](https://carejobs.now/jobs/avera-health/social-worker-bsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Dell Rapids, Flandreau and 2 more, SD | $25.50-$44.50/hr | Dec 11 |

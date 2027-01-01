@@ -1,18 +1,19 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Sioux Falls, SD (2027)"
-description: "17 open social work and mental health jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
+description: "18 open social work and mental health jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Sioux Falls, SD (2027)
 
-**17 open social work and mental health jobs in Sioux Falls, SD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in South Dakota: [social workers](https://carejobs.now/occupations/social-worker/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open social work and mental health jobs in Sioux Falls, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Dakota: [social workers](https://carejobs.now/occupations/social-worker/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/south-dakota?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Dakota](../states/south-dakota.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Avera Health | [Behavioral Health Technician II / Adult C Unit](https://carejobs.now/jobs/avera-health/behavioral-health-technician-ii-adult-c-unit?utm_source=github&utm_medium=mental-health-jobs-list) | $20.75 - $31.50/hour | Aug 6 |
 | Children's Home Society of South Dakota | [Full Time Overnight Residential Youth Counselor](https://carejobs.now/jobs/childrens-home-society-of-south-dakota/full-time-overnight-residential-youth-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | $20.00/hour | Dec 28 |
 | Avera Health | [Expressive Therapist / Behavioral Health / PRN](https://carejobs.now/jobs/avera-health/expressive-therapist-behavioral-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $23.25 - $35.00/hour | Dec 16 |
 | Avera Health | [Behavioral Health Technician II / Behavioral Health Child Unit](https://carejobs.now/jobs/avera-health/behavioral-health-technician-ii-behavioral-health-child-unit?utm_source=github&utm_medium=mental-health-jobs-list) | $23.25 - $35.00/hour | Dec 8 |

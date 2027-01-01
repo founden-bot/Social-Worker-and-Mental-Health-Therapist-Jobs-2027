@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Ascension, with the pay
 
 # Ascension: social work and mental health jobs (2027)
 
-**17 open social work and mental health jobs at Ascension on this list. Updated Dec 31, 2026.** [Ascension on CareJobs.Now](https://carejobs.now/employers/ascension?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**16 open social work and mental health jobs at Ascension on this list. Updated Jan 1, 2027.** [Ascension on CareJobs.Now](https://carejobs.now/employers/ascension?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open social work and mental health jobs at Ascension, with the pay
 | [Social Worker Maternal Health](https://carejobs.now/jobs/ascension/social-worker-maternal-health?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $52117-$76221.11/yr | Sep 28 |
 | [Lead Therapist Pediatrics](https://carejobs.now/jobs/ascension/lead-therapist-pediatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Pensacola, FL | $42.05-$61.51/hr | Dec 29 |
 | [Social Worker Case Management NE](https://carejobs.now/jobs/ascension/social-worker-case-management-ne?utm_source=github&utm_medium=mental-health-jobs-list) | Brookfield, WI | $29.01-$42.43/hr | Dec 29 |
-| [Behavioral Health Counselor](https://carejobs.now/jobs/ascension/behavioral-health-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Hoffman Estates and Broadview, IL | $26.11-$50.92/hr | Dec 28 |
 | [Social Worker](https://carejobs.now/jobs/ascension/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Wichita, KS | $46,905-$83,843/yr | Dec 22 |
 | [Behavioral Health Therapist](https://carejobs.now/jobs/ascension/behavioral-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Elk Grove Village and Broadview, IL |  | Dec 21 |
 | [Social Worker Case Management Services](https://carejobs.now/jobs/ascension/social-worker-case-management-services?utm_source=github&utm_medium=mental-health-jobs-list) | Manhattan, KS | $57,329-$88,256/yr | Dec 21 |

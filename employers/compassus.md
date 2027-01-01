@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Compassus, with the pay
 
 # Compassus: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Compassus on this list. Updated Dec 31, 2026.** [Compassus on CareJobs.Now](https://carejobs.now/employers/compassus?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**8 open social work and mental health jobs at Compassus on this list. Updated Jan 1, 2027.** [Compassus on CareJobs.Now](https://carejobs.now/employers/compassus?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -21,4 +21,3 @@ description: "Open social work and mental health jobs at Compassus, with the pay
 | [Hospice Social Worker, PRN](https://carejobs.now/jobs/compassus/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsburg, KS |  | Dec 17 |
 | [Social Worker MSW - Home Health](https://carejobs.now/jobs/compassus/social-worker-msw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $34.48-$51.92/hr | Dec 7 |
 | [Hospice Social Worker Full-time](https://carejobs.now/jobs/compassus/hospice-social-worker-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Vestavia Hills, AL |  | Dec 3 |
-| [Home Health Social Worker](https://carejobs.now/jobs/compassus/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Medford, OR |  | Nov 25 |

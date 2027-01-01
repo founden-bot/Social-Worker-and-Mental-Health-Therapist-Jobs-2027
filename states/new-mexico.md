@@ -1,31 +1,32 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in New Mexico (2027)"
-description: "207 open social work and mental health jobs in New Mexico, at UNM Health, Summit BHC, Thriveworks and others, with the pay each posting states. Updated every day."
+description: "208 open social work and mental health jobs in New Mexico, at UNM Health, Summit BHC, Thriveworks and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in New Mexico (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Albuquerque](../cities/albuquerque-nm.md) (43), [Las Cruces](../cities/las-cruces-nm.md) (19), [Santa Fe](../cities/santa-fe-nm.md) (11), [Rio Rancho](../cities/rio-rancho-nm.md) (9)
+By city: [Albuquerque](../cities/albuquerque-nm.md) (44), [Las Cruces](../cities/las-cruces-nm.md) (18), [Santa Fe](../cities/santa-fe-nm.md) (11), [Rio Rancho](../cities/rio-rancho-nm.md) (8)
 
-Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#mental-health-therapists) (90), [Behavior analysts](#behavior-analysts) (40), [Registered behavior technicians](#registered-behavior-technicians) (21), [Behavioral health technicians](#behavioral-health-technicians) (7), [Psychologists](#psychologists) (11)
+Jump to: [Social workers](#social-workers) (39), [Mental health therapists](#mental-health-therapists) (90), [Behavior analysts](#behavior-analysts) (40), [Registered behavior technicians](#registered-behavior-technicians) (21), [Behavioral health technicians](#behavioral-health-technicians) (7), [Psychologists](#psychologists) (11)
 
 ## Social workers
 
-**38 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $36.20 and $47.50, with $45.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**39 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.20 and $47.50, with $45.00 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Jan 1 |
 | Enhabit Home Health & Hospice | [LMSW - Hospice - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/lmsw-hospice-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 16 |
 | CHRISTUS Health | [Social Worker MSW Senior - Acute Psychiatric Adult - Alamogordo, NM](https://carejobs.now/jobs/christus-health/social-worker-msw-senior-acute-psychiatric-adult-alamogordo-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Alamogordo, NM |  | Dec 7 |
 | Valor Healthcare | [\*Licensed Clinical Social Worker](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cannon AFB, NM |  | Nov 3 |
 | Third Space Therapy | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/third-space-therapy/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Mexico |  | Aug 26 |
+| Gifted Healthcare | [Local School Social Worker - Hobbs, NM](https://carejobs.now/jobs/gifted-healthcare/local-school-social-worker-hobbs-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Hobbs, NM |  | Jan 1 |
 | Gifted Healthcare | [Local Social Worker - Belen, NM](https://carejobs.now/jobs/gifted-healthcare/local-social-worker-belen-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Belen, NM | $47-$50 per hour | Dec 30 |
 | Gifted Healthcare | [Local Social Worker - Las Vegas, NM](https://carejobs.now/jobs/gifted-healthcare/local-social-worker-las-vegas-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Las Vegas, NM |  | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | New Mexico | $60-$85/hour | Dec 29 |
@@ -61,7 +62,7 @@ Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**90 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $47.50 and $64.00, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**90 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.50 and $64.00, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -108,7 +109,7 @@ Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**40 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $67.00 and $70.00, with $70.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**40 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $67.00 and $70.00, with $70.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -123,9 +124,9 @@ Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#men
 | Proud Moments ABA | [BCBA - $10,000 Retention Bonus - Relocation Assistance Available](https://carejobs.now/jobs/proud-moments-aba/bcba-10-000-retention-bonus-relocation-assistance-available?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Fe, NM |  | Nov 21 |
 | BrightBridge ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/brightbridge-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Nov 13 |
 | All Med Search | [Board Certified Behavior Analyst (BCBA) - Albuquerque, NM](https://carejobs.now/jobs/all-med-search/board-certified-behavior-analyst-bcba-albuquerque-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $75000-$90000/yr | Nov 12 |
+| ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Sunland Park](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-sunland-park?utm_source=github&utm_medium=mental-health-jobs-list) | Sunland Park, NM | $80000-$115000/yr | Nov 11 |
 | ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Albuquerque](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-albuquerque?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $80000-$115000/yr | Nov 10 |
-| ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Las Cruces](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-las-cruces?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM | $80000-$115000/yr | Nov 10 |
-| ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Rio Rancho](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-rio-rancho?utm_source=github&utm_medium=mental-health-jobs-list) | Rio Rancho, NM | $80000-$115000/yr | Nov 10 |
+| ABA A Step at a Time Care | [Board Certified Behavior Analyst (BCBA) - Anthony](https://carejobs.now/jobs/aba-a-step-at-a-time-care/board-certified-behavior-analyst-bcba-anthony?utm_source=github&utm_medium=mental-health-jobs-list) | Anthony, NM | $80000-$115000/yr | Nov 10 |
 | United Care Applied Behavioral Analysis | [Board Certified Behavior Analyst BCBA Telehealth Remote](https://carejobs.now/jobs/united-care-applied-behavioral-analysis/board-certified-behavior-analyst-bcba-telehealth-remote?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, NM |  | Oct 29 |
 | Carry On Therapy | [Board Certified Behavior Analyst](https://carejobs.now/jobs/carry-on-therapy/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $65-$85/hr | Oct 29 |
 | OOS Management (LBAPS) | [BCBA Across New Mexico, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-new-mexico-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $50.00 to $84.00 per hour | Oct 2 |
@@ -134,15 +135,15 @@ Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**21 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.75 and $21.75, with $21.00 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**21 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.75 and $21.75, with $21.00 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Deming, Bernalillo and 2 more, NM | $16-$29/hr | Dec 30 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Deming, Bernalillo and 4 more, NM | $16-$29/hr | Dec 30 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Deming, Bernalillo and 4 more, NM |  | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $16-$26/hr | Dec 30 |
-| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $16-$26/hr | Dec 30 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Deming, Bernalillo and 4 more, NM | $16-$29/hr | Dec 31 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Deming, Bernalillo and 4 more, NM |  | Dec 31 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $16-$26/hr | Dec 31 |
+| Life Skills Autism Academy | [Center-Based Behavior Technician](https://carejobs.now/jobs/life-skills-autism-academy/center-based-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $16-$26/hr | Dec 31 |
 | Life Skills Autism Academy | [Spanish Speaking Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/life-skills-autism-academy/spanish-speaking-center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $16.00 - $23.00 per hour | Dec 17 |
 | Proud Moments ABA | [Behavior Technician, Willing to Train](https://carejobs.now/jobs/proud-moments-aba/behavior-technician-willing-to-train?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, Los Lunas and 2 more, NM |  | Dec 17 |
 | Proud Moments ABA | [Registered Behavior Technician](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Fe, NM |  | Dec 17 |
@@ -155,11 +156,11 @@ Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**7 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**7 open in New Mexico. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/behavioral-health-technician/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Dec 30 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Jan 1 |
 | Summit BHC | [Behavioral Health Associate](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Teresa and Las Cruces, NM |  | Dec 18 |
 | Summit BHC | [Behavioral Health Associate III Lead](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-iii-lead?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 17 |
 | Summit BHC | [Behavioral Health Associate - PRN](https://carejobs.now/jobs/summit-bhc/behavioral-health-associate-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 17 |
@@ -169,18 +170,18 @@ Jump to: [Social workers](#social-workers) (38), [Mental health therapists](#men
 
 ## Psychologists
 
-**11 open in New Mexico. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open in New Mexico. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/new-mexico?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Gifted Healthcare | [Teletherapy School Psychologist - Hatch, NM](https://carejobs.now/jobs/gifted-healthcare/teletherapy-school-psychologist-hatch-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Hatch, NM |  | Dec 30 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | New Mexico |  | Dec 30 |
 | SPG Therapy & Education | [School Psychologist - Albuquerque, NM](https://carejobs.now/jobs/spg-therapy-education/school-psychologist-albuquerque-nm?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Dec 23 |
-| Presbyterian Healthcare Services | [Clinical Psychologist PhD/PsyD - Pain & Spine - Part-Time](https://carejobs.now/jobs/presbyterian-healthcare-services/clinical-psychologist-phd-psyd-pain-spine-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | PMG, NM |  | Nov 2 |
+| Presbyterian Healthcare Services | [Clinical Psychologist PhD/PsyD - Pain & Spine - Part-Time](https://carejobs.now/jobs/presbyterian-healthcare-services/clinical-psychologist-phd-psyd-pain-spine-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | PMG, NM |  | Oct 24 |
 | Lyra Health | [Neuropsychologist - Contract (1099) - New Mexico](https://carejobs.now/jobs/lyra-health/neuropsychologist-contract-1099-new-mexico?utm_source=github&utm_medium=mental-health-jobs-list) | New Mexico |  | Oct 19 |
 | Lyra Health | [Testing Psychologist - Contract (1099) - New Mexico](https://carejobs.now/jobs/lyra-health/testing-psychologist-contract-1099-new-mexico?utm_source=github&utm_medium=mental-health-jobs-list) | New Mexico |  | Oct 19 |
 | Thriveworks | [Licensed Psychologist - Fee For Service](https://carejobs.now/jobs/thriveworks/licensed-psychologist-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Rio Rancho and Albuquerque, NM |  | Oct 19 |
-| Centria Autism | [Licensed Psychologist - Diagnostic Team (Hybrid)](https://carejobs.now/jobs/centria-autism/licensed-psychologist-diagnostic-team-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Sep 24 |
+| Centria Autism | [Licensed Psychologist - Diagnostic Team (Hybrid)](https://carejobs.now/jobs/centria-autism/licensed-psychologist-diagnostic-team-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM | $125,000-$145,000 per year | Sep 24 |
 | UNM Health | [PSYCHOLOGIST](https://carejobs.now/jobs/unm-health/psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Aug 13 |
 | UNM Health | [NEUROPSYCHOLOGIST](https://carejobs.now/jobs/unm-health/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Jul 23 |
 | Valor Healthcare | [Psychologist - Occupational Health](https://carejobs.now/jobs/valor-healthcare/psychologist-occupational-health?utm_source=github&utm_medium=mental-health-jobs-list) | Albuquerque, NM |  | Apr 2 |

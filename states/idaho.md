@@ -7,7 +7,7 @@ description: "74 open social work and mental health jobs in Idaho, at BetterHelp
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Social workers
 
-**18 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.25 and $51.88, with $41.75 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
+**18 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.25 and $51.88, with $41.75 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -41,12 +41,12 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**50 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.00 and $53.00, with $36.25 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
+**50 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.00 and $53.00, with $36.25 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northpoint Recovery | [Inpatient Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/inpatient-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Meridian, ID | $27-$45/hr | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LCPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Idaho |  | Dec 30 |
-| Northpoint Recovery | [Inpatient Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/inpatient-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Meridian, ID | $27-$45/hr | Dec 29 |
 | Northpoint Recovery | [Adolescent Therapist/Counselor](https://carejobs.now/jobs/northpoint-recovery/adolescent-therapist-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Boise, ID | $28-$45/hr | Dec 29 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Idaho | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Idaho | $60-$85/hour | Dec 29 |
@@ -84,7 +84,7 @@ Jump to: [Social workers](#social-workers) (18), [Mental health therapists](#men
 
 ## Registered behavior technicians
 
-**6 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $26.00, with $23.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.50 and $26.00, with $23.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/registered-behavior-technician/idaho?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

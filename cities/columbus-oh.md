@@ -1,18 +1,19 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Columbus, OH (2027)"
-description: "22 open social work and mental health jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
+description: "21 open social work and mental health jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Columbus, OH (2027)
 
-**22 open social work and mental health jobs in Columbus, OH, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Ohio: [social workers](https://carejobs.now/occupations/social-worker/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
+**21 open social work and mental health jobs in Columbus, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [social workers](https://carejobs.now/occupations/social-worker/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/ohio?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/ohio?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Ohio](../states/ohio.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Childwise ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$30.01/hr | Dec 31 |
 | LifePoint Health | [Inpatient Therapist, Behavioral Health](https://carejobs.now/jobs/lifepoint-health/inpatient-therapist-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | The Ohio State University Wexner Medical Center | [Clinical Therapist - Cancer Research - Columbus, OH](https://carejobs.now/jobs/ohio-state-wexner-medical-center/clinical-therapist-cancer-research-columbus-oh?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | CVS Health | [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $43,888-$111,351/yr | Dec 29 |
@@ -27,10 +28,8 @@ description: "22 open social work and mental health jobs in Columbus, Ohio, with
 | Action Behavior Centers | [Board Certified Behavior Analyst (BCBA) - Columbus, OH](https://carejobs.now/jobs/action-behavior-centers/board-certified-behavior-analyst-bcba-columbus-oh?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 2 |
 | April ABA | [Registered Behavior Technician (RBT) Home-Based - Columbus, OH](https://carejobs.now/jobs/april-aba/registered-behavior-technician-rbt-home-based-columbus-oh?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$24/hr | Nov 24 |
 | The Emily Program | [Behavioral Health Technician-Multiple Shifts](https://carejobs.now/jobs/the-emily-program/behavioral-health-technician-multiple-shifts?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 19 |
-| Advanced Behavioral Therapy | [Behavior Therapist (RBT)](https://carejobs.now/jobs/advanced-behavioral-therapy/behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$32/hr | Nov 6 |
 | Cap City Supported Living | [BCBA-Board certified Behavior Analyst Remote](https://carejobs.now/jobs/cap-city-supported-living/bcba-board-certified-behavior-analyst-remote?utm_source=github&utm_medium=mental-health-jobs-list) | $60-$80/hr | Oct 29 |
 | Cap City Supported Living | [LEAD BCBA-Board Certified Behavioral Analyst](https://carejobs.now/jobs/cap-city-supported-living/lead-bcba-board-certified-behavioral-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$120,000/yr | Oct 29 |
-| Childwise ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$30.01/hr | Oct 29 |
 | Warrior Vets Medical Services | [Psychologist - WarriorVets Medical Services, PLLC - 100% Domestic Travel](https://carejobs.now/jobs/warrior-vets-medical-services/psychologist-warriorvets-medical-services-pllc-100-domestic-travel?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 20 |
 | Astro ABA | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/astro-aba/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$26/hr | Oct 4 |
 | LifeStance Health | [Neuropsychologist - Psychological testing](https://carejobs.now/jobs/lifestance-health/neuropsychologist-psychological-testing?utm_source=github&utm_medium=mental-health-jobs-list) | $90000-120000 per year | Sep 10 |

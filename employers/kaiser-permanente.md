@@ -5,16 +5,15 @@ description: "Open social work and mental health jobs at Kaiser Permanente, with
 
 # Kaiser Permanente: social work and mental health jobs (2027)
 
-**18 open social work and mental health jobs at Kaiser Permanente on this list. Updated Dec 31, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**17 open social work and mental health jobs at Kaiser Permanente on this list. Updated Jan 1, 2027.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Psychiatric Social Worker](https://carejobs.now/jobs/kaiser-permanente/psychiatric-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Riverside, CA | $108212-$138141.12/yr | Dec 24 |
-| [Medical Social Worker/LICSW - Swedish Medical Center, First Hill](https://carejobs.now/jobs/kaiser-permanente/medical-social-worker-licsw-swedish-medical-center-first-hill?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $46.87-$69.35/hr | Aug 6 |
 | [Chemical Dependency Recovery Counselor II](https://carejobs.now/jobs/kaiser-permanente/chemical-dependency-recovery-counselor-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster and Laguna Hills, CA | $47.17-$60.26/hr | Dec 30 |
 | [Social Work Care Manager II](https://carejobs.now/jobs/kaiser-permanente/social-work-care-manager-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Reno, NV | $37.98-$49.12/hr | Dec 30 |
 | [Counselor, Chemical Dependency (FT, Weekdays)](https://carejobs.now/jobs/kaiser-permanente/counselor-chemical-dependency-ft-weekdays?utm_source=github&utm_medium=mental-health-jobs-list) | Longview, WA | $100942.4-$150550.4/yr | Dec 25 |

@@ -1,19 +1,20 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Grand Rapids, MI (2027)"
-description: "15 open social work and mental health jobs in Grand Rapids, Michigan, with the pay each posting states. Updated every day."
+description: "16 open social work and mental health jobs in Grand Rapids, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Grand Rapids, MI (2027)
 
-**15 open social work and mental health jobs in Grand Rapids, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
+**16 open social work and mental health jobs in Grand Rapids, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Michigan: [social workers](https://carejobs.now/occupations/social-worker/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/michigan?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/michigan?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Michigan](../states/michigan.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Centria Autism | [Center-Based Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/center-based-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$26/hr | Dec 31 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | Pine Rest Christian Mental Health Services | [ABA Technician- BRAINS Clinic, Part-Time (Up to 20 Hours Weekly)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/aba-technician-brains-clinic-part-time-up-to-20-hours-weekly?utm_source=github&utm_medium=mental-health-jobs-list) | $18.04 - $27.07/hour | Dec 29 |
 | Pine Rest Christian Mental Health Services | [Outpatient Child & Adolescent Clinical Therapist - BRAINS Clinic (Full-Time, Mid-Shift)](https://carejobs.now/jobs/pine-rest-christian-mental-health-services/outpatient-child-adolescent-clinical-therapist-brains-clinic-full-time-mid-shift?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Corewell Health | [Social Worker LMSW Advanced Heart Failure Care Manager Ambulatory](https://carejobs.now/jobs/corewell-health/social-worker-lmsw-advanced-heart-failure-care-manager-ambulatory?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 28 |

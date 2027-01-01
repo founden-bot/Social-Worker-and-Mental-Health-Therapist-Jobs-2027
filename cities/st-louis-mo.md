@@ -1,27 +1,27 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in St. Louis, MO (2027)"
-description: "55 open social work and mental health jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "54 open social work and mental health jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in St. Louis, MO (2027)
 
-**55 open social work and mental health jobs in St. Louis, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**54 open social work and mental health jobs in St. Louis, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $26-35 per hour | Dec 28 |
+| Moments Hospice | [Hospice Social Worker - PRN](https://carejobs.now/jobs/moments-hospice/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $26-35 per hour | Dec 31 |
 | Friendship Village | [Licensed Medical Social Worker PRN Home Health](https://carejobs.now/jobs/friendship-village/licensed-medical-social-worker-prn-home-health?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 11 |
 | UnitedHealth Group | [Medical Social Worker LMSW or LCSW PRN](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker-lmsw-or-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | $31.90 to $47.90 per hour | Oct 27 |
+| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
 | Blue Gems ABA (Kansas City, MO) | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/blue-gems-aba-kansas-city-mo/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $21-$30/hr | Dec 30 |
 | Innovative Renal Care | [Social Worker (MSW)](https://carejobs.now/jobs/innovative-renal-care/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Mercy | [Social Work Care Manager II-IPCM-Weekend (Exempt)](https://carejobs.now/jobs/mercy/social-work-care-manager-ii-ipcm-weekend-exempt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Mercy | [Social Worker I-IPCM/FT Mercy Hospital STL](https://carejobs.now/jobs/mercy/social-worker-i-ipcm-ft-mercy-hospital-stl?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Shriners Children's | [Social Worker](https://carejobs.now/jobs/shriners-childrens/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 27 |
-| Brightli | [Therapist](https://carejobs.now/jobs/brightli/therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | LifeStance Health | [Clinical Psychologist (PsyD, PhD)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-psyd-phd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 22 |
 | The Hope Institute for Children and Families | [BT/RBT - Behavior Technician/Registered Behavior Technician](https://carejobs.now/jobs/the-hope-institute-for-children-and-families/bt-rbt-behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $16-$22/hr | Dec 21 |
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 17 |
@@ -29,7 +29,6 @@ description: "55 open social work and mental health jobs in St. Louis, Missouri,
 | Monte Nido & Affiliates | [Primary Therapist](https://carejobs.now/jobs/monte-nido-and-affiliates/primary-therapist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | SSM Health | [Social Worker](https://carejobs.now/jobs/ssm-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | SSM Health | [Social Worker Trauma Level 1 Emergency Department](https://carejobs.now/jobs/ssm-health/social-worker-trauma-level-1-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
-| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 16 |
 | BJC HealthCare | [Clinical Social Worker - Inpatient & Psych Float](https://carejobs.now/jobs/bjc-healthcare/clinical-social-worker-inpatient-psych-float?utm_source=github&utm_medium=mental-health-jobs-list) | $63024-$102627.2/yr | Dec 14 |
 | Ro Health | [School Behavior Technician/Paraeducator](https://carejobs.now/jobs/ro-health/school-behavior-technician-paraeducator?utm_source=github&utm_medium=mental-health-jobs-list) | $19-$23/hr | Dec 14 |
 | Golden Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 12 |

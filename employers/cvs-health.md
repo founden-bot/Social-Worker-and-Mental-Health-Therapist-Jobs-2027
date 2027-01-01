@@ -5,19 +5,17 @@ description: "Open social work and mental health jobs at CVS Health, with the pa
 
 # CVS Health: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at CVS Health on this list. Updated Dec 31, 2026.** [CVS Health on CareJobs.Now](https://carejobs.now/employers/cvs-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**7 open social work and mental health jobs at CVS Health on this list. Updated Jan 1, 2027.** [CVS Health on CareJobs.Now](https://carejobs.now/employers/cvs-health?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Licensed Independent Behavioral Health Clinician Case Manager](https://carejobs.now/jobs/cvs-health/licensed-independent-behavioral-health-clinician-case-manager?utm_source=github&utm_medium=mental-health-jobs-list) | Pennsylvania | $60,522.00 - $129,615.00/year | Dec 29 |
-| [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | East Point and Augusta, GA | $43,888-$111,351/yr | Dec 29 |
+| [Medical Social Worker](https://carejobs.now/jobs/cvs-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, GA | $43,888-$111,351/yr | Dec 29 |
 | [Mental Health Therapist](https://carejobs.now/jobs/cvs-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Arizona | $26.01-$74.78/hr | Dec 21 |
 | [Behavioral Health Specialist Requires LCSW LPC or LMFT](https://carejobs.now/jobs/cvs-health/behavioral-health-specialist-requires-lcsw-lpc-or-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Independence, MO | $60,522.00 - $129,615.00/year | Dec 18 |
-| [Case Manager, Social Worker - Field-MI (Wayne and Macomb County)](https://carejobs.now/jobs/cvs-health/case-manager-social-worker-field-mi-wayne-and-macomb-county?utm_source=github&utm_medium=mental-health-jobs-list) | Lansing, MI | $46,597.00 - $101,228.00/year | Dec 16 |
 | [Genetics Counselor](https://carejobs.now/jobs/cvs-health/genetics-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Connecticut | $88,374.00 - $190,344.00/year | Dec 8 |
 | [Social Worker - Field Charleston, WV](https://carejobs.now/jobs/cvs-health/social-worker-field-charleston-wv?utm_source=github&utm_medium=mental-health-jobs-list) | Charleston, WV | $43,888.00 - $91,052.00/year | Dec 8 |
 | [Behavioral Health Specialist Requires LICSW LPC or LMFT](https://carejobs.now/jobs/cvs-health/behavioral-health-specialist-requires-licsw-lpc-or-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Tuscaloosa, AL | $60,522.00 - $129,615.00/year | Dec 4 |

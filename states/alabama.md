@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Alabama (2027)"
-description: "147 open social work and mental health jobs in Alabama, at Huntsville Hospital Health System, Children's of Alabama, Early Autism Services and others, with the pay each posting states. Updated every day."
+description: "146 open social work and mental health jobs in Alabama, at Huntsville Hospital Health System, Children's of Alabama, Early Autism Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Birmingham](../cities/birmingham-al.md) (23), [Mobile](../cities/mobile-al.md) (10), [Montgomery](../cities/montgomery-al.md) (10), [Huntsville](../cities/huntsville-al.md) (6), [Tuscaloosa](../cities/tuscaloosa-al.md) (6), [Decatur](../cities/decatur-al.md) (5), [Dothan](../cities/dothan-al.md) (5), [Vestavia Hills](../cities/vestavia-hills-al.md) (5)
 
-Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#mental-health-therapists) (53), [Behavior analysts](#behavior-analysts) (8), [Registered behavior technicians](#registered-behavior-technicians) (10), [Behavioral health technicians](#behavioral-health-technicians) (26), [Psychologists](#psychologists) (9)
+Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#mental-health-therapists) (53), [Behavior analysts](#behavior-analysts) (8), [Registered behavior technicians](#registered-behavior-technicians) (10), [Behavioral health technicians](#behavioral-health-technicians) (25), [Psychologists](#psychologists) (9)
 
 ## Social workers
 
-**41 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.75 and $54.21, with $35.92 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**41 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.75 and $54.21, with $35.92 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**53 open in Alabama. Updated Dec 31, 2026.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**53 open in Alabama. Updated Jan 1, 2027.** The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -96,22 +96,22 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**8 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**8 open in Alabama. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/behavior-analyst/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Early Autism Services | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/early-autism-services/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Vestavia Hills and Montgomery, AL | $75,000-$111,000/yr | Dec 29 |
-| Apple ABA | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/apple-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Nov 14 |
 | Early Autism Services | [Chelsea Based Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/early-autism-services/chelsea-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL | $75000-$96000/yr | Nov 11 |
 | Achievement Behavior Services | [Board Certified Behavior Analyst for Georgia](https://carejobs.now/jobs/achievement-behavior-services/board-certified-behavior-analyst-for-georgia?utm_source=github&utm_medium=mental-health-jobs-list) | Abbeville, AL | $85-$95/hr | Oct 29 |
 | Regency ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/regency-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rehobeth, AL |  | Oct 29 |
 | United Care Applied Behavioral Analysis | [Board Certified Behavior Analyst BCBA Telehealth Remote](https://carejobs.now/jobs/united-care-applied-behavioral-analysis/board-certified-behavior-analyst-bcba-telehealth-remote?utm_source=github&utm_medium=mental-health-jobs-list) | N/a, AL |  | Oct 29 |
+| Apple ABA | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/apple-aba/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Oct 29 |
 | Early Autism Services | [Lead BCBA](https://carejobs.now/jobs/early-autism-services/lead-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Vestavia Hills, AL | $90000-$100000/yr | Oct 26 |
 | Centria Autism | [Board Certified Behavior Analyst (BCBA) - Relocation Opportunity](https://carejobs.now/jobs/centria-autism/board-certified-behavior-analyst-bcba-relocation-opportunity?utm_source=github&utm_medium=mental-health-jobs-list) | Auburn, Birmingham and 1 more, AL |  | Oct 3, 2025 |
 
 ## Registered behavior technicians
 
-**10 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.15 and $20.50, with $19.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.15 and $20.50, with $19.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,12 +126,11 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**26 open in Alabama. Updated Dec 31, 2026.** The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**25 open in Alabama. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Southeast Health | [Mental Health Technician](https://carejobs.now/jobs/southeast-health/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Alabama |  | Dec 29 |
-| CHS (Community Health Systems) | [Mental Health Worker I Nights](https://carejobs.now/jobs/chs-community-health-systems/mental-health-worker-i-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Gadsden, AL |  | Dec 28 |
 | Bradford Health Services | [Behavioral Health Technician](https://carejobs.now/jobs/bradford-health-services/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tuscaloosa and Warrior, AL |  | Dec 21 |
 | GLC Group (GLC On-The-Go) | [Mental Health Tech (MHT) - Psychiatric - Montgomery, AL](https://carejobs.now/jobs/glc-on-the-go/mental-health-tech-mht-psychiatric-montgomery-al?utm_source=github&utm_medium=mental-health-jobs-list) | Montgomery, AL |  | Dec 15 |
 | Universal Health Services | [Mental Health Tech (MHT)- FT](https://carejobs.now/jobs/universal-health-services/mental-health-tech-mht-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Birmingham, AL |  | Dec 14 |
@@ -150,7 +149,7 @@ Jump to: [Social workers](#social-workers) (41), [Mental health therapists](#men
 
 ## Psychologists
 
-**9 open in Alabama. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
+**9 open in Alabama. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/alabama?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

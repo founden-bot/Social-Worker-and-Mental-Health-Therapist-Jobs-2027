@@ -7,7 +7,7 @@ description: "36 open social work and mental health jobs in Wyoming, at BetterHe
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,13 +17,13 @@ Jump to: [Social workers](#social-workers) (17), [Mental health therapists](#men
 
 ## Social workers
 
-**17 open in Wyoming. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.13 and $65.00, with $51.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
+**17 open in Wyoming. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.13 and $65.00, with $51.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Stillwater Hospice | [Hospice Social Worker](https://carejobs.now/jobs/stillwater-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Gillette, WY | $23-$34/hr | Oct 29 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Worker (LCSW) - Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-worker-lcsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Lander, WY |  | Sep 6 |
-| Trustaff | [Social Worker](https://carejobs.now/jobs/trustaff/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Springs, WY | $1,516-$2,775/wk | Dec 31 |
+| Trustaff | [Social Worker](https://carejobs.now/jobs/trustaff/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Springs, WY | $1,516-$2,814/wk | Dec 31 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Wyoming | $60-$85/hour | Dec 29 |
 | Cross Country Healthcare | [Travel Social Services - Social Worker - Rock Springs, WY](https://carejobs.now/jobs/cross-country-healthcare/travel-social-services-social-worker-rock-springs-wy?utm_source=github&utm_medium=mental-health-jobs-list) | Rock Springs, WY | $2356/wk | Dec 15 |
 | Enhabit Home Health & Hospice | [Licensed Master Social Work (LMSW) - Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-master-social-work-lmsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Cheyenne, WY |  | Dec 14 |
@@ -41,7 +41,7 @@ Jump to: [Social workers](#social-workers) (17), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**19 open in Wyoming. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
+**19 open in Wyoming. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/wyoming?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

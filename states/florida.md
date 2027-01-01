@@ -1,27 +1,27 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Florida (2027)"
-description: "830 open social work and mental health jobs in Florida, at Memorial Healthcare System (South Florida), Harmony United Psychiatric Care, Lumino ABA and others, with the pay each posting states. Updated every day."
+description: "835 open social work and mental health jobs in Florida, at Memorial Healthcare System (South Florida), Brightli, Lumino ABA and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Florida (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jacksonville](../cities/jacksonville-fl.md) (19), [Tampa](../cities/tampa-fl.md) (17), [Orlando](../cities/orlando-fl.md) (12), [Miami](../cities/miami-fl.md) (10), [Ocala](../cities/ocala-fl.md) (8), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (7), [Gainesville](../cities/gainesville-fl.md) (6), [Hollywood](../cities/hollywood-fl.md) (6), [Brooksville](../cities/brooksville-fl.md) (5), [Davie](../cities/davie-fl.md) (5), [Fort Myers](../cities/fort-myers-fl.md) (5), [Pensacola](../cities/pensacola-fl.md) (5), [Tallahassee](../cities/tallahassee-fl.md) (5)
+By city: [Jacksonville](../cities/jacksonville-fl.md) (18), [Tampa](../cities/tampa-fl.md) (17), [Miami](../cities/miami-fl.md) (10), [Orlando](../cities/orlando-fl.md) (10), [Bradenton](../cities/bradenton-fl.md) (7), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (7), [Ocala](../cities/ocala-fl.md) (7), [Gainesville](../cities/gainesville-fl.md) (6), [Hollywood](../cities/hollywood-fl.md) (6), [Brooksville](../cities/brooksville-fl.md) (5), [Davie](../cities/davie-fl.md) (5), [Pensacola](../cities/pensacola-fl.md) (5)
 
-Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#mental-health-therapists) (277), [Behavior analysts](#behavior-analysts) (79), [Registered behavior technicians](#registered-behavior-technicians) (48), [Behavioral health technicians](#behavioral-health-technicians) (71), [Psychologists](#psychologists) (146)
+Jump to: [Social workers](#social-workers) (208), [Mental health therapists](#mental-health-therapists) (277), [Behavior analysts](#behavior-analysts) (78), [Registered behavior technicians](#registered-behavior-technicians) (51), [Behavioral health technicians](#behavioral-health-technicians) (75), [Psychologists](#psychologists) (146)
 
 ## Social workers
 
-**209 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.77 and $38.34, with $34.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**208 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.24 and $38.06, with $34.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Butler, FL |  | Dec 30 |
+| Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Butler, FL |  | Jan 1 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Port Orange, FL |  | Dec 23 |
 | PeopleOne Health Medical Group PA | [Licensed Clinical Social Worker](https://carejobs.now/jobs/peopleone-health-medical-group-pa/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa and Orlando, FL | $66453-$99679/yr | Dec 22 |
 | AdventHealth | [Licensed Clinical Social Worker](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Eustis and Orange City, FL |  | Dec 22 |
@@ -35,7 +35,7 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | Innovative Renal Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/innovative-renal-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL | $59,000 - $77,000 / year | Nov 3 |
 | Valor Healthcare | [\*Licensed Clinical Social Worker](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Hurlburt Field, FL |  | Nov 3 |
 | Continuum Care of Miami | [Hospice Medical Social Worker PRN](https://carejobs.now/jobs/continuum-care-of-miami/hospice-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Miami, FL |  | Oct 29 |
-| Aviata Health Group | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/aviata-health-group/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Kissimmee, Fort Myers and 5 more, FL |  | Oct 29 |
+| Aviata Health Group | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/aviata-health-group/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Englewood, Seminole and 5 more, FL |  | Oct 29 |
 | Northwest Florida Community Hospital | [Clinical Social Worker (LCSW), Full Time](https://carejobs.now/jobs/northwest-florida-community-hospital/clinical-social-worker-lcsw-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Chipley, FL |  | Oct 29 |
 | Cleveland Clinic | [Social Worker – Inpatient Behavioral Health](https://carejobs.now/jobs/cleveland-clinic/social-worker-inpatient-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Vero Beach, FL |  | Oct 15 |
 | Mayo Clinic | [Social Worker-Clinical](https://carejobs.now/jobs/mayo-clinic/social-worker-clinical?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $71510.4-$107390.4/yr | Oct 13 |
@@ -43,37 +43,42 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | True Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/true-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, FL |  | Sep 21 |
 | Enhabit Home Health & Hospice | [Licensed Clinical Social Worker (LCSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-clinical-social-worker-lcsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Sep 6 |
 | Direct Access Counseling and Supportive Services | [Licensed Clinical Social Worker for In-Home Therapy Visits](https://carejobs.now/jobs/direct-access-counseling-and-supportive-services/licensed-clinical-social-worker-for-in-home-therapy-visits?utm_source=github&utm_medium=mental-health-jobs-list) | Wellington, Dunnellon and 15 more, FL |  | Nov 18, 2025 |
+| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) | Sebring, Port St. Lucie and 23 more, FL |  | Dec 31 |
+| Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Miami, FL | $26-35 per hour | Dec 31 |
 | Arc Hospice & Palliative Care | [Hospice Social Worker (LMSW)](https://carejobs.now/jobs/arc-hospice/hospice-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Davie, FL | $31-$38/hr | Dec 31 |
-| AdventHealth | [Care Management Social Worker Cardiac](https://carejobs.now/jobs/adventhealth/care-management-social-worker-cardiac?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, FL | $23.94 - $44.53/hour | Dec 30 |
-| AdventHealth | [Social Work Specialist](https://carejobs.now/jobs/adventhealth/social-work-specialist?utm_source=github&utm_medium=mental-health-jobs-list) | Tavares, FL | $20.80-$40.48/hr | Dec 30 |
+| AdventHealth | [Care Management Social Worker](https://carejobs.now/jobs/adventhealth/care-management-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Orange City, FL | $23.94 - $44.53/hour | Dec 31 |
+| AdventHealth | [Licensed Clinical Social Worker Part Time](https://carejobs.now/jobs/adventhealth/licensed-clinical-social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Orange City, FL | $26.33 - $48.98/hour | Dec 31 |
+| AdventHealth | [Social Work Care Manager - PRN](https://carejobs.now/jobs/adventhealth/social-work-care-manager-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Minneola, FL | $23.94-$48.98/hr | Dec 31 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ocoee, Tampa and 4 more, FL |  | Dec 31 |
 | Chapters Health System | [Per Diem Social Worker HPH Hospice - MSW Required](https://carejobs.now/jobs/chapters-health-system/per-diem-social-worker-hph-hospice-msw-required?utm_source=github&utm_medium=mental-health-jobs-list) | Brooksville, Lecanto and 2 more, FL | $32.00 - $32.00/hour | Dec 30 |
-| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ocoee, Tampa and 4 more, FL |  | Dec 30 |
 | Empath Health | [Medical Social Worker MSW Home Health (PRN)](https://carejobs.now/jobs/empath-health/medical-social-worker-msw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Ocala, FL |  | Dec 30 |
 | Humana | [Home Health Medical Social Worker-Per Diem](https://carejobs.now/jobs/humana/home-health-medical-social-worker-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Land O' Lakes and Port Charlotte, FL | $39,000-$105,000/yr | Dec 30 |
 | Lifespace Communities | [Qualified Social Worker](https://carejobs.now/jobs/lifespace-communities/qualified-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Delray Beach, FL | $56,700-$79,900/yr | Dec 30 |
 | Memorial Healthcare System (South Florida) | [ED Social Worker – MSW – FT – Mid-Shift - $10K Sign on Bonus– MHW](https://carejobs.now/jobs/memorial-healthcare-system/ed-social-worker-msw-ft-mid-shift-10k-sign-on-bonus-mhw?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke Pines, FL |  | Dec 30 |
 | Mosaic Health | [Medical Social Worker - FL House Calls](https://carejobs.now/jobs/mosaic-health/medical-social-worker-fl-house-calls?utm_source=github&utm_medium=mental-health-jobs-list) | North Fort Myers, FL | $58,165.00 - $87,247.00/year | Dec 30 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Florida | $60-$85/hour | Dec 29 |
-| Cleveland Clinic | [Social Worker MSW](https://carejobs.now/jobs/cleveland-clinic/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Stuart, Weston and 1 more, FL |  | Dec 29 |
 | BAYADA Home Health Care | [Social Worker, MSW - Home Health](https://carejobs.now/jobs/bayada/social-worker-msw-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | St. Petersburg, FL |  | Dec 28 |
-| Moments Hospice | [Hospice Social Worker](https://carejobs.now/jobs/moments-hospice/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Miami, FL | $26-35 per hour | Dec 28 |
-| AdventHealth | [Social Worker Care Management ED OBS](https://carejobs.now/jobs/adventhealth/social-worker-care-management-ed-obs?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, FL | $23.94 - $44.53/hour | Dec 24 |
 | Chapters Health System | [social worker](https://carejobs.now/jobs/chapters-health-system/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Temple Terrace, FL | $55,232.15 - $86,300.24/year | Dec 24 |
 | DaVita | [Social Worker (PART-TIME)](https://carejobs.now/jobs/davita/social-worker-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lake City, FL |  | Dec 23 |
 | Tampa General Hospital | [Social Worker, LCSW- Outpatient](https://carejobs.now/jobs/tampa-general-hospital/social-worker-lcsw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 23 |
 
 ## Mental health therapists
 
-**277 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.88 and $56.50, with $42.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**277 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.51 and $56.50, with $40.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Aviata Health Group | [Licensed Clinical Social Worker, (LCSW) or LMHC, Skilled Nursing](https://carejobs.now/jobs/aviata-health-group/licensed-clinical-social-worker-lcsw-or-lmhc-skilled-nursing?utm_source=github&utm_medium=mental-health-jobs-list) | Brooksville, FL | $70000-$80000/yr | Oct 29 |
+| Talkiatry | [Remote Therapist - Florida](https://carejobs.now/jobs/talkiatry/remote-therapist-florida?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Myers, FL |  | Dec 31 |
+| Sailor Health | [Remote Bilingual Therapist (Haitian Creole) – Older Adults (LCSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-bilingual-therapist-haitian-creole-older-adults-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Florida |  | Dec 31 |
+| Sailor Health | [Remote Bilingual Therapist (Spanish) – Older Adults (LCSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-bilingual-therapist-spanish-older-adults-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Florida |  | Dec 31 |
+| Brightli | [Drug Court Therapist](https://carejobs.now/jobs/brightli/drug-court-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Arcadia, FL |  | Dec 31 |
+| Brightli | [Inpatient Licensed Therapist](https://carejobs.now/jobs/brightli/inpatient-licensed-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL |  | Dec 31 |
+| Brightli | [Licensed Trauma Therapist](https://carejobs.now/jobs/brightli/licensed-trauma-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL |  | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Florida |  | Dec 30 |
 | Amergis Healthcare Staffing | [Addiction Counselor](https://carejobs.now/jobs/amergis/addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, FL | $45/hr | Dec 30 |
 | Discovery Behavioral Health | [Mental Health Therapist](https://carejobs.now/jobs/discovery-behavioral-health/mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Dade City, FL | $52,000-$87,000/yr | Dec 30 |
-| Senior Care Therapy | [Mental Health Therapist (LMHC)](https://carejobs.now/jobs/senior-care-therapy/mental-health-therapist-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Worth Beach, Gainesville and 11 more, FL | $56,000-$90,000/yr | Dec 30 |
-| Brightli | [Master's Level Therapist](https://carejobs.now/jobs/brightli/master-s-level-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Myers, Sarasota and 1 more, FL |  | Dec 30 |
+| Senior Care Therapy | [Mental Health Therapist (LMHC)](https://carejobs.now/jobs/senior-care-therapy/mental-health-therapist-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Lake Worth Beach, Gainesville and 10 more, FL | $56,000-$90,000/yr | Dec 30 |
 | Memorial Healthcare System (South Florida) | [Counselor- Community Youth](https://carejobs.now/jobs/memorial-healthcare-system/counselor-community-youth?utm_source=github&utm_medium=mental-health-jobs-list) | Florida |  | Dec 30 |
 | Ascension | [Lead Therapist Pediatrics](https://carejobs.now/jobs/ascension/lead-therapist-pediatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Pensacola, FL | $42.05-$61.51/hr | Dec 29 |
 | Senior Care Therapy | [Geriatric Behavioral Health Counselor (LMHC)](https://carejobs.now/jobs/senior-care-therapy/geriatric-behavioral-health-counselor-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Ocala, FL | $80000-$90000/yr | Dec 29 |
@@ -96,7 +101,6 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | Youth Opportunity Investments | [Licensed Mental Health Therapist](https://carejobs.now/jobs/youth-opportunity-investments/licensed-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, FL | $65,000-$79,000/yr | Dec 21 |
 | Acadia Healthcare | [Outpatient Therapist Full Time](https://carejobs.now/jobs/acadia-healthcare/outpatient-therapist-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Myers, FL |  | Dec 17 |
 | Acadia Healthcare | [Substance Use Counselor](https://carejobs.now/jobs/acadia-healthcare/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Pace, FL |  | Dec 17 |
-| Chrysalis Health (Tampa, FL) | [Master's Level Mental Health Outpatient Therapist, Counselor or Social Worker - Zone 1 & 4](https://carejobs.now/jobs/chrysalis-health-tampa-fl/master-s-level-mental-health-outpatient-therapist-counselor-or-social-worker-zone-1-4?utm_source=github&utm_medium=mental-health-jobs-list) | Odessa, FL | $85500/yr | Dec 17 |
 | Memorial Healthcare System (South Florida) | [Counselor - Behavioral Health](https://carejobs.now/jobs/memorial-healthcare-system/counselor-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Florida |  | Dec 17 |
 | CHE Behavioral | [Licensed Mental Health Clinician (LMHC/LMFT/Psychologist)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-clinician-lmhc-lmft-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Lakeland, FL |  | Dec 16 |
 | CHE Behavioral | [Licensed Mental Health Professionals (Clinical Psychologist, LMHC, LMFT)](https://carejobs.now/jobs/che-behavioral/licensed-mental-health-professionals-clinical-psychologist-lmhc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Clearwater, FL |  | Dec 16 |
@@ -104,17 +108,14 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | BayCare Health System | [Behavioral Health Therapist I](https://carejobs.now/jobs/baycare-health-system/behavioral-health-therapist-i?utm_source=github&utm_medium=mental-health-jobs-list) | New Port Richey, FL |  | Dec 16 |
 | Harmony United Psychiatric Care | [Psychotherapist Outpatient Clinic – LCSW / LMHC / LMFT/Full-Time Employment/Signing Bonus 5000USD](https://carejobs.now/jobs/harmony-united-psychiatric-care/psychotherapist-outpatient-clinic-lcsw-lmhc-lmft-full-time-employment-signing-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Oviedo, Ocala and 23 more, FL |  | Dec 16 |
 | Harmony United Psychiatric Care | [Psychotherapist Outpatient Clinic – LCSW / LMHC / LMFT/Independent Contractor/Gainesville](https://carejobs.now/jobs/harmony-united-psychiatric-care/psychotherapist-outpatient-clinic-lcsw-lmhc-lmft-independent-contractor-gainesville?utm_source=github&utm_medium=mental-health-jobs-list) | Gainesville, FL | $60-$70 per billable hour | Dec 16 |
-| Harmony United Psychiatric Care | [Psychotherapist Outpatient Clinic – LCSW / LMHC / LMFT/Independent Contractor/Ocala](https://carejobs.now/jobs/harmony-united-psychiatric-care/psychotherapist-outpatient-clinic-lcsw-lmhc-lmft-independent-contractor-ocala?utm_source=github&utm_medium=mental-health-jobs-list) | Ocala, FL | $60-$70 per billable hour | Dec 16 |
-| Lee Health | [Behavioral Health Clinician - Addiction Services - Fort Myers, FL](https://carejobs.now/jobs/lee-health/behavioral-health-clinician-addiction-services-fort-myers-fl?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Myers, FL | $30.32 - $39.42 / hour | Dec 16 |
-| Devereux Advanced Behavioral Health | [Crisis Clinician](https://carejobs.now/jobs/devereux-advanced-behavioral-health/crisis-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | DeLand, FL | $50000-$57000/yr | Dec 15 |
-| Groups Recover Together | [Substance Use Counselor](https://carejobs.now/jobs/groups-recover-together/substance-use-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Panama City, FL | $53,041-$81,000/yr | Dec 15 |
 
 ## Behavior analysts
 
-**79 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $70.00 and $80.00, with $70.00 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**78 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $70.00 and $79.80, with $70.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Step Forward ABA | [Board Certified Behavior Analyst (BCBA) – Pembroke Pines](https://carejobs.now/jobs/step-forward-aba/board-certified-behavior-analyst-bcba-pembroke-pines?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke Pines, FL | $70,000 - $115,000/year | Dec 31 |
 | Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Lakewood Ranch and Pinellas Park, FL |  | Dec 30 |
 | Acorn Health | [Board Certified Behavior Analyst](https://carejobs.now/jobs/acorn-health/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, Davenport and 2 more, FL |  | Dec 29 |
 | Behavioral Intervention for Autism | [Board Certified Behavior Analyst In Person Cape Coral Lee County](https://carejobs.now/jobs/behavioral-intervention-for-autism/board-certified-behavior-analyst-in-person-cape-coral-lee-county?utm_source=github&utm_medium=mental-health-jobs-list) | Cape Coral, FL | $65-$75/hr | Dec 29 |
@@ -126,7 +127,6 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | Proud Moments ABA | [BCBA](https://carejobs.now/jobs/proud-moments-aba/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Orange City, FL |  | Dec 17 |
 | Puzzle Box Academy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/puzzle-box-academy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Rockledge, FL | $60-$65/hr | Dec 17 |
 | Sevita | [Board Certified Behavior Analyst](https://carejobs.now/jobs/sevita/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Walton Beach, FL |  | Dec 16 |
-| New Patterns ABA FL | [Board certified behavior analyst](https://carejobs.now/jobs/new-patterns-aba-fl/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Felda, Immokalee and 4 more, FL | $70-$90/hr | Dec 16 |
 | Proud Moments ABA | [BCBA- $10,000 Retention Bonus](https://carejobs.now/jobs/proud-moments-aba/bcba-10-000-retention-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Walton Beach, Milton and 1 more, FL |  | Dec 10 |
 | BlueSprig | [Board Certified Behavior Analyst (BCBA), North Port, FL](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-north-port-fl?utm_source=github&utm_medium=mental-health-jobs-list) | North Port, FL | $80,000 - $87,000/year | Dec 8 |
 | BlueSprig | [Board Certified Behavior Analyst (BCBA) - Jacksonville, FL](https://carejobs.now/jobs/bluesprig/board-certified-behavior-analyst-bcba-jacksonville-fl?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $75,000 - $82,000/year | Dec 2 |
@@ -146,7 +146,6 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | House of Hearts Florida | [Board Certified Behavior Analyst (BCBA) HYBRID](https://carejobs.now/jobs/house-of-hearts-florida/board-certified-behavior-analyst-bcba-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Lauderdale and Orlando, FL | $70-$90/hr | Oct 21 |
 | House of Hearts ABA | [Board Certified Behavior Analyst BCBA (Remote)](https://carejobs.now/jobs/house-of-hearts-aba/board-certified-behavior-analyst-bcba-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Hialeah, FL | $70-$90/hr | Oct 5 |
 | House of Hearts ABA | [Telehealth Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/house-of-hearts-aba/telehealth-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Hollywood, FL | $90-$105/hr | Sep 23 |
-| Above and Beyond Therapy | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/above-and-beyond-therapy/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Tallahassee, FL | $85,000-$110,000/yr | Aug 25 |
 | Kyo | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kyo/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Orlando, Miami and 2 more, FL | $80,000-$115,000/yr | Apr 28 |
 | OOS Management (LBAPS) | [BCBA Across Florida: Big Impact, Real Support / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-florida-big-impact-real-support-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Miami and Tampa, FL | $73.68 to $84.00 per hour | Mar 11 |
 | OOS Management (LBAPS) | [BCBA Across Florida, Supervise and Mentor a Caring Team / Experienced BCBAs Only](https://carejobs.now/jobs/oos-management-lbaps/bcba-across-florida-supervise-and-mentor-a-caring-team-experienced-bcbas-only?utm_source=github&utm_medium=mental-health-jobs-list) | Miami, FL | $55.00 to $84.00 per hour | Mar 11 |
@@ -156,15 +155,18 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 
 ## Registered behavior technicians
 
-**48 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $24.13, with $24.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**51 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.63 and $24.00, with $23.75 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [Registered Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $21-$26/hr | Dec 31 |
+| Maxim Healthcare Services | [Registered Behavior Technician - RBT](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL |  | Dec 31 |
+| Step Forward ABA | [Registered Behavior Technician (RBT) -Pembroke Pines](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-pembroke-pines?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke Pines, FL | $22-$28 per hour | Dec 31 |
+| Behavioral Intervention for Autism | [School Based RBT](https://carejobs.now/jobs/behavioral-intervention-for-autism/school-based-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | DeLand, FL | $20-$25/hr | Dec 31 |
+| New Patterns ABA FL | [Registered behavior technician](https://carejobs.now/jobs/new-patterns-aba-fl/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Margate, St. Petersburg and 15 more, FL | $20-$28/hr | Dec 31 |
 | Amergis Healthcare Staffing | [Physician Registered / Certified Behavior Technician](https://carejobs.now/jobs/amergis/physician-registered-certified-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Lauderdale, FL | $15-$30/hr | Dec 30 |
-| New Patterns ABA FL | [Registered Behavior Technician](https://carejobs.now/jobs/new-patterns-aba-fl/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, Punta Gorda and 22 more, FL | $20-$28/hr | Dec 30 |
 | Applied ABC | [Registered Behavior Technician - Coral Springs](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-coral-springs?utm_source=github&utm_medium=mental-health-jobs-list) | Coral Springs, FL | $25-$28/hr | Dec 29 |
 | Applied ABC | [Registered Behavior Technician Jacksonville](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-jacksonville?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $24-$27/hr | Dec 29 |
-| Reaching Milestones | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/reaching-milestones/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $20-$25/hr | Dec 28 |
 | Butterfly Effects | [RBT - Center Based](https://carejobs.now/jobs/butterfly-effects/rbt-center-based?utm_source=github&utm_medium=mental-health-jobs-list) | Deerfield Beach, FL | $20-$23/hr | Dec 22 |
 | Butterfly Effects | [Registered Behavior Technician RBT](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Hallandale Beach, Boca Raton and 11 more, FL | $19-$25/hr | Dec 22 |
 | Step Forward ABA | [Registered Behavior Technician (RBT) - Miami Beach](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-miami-beach?utm_source=github&utm_medium=mental-health-jobs-list) | Miami Beach, FL | $22-$28 per hour | Dec 21 |
@@ -172,15 +174,13 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 | BlueSprig | [Behavior Technician (BT) / Registered Behavior Technician (RBT)](https://carejobs.now/jobs/bluesprig/behavior-technician-bt-registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Port St. Lucie, Gainesville and 23 more, FL |  | Dec 17 |
 | Butterfly Effects | [Registered Behavior Technician RBT - Sign on Bonus $500 (Daytime )](https://carejobs.now/jobs/butterfly-effects/registered-behavior-technician-rbt-sign-on-bonus-500-daytime?utm_source=github&utm_medium=mental-health-jobs-list) | Land O' Lakes and Zephyrhills, FL | $19-$25/hr | Dec 16 |
 | Maxim Healthcare Services | [RBT - Citrus Park](https://carejobs.now/jobs/maxim-healthcare-services/rbt-citrus-park?utm_source=github&utm_medium=mental-health-jobs-list) | Citrus Park, FL | $21 - $26 /hr | Dec 7 |
-| Maxim Healthcare Services | [RBT - South Tampa](https://carejobs.now/jobs/maxim-healthcare-services/rbt-south-tampa?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL | $21 - $26 /hr | Dec 7 |
-| Maxim Healthcare Services | [RBT - Wesley Chapel](https://carejobs.now/jobs/maxim-healthcare-services/rbt-wesley-chapel?utm_source=github&utm_medium=mental-health-jobs-list) | Wesley Chapel, FL | $21 - $25 /hr | Dec 7 |
 | Proud Moments ABA | [Registered Behavior Technician, $1000 sign on bonus](https://carejobs.now/jobs/proud-moments-aba/registered-behavior-technician-1000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Crestview, Fort Walton Beach and 4 more, FL |  | Dec 1 |
 | Puzzle Box Academy | [Behavior Technician (BT)](https://carejobs.now/jobs/puzzle-box-academy/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Palm Bay, FL | $15-$17/hr | Nov 30 |
 | Puzzle Box Academy | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/puzzle-box-academy/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Rockledge, FL | $20-$23/hr | Nov 30 |
 | Acorn Health | [Behavior Technician](https://carejobs.now/jobs/acorn-health/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Winter Garden, Riverview and 8 more, FL | $17-$22.25/hr | Nov 25 |
 | Acorn Health | [Registered Behavior Technician](https://carejobs.now/jobs/acorn-health/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Winter Garden, Riverview and 8 more, FL |  | Nov 25 |
-| Step Forward ABA | [Registered Behavior Technician (RBT) -Pembroke Pines](https://carejobs.now/jobs/step-forward-aba/registered-behavior-technician-rbt-pembroke-pines?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke Pines, FL | $22-$28 per hour | Nov 24 |
 | House of Hearts Florida | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/house-of-hearts-florida/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Callahan, Wekiwa Springs and 23 more, FL | $20-$35/hr | Nov 23 |
+| Reaching Milestones | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/reaching-milestones/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL | $20-$25/hr | Nov 20 |
 | Lumino ABA | [RBT in Zephyrhills](https://carejobs.now/jobs/lumino-aba/rbt-in-zephyrhills?utm_source=github&utm_medium=mental-health-jobs-list) | Zephyrhills, FL | $22-$26/hr | Nov 12 |
 | BlueSprig | [Registered Behavior Technician (RBT) Entry Level](https://carejobs.now/jobs/bluesprig/registered-behavior-technician-rbt-entry-level?utm_source=github&utm_medium=mental-health-jobs-list) | Winter Park and Orlando, FL | $20.00-$22.00/hour | Nov 12 |
 | Lumino ABA | [RBT Winter Haven Home Based](https://carejobs.now/jobs/lumino-aba/rbt-winter-haven-home-based?utm_source=github&utm_medium=mental-health-jobs-list) | Eloise, FL | $22.00 - $26.00 per hour | Nov 11 |
@@ -199,21 +199,21 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 
 ## Behavioral health technicians
 
-**71 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.25 and $19.25, with $19.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**75 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.25 and $19.25, with $19.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Behavioral Health Technician](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 30 |
-| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Panama City, FL |  | Dec 30 |
-| Adolescent Wellness Academy | [Bilingual Wellness Coordinator (Adolescent Mental Health Technician)](https://carejobs.now/jobs/adolescent-wellness-academy/bilingual-wellness-coordinator-adolescent-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Coconut Creek, FL | $19+ / hour | Dec 30 |
-| AdventHealth | [Behavioral Health Technician PRN](https://carejobs.now/jobs/adventhealth/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Sanford, FL | $16.30 - $26.08/hour | Dec 29 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Panama City, FL |  | Jan 1 |
+| LifePoint Health | [Behavioral Health Technician II](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 31 |
+| LifePoint Health | [Behavioral Health Technician (BHT) II](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 31 |
+| LifePoint Health | [Behavioral Health Technician II (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-ii-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 31 |
+| Brightli | [Behavioral Health Technician - Night Shift Weekends](https://carejobs.now/jobs/brightli/behavioral-health-technician-night-shift-weekends?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL |  | Dec 31 |
+| Brightli | [Behavioral Health Technician - Part-Time](https://carejobs.now/jobs/brightli/behavioral-health-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL |  | Dec 31 |
+| Adolescent Wellness Academy | [Bilingual Adolescent Mental Health Technician](https://carejobs.now/jobs/adolescent-wellness-academy/bilingual-adolescent-mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Coconut Creek, FL | $19+ / hour | Dec 30 |
+| AdventHealth | [Behavioral Health Technician PRN](https://carejobs.now/jobs/adventhealth/behavioral-health-technician-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Sanford, FL | $16.30 - $26.08/hour | Dec 30 |
 | Brightli | [Behavioral Health Technician](https://carejobs.now/jobs/brightli/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL |  | Dec 29 |
-| Brightli | [Behavioral Health Technician - Night Shift](https://carejobs.now/jobs/brightli/behavioral-health-technician-night-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Bradenton, FL |  | Dec 29 |
 | Sevita | [Registered Behavioral Technician](https://carejobs.now/jobs/sevita/registered-behavioral-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Clearwater, FL |  | Dec 21 |
 | BayCare Health System | [Mental Health Technician II](https://carejobs.now/jobs/baycare-health-system/mental-health-technician-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Lutz, Tampa and 4 more, FL |  | Dec 21 |
-| LifePoint Health | [Behavioral Health Technician (BHT)](https://carejobs.now/jobs/lifepoint-health/behavioral-health-technician-bht?utm_source=github&utm_medium=mental-health-jobs-list) | Tampa, FL |  | Dec 17 |
-| Baptist Health (Jacksonville) | [Mental Health Technician, Behavioral Health, Wolfson Children's Hospital](https://carejobs.now/jobs/baptist-health-jacksonville/mental-health-technician-behavioral-health-wolfson-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL |  | Dec 17 |
-| Baptist Health (Jacksonville) | [Mental Health Technician, Full Time Nights, Behavioral Health, Wolfson Children's Hospital](https://carejobs.now/jobs/baptist-health-jacksonville/mental-health-technician-full-time-nights-behavioral-health-wolfson-children-s-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Jacksonville, FL |  | Dec 17 |
 | BayCare Health System | [Mental Health Technician Department Pool II](https://carejobs.now/jobs/baycare-health-system/mental-health-technician-department-pool-ii?utm_source=github&utm_medium=mental-health-jobs-list) | Clearwater, Dunedin and 2 more, FL |  | Dec 17 |
 | Halifax Health | [Mental Health Technician - Adult Psychiatry](https://carejobs.now/jobs/halifax-health/mental-health-technician-adult-psychiatry?utm_source=github&utm_medium=mental-health-jobs-list) | Daytona Beach, FL |  | Dec 17 |
 | Baptist Health Care (Pensacola) | [Mental Health Technician - Youth/Full Time, Nights](https://carejobs.now/jobs/baptist-health-care-pensacola/mental-health-technician-youth-full-time-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Pensacola, FL |  | Dec 16 |
@@ -246,7 +246,7 @@ Jump to: [Social workers](#social-workers) (209), [Mental health therapists](#me
 
 ## Psychologists
 
-**146 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $72.88 and $156.25, with $116.25 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
+**146 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $72.88 and $156.25, with $116.25 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/florida?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

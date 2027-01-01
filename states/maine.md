@@ -7,7 +7,7 @@ description: "101 open social work and mental health jobs in Maine, at Northern 
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#men
 
 ## Social workers
 
-**29 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $31.57 and $38.49, with $33.00 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**29 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.57 and $38.49, with $33.00 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -50,10 +50,11 @@ Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**45 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.50 and $56.50, with $35.21 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**45 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.50 and $56.50, with $35.21 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Talkiatry | [Remote Therapist - Maine](https://carejobs.now/jobs/talkiatry/remote-therapist-maine?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME | $70K - $90K | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LCPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-lcsw-lmft-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Maine |  | Dec 30 |
 | LifeStance Health | [Licensed Mental Health Therapist (LCSW, LCPC, LMFT)](https://carejobs.now/jobs/lifestance-health/licensed-mental-health-therapist-lcsw-lcpc-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | South Portland and Portland, ME | $95,000 - $131,000/year | Dec 30 |
 | LifeStance Health | [Licensed Clinical Professional Counselor (LCPC)-Telehealth](https://carejobs.now/jobs/lifestance-health/licensed-clinical-professional-counselor-lcpc-telehealth?utm_source=github&utm_medium=mental-health-jobs-list) | Brunswick, ME | $95,000 - $131,000/year | Dec 30 |
@@ -85,7 +86,6 @@ Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#men
 | Northern Light Health | [Psych Clin II- IP/LCPC](https://carejobs.now/jobs/northern-light-health/psych-clin-ii-ip-lcpc?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $24.53 - $37.65/hour | Aug 28 |
 | Northern Light Health | [Counselor/LCSW](https://carejobs.now/jobs/northern-light-health/counselor-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $56,139.20 - $86,153.60/year | Jul 28 |
 | BetterHelp | [Mental Health Counselor (New Comp & Benefits)](https://carejobs.now/jobs/betterhelp/mental-health-counselor-new-comp-benefits?utm_source=github&utm_medium=mental-health-jobs-list) | Maine | $43 to $70 per hour | Jul 2 |
-| Talkiatry | [Remote Therapist - Maine](https://carejobs.now/jobs/talkiatry/remote-therapist-maine?utm_source=github&utm_medium=mental-health-jobs-list) | Portland, ME |  | Mar 20 |
 | KidsPeace Childrens Hospital | [Therapist - Orono Campus](https://carejobs.now/jobs/kidspeace-childrens-hospital/therapist-orono-campus?utm_source=github&utm_medium=mental-health-jobs-list) | Orono, ME |  | Jan 16, 2026 |
 | KidsPeace Childrens Hospital | [Therapist - Lisbon Falls](https://carejobs.now/jobs/kidspeace-childrens-hospital/therapist-lisbon-falls?utm_source=github&utm_medium=mental-health-jobs-list) | Lisbon Falls, ME |  | Dec 17, 2025 |
 | KidsPeace Childrens Hospital | [Therapist - South Portland](https://carejobs.now/jobs/kidspeace-childrens-hospital/therapist-south-portland?utm_source=github&utm_medium=mental-health-jobs-list) | South Portland, ME |  | Dec 8, 2025 |
@@ -93,11 +93,11 @@ Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**17 open in Maine. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**17 open in Maine. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, ME |  | Dec 30 |
+| Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Augusta, ME |  | Jan 1 |
 | Concentric Healthcare Solutions | [MBHSH - Travel: Mental Health Tech - Nights](https://carejobs.now/jobs/concentric-healthcare-solutions/mbhsh-travel-mental-health-tech-nights?utm_source=github&utm_medium=mental-health-jobs-list) | Westbrook, ME |  | Dec 30 |
 | Wellspring One | [Travel Allied: Behavioral Health Tech - Bangor, ME](https://carejobs.now/jobs/wellspring-one/travel-allied-behavioral-health-tech-bangor-me?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $1852/wk | Dec 30 |
 | Northern Light Health | [Psychiatric Technician I](https://carejobs.now/jobs/northern-light-health/psychiatric-technician-i?utm_source=github&utm_medium=mental-health-jobs-list) | Bangor, ME | $20.00 - $22.10/hour | Dec 24 |
@@ -115,7 +115,7 @@ Jump to: [Social workers](#social-workers) (29), [Mental health therapists](#men
 
 ## Psychologists
 
-**10 open in Maine. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
+**10 open in Maine. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/maine?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

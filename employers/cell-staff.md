@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Cell Staff, with the pa
 
 # Cell Staff: social work and mental health jobs (2027)
 
-**9 open social work and mental health jobs at Cell Staff on this list. Updated Dec 31, 2026.** [Cell Staff on CareJobs.Now](https://carejobs.now/employers/cell-staff?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**10 open social work and mental health jobs at Cell Staff on this list. Updated Jan 1, 2027.** [Cell Staff on CareJobs.Now](https://carejobs.now/employers/cell-staff?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -22,3 +22,4 @@ description: "Open social work and mental health jobs at Cell Staff, with the pa
 | [Licensed Professional Counselor - Jackson, MI](https://carejobs.now/jobs/cell-staff/licensed-professional-counselor-jackson-mi?utm_source=github&utm_medium=mental-health-jobs-list) | Jackson, MI |  | Dec 28 |
 | [Social Worker - Phoenix, AZ](https://carejobs.now/jobs/cell-staff/social-worker-phoenix-az?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | [Clinical Psychologist - Boscobel, WI](https://carejobs.now/jobs/cell-staff/clinical-psychologist-boscobel-wi?utm_source=github&utm_medium=mental-health-jobs-list) | Boscobel, WI |  | Dec 24 |
+| [Licensed Clinical Social Worker - Suffield, CT](https://carejobs.now/jobs/cell-staff/licensed-clinical-social-worker-suffield-ct?utm_source=github&utm_medium=mental-health-jobs-list) | Suffield, CT |  | Nov 30 |

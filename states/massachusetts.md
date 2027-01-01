@@ -1,23 +1,23 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Massachusetts (2027)"
-description: "1,116 open social work and mental health jobs in Massachusetts, at OptiMindHealth, Sevita, LifeStance Health and others, with the pay each posting states. Updated every day."
+description: "1,118 open social work and mental health jobs in Massachusetts, at OptiMindHealth, Sevita, LifeStance Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Massachusetts (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (20), [Worcester](../cities/worcester-ma.md) (13), [Holyoke](../cities/holyoke-ma.md) (12), [Framingham](../cities/framingham-ma.md) (10), [Springfield](../cities/springfield-ma.md) (7), [Newton](../cities/newton-ma.md) (6), [Pittsfield](../cities/pittsfield-ma.md) (6), [Beverly](../cities/beverly-ma.md) (5), [Brockton](../cities/brockton-ma.md) (5), [Danvers](../cities/danvers-ma.md) (5), [Fall River](../cities/fall-river-ma.md) (5), [Haverhill](../cities/haverhill-ma.md) (5), [Lowell](../cities/lowell-ma.md) (5), [Somerville](../cities/somerville-ma.md) (5), [Waltham](../cities/waltham-ma.md) (5)
+By city: [Boston](../cities/boston-ma.md) (19), [Worcester](../cities/worcester-ma.md) (12), [Framingham](../cities/framingham-ma.md) (11), [Holyoke](../cities/holyoke-ma.md) (10), [Springfield](../cities/springfield-ma.md) (7), [Brockton](../cities/brockton-ma.md) (6), [Danvers](../cities/danvers-ma.md) (6), [Pittsfield](../cities/pittsfield-ma.md) (6), [Somerville](../cities/somerville-ma.md) (6), [Beverly](../cities/beverly-ma.md) (5), [Cambridge](../cities/cambridge-ma.md) (5), [Fall River](../cities/fall-river-ma.md) (5), [Haverhill](../cities/haverhill-ma.md) (5), [Newton](../cities/newton-ma.md) (5), [Waltham](../cities/waltham-ma.md) (5)
 
-Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#mental-health-therapists) (419), [Behavior analysts](#behavior-analysts) (67), [Registered behavior technicians](#registered-behavior-technicians) (156), [Behavioral health technicians](#behavioral-health-technicians) (183), [Psychologists](#psychologists) (43)
+Jump to: [Social workers](#social-workers) (252), [Mental health therapists](#mental-health-therapists) (419), [Behavior analysts](#behavior-analysts) (67), [Registered behavior technicians](#registered-behavior-technicians) (154), [Behavioral health technicians](#behavioral-health-technicians) (183), [Psychologists](#psychologists) (43)
 
 ## Social workers
 
-**248 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.50 and $44.84, with $40.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
+**252 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.41 and $44.79, with $40.09 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -50,21 +50,21 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Cambridge, MA (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-cambridge-ma-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Cambridge, MA | $70000-$85000/yr | Jun 19 |
 | OptiMindHealth | [Licensed Clinical Social Worker (LCSW) - Brockton, MA (REMOTE)](https://carejobs.now/jobs/optimindhealth/licensed-clinical-social-worker-lcsw-brockton-ma-remote?utm_source=github&utm_medium=mental-health-jobs-list) | Brockton, MA | $70000-$85000/yr | Jun 19 |
 | Cambridge Health Alliance | [Clinical Social Worker - Everett Psych Emergency Services](https://carejobs.now/jobs/cambridge-health-alliance/clinical-social-worker-everett-psych-emergency-services?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, MA | $36.62-$51.07 per hour | Feb 6, 2025 |
-| Trustaff | [Social Worker](https://carejobs.now/jobs/trustaff/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke and Beverly, MA | $1,516-$2,775/wk | Dec 31 |
+| Talent4Health | [Travel Social Worker](https://carejobs.now/jobs/talent4health/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Beverly, MA | $2,154-$2,459/wk | Jan 1 |
+| Concentric Healthcare Solutions | [Clinical Social Worker](https://carejobs.now/jobs/concentric-healthcare-solutions/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA |  | Jan 1 |
+| Trustaff | [Social Worker](https://carejobs.now/jobs/trustaff/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke and Beverly, MA | $1,516-$2,814/wk | Dec 31 |
+| Caring Hospice Services | [Hospice Social Worker - $1,000 Signing BONUS!](https://carejobs.now/jobs/caring-hospice-services/hospice-social-worker-1-000-signing-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Norwood, MA | $41/hr | Dec 31 |
+| Champion Rehabilitation and Nursing Center | [Part Time LTC Social Worker](https://carejobs.now/jobs/champion-rehabilitation-and-nursing-center/part-time-ltc-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Brockton, MA |  | Dec 31 |
+| DaVita | [Social Worker](https://carejobs.now/jobs/davita/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Brookline, MA |  | Dec 31 |
+| Mass General Brigham | [Clinical Social Worker- CARE Compass South](https://carejobs.now/jobs/mass-general-brigham/clinical-social-worker-care-compass-south?utm_source=github&utm_medium=mental-health-jobs-list) | Somerville, MA | $87,360 - $98,238.40/year | Dec 31 |
+| Southeast Rehabilitation & Skilled Care Center | [Social Worker](https://carejobs.now/jobs/southeast-rehabilitation-and-skilled-care-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Easton, MA | $34-$40/hr | Dec 31 |
 | AHS Staffing | [Travel Social Work - Social Worker](https://carejobs.now/jobs/ahs-staffing/travel-social-work-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsfield, MA | $2265.36/week | Dec 30 |
-| Concentric Healthcare Solutions | [Clinical Social Worker](https://carejobs.now/jobs/concentric-healthcare-solutions/clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA |  | Dec 30 |
 | Concentric Healthcare Solutions | [Social Worker, LICSW, to start 11/12/24](https://carejobs.now/jobs/concentric-healthcare-solutions/social-worker-licsw-to-start-11-12-24?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA |  | Dec 30 |
 | Clear Choice Resources | [Travel Social Worker](https://carejobs.now/jobs/clear-choice-resources/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $1,477-$1,995/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Social Services - Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-social-services-licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Beverly, MA | $1,769-$2,834/wk | Dec 30 |
-| Astrya Global | [Travel Allied - LCSW](https://carejobs.now/jobs/astrya-global/travel-allied-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $56.50-$90/hr | Dec 30 |
-| Boston Children's Hospital | [Clinical Social Worker, MSW, LICSW PHP/IOP, Waltham](https://carejobs.now/jobs/boston-childrens-hospital/clinical-social-worker-msw-licsw-php-iop-waltham?utm_source=github&utm_medium=mental-health-jobs-list) | Brookline, MA | $69888-$111831.2/yr | Dec 30 |
-| Thom Child & Family Services | [Social Worker-LCSW, LICSW](https://carejobs.now/jobs/thom-child-and-family-services/social-worker-lcsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, MA | $63000-$66000/yr | Dec 30 |
-| Thom Child & Family Services | [Social Worker](https://carejobs.now/jobs/thom-child-and-family-services/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Norwood and Boston, MA | $58,000-$70,000/yr | Dec 30 |
-| Beth Israel Lahey Health | [Social Worker, inpatient surgery](https://carejobs.now/jobs/beth-israel-lahey-health/social-worker-inpatient-surgery?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $69,971.20 - $113,006.40/year | Dec 30 |
 
 ## Mental health therapists
 
-**419 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.06 and $39.57, with $24.41 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
+**419 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.06 and $39.57, with $24.41 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | Brien Center for Mental Health | [Triage Counselor - Adult/Youth Mobile Crisis Intervention (CBHC) - Pittsfield, MA](https://carejobs.now/jobs/brien-center-for-mental-health/triage-counselor-adult-youth-mobile-crisis-intervention-cbhc-pittsfield-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsfield, MA | $25.66/hr | Nov 13 |
 | Aspire Health and Community Services | [CBHC Outpatient Clinician](https://carejobs.now/jobs/aspire-health-and-community-services/cbhc-outpatient-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Quincy, MA | $65,000 - $105,000/year | Nov 12 |
 | Brien Center for Mental Health | [In-Home Behavioral Therapist - Pittsfield, MA](https://carejobs.now/jobs/brien-center-for-mental-health/in-home-behavioral-therapist-pittsfield-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsfield, MA |  | Nov 6 |
+| Talkiatry | [Remote Therapist - Massachusetts](https://carejobs.now/jobs/talkiatry/remote-therapist-massachusetts?utm_source=github&utm_medium=mental-health-jobs-list) | Cambridge, MA | $70K - $90K | Dec 31 |
 | Cape Cod Healthcare | [Behavioral Health Clinician](https://carejobs.now/jobs/cape-cod-healthcare/behavioral-health-clinician?utm_source=github&utm_medium=mental-health-jobs-list) | Barnstable, MA |  | Dec 31 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LMHC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | Massachusetts |  | Dec 30 |
 | VitalCore Health Strategies | [Activity Therapist](https://carejobs.now/jobs/vitalcore-health-strategies/activity-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lancaster, MA | $23-$30/hr | Dec 30 |
@@ -107,19 +108,19 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | Cross Country Healthcare | [Travel Mental Health Counselor - Behavior Health Outpatient - Beverly, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-mental-health-counselor-behavior-health-outpatient-beverly-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Beverly, MA | $2097/wk | Dec 19 |
 | Sevita | [Behavioral Management Therapist](https://carejobs.now/jobs/sevita/behavioral-management-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Swansea, MA | $68,500/year | Dec 18 |
 | Thriveworks | [Master's Level Clinician (Seeking LMHC) - Fee For Service](https://carejobs.now/jobs/thriveworks/master-s-level-clinician-seeking-lmhc-fee-for-service?utm_source=github&utm_medium=mental-health-jobs-list) | Somerville, Boston and 5 more, MA |  | Dec 18 |
-| LifePoint Health | [Activity Therapist, PRN](https://carejobs.now/jobs/lifepoint-health/activity-therapist-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA |  | Dec 17 |
 
 ## Behavior analysts
 
-**67 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $68.25 and $82.50, with $80.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
+**67 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $68.63 and $84.00, with $80.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Venture Community Services | [Board Certified Behavior Analyst](https://carejobs.now/jobs/venture-community-services/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Sturbridge, MA | $86,000 per year | Dec 31 |
 | Amergis Healthcare Staffing | [BCBA](https://carejobs.now/jobs/amergis/bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Newton and Concord, MA |  | Dec 30 |
 | Autism Care Partners | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/autism-care-partners/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Holyoke, MA | $82500-$87500/yr | Dec 30 |
-| Applied ABC | [Board Certified Behavior Analyst](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Woburn, MA |  | Dec 30 |
 | Behavioral Health Works | [Board Certified Behavior Analyst (BCBA) - Sign-On Bonus](https://carejobs.now/jobs/behavioral-health-works/board-certified-behavior-analyst-bcba-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA |  | Dec 30 |
 | Best ABA | [BCBA, LABA](https://carejobs.now/jobs/best-aba/bcba-laba?utm_source=github&utm_medium=mental-health-jobs-list) | Haverhill, MA | $85000-$93000/yr | Dec 30 |
+| Applied ABC | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Woburn, MA | $80-$100/hr | Dec 29 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Everett and Springfield, MA | $80,000-$110,000/yr | Dec 29 |
 | Champions ABA - MA | [BCBA-Per Diem](https://carejobs.now/jobs/champions-aba-ma/bcba-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrence, MA | $70-$90/hr | Dec 29 |
 | Champions ABA - MA | [Board Certified Behavior Analyst-Per Diem](https://carejobs.now/jobs/champions-aba-ma/board-certified-behavior-analyst-per-diem?utm_source=github&utm_medium=mental-health-jobs-list) | Westford, MA | $70-$90/hr | Dec 29 |
@@ -129,7 +130,6 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | Ro Health | [Board Certified Behavior Analyst - Brockton](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-brockton?utm_source=github&utm_medium=mental-health-jobs-list) | Brockton, MA |  | Dec 24 |
 | Ro Health | [Board Certified Behavior Analyst - New Bedford](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-new-bedford?utm_source=github&utm_medium=mental-health-jobs-list) | New Bedford, MA |  | Dec 24 |
 | Ro Health | [Board Certified Behavior Analyst- Plymouth](https://carejobs.now/jobs/ro-health/board-certified-behavior-analyst-plymouth?utm_source=github&utm_medium=mental-health-jobs-list) | Plymouth, MA |  | Dec 24 |
-| Venture Community Services | [Board Certified Behavior Analyst](https://carejobs.now/jobs/venture-community-services/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Sturbridge, MA | $86,000 per year | Dec 23 |
 | Onward Search Education | [Board Certified Behavior Analyst - Dudley, MA](https://carejobs.now/jobs/onward-search-education/board-certified-behavior-analyst-dudley-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Dudley, MA | $50-$55/hr | Dec 23 |
 | Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Malden, Needham and 5 more, MA | $43-$95/hr | Dec 22 |
 | Human Services Management | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/human-services-management/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Milford, MA | $76500 - $94000/year | Dec 16 |
@@ -146,6 +146,7 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | May Institute | [Behavior Analyst (BCBA)](https://carejobs.now/jobs/may-institute/behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Randolph and West Springfield, MA | $63,000-$87,000/yr | Nov 25 |
 | Sevita | [West Boylston/Worcester BCBA](https://carejobs.now/jobs/sevita/west-boylston-worcester-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | West Boylston, MA |  | Nov 18 |
 | Sevita | [West Boylston/Worcester BCBA Part time](https://carejobs.now/jobs/sevita/west-boylston-worcester-bcba-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester and West Boylston, MA |  | Nov 18 |
+| All The Way ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/all-the-way-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, MA | $90-$100/hr | Nov 17 |
 | Best ABA | [BCBA - Low Billables/Work Life Balance](https://carejobs.now/jobs/best-aba/bcba-low-billables-work-life-balance?utm_source=github&utm_medium=mental-health-jobs-list) | Billerica, MA | $85000-$93000/yr | Nov 17 |
 | Sevita | [Board Certified Behavioral Analyst (BCBA)](https://carejobs.now/jobs/sevita/board-certified-behavioral-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | Lowell, MA | $75/hour | Nov 13 |
 | Onward Search Education | [BCBA - Maynard, MA](https://carejobs.now/jobs/onward-search-education/bcba-maynard-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Maynard, MA | $50-$63/hr | Nov 12 |
@@ -154,19 +155,25 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | May Institute | [Behavior Specialist (BCBA) $5,000 Sign On Bonus](https://carejobs.now/jobs/may-institute/behavior-specialist-bcba-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Norwood, MA | $63,000 - $73,000/year | Nov 6 |
 | Alpha & Omega Kids Developmental Services | [Board Certified Behavior Analyst (BCBA) - Boston, MA](https://carejobs.now/jobs/alpha-and-omega-kids-developmental-services/board-certified-behavior-analyst-bcba-boston-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA |  | Nov 5 |
 | Golden Steps ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Revere, Haverhill and 4 more, MA | $82-95 hourly | Nov 5 |
-| Golden Steps ABA | [Board Certified Behavior Analyst (BCBA) Updated](https://carejobs.now/jobs/golden-steps-aba/board-certified-behavior-analyst-bcba-updated?utm_source=github&utm_medium=mental-health-jobs-list) | Springfield, MA | $82-95 hourly | Nov 5 |
 
 ## Registered behavior technicians
 
-**156 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.50 and $26.00, with $24.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
+**154 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.50 and $26.00, with $25.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/registered-behavior-technician/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 7 more, MA | $16-$29/hr | Dec 30 |
-| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA | $16-$29/hr | Dec 30 |
-| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA |  | Dec 30 |
+| Sunflower Development Center | [Behavior Technician or RBT (Saturdays)](https://carejobs.now/jobs/sunflower-development-center/behavior-technician-or-rbt-saturdays?utm_source=github&utm_medium=mental-health-jobs-list) | Raynham, MA |  | Jan 1 |
+| Autism Care Partners | [Senior Registered Behavior Technician](https://carejobs.now/jobs/autism-care-partners/senior-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Framingham, MA | $23/hr | Dec 31 |
+| Autism Care Partners | [Behavior Technician - Training Provided](https://carejobs.now/jobs/autism-care-partners/behavior-technician-training-provided?utm_source=github&utm_medium=mental-health-jobs-list) | Westford, Taunton and 4 more, MA | $20-$22.5/hr | Dec 31 |
+| Centria Autism | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/centria-autism/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA | $16-$29/hr | Dec 31 |
+| Centria Autism | [Behavior Technician](https://carejobs.now/jobs/centria-autism/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 23 more, MA |  | Dec 31 |
+| Centria Autism | [Spanish Speaking Behavior Technician](https://carejobs.now/jobs/centria-autism/spanish-speaking-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, Northborough and 7 more, MA | $16-$29/hr | Dec 31 |
+| Behavioral Health Works | [Autism Behavior Technician](https://carejobs.now/jobs/behavioral-health-works/autism-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $21-$33/hr | Dec 31 |
+| Champions ABA - MA | [ABA Behavior Tech](https://carejobs.now/jobs/champions-aba-ma/aba-behavior-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $22-$28/hr | Dec 31 |
+| Champions ABA - MA | [Behavior Technician](https://carejobs.now/jobs/champions-aba-ma/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dorchestr Ctr, MA | $20-$27/hr | Dec 31 |
+| Champions ABA - MA | [Part-Time Behavior Technician](https://carejobs.now/jobs/champions-aba-ma/part-time-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $20-$27/hr | Dec 31 |
+| Childwise ABA | [Behavior Technician (BT)](https://carejobs.now/jobs/childwise-aba/behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, N/a and 13 more, MA | $17-$30.01/hr | Dec 31 |
 | Amergis Healthcare Staffing | [Physician Registered / Certified Behavior Technician](https://carejobs.now/jobs/amergis/physician-registered-certified-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Newton, MA | $15-$30/hr | Dec 30 |
-| Behavioral Health Works | [Autism Behavior Technician](https://carejobs.now/jobs/behavioral-health-works/autism-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $21-$33/hr | Dec 30 |
 | Best ABA | [RBT - Clinic Days](https://carejobs.now/jobs/best-aba/rbt-clinic-days?utm_source=github&utm_medium=mental-health-jobs-list) | Haverhill, MA |  | Dec 30 |
 | Blue Gems ABA (Boston, MA) | [Registered Behavior Technician (RBT) • Part Time Afternoons/Evenings](https://carejobs.now/jobs/blue-gems-aba-boston-ma/registered-behavior-technician-rbt-part-time-afternoons-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Brockton, Framingham and 23 more, MA | $21-$29/hr | Dec 30 |
 | Butterfly Effects | [ABA Child Interventionist / Behavior Technician / RBT - Part Time](https://carejobs.now/jobs/butterfly-effects/aba-child-interventionist-behavior-technician-rbt-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lexington and Chelsea, MA | $19-$27/hr | Dec 30 |
@@ -183,9 +190,6 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | New England Center for Children | [Behavior Technician](https://carejobs.now/jobs/new-england-center-for-children/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Southborough, MA | $49900-$58900/yr | Dec 23 |
 | Sevita | [Bilingual Behavior Therapist](https://carejobs.now/jobs/sevita/bilingual-behavior-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Lowell and Lawrence, MA | $68,500/year | Dec 22 |
 | Applied ABC Massachusetts | [Behavior Technician - Cambridge, MA](https://carejobs.now/jobs/applied-abc-massachusetts/behavior-technician-cambridge-ma?utm_source=github&utm_medium=mental-health-jobs-list) | N/a and Cambridge, MA |  | Dec 22 |
-| Champions ABA - MA | [ABA Behavior Tech](https://carejobs.now/jobs/champions-aba-ma/aba-behavior-tech?utm_source=github&utm_medium=mental-health-jobs-list) | Newton, MA | $20-$27/hr | Dec 22 |
-| Champions ABA - MA | [ABA Behavior Technician](https://carejobs.now/jobs/champions-aba-ma/aba-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA | $20-$27/hr | Dec 22 |
-| Champions ABA - MA | [Behavior Technician-Part-Time](https://carejobs.now/jobs/champions-aba-ma/behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Malden, MA | $20-$27/hr | Dec 22 |
 | Sevita | [Plymouth Futures Behavior Technician FT, 1](https://carejobs.now/jobs/sevita/plymouth-futures-behavior-technician-ft-1?utm_source=github&utm_medium=mental-health-jobs-list) | Plymouth, MA | $24.50/hour | Dec 21 |
 | Ro Health | [Behavior Therapist – K-12 Schools](https://carejobs.now/jobs/ro-health/behavior-therapist-k-12-schools?utm_source=github&utm_medium=mental-health-jobs-list) | Framingham, MA | $24-$27 per hour | Dec 21 |
 | Autism Behavioral Center | [ABA Behavior Technician - Worcester, MA](https://carejobs.now/jobs/autism-behavioral-center/aba-behavior-technician-worcester-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, MA | $18-$26.5/hr | Dec 16 |
@@ -198,14 +202,10 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | Ro Health | [Behavior Technician – Monday–Friday, School Hours](https://carejobs.now/jobs/ro-health/behavior-technician-monday-friday-school-hours?utm_source=github&utm_medium=mental-health-jobs-list) | Fitchburg, MA | $24-$27 per hour | Dec 10 |
 | Human Services Management | [Behavior Therapist - Opportunities available throughout Massachusetts!](https://carejobs.now/jobs/human-services-management/behavior-therapist-opportunities-available-throughout-massachusetts?utm_source=github&utm_medium=mental-health-jobs-list) | Milford, MA |  | Dec 8 |
 | The Stepping Stones Group | [School- Based Behavior Technician (BT)- $250 Sign on Bonus! - Chicopee, MA](https://carejobs.now/jobs/stepping-stones-group/school-based-behavior-technician-bt-250-sign-on-bonus-chicopee-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Chicopee, MA | $20.00 - $28.00/hour | Dec 8 |
-| Sevita | [Behavior Technician part time](https://carejobs.now/jobs/sevita/behavior-technician-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Lowell, MA | $24.50/hour | Dec 7 |
-| Golden Steps ABA | [Registered Behavior Technician](https://carejobs.now/jobs/golden-steps-aba/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tewksbury, Dedham and 17 more, MA |  | Dec 4 |
-| Strive ABA Therapy - Massachusetts | [Registered Behavior Technician (RBT) / Behavior Technician (BT)](https://carejobs.now/jobs/strive-aba-therapy-massachusetts/registered-behavior-technician-rbt-behavior-technician-bt?utm_source=github&utm_medium=mental-health-jobs-list) | Stoneham, Concord and 8 more, MA | $23-$30/hr | Dec 1 |
-| Best ABA | [Registered Behavior Tech (RBT) - Full Time Clinic](https://carejobs.now/jobs/best-aba/registered-behavior-tech-rbt-full-time-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Billerica, MA |  | Nov 30 |
 
 ## Behavioral health technicians
 
-**183 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.00 and $22.75, with $21.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
+**183 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $22.75, with $21.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -228,7 +228,7 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | Vinfen | [Lead Residential Counselor (Mental Health Services)](https://carejobs.now/jobs/vinfen/lead-residential-counselor-mental-health-services?utm_source=github&utm_medium=mental-health-jobs-list) | Tewksbury, Somerville and 5 more, MA |  | Dec 17 |
 | Vinfen | [Residential Counselor](https://carejobs.now/jobs/vinfen/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Beverly, Merrimac and 4 more, MA |  | Dec 17 |
 | Applied ABC Massachusetts | [Behavioral Technician - Malden, MA](https://carejobs.now/jobs/applied-abc-massachusetts/behavioral-technician-malden-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Malden, MA | $22-$27/hr | Dec 16 |
-| Community Resources for Justice | [Residential Counselor](https://carejobs.now/jobs/community-resources-for-justice/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Abington, Leominster and 19 more, MA |  | Dec 15 |
+| Community Resources for Justice | [Residential Counselor](https://carejobs.now/jobs/community-resources-for-justice/residential-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Abington, Leominster and 21 more, MA |  | Dec 15 |
 | Community Resources for Justice | [Residential Counselor (Part-time)](https://carejobs.now/jobs/community-resources-for-justice/residential-counselor-part-time?utm_source=github&utm_medium=mental-health-jobs-list) | Winchendon, MA | $20/hr | Dec 15 |
 | Cambridge Health Alliance | [Milieu Counselor - Pediatric Psychiatric Development - 32 HPW, D/E](https://carejobs.now/jobs/cambridge-health-alliance/milieu-counselor-pediatric-psychiatric-development-32-hpw-d-e?utm_source=github&utm_medium=mental-health-jobs-list) | Somerville, MA |  | Dec 15 |
 | Universal Health Services | [Mental Health Associate - Evening Shift, Dual Diagnosis Unit](https://carejobs.now/jobs/universal-health-services/mental-health-associate-evening-shift-dual-diagnosis-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke, MA | $19.00 - $28.00 per hour | Dec 11 |
@@ -245,20 +245,20 @@ Jump to: [Social workers](#social-workers) (248), [Mental health therapists](#me
 | The Renfrew Center | [Milieu Counselor](https://carejobs.now/jobs/the-renfrew-center/milieu-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, MA |  | Nov 23 |
 | UMass Memorial Health | [Mental Health Associate, Emergency Mental Health, 24 Hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/mental-health-associate-emergency-mental-health-24-hours-evenings?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, MA | $20.60 - $28.59/hour | Nov 20 |
 | MerrimackHealth | [Behavioral Health Technician](https://carejobs.now/jobs/merrimackhealth/behavioral-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrence, MA | $15.36-$23.04/hr | Nov 19 |
+| Sevita | [Behavioral Technician FT](https://carejobs.now/jobs/sevita/behavioral-technician-ft?utm_source=github&utm_medium=mental-health-jobs-list) | Danvers, MA | $24.50/hour | Nov 13 |
 | Sevita | [Behavioral Technician (PT)](https://carejobs.now/jobs/sevita/behavioral-technician-pt?utm_source=github&utm_medium=mental-health-jobs-list) | Danvers, MA | $24.50/hour | Nov 13 |
 | Tufts Medicine | [Mental Health Technician (MHT FLOAT POOL)](https://carejobs.now/jobs/tufts-medicine/mental-health-technician-mht-float-pool?utm_source=github&utm_medium=mental-health-jobs-list) | Lowell, MA | $20.12 - $25.15/hour | Nov 12 |
 | RegalCare at Worcester | [Mental Health Aide](https://carejobs.now/jobs/regalcare-at-worcester/mental-health-aide?utm_source=github&utm_medium=mental-health-jobs-list) | Worcester, MA | $19-$23/hr | Nov 11 |
-| Applied ABC Massachusetts | [Behavioral Technician - Medfield, MA](https://carejobs.now/jobs/applied-abc-massachusetts/behavioral-technician-medfield-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Medfield, MA | $22-$27/hr | Nov 7 |
 
 ## Psychologists
 
-**43 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $55.00 and $78.00, with $59.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
+**43 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $55.00 and $78.00, with $59.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/psychologist/massachusetts?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, Newton and 5 more, MA |  | Dec 31 |
+| LifeStance Health | [Clinical Psychologist (Child or Adult)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-child-or-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Medfield, Danvers and 11 more, MA |  | Dec 31 |
 | Sailor Health | [Remote Clinical Psychologist – Older Adults (PhD, PsyD)](https://carejobs.now/jobs/sailor-health/remote-clinical-psychologist-older-adults-phd-psyd?utm_source=github&utm_medium=mental-health-jobs-list) | Massachusetts |  | Dec 30 |
-| LifeStance Health | [Clinical Psychologist (Child or Adult)](https://carejobs.now/jobs/lifestance-health/clinical-psychologist-child-or-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Easton, Danvers and 11 more, MA |  | Dec 30 |
-| LifeStance Health | [Clinical Psychologist](https://carejobs.now/jobs/lifestance-health/clinical-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Boston, Newton and 5 more, MA |  | Dec 30 |
 | Massachusetts General Physicians Organization | [Staff Psychologist](https://carejobs.now/jobs/massachusetts-general-physicians-organization/staff-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Arlington, MA |  | Dec 30 |
 | Berkshire Health Systems | [Neuropsychologist](https://carejobs.now/jobs/berkshire-health-systems/neuropsychologist?utm_source=github&utm_medium=mental-health-jobs-list) | Pittsfield, MA | $39.69-$59.54/hr | Dec 29 |
 | Onward Search Education | [School Psychologist - Westwood, MA](https://carejobs.now/jobs/onward-search-education/school-psychologist-westwood-ma?utm_source=github&utm_medium=mental-health-jobs-list) | Westwood, MA | $55-$63/hr | Dec 23 |

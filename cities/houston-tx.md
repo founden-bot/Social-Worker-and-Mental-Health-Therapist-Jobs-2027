@@ -1,19 +1,21 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Houston, TX (2027)"
-description: "29 open social work and mental health jobs in Houston, Texas, with the pay each posting states. Updated every day."
+description: "30 open social work and mental health jobs in Houston, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Houston, TX (2027)
 
-**29 open social work and mental health jobs in Houston, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Texas: [social workers](https://carejobs.now/occupations/social-worker/texas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/texas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
+**30 open social work and mental health jobs in Houston, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Texas: [social workers](https://carejobs.now/occupations/social-worker/texas?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/texas?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/texas?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/texas?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Amergis Healthcare Staffing | [Licensed Psychiatric Technician](https://carejobs.now/jobs/amergis/licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
+| Houston Methodist | [Lead Social Worker / Psychiatry - Houston, TX](https://carejobs.now/jobs/houston-methodist/lead-social-worker-psychiatry-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
+| VITAS Healthcare | [Social Worker - Hospice](https://carejobs.now/jobs/vitas-healthcare/social-worker-hospice?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 31 |
+| Amergis Healthcare Staffing | [Licensed Psychiatric Technician](https://carejobs.now/jobs/amergis/licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$42/hr | Dec 30 |
 | Concentric Healthcare Solutions | [LPNT Rehab (Compton) - Travel: Licened Masters Social Worker (LMSW) - Baylor St Luke Houston ARU ...](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-rehab-compton-travel-licened-masters-social-worker-lmsw-baylor-st-luke-houston-aru?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | VitalCaring | [Hospice Medical Social Worker, MSW](https://carejobs.now/jobs/vitalcaring/hospice-medical-social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Butterfly Effects | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/butterfly-effects/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80,000-$110,000/yr | Dec 29 |
@@ -22,7 +24,6 @@ description: "29 open social work and mental health jobs in Houston, Texas, with
 | Fresenius Medical Care | [Master Social Worker - MSW - Houston, TX](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-houston-tx?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Legacy Community Health | [Therapist / Bilingual / Clinic Based / Hybrid](https://carejobs.now/jobs/legacy-community-health/therapist-bilingual-clinic-based-hybrid?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |
 | Hidden Light ABA | [RBT (Registered Behavior Technician) - NS77081](https://carejobs.now/jobs/hidden-light-aba/rbt-registered-behavior-technician-ns77081?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$24/hr | Dec 28 |
-| Hidden Light ABA | [RBT (Registered Behavior Technician) - TS77072](https://carejobs.now/jobs/hidden-light-aba/rbt-registered-behavior-technician-ts77072?utm_source=github&utm_medium=mental-health-jobs-list) | $20-$24/hr | Dec 28 |
 | Hidden Talents ABA | [RBT](https://carejobs.now/jobs/hidden-talents-aba/rbt?utm_source=github&utm_medium=mental-health-jobs-list) | $17-$30/hr | Dec 28 |
 | Memorial Hermann Health System | [Social Worker, Licd Master](https://carejobs.now/jobs/memorial-hermann/social-worker-licd-master?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Astrocare Home Healthcare | [Aquatic Therapist](https://carejobs.now/jobs/astrocare-home-healthcare/aquatic-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $55-60 hourly | Dec 22 |

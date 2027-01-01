@@ -1,13 +1,13 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Kansas City, MO (2027)"
-description: "23 open social work and mental health jobs in Kansas City, Missouri, with the pay each posting states. Updated every day."
+description: "22 open social work and mental health jobs in Kansas City, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Kansas City, MO (2027)
 
-**23 open social work and mental health jobs in Kansas City, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open social work and mental health jobs in Kansas City, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [social workers](https://carejobs.now/occupations/social-worker/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/missouri?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/missouri?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All social work and mental health jobs](../README.md)
 
@@ -30,7 +30,6 @@ description: "23 open social work and mental health jobs in Kansas City, Missour
 | Behavioral Health Allies | [Community Living Board Certified Behavior Analyst](https://carejobs.now/jobs/behavioral-health-allies/community-living-board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 19 |
 | Avion ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/avion-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $70-$100/hr | Nov 10 |
 | Saint Luke's Health System | [Psychologist PhD](https://carejobs.now/jobs/saint-lukes-health-system/psychologist-phd?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 30 |
-| Aluma Care KS | [RBT Registered Behavior Technician - Kansas City, MO)](https://carejobs.now/jobs/aluma-care-ks/rbt-registered-behavior-technician-kansas-city-mo?utm_source=github&utm_medium=mental-health-jobs-list) | $18-$25/hr | Oct 29 |
 | Archways ABA | [Board Certified Behavior Analyst](https://carejobs.now/jobs/archways-aba/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | $65-$95/hr | Oct 29 |
 | Kids Club ABA - BCBA - Missouri | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/kids-club-aba-bcba-missouri/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80000-$105000/yr | Oct 29 |
 | Shining Steps ABA | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/shining-steps-aba/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $80000-$100000/yr | Oct 21 |

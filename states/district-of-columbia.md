@@ -1,31 +1,32 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in District of Columbia (2027)"
-description: "99 open social work and mental health jobs in District of Columbia, at Universal Health Services, Children's National Hospital, BetterHelp and others, with the pay each posting states. Updated every day."
+description: "100 open social work and mental health jobs in District of Columbia, at Universal Health Services, Children's National Hospital, BetterHelp and others, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in District of Columbia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Washington](../cities/washington-dc.md) (75)
+By city: [Washington](../cities/washington-dc.md) (76)
 
-Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#mental-health-therapists) (50), [Behavior analysts](#behavior-analysts) (11), [Behavioral health technicians](#behavioral-health-technicians) (6), [Psychologists](#psychologists) (11)
+Jump to: [Social workers](#social-workers) (22), [Mental health therapists](#mental-health-therapists) (50), [Behavior analysts](#behavior-analysts) (11), [Behavioral health technicians](#behavioral-health-technicians) (6), [Psychologists](#psychologists) (11)
 
 ## Social workers
 
-**21 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.62 and $51.98, with $48.95 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**22 open in District of Columbia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.62 and $51.98, with $48.95 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/social-worker/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
+| LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 31 |
 | UnitedHealth Group | [Medical Social Worker](https://carejobs.now/jobs/unitedhealth-group/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 23 |
 | Fresenius Medical Care | [Master Social Worker - MSW - Washington, DC](https://carejobs.now/jobs/fresenius-medical-care/master-social-worker-msw-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
 | Anders Group | [Travel Social Worker](https://carejobs.now/jobs/anders-group/travel-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 29 |
 | BetterHelp | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/betterhelp/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | District of Columbia | $60-$85/hour | Dec 29 |
+| GLC Group (GLC On-The-Go) | [LMSW (Licensed Masters of Social Worker) - Case Management - Washington, DC](https://carejobs.now/jobs/glc-on-the-go/lmsw-licensed-masters-of-social-worker-case-management-washington-dc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 22 |
 | Universal Health Services | [Social Worker (LCSW/LICSW)](https://carejobs.now/jobs/universal-health-services/social-worker-lcsw-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $39.96-$57.94/hr | Dec 17 |
 | MedStar Health | [LMSW/LGSW Inpatient Case Manager PRN](https://carejobs.now/jobs/medstar-health/lmsw-lgsw-inpatient-case-manager-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 16 |
 | UnitedHealth Group | [Social Worker Field Care Coordinator - Care at Home - DC, MD, VA](https://carejobs.now/jobs/unitedhealth-group/social-worker-field-care-coordinator-care-at-home-dc-md-va?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | $60,200 - $107,400/year | Dec 8 |
@@ -45,14 +46,14 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 
 ## Mental health therapists
 
-**50 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.05 and $64.25, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**50 open in District of Columbia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.05 and $64.25, with $56.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mental-health-therapist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Licensed Addiction Counselor](https://carejobs.now/jobs/amergis/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Jan 1 |
 | SOL Mental Health | [Associate Therapist](https://carejobs.now/jobs/sol-mental-health/associate-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | District of Columbia |  | Dec 30 |
 | SOL Mental Health | [Clinical Therapist](https://carejobs.now/jobs/sol-mental-health/clinical-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 30 |
 | Sailor Health | [Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC)](https://carejobs.now/jobs/sailor-health/remote-mental-health-therapist-older-adults-licsw-lmft-lpc?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 30 |
-| Amergis Healthcare Staffing | [Licensed Addiction Counselor](https://carejobs.now/jobs/amergis/licensed-addiction-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC |  | Dec 30 |
 | BetterHelp | [Licensed Mental Health Therapist - Remote](https://carejobs.now/jobs/betterhelp/licensed-mental-health-therapist-remote?utm_source=github&utm_medium=mental-health-jobs-list) | District of Columbia | $43-$85/hr | Dec 29 |
 | BetterHelp | [Licensed Professional Counselor (LPC & LMHC)](https://carejobs.now/jobs/betterhelp/licensed-professional-counselor-lpc-lmhc?utm_source=github&utm_medium=mental-health-jobs-list) | District of Columbia | $60-$85/hour | Dec 29 |
 | Kolmac Integrated Behavioral Health | [Outpatient Mental Health Therapist (Adult)](https://carejobs.now/jobs/kolmac-integrated-behavioral-health/outpatient-mental-health-therapist-adult?utm_source=github&utm_medium=mental-health-jobs-list) | Washington, DC | up to $100,000/year | Dec 28 |
@@ -92,7 +93,7 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 
 ## Behavior analysts
 
-**11 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $86.25 and $97.50, with $92.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open in District of Columbia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $86.25 and $97.50, with $92.50 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavior-analyst/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -108,7 +109,7 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 
 ## Behavioral health technicians
 
-**6 open in District of Columbia. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**6 open in District of Columbia. Updated Jan 1, 2027.** The 3 below are some of them: [all of them, with filters](https://carejobs.now/occupations/behavioral-health-technician/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -118,7 +119,7 @@ Jump to: [Social workers](#social-workers) (21), [Mental health therapists](#men
 
 ## Psychologists
 
-**11 open in District of Columbia. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
+**11 open in District of Columbia. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/psychologist/district-of-columbia?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

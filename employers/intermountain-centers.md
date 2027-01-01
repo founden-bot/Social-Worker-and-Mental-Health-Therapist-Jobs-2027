@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Intermountain Centers, 
 
 # Intermountain Centers: social work and mental health jobs (2027)
 
-**8 open social work and mental health jobs at Intermountain Centers on this list. Updated Dec 31, 2026.** [Intermountain Centers on CareJobs.Now](https://carejobs.now/employers/intermountain-centers?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**9 open social work and mental health jobs at Intermountain Centers on this list. Updated Jan 1, 2027.** [Intermountain Centers on CareJobs.Now](https://carejobs.now/employers/intermountain-centers?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 
@@ -18,6 +18,7 @@ description: "Open social work and mental health jobs at Intermountain Centers, 
 | [Board Certified Behavior Analyst](https://carejobs.now/jobs/intermountain-centers/board-certified-behavior-analyst?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 16 |
 | [Counselor Yuma Clinic](https://carejobs.now/jobs/intermountain-centers/counselor-yuma-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Yuma, AZ |  | Dec 15 |
 | [Community Counselor Nogales](https://carejobs.now/jobs/intermountain-centers/community-counselor-nogales?utm_source=github&utm_medium=mental-health-jobs-list) | Nogales, AZ |  | Dec 7 |
-| [Registered Behavior Technician East Valley](https://carejobs.now/jobs/intermountain-centers/registered-behavior-technician-east-valley?utm_source=github&utm_medium=mental-health-jobs-list) | Phoenix, AZ |  | Nov 19 |
 | [Behavior Technician Autism Clinic](https://carejobs.now/jobs/intermountain-centers/behavior-technician-autism-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Nov 12 |
 | [Board Certified Behavior Analyst BCBA Flagstaff](https://carejobs.now/jobs/intermountain-centers/board-certified-behavior-analyst-bcba-flagstaff?utm_source=github&utm_medium=mental-health-jobs-list) | Flagstaff, AZ |  | Nov 11 |
+| [ICHD Residential Behavior Technician PRN Multiple Sites](https://carejobs.now/jobs/intermountain-centers/ichd-residential-behavior-technician-prn-multiple-sites?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Nov 11 |
+| [Lead Behavior Technician](https://carejobs.now/jobs/intermountain-centers/lead-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Nov 11 |

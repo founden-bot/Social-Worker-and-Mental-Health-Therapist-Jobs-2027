@@ -1,19 +1,20 @@
 ---
 title: "Social Worker, Therapist and Behavioral Health Jobs in Hartford, CT (2027)"
-description: "19 open social work and mental health jobs in Hartford, Connecticut, with the pay each posting states. Updated every day."
+description: "20 open social work and mental health jobs in Hartford, Connecticut, with the pay each posting states. Updated every day."
 ---
 
 # Social Worker, Therapist and Behavioral Health Jobs in Hartford, CT (2027)
 
-**19 open social work and mental health jobs in Hartford, CT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Connecticut: [social workers](https://carejobs.now/occupations/social-worker/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**20 open social work and mental health jobs in Hartford, CT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Connecticut: [social workers](https://carejobs.now/occupations/social-worker/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [mental health therapists](https://carejobs.now/occupations/mental-health-therapist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [behavior analysts](https://carejobs.now/occupations/behavior-analyst/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [registered behavior technicians](https://carejobs.now/occupations/registered-behavior-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [behavioral health technicians](https://carejobs.now/occupations/behavioral-health-technician/connecticut?utm_source=github&utm_medium=mental-health-jobs-list), [psychologists](https://carejobs.now/occupations/psychologist/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Connecticut](../states/connecticut.md) · [All social work and mental health jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Connecticut Children's | [Clinical Social Worker LCSW- 40hr](https://carejobs.now/jobs/connecticut-childrens/clinical-social-worker-lcsw-40hr?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 5 |
+| Trustaff | [Social Worker](https://carejobs.now/jobs/trustaff/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | $1,516-$2,814/wk | Dec 31 |
 | Trinity Health | [Social Worker](https://carejobs.now/jobs/trinity-health/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 30 |
 | Applied ABC | [Board Certified Behavior Analyst - Connecticut Home Based Resources](https://carejobs.now/jobs/applied-abc/board-certified-behavior-analyst-connecticut-home-based-resources?utm_source=github&utm_medium=mental-health-jobs-list) | $75-$85/hr | Dec 29 |
 | Hartford HealthCare | [Clinician (LCSW, LPC, LMFT) - Older Adult Inpatient](https://carejobs.now/jobs/hartford-healthcare/clinician-lcsw-lpc-lmft-older-adult-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 29 |

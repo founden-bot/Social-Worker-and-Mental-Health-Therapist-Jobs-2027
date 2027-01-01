@@ -5,9 +5,9 @@ description: "Open social work and mental health jobs at Achieve ABA Therapy Gro
 
 # Achieve ABA Therapy Group: social work and mental health jobs (2027)
 
-**5 open social work and mental health jobs at Achieve ABA Therapy Group on this list. Updated Dec 31, 2026.** [Achieve ABA Therapy Group on CareJobs.Now](https://carejobs.now/employers/achieve-aba-therapy-group?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**5 open social work and mental health jobs at Achieve ABA Therapy Group on this list. Updated Jan 1, 2027.** [Achieve ABA Therapy Group on CareJobs.Now](https://carejobs.now/employers/achieve-aba-therapy-group?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All social work and mental health jobs](../README.md)
 

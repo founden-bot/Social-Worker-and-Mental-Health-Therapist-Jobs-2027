@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (31), [Vancouver](../cities/vancouver-wa.md) (17), [Everett](../cities/everett-wa.md) (16), [Spokane](../cities/spokane-wa.md) (14), [Tacoma](../cities/tacoma-wa.md) (14), [Bellevue](../cities/bellevue-wa.md) (9), [Bremerton](../cities/bremerton-wa.md) (8), [Kirkland](../cities/kirkland-wa.md) (7), [Anacortes](../cities/anacortes-wa.md) (6), [Olympia](../cities/olympia-wa.md) (6)
+By city: [Seattle](../cities/seattle-wa.md) (31), [Vancouver](../cities/vancouver-wa.md) (17), [Everett](../cities/everett-wa.md) (15), [Spokane](../cities/spokane-wa.md) (14), [Tacoma](../cities/tacoma-wa.md) (14), [Bellevue](../cities/bellevue-wa.md) (9), [Bremerton](../cities/bremerton-wa.md) (8), [Kirkland](../cities/kirkland-wa.md) (7), [Anacortes](../cities/anacortes-wa.md) (6), [Olympia](../cities/olympia-wa.md) (6)
 
 Jump to: [Social workers](#social-workers) (106), [Mental health therapists](#mental-health-therapists) (152), [Behavior analysts](#behavior-analysts) (83), [Registered behavior technicians](#registered-behavior-technicians) (52), [Behavioral health technicians](#behavioral-health-technicians) (45), [Psychologists](#psychologists) (20)
 
@@ -24,6 +24,7 @@ Jump to: [Social workers](#social-workers) (106), [Mental health therapists](#me
 | Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, Kirkland and 1 more, WA |  | Jan 1 |
 | LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Issaquah, Federal Way and 2 more, WA |  | Dec 30 |
 | UnitedHealth Group | [Licensed Medical Social Worker PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Bellevue, WA | $30.35-$55.05/hr | Dec 23 |
+| Supplemental Health Care | [Home Health Social Worker](https://carejobs.now/jobs/supplemental-health-care/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lacey, WA | $2,430 - $2,667 per week | Dec 17 |
 | Eden Health | [Hospice Social Worker](https://carejobs.now/jobs/eden-health/hospice-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Spokane Valley, WA |  | Nov 25 |
 | EvergreenHealth | [Medical Social Worker - Weight Loss and Bariatrics](https://carejobs.now/jobs/evergreenhealth/medical-social-worker-weight-loss-and-bariatrics?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $130,000 - $170,000/year | Sep 4 |
 | Voca Healthcare | [Travel Social Work - Master of Social Work](https://carejobs.now/jobs/voca-healthcare/travel-social-work-master-of-social-work?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, WA | $52.80-$62.09/hr | Jan 1 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (106), [Mental health therapists](#me
 | Gentiva | [Social Worker MSW](https://carejobs.now/jobs/gentiva/social-worker-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Pullman and Tukwila, WA |  | Dec 17 |
 | Legacy Health | [Clinical Social Worker - LSWAIC or LICSW](https://carejobs.now/jobs/legacy-health/clinical-social-worker-lswaic-or-licsw?utm_source=github&utm_medium=mental-health-jobs-list) | Vancouver, WA | $40.06-$63.16/hr | Dec 17 |
 | Seattle Children's | [Social Worker I/II-Gender Clinic](https://carejobs.now/jobs/seattle-childrens/social-worker-i-ii-gender-clinic?utm_source=github&utm_medium=mental-health-jobs-list) | Seattle, WA | $39.78 - $72.20 per hour | Dec 17 |
-| GLC Group (GLC On-The-Go) | [LMSW (Licensed Masters of Social Worker) - Emergency Department (ER) - Everett, WA](https://carejobs.now/jobs/glc-on-the-go/lmsw-licensed-masters-of-social-worker-emergency-department-er-everett-wa?utm_source=github&utm_medium=mental-health-jobs-list) | Everett, WA |  | Dec 16 |
 
 ## Mental health therapists
 

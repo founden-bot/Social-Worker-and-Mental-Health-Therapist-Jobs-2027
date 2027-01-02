@@ -74,6 +74,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Merakey | [Mental Health Worker - PRN](https://carejobs.now/jobs/merakey/mental-health-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Pine Grove and Bensalem Township, PA |  | Dec 23 |
+| Adventist Health | [Behavioral Health Technician (LPT), Part Time, Day Shift](https://carejobs.now/jobs/adventist-health/behavioral-health-technician-lpt-part-time-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Vallejo, CA | $32.79-$42.14/hr | Nov 24 |
 | Avera Health | [Behavioral Health Technician II / Adult C Unit](https://carejobs.now/jobs/avera-health/behavioral-health-technician-ii-adult-c-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Sioux Falls, SD | $20.75 - $31.50/hour | Aug 6 |
 | Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Escondido, Shingle Springs and 1 more, CA |  | Jan 1 |
 | Astrya Global | [Travel Licensed Psychiatric Technician](https://carejobs.now/jobs/astrya-global/travel-licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | San Luis Obispo, Soledad and 5 more, CA | $18-$55/hr | Jan 1 |
@@ -272,4 +273,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Northwell Health | [Mental Health Worker](https://carejobs.now/jobs/northwell-health/mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | New Hyde Park, NY | $27.38-$29.39/hr | Dec 23 |
 | Oklahoma Department of Mental Health and Substance Abuse Services | [Mental Health Technician](https://carejobs.now/jobs/oklahoma-department-of-mental-health-and-substance-abuse/mental-health-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City and Norman, OK | $29,328.20+/year | Dec 23 |
 | Parkland Health | [Psychiatric Technician - Inpatient Psychiatry](https://carejobs.now/jobs/parkland-health/psychiatric-technician-inpatient-psychiatry?utm_source=github&utm_medium=mental-health-jobs-list) | Texas |  | Dec 23 |
-| Parkland Health | [Psychiatric Technician - Psychiatric Emergency Department](https://carejobs.now/jobs/parkland-health/psychiatric-technician-psychiatric-emergency-department?utm_source=github&utm_medium=mental-health-jobs-list) | Dallas, TX |  | Dec 23 |

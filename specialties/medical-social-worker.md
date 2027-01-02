@@ -1,11 +1,11 @@
 ---
 title: "Medical Social Worker Jobs (2027)"
-description: "390 open jobs whose title says medical social worker, with the place and the pay each posting states. Updated every day."
+description: "391 open jobs whose title says medical social worker, with the place and the pay each posting states. Updated every day."
 ---
 
 # Medical Social Worker Jobs (2027)
 
-**390 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Jan 1, 2027.**
+**391 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -19,6 +19,7 @@ description: "390 open jobs whose title says medical social worker, with the pla
 | Interim HealthCare of The Upstate | [Hospice Social Worker (LMSW)](https://carejobs.now/jobs/interim-healthcare-of-the-upstate/hospice-social-worker-lmsw?utm_source=github&utm_medium=mental-health-jobs-list) | Walhalla, SC | $58000-$68000/yr | Dec 30 |
 | INTEGRIS Health | [Medical Social Worker](https://carejobs.now/jobs/integris-health/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Providence | [Social Services Clinician MSW - Oncology - Providence Anchorage](https://carejobs.now/jobs/providence/social-services-clinician-msw-oncology-providence-anchorage?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $33.63-$52.22/hr | Dec 29 |
+| Supplemental Health Care | [Licensed Clinical Social Worker - Hospital](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $1,198-$2,225/wk | Dec 28 |
 | UnitedHealth Group | [Licensed Medical Social Worker Home Health](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-home-health?utm_source=github&utm_medium=mental-health-jobs-list) | Anderson, SC |  | Dec 28 |
 | Home Sweet Home Health Agency | [Medical Social Worker](https://carejobs.now/jobs/home-sweet-home-health-agency/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | East Valley, AZ | $65-$85 per hour | Dec 24 |
 | Phoenix Home Care and Hospice | [Home Health Social Worker - LCSW or MSW](https://carejobs.now/jobs/phoenix-home-care-and-hospice/home-health-social-worker-lcsw-or-msw?utm_source=github&utm_medium=mental-health-jobs-list) | Hutchinson, KS |  | Dec 24 |
@@ -27,6 +28,7 @@ description: "390 open jobs whose title says medical social worker, with the pla
 | Houston Methodist | [Social Worker I - Outpatient Oncology - Cypress, TX](https://carejobs.now/jobs/houston-methodist/social-worker-i-outpatient-oncology-cypress-tx?utm_source=github&utm_medium=mental-health-jobs-list) | Cypress, TX |  | Dec 21 |
 | UofL Health | [Social Worker, Mary and Elizabeth Hospital - Louisville, KY](https://carejobs.now/jobs/uofl-health/social-worker-mary-and-elizabeth-hospital-louisville-ky?utm_source=github&utm_medium=mental-health-jobs-list) | Louisville, KY |  | Dec 19 |
 | Advocate Health | [Inpatient Medical Social Worker](https://carejobs.now/jobs/advocate-health/inpatient-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Barrington and Downers Grove, IL | $30.7-$46.05/hr | Dec 17 |
+| Supplemental Health Care | [Home Health Social Worker](https://carejobs.now/jobs/supplemental-health-care/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Lacey, WA | $2,430 - $2,667 per week | Dec 17 |
 | The University of Kansas Health System | [Hospice Social Worker - PRN](https://carejobs.now/jobs/the-university-of-kansas-health-system/hospice-social-worker-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Olathe, KS |  | Dec 17 |
 | Enhabit Home Health & Hospice | [LMSW - Hospice - Full Time](https://carejobs.now/jobs/enhabit-home-health-and-hospice/lmsw-hospice-full-time?utm_source=github&utm_medium=mental-health-jobs-list) | Las Cruces, NM |  | Dec 16 |
 | Four Pillars Hospice | [PRN Medical Social Worker](https://carejobs.now/jobs/four-pillars-hospice/prn-medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Conroe and Eastland, TX |  | Dec 15 |
@@ -211,5 +213,3 @@ description: "390 open jobs whose title says medical social worker, with the pla
 | North Kansas City Hospital | [Social Worker (MSW) OP Oncology](https://carejobs.now/jobs/north-kansas-city-hospital/social-worker-msw-op-oncology?utm_source=github&utm_medium=mental-health-jobs-list) | North Kansas City, MO |  | Dec 21 |
 | UW Health | [Social Worker - Emergency Department - University Hospital](https://carejobs.now/jobs/uw-health/social-worker-emergency-department-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Madison, WI | $67800-$101600/yr | Dec 21 |
 | Vanderbilt University Medical Center | [LMSW/LCSW PRN Day Shift-Psych Inpatient](https://carejobs.now/jobs/vanderbilt-university-medical-center/lmsw-lcsw-prn-day-shift-psych-inpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Nashville, TN |  | Dec 21 |
-| Bon Secours | [Advanced Social Worker - Palliative Care - Maryview Medical Center](https://carejobs.now/jobs/bon-secours/advanced-social-worker-palliative-care-maryview-medical-center?utm_source=github&utm_medium=mental-health-jobs-list) | Portsmouth, VA | $30.99 - $48.04/hour | Dec 18 |
-| Cone Health | [Clinical Social Worker - Behavioral Health Hospital - $5,000 Sign-on Bonus!](https://carejobs.now/jobs/cone-health/clinical-social-worker-behavioral-health-hospital-5-000-sign-on-bonus?utm_source=github&utm_medium=mental-health-jobs-list) | Greensboro, NC |  | Dec 18 |

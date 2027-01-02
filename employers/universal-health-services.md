@@ -5,7 +5,7 @@ description: "Open social work and mental health jobs at Universal Health Servic
 
 # Universal Health Services: social work and mental health jobs (2027)
 
-**144 open social work and mental health jobs at Universal Health Services on this list. Updated Jan 1, 2027.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
+**143 open social work and mental health jobs at Universal Health Services on this list. Updated Jan 1, 2027.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=mental-health-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -37,7 +37,6 @@ description: "Open social work and mental health jobs at Universal Health Servic
 | [Clinical Therapist - Outpatient (Bellevue Location)](https://carejobs.now/jobs/universal-health-services/clinical-therapist-outpatient-bellevue-location?utm_source=github&utm_medium=mental-health-jobs-list) | Kirkland, WA | $39.37-$55.14/hr | Dec 11 |
 | [Experienced Mental Health Worker](https://carejobs.now/jobs/universal-health-services/experienced-mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Chino, CA | $23-$30/hr | Dec 11 |
 | [Inpatient Program Therapist/Case Manager (LCPC, LPC, LCSW, LMSW, LMFT)](https://carejobs.now/jobs/universal-health-services/inpatient-program-therapist-case-manager-lcpc-lpc-lcsw-lmsw-lmft?utm_source=github&utm_medium=mental-health-jobs-list) | Boise, ID |  | Dec 11 |
-| [Licensed Psychiatric Technician - Behavioral Health](https://carejobs.now/jobs/universal-health-services/licensed-psychiatric-technician-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Chino, CA | $30-$38/hr | Dec 11 |
 | [Mental Health Associate](https://carejobs.now/jobs/universal-health-services/mental-health-associate?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke, MA | $15.44-$28/hr | Dec 11 |
 | [Mental Health Associate - Evening Shift, Dual Diagnosis Unit](https://carejobs.now/jobs/universal-health-services/mental-health-associate-evening-shift-dual-diagnosis-unit?utm_source=github&utm_medium=mental-health-jobs-list) | Pembroke, MA | $19.00 - $28.00 per hour | Dec 11 |
 | [Mental Health Associate- Days](https://carejobs.now/jobs/universal-health-services/mental-health-associate-days?utm_source=github&utm_medium=mental-health-jobs-list) | North Little Rock, AR |  | Dec 11 |

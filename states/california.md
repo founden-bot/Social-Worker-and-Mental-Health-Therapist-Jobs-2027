@@ -163,8 +163,8 @@ Jump to: [Social workers](#social-workers) (303), [Mental health therapists](#me
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [ABA Registered Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/aba-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Pomona, CA | $22 - $25/hour | Dec 30 |
-| Maxim Healthcare Services | [Registered Behavior Technician (In-Home)](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Rocklin, CA | $24 - $28/hour | Dec 7 |
 | Maxim Healthcare Services | [Behavior Technician](https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Dublin and Santa Ana, CA | $20-$28/hr | Dec 30 |
+| Maxim Healthcare Services | [Registered Behavior Technician (In-Home)](https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list) | Rocklin, CA | $24 - $28/hour | Dec 7 |
 | Applied ABC | [Registered Behavior Technician - San Francisco, CA](https://carejobs.now/jobs/applied-abc/registered-behavior-technician-san-francisco-ca?utm_source=github&utm_medium=mental-health-jobs-list) | San Francisco, CA | $20-$32/hr | Dec 31 |
 | Behavioral Health Works | [Autism Behavior Technician](https://carejobs.now/jobs/behavioral-health-works/autism-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Rancho Cucamonga, Escondido and 2 more, CA | $21-$33/hr | Dec 31 |
 | Maxim Healthcare Services | [ABA Therapist](https://carejobs.now/jobs/maxim-healthcare-services/aba-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | Concord, Lake Elsinore and 2 more, CA |  | Dec 31 |
@@ -209,6 +209,7 @@ Jump to: [Social workers](#social-workers) (303), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Behavioral Health Technician (LPT), Part Time, Day Shift](https://carejobs.now/jobs/adventist-health/behavioral-health-technician-lpt-part-time-day-shift?utm_source=github&utm_medium=mental-health-jobs-list) | Vallejo, CA | $32.79-$42.14/hr | Nov 24 |
 | Amergis Healthcare Staffing | [Mental Health/Psychiatric Technician](https://carejobs.now/jobs/amergis/mental-health-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Escondido, Shingle Springs and 1 more, CA |  | Jan 1 |
 | Astrya Global | [Travel Licensed Psychiatric Technician](https://carejobs.now/jobs/astrya-global/travel-licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | San Luis Obispo, Soledad and 5 more, CA | $18-$55/hr | Jan 1 |
 | Amergis Healthcare Staffing | [Licensed Psychiatric Technician](https://carejobs.now/jobs/amergis/licensed-psychiatric-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Rosa, French Camp and 2 more, CA | $20-$42/hr | Dec 30 |
@@ -248,7 +249,6 @@ Jump to: [Social workers](#social-workers) (303), [Mental health therapists](#me
 | Southern California Hospitals | [Mental Health Worker (MHW) - Full Time, Nights (Van Nuys) - Van Nuys, CA](https://carejobs.now/jobs/southern-california-hospitals/mental-health-worker-mhw-full-time-nights-van-nuys-van-nuys-ca?utm_source=github&utm_medium=mental-health-jobs-list) | Van Nuys, CA | $20.22-$26.66/hr | Dec 15 |
 | Sierra Meadows Behavioral Health | [Behavioral Healthcare Technician](https://carejobs.now/jobs/sierra-meadows-behavioral-health/behavioral-healthcare-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Bakersfield, CA | $20-$23/hr | Dec 11 |
 | Universal Health Services | [Experienced Mental Health Worker](https://carejobs.now/jobs/universal-health-services/experienced-mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Chino, CA | $23-$30/hr | Dec 11 |
-| Universal Health Services | [Licensed Psychiatric Technician - Behavioral Health](https://carejobs.now/jobs/universal-health-services/licensed-psychiatric-technician-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list) | Chino, CA | $30-$38/hr | Dec 11 |
 
 ## Psychologists
 

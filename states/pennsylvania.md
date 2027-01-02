@@ -22,6 +22,7 @@ Jump to: [Social workers](#social-workers) (149), [Mental health therapists](#me
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Amergis Healthcare Staffing | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/amergis/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | King of Prussia and York, PA |  | Jan 1 |
+| Supplemental Health Care | [Licensed Clinical Social Worker - Hospital](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA | $1,198-$2,225/wk | Dec 28 |
 | Concordia Lutheran Ministries | [Medical Social Worker](https://carejobs.now/jobs/concordia-lutheran-ministries/medical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Ligonier and Oakmont, PA |  | Dec 10 |
 | Geisinger | [Social Worker BSW or MSW - Inpatient Care Management](https://carejobs.now/jobs/geisinger/social-worker-bsw-or-msw-inpatient-care-management?utm_source=github&utm_medium=mental-health-jobs-list) | Lewistown, PA |  | Nov 16 |
 | LifeStance Health | [Licensed Clinical Social Worker in West Chester, PA](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-west-chester-pa?utm_source=github&utm_medium=mental-health-jobs-list) | West Chester, PA |  | Nov 15 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (149), [Mental health therapists](#me
 | WeCare Centers | [Social Worker -Skilled Nursing Facility](https://carejobs.now/jobs/wecare-centers/social-worker-skilled-nursing-facility?utm_source=github&utm_medium=mental-health-jobs-list) | Montoursville, PA |  | Dec 22 |
 | Allegheny Health Network | [Social Work Case Manager / Part-time / Overnights / Emergency Room - Monroeville, PA](https://carejobs.now/jobs/allegheny-health-network/social-work-case-manager-part-time-overnights-emergency-room-monroeville-pa?utm_source=github&utm_medium=mental-health-jobs-list) | Monroeville, PA |  | Dec 21 |
 | Bradford Hills Nursing & Rehabilitation Center | [Social Worker](https://carejobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Troy, PA |  | Dec 21 |
-| Jefferson Health | [Social Worker MSW (Full-Time/Day) Center City](https://carejobs.now/jobs/jefferson-health/social-worker-msw-full-time-day-center-city?utm_source=github&utm_medium=mental-health-jobs-list) | Philadelphia, PA |  | Dec 21 |
 
 ## Mental health therapists
 

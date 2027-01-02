@@ -590,7 +590,6 @@
    "where": "Hoover, AL",
    "states": [
     "AL",
-    "GA",
     "MT",
     "NM",
     "NV",
@@ -3449,6 +3448,23 @@
    "specialty": "Medical social worker",
    "posted_on": "2026-12-01",
    "url": "https://carejobs.now/jobs/universal-health-services/hospital-social-worker-master-s-degree-required-full-time?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Licensed Clinical Social Worker - Hospital",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Hartford, CT",
+   "states": [
+    "CT",
+    "GA",
+    "PA"
+   ],
+   "pay": "$1,198–$2,225/wk",
+   "specialty": "Medical social worker",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-hospital?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Clinical Social Worker LCSW- 40hr",
@@ -13802,6 +13818,21 @@
    "url": "https://carejobs.now/jobs/essentia-health/social-worker-fargo-nd?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
+   "title": "Licensed Clinical Social Worker – Correctional Setting",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Leavittsburg, Lucasville and 1 more, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$1,342–$1,629/wk",
+   "specialty": "LCSW",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-correctional-setting?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
    "title": "Licensed Clinical Social Worker",
    "employer": "Strive Health",
    "kinds": [
@@ -14233,19 +14264,6 @@
    "specialty": "LCSW",
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/trinity-health/lisw-clinical-social-worker-counselor?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Social Worker II-Good Sam Care Mgmt-Emergency",
-   "employer": "TriHealth",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Cincinnati, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/trihealth/social-worker-ii-good-sam-care-mgmt-emergency?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Medical Social Worker",
@@ -15316,19 +15334,6 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Social Worker MSW (Full-Time/Day) Center City",
-   "employer": "Jefferson Health",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/jefferson-health/social-worker-msw-full-time-day-center-city?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Licensed Clinical Social Worker - East Providence, RI",
@@ -17574,6 +17579,21 @@
    "url": "https://carejobs.now/jobs/inova/social-worker-case-manager-prn?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
+   "title": "Home Health Social Worker",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "social-worker"
+   ],
+   "where": "Lacey, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$2,430 - $2,667 per week",
+   "specialty": "Medical social worker",
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/home-health-social-worker?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
    "title": "Hospice Social Worker",
    "employer": "Eden Health",
    "kinds": [
@@ -17901,20 +17921,6 @@
    "pay": "$39.78 - $72.20 per hour",
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/seattle-childrens/social-worker-i-ii-gender-clinic?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "LMSW (Licensed Masters of Social Worker) - Emergency Department (ER) - Everett, WA",
-   "employer": "GLC Group (GLC On-The-Go)",
-   "kinds": [
-    "social-worker"
-   ],
-   "where": "Everett, WA",
-   "states": [
-    "WA"
-   ],
-   "specialty": "Medical social worker",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/glc-on-the-go/lmsw-licensed-masters-of-social-worker-emergency-department-er-everett-wa?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Social Worker - Field Charleston, WV",
@@ -52310,20 +52316,6 @@
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/aba-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
-   "title": "Registered Behavior Technician (In-Home)",
-   "employer": "Maxim Healthcare Services",
-   "kinds": [
-    "registered-behavior-technician"
-   ],
-   "where": "Rocklin, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$24 - $28/hour",
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
    "title": "Behavior Technician",
    "employer": "Maxim Healthcare Services",
    "kinds": [
@@ -52339,6 +52331,20 @@
    "pay": "$20–$28/hr",
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Registered Behavior Technician (In-Home)",
+   "employer": "Maxim Healthcare Services",
+   "kinds": [
+    "registered-behavior-technician"
+   ],
+   "where": "Rocklin, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$24 - $28/hour",
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/maxim-healthcare-services/registered-behavior-technician-in-home?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Registered Behavior Technician - San Francisco, CA",
@@ -53957,7 +53963,6 @@
    "where": "Winter Garden, Riverview and 8 more, FL",
    "states": [
     "FL",
-    "IL",
     "MI",
     "PA",
     "TN"
@@ -53975,7 +53980,6 @@
    "where": "Winter Garden, Riverview and 8 more, FL",
    "states": [
     "FL",
-    "IL",
     "MI",
     "PA",
     "TN"
@@ -54927,6 +54931,33 @@
    "pay": "$25-$27/hr",
    "posted_on": "2026-11-13",
    "url": "https://carejobs.now/jobs/caregiver-inc/intervention-specialist-behavior-interventionist?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Registered Behavior Technician",
+   "employer": "Rise Up For Autism",
+   "kinds": [
+    "registered-behavior-technician"
+   ],
+   "where": "Joliet, Tinley Park and 1 more, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2026-10-05",
+   "url": "https://carejobs.now/jobs/rise-up-for-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
+   "title": "Behavior Technician / Registered Behavior Technician",
+   "employer": "Rise Up For Autism",
+   "kinds": [
+    "registered-behavior-technician"
+   ],
+   "where": "Aurora, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$19-$24/hr",
+   "posted_on": "2026-07-01",
+   "url": "https://carejobs.now/jobs/rise-up-for-autism/behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Registered Behavior Technician (RBT)",
@@ -64435,6 +64466,20 @@
    "url": "https://carejobs.now/jobs/unity-health/mental-health-tech-ft-days?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
+   "title": "Behavioral Health Technician (LPT), Part Time, Day Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "behavioral-health-technician"
+   ],
+   "where": "Vallejo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$32.79-$42.14/hr",
+   "posted_on": "2026-11-24",
+   "url": "https://carejobs.now/jobs/adventist-health/behavioral-health-technician-lpt-part-time-day-shift?utm_source=github&utm_medium=mental-health-jobs-list"
+  },
+  {
    "title": "Mental Health/Psychiatric Technician",
    "employer": "Amergis Healthcare Staffing",
    "kinds": [
@@ -64986,20 +65031,6 @@
    "pay": "$23-$30/hr",
    "posted_on": "2026-12-11",
    "url": "https://carejobs.now/jobs/universal-health-services/experienced-mental-health-worker?utm_source=github&utm_medium=mental-health-jobs-list"
-  },
-  {
-   "title": "Licensed Psychiatric Technician - Behavioral Health",
-   "employer": "Universal Health Services",
-   "kinds": [
-    "behavioral-health-technician"
-   ],
-   "where": "Chino, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$30-$38/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/universal-health-services/licensed-psychiatric-technician-behavioral-health?utm_source=github&utm_medium=mental-health-jobs-list"
   },
   {
    "title": "Behavioral Health Technician",

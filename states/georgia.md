@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (36), [Lawrenceville](../cities/lawrenceville-ga.md) (20), [Savannah](../cities/savannah-ga.md) (10), [Augusta](../cities/augusta-ga.md) (9), [Columbus](../cities/columbus-ga.md) (6), [Decatur](../cities/decatur-ga.md) (5), [Gainesville](../cities/gainesville-ga.md) (5), [Macon](../cities/macon-ga.md) (5), [Marietta](../cities/marietta-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (36), [Lawrenceville](../cities/lawrenceville-ga.md) (21), [Savannah](../cities/savannah-ga.md) (10), [Augusta](../cities/augusta-ga.md) (9), [Columbus](../cities/columbus-ga.md) (6), [Decatur](../cities/decatur-ga.md) (5), [Gainesville](../cities/gainesville-ga.md) (5), [Marietta](../cities/marietta-ga.md) (5)
 
 Jump to: [Social workers](#social-workers) (93), [Mental health therapists](#mental-health-therapists) (230), [Behavior analysts](#behavior-analysts) (219), [Registered behavior technicians](#registered-behavior-technicians) (338), [Behavioral health technicians](#behavioral-health-technicians) (43), [Psychologists](#psychologists) (30)
 
@@ -22,6 +22,7 @@ Jump to: [Social workers](#social-workers) (93), [Mental health therapists](#men
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Woodstock, GA |  | Dec 30 |
+| Supplemental Health Care | [Licensed Clinical Social Worker - Hospital](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Lawrenceville, GA | $1,198-$2,225/wk | Dec 28 |
 | Empyrean Hospice | [PRN Hospice Social Worker (MSW or LCSW) for Christian provider](https://carejobs.now/jobs/empyrean-hospice/prn-hospice-social-worker-msw-or-lcsw-for-christian-provider?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, GA | $36-$40/hr | Dec 22 |
 | UnitedHealth Group | [Licensed Medical Social Worker Vidalia GA PRN](https://carejobs.now/jobs/unitedhealth-group/licensed-medical-social-worker-vidalia-ga-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Vidalia, GA | $56,440 - $84,660/year | Nov 6 |
 | Valor Healthcare | [\*Licensed Clinical Social Worker](https://carejobs.now/jobs/valor-healthcare/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Fort Benning, GA |  | Nov 3 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (93), [Mental health therapists](#men
 | VITAS Healthcare | [Social Worker Home Care](https://carejobs.now/jobs/vitas-healthcare/social-worker-home-care?utm_source=github&utm_medium=mental-health-jobs-list) | Atlanta, GA |  | Dec 15 |
 | Enhabit Home Health & Hospice | [Licensed Master Social Work (LMSW) - Home Health - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-master-social-work-lmsw-home-health-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Statesboro and Eastanollee, GA |  | Dec 15 |
 | Northeast Georgia Health System | [Case Manager - MSW - LMSW - LCSW - PRN](https://carejobs.now/jobs/northeast-georgia-health-system/case-manager-msw-lmsw-lcsw-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Gainesville, GA |  | Dec 15 |
-| Enhabit Home Health & Hospice | [Licensed Master Social Work (LMSW) - Hospice - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/licensed-master-social-work-lmsw-hospice-prn?utm_source=github&utm_medium=mental-health-jobs-list) | Kennesaw and Macon, GA |  | Dec 14 |
 
 ## Mental health therapists
 

@@ -11,16 +11,17 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Hartford](../cities/hartford-ct.md) (20), [New Haven](../cities/new-haven-ct.md) (14), [Stamford](../cities/stamford-ct.md) (10), [Greenwich](../cities/greenwich-ct.md) (8), [Norwalk](../cities/norwalk-ct.md) (7), [Waterbury](../cities/waterbury-ct.md) (6), [Bridgeport](../cities/bridgeport-ct.md) (5), [Manchester](../cities/manchester-ct.md) (5)
+By city: [Hartford](../cities/hartford-ct.md) (21), [New Haven](../cities/new-haven-ct.md) (14), [Stamford](../cities/stamford-ct.md) (10), [Greenwich](../cities/greenwich-ct.md) (8), [Norwalk](../cities/norwalk-ct.md) (7), [Waterbury](../cities/waterbury-ct.md) (6), [Bridgeport](../cities/bridgeport-ct.md) (5), [Manchester](../cities/manchester-ct.md) (5)
 
 Jump to: [Social workers](#social-workers) (55), [Mental health therapists](#mental-health-therapists) (118), [Behavior analysts](#behavior-analysts) (69), [Registered behavior technicians](#registered-behavior-technicians) (375), [Behavioral health technicians](#behavioral-health-technicians) (56), [Psychologists](#psychologists) (13)
 
 ## Social workers
 
-**55 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.96 and $47.01, with $45.43 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
+**55 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.96 and $47.01, with $45.43 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/social-worker/connecticut?utm_source=github&utm_medium=mental-health-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Supplemental Health Care | [Licensed Clinical Social Worker - Hospital](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT | $1,198-$2,225/wk | Dec 28 |
 | Supportive Care | [Licensed Clinical Social Worker](https://carejobs.now/jobs/supportive-care/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Groton, Old Saybrook and 4 more, CT |  | Oct 29 |
 | Connecticut Children's | [Clinical Social Worker LCSW- 40hr](https://carejobs.now/jobs/connecticut-childrens/clinical-social-worker-lcsw-40hr?utm_source=github&utm_medium=mental-health-jobs-list) | Hartford, CT |  | Oct 5 |
 | Lumibility | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lumibility/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Middletown, New Britain and 2 more, CT | $80,000 - $88,000/year | Jul 2 |

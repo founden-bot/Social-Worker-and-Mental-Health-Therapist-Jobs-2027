@@ -13,6 +13,7 @@ description: "45 open social work and mental health jobs in Philadelphia, Pennsy
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Supplemental Health Care | [Licensed Clinical Social Worker - Hospital](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-hospital?utm_source=github&utm_medium=mental-health-jobs-list) | $1,198-$2,225/wk | Dec 28 |
 | LifeStance Health | [Licensed Clinical Social Worker in Multiple Philadelphia Clinics](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-in-multiple-philadelphia-clinics?utm_source=github&utm_medium=mental-health-jobs-list) |  | Nov 15 |
 | Temple Health | [Social Worker (MSW)- Psychiatric - 36/hrs, Day Shifts (Temple Health Chestnut Hill Hospital)](https://carejobs.now/jobs/temple-health/social-worker-msw-psychiatric-36-hrs-day-shifts-temple-health-chestnut-hill-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
 | Temple Health | [Social Worker -Pool (Temple University Hospital)](https://carejobs.now/jobs/temple-health/social-worker-pool-temple-university-hospital?utm_source=github&utm_medium=mental-health-jobs-list) |  | Oct 21 |
@@ -26,7 +27,6 @@ description: "45 open social work and mental health jobs in Philadelphia, Pennsy
 | Temple Health | [SIMULATION THERAPIST (Per Diem) - Temple Health/Fox Chase Cancer Center](https://carejobs.now/jobs/temple-health/simulation-therapist-per-diem-temple-health-fox-chase-cancer-center?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 23 |
 | Care Options for Kids | [School-Based Board-Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/care-options-for-kids/school-based-board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $53-$75/hr | Dec 22 |
 | Therapy Spot | [Board Certified Behavior Analyst (BCBA)](https://carejobs.now/jobs/therapy-spot/board-certified-behavior-analyst-bcba?utm_source=github&utm_medium=mental-health-jobs-list) | $43-$95/hr | Dec 22 |
-| Jefferson Health | [Social Worker MSW (Full-Time/Day) Center City](https://carejobs.now/jobs/jefferson-health/social-worker-msw-full-time-day-center-city?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 21 |
 | Preventive Measures | [Hybrid Mental Health Therapist](https://carejobs.now/jobs/preventive-measures/hybrid-mental-health-therapist?utm_source=github&utm_medium=mental-health-jobs-list) | $28-$34/hr | Dec 21 |
 | Merakey | [Counselor - MMT Drug and Alcohol](https://carejobs.now/jobs/merakey/counselor-mmt-drug-and-alcohol?utm_source=github&utm_medium=mental-health-jobs-list) | $24.66 per hour | Dec 19 |
 | Merakey | [Court Psychologist](https://carejobs.now/jobs/merakey/court-psychologist?utm_source=github&utm_medium=mental-health-jobs-list) |  | Dec 19 |

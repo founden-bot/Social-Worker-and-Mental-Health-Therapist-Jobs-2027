@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cleveland](../cities/cleveland-oh.md) (40), [Columbus](../cities/columbus-oh.md) (21), [Cincinnati](../cities/cincinnati-oh.md) (18), [Toledo](../cities/toledo-oh.md) (9), [Akron](../cities/akron-oh.md) (8), [Westerville](../cities/westerville-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6)
+By city: [Cleveland](../cities/cleveland-oh.md) (40), [Columbus](../cities/columbus-oh.md) (21), [Cincinnati](../cities/cincinnati-oh.md) (17), [Toledo](../cities/toledo-oh.md) (9), [Akron](../cities/akron-oh.md) (8), [Westerville](../cities/westerville-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6)
 
 Jump to: [Social workers](#social-workers) (154), [Mental health therapists](#mental-health-therapists) (307), [Behavior analysts](#behavior-analysts) (25), [Registered behavior technicians](#registered-behavior-technicians) (56), [Behavioral health technicians](#behavioral-health-technicians) (57), [Psychologists](#psychologists) (53)
 
@@ -21,6 +21,7 @@ Jump to: [Social workers](#social-workers) (154), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Supplemental Health Care | [Licensed Clinical Social Worker – Correctional Setting](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-correctional-setting?utm_source=github&utm_medium=mental-health-jobs-list) | Leavittsburg, Lucasville and 1 more, OH | $1,342-$1,629/wk | Dec 30 |
 | Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, Cleveland and 2 more, OH | $74,000 - $90,000/year | Dec 28 |
 | LifeStance Health | [Licensed Social Worker (MSW) - Outpatient](https://carejobs.now/jobs/lifestance-health/licensed-social-worker-msw-outpatient?utm_source=github&utm_medium=mental-health-jobs-list) | Rocky River, Hilliard and 1 more, OH | $60000-76000 per year | Dec 15 |
 | Cleveland Clinic | [Transplant Social Worker](https://carejobs.now/jobs/cleveland-clinic/transplant-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cleveland, OH | $57,510.00/year | Dec 1 |
@@ -60,7 +61,6 @@ Jump to: [Social workers](#social-workers) (154), [Mental health therapists](#me
 | Attain Behavioral Health Beachwood | [Licensed Social Worker Nursing Home](https://carejobs.now/jobs/attain-behavioral-health-beachwood/licensed-social-worker-nursing-home?utm_source=github&utm_medium=mental-health-jobs-list) | Euclid, OH | $60000-$80000/yr | Dec 18 |
 | PACS Group | [Licensed Social Worker-LSW](https://carejobs.now/jobs/pacs-group/licensed-social-worker-lsw?utm_source=github&utm_medium=mental-health-jobs-list) | Westerville, OH |  | Dec 18 |
 | Trinity Health | [LISW - Clinical Social Worker/Counselor](https://carejobs.now/jobs/trinity-health/lisw-clinical-social-worker-counselor?utm_source=github&utm_medium=mental-health-jobs-list) | Columbus, OH |  | Dec 18 |
-| TriHealth | [Social Worker II-Good Sam Care Mgmt-Emergency](https://carejobs.now/jobs/trihealth/social-worker-ii-good-sam-care-mgmt-emergency?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, OH |  | Dec 17 |
 
 ## Mental health therapists
 

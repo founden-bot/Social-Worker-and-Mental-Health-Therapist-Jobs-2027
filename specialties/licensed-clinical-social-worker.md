@@ -1,11 +1,11 @@
 ---
 title: "Licensed Clinical Social Worker (LCSW) Jobs (2027)"
-description: "288 open jobs whose title says licensed clinical social worker (LCSW), with the place and the pay each posting states. Updated every day."
+description: "289 open jobs whose title says licensed clinical social worker (LCSW), with the place and the pay each posting states. Updated every day."
 ---
 
 # Licensed Clinical Social Worker (LCSW) Jobs (2027)
 
-**288 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
+**289 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -17,6 +17,7 @@ description: "288 open jobs whose title says licensed clinical social worker (LC
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW)](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | San Marcos and Escondido, CA |  | Dec 31 |
 | LifeStance Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Scottsdale, AZ |  | Dec 30 |
 | Serve the People | [Licensed Clinical Social Worker](https://carejobs.now/jobs/serve-the-people/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Santa Ana, CA | $110000-$140000/yr | Dec 30 |
+| Supplemental Health Care | [Licensed Clinical Social Worker – Correctional Setting](https://carejobs.now/jobs/supplemental-health-care/licensed-clinical-social-worker-correctional-setting?utm_source=github&utm_medium=mental-health-jobs-list) | Leavittsburg, Lucasville and 1 more, OH | $1,342-$1,629/wk | Dec 30 |
 | LifeStance Health | [Licensed Clinical Social Worker (LCSW) - Outpatient practice](https://carejobs.now/jobs/lifestance-health/licensed-clinical-social-worker-lcsw-outpatient-practice?utm_source=github&utm_medium=mental-health-jobs-list) | Pleasant Grove and Salt Lake City, UT | $75000-106000 per year | Dec 29 |
 | Strive Health | [Licensed Clinical Social Worker](https://carejobs.now/jobs/strive-health/licensed-clinical-social-worker?utm_source=github&utm_medium=mental-health-jobs-list) | Cincinnati, Cleveland and 2 more, OH | $74,000 - $90,000/year | Dec 28 |
 | Tohono O'odham Nation Healthcare | [Clinical Social Worker - Tucson, AZ](https://carejobs.now/jobs/tohono-oodham-nation-healthcare/clinical-social-worker-tucson-az?utm_source=github&utm_medium=mental-health-jobs-list) | Tucson, AZ |  | Dec 24 |
@@ -212,4 +213,3 @@ description: "288 open jobs whose title says licensed clinical social worker (LC
 | GLC Group (GLC On-The-Go) | [LCSW - Clinic - Anchorage, AK](https://carejobs.now/jobs/glc-on-the-go/lcsw-clinic-anchorage-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $2,181 - $2,296/week | Dec 11 |
 | Revolution Healthcare Services | [Social Services: Licensed Clinical Social Worker (LCSW) - Anchorage, AK](https://carejobs.now/jobs/revolution-healthcare-services/social-services-licensed-clinical-social-worker-lcsw-anchorage-ak?utm_source=github&utm_medium=mental-health-jobs-list) | Anchorage, AK | $14/hr | Dec 11 |
 | GLC Group (GLC On-The-Go) | [Licensed Clinical Social Worker - Psych - Swanton, VT](https://carejobs.now/jobs/glc-on-the-go/licensed-clinical-social-worker-psych-swanton-vt?utm_source=github&utm_medium=mental-health-jobs-list) | Swanton, VT |  | Dec 10 |
-| IU Health | [Social Worker-MSW LCSW](https://carejobs.now/jobs/iu-health/social-worker-msw-lcsw?utm_source=github&utm_medium=mental-health-jobs-list) | Indianapolis, IN |  | Dec 10 |

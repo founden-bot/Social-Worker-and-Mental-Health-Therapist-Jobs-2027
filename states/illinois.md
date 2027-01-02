@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All social work and mental health jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (32), [Naperville](../cities/naperville-il.md) (15), [Peoria](../cities/peoria-il.md) (9), [Decatur](../cities/decatur-il.md) (8), [Springfield](../cities/springfield-il.md) (8), [Champaign](../cities/champaign-il.md) (6), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Aurora](../cities/aurora-il.md) (5), [Cahokia Heights](../cities/cahokia-heights-il.md) (5), [Oak Lawn](../cities/oak-lawn-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (32), [Naperville](../cities/naperville-il.md) (15), [Peoria](../cities/peoria-il.md) (9), [Decatur](../cities/decatur-il.md) (8), [Springfield](../cities/springfield-il.md) (8), [Aurora](../cities/aurora-il.md) (6), [Champaign](../cities/champaign-il.md) (6), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Cahokia Heights](../cities/cahokia-heights-il.md) (5), [Oak Lawn](../cities/oak-lawn-il.md) (5)
 
 Jump to: [Social workers](#social-workers) (121), [Mental health therapists](#mental-health-therapists) (287), [Behavior analysts](#behavior-analysts) (58), [Registered behavior technicians](#registered-behavior-technicians) (114), [Behavioral health technicians](#behavioral-health-technicians) (48), [Psychologists](#psychologists) (53)
 
@@ -162,6 +162,8 @@ Jump to: [Social workers](#social-workers) (121), [Mental health therapists](#me
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Rise Up For Autism | [Registered Behavior Technician](https://carejobs.now/jobs/rise-up-for-autism/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Joliet, Tinley Park and 1 more, IL |  | Oct 5 |
+| Rise Up For Autism | [Behavior Technician / Registered Behavior Technician](https://carejobs.now/jobs/rise-up-for-autism/behavior-technician-registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Aurora, IL | $19-$24/hr | Jul 1 |
 | Lighthouse Autism Center | [Registered Behavior Technician (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/registered-behavior-technician-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Springfield and 1 more, IL | $18-$23/hr | Dec 31 |
 | Lighthouse Autism Center | [Direct Support Professional (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/direct-support-professional-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Springfield and 2 more, IL | $18-$22/hr | Dec 31 |
 | Lighthouse Autism Center | [Child Behavior Therapist (RBT)](https://carejobs.now/jobs/lighthouse-autism-center/child-behavior-therapist-rbt?utm_source=github&utm_medium=mental-health-jobs-list) | Decatur, Springfield and 2 more, IL | $18-$22/hr | Dec 31 |
@@ -200,8 +202,6 @@ Jump to: [Social workers](#social-workers) (121), [Mental health therapists](#me
 | Instructional ABA Consultants | [Behavior Technician (RBT) - Des Plaines, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-des-plaines-il?utm_source=github&utm_medium=mental-health-jobs-list) | Des Plaines, IL | $19-$21/hr | Dec 1 |
 | Instructional ABA Consultants | [Behavior Technician (RBT) - Naperville, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-naperville-il?utm_source=github&utm_medium=mental-health-jobs-list) | Naperville, IL | $19-$21/hr | Dec 1 |
 | Instructional ABA Consultants | [Behavior Technician (RBT) - Oak Lawn, IL](https://carejobs.now/jobs/instructional-aba-consultants/behavior-technician-rbt-oak-lawn-il?utm_source=github&utm_medium=mental-health-jobs-list) | Oak Lawn, IL | $19-$21/hr | Dec 1 |
-| Acorn Health | [Behavior Technician](https://carejobs.now/jobs/acorn-health/behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jerseyville and Scott Air Force Base, IL | $17-$22.25/hr | Nov 25 |
-| Acorn Health | [Registered Behavior Technician](https://carejobs.now/jobs/acorn-health/registered-behavior-technician?utm_source=github&utm_medium=mental-health-jobs-list) | Jerseyville and Scott Air Force Base, IL |  | Nov 25 |
 
 ## Behavioral health technicians
 
